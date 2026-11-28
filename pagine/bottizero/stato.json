@@ -594,6 +594,9 @@
       "piattaforma": "facebook",
       "stato_fb": "pubblicato",
       "ora": "2026-11-28T12:52+01:00"
+    },
+    "2026-11-28 18:30": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
