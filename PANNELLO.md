@@ -1,13 +1,13 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 29/11/2026 23:19
+Aggiornato: 29/11/2026 23:34
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 33 | 4.7 gg | lun 07:45 | 11-29 23:15 ✅ | 49 pubblicati, 12 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 35 | 8.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 11 pubblicati, 17 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 0 | 0.0 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 29 pubblicati, 13 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 23 pubblicati, 5 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 35 | 8.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 15:30 | 11-29 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 35 | 8.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 0 | 0.0 gg | lun 08:00 | 11-29 22:30 ✅ | 70 pubblicati |
@@ -15,7 +15,6 @@ Aggiornato: 29/11/2026 23:19
 
 ## ⚠ Da guardare
 - **Ciabatte Pazze**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PijamaMania**: coda quasi finita (0 video ≈ 0.0 giorni)
 
