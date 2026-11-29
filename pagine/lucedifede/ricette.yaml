@@ -605,3 +605,385 @@ reel:
       - c4_appende_divano 0 2.5
       - s1_telecomando_parete_grigia 1 3.5
       - m3_nativita 2 4.04
+
+  # ---- Ricarica 29/11/2026: 30 reel con hook nuovi (format virali del momento: "Ogni X DEVE avere", "NON fate vedere", "POV: trovi IL", "Cosa farebbe...") ----
+  - nome: lfx01_nonna_credente_averla
+    testo: Ogni nonna credente DEVE averla ✝️✨
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfx02_nonna_prima_natale
+    testo: 'NON fate vedere questo alla nonna
+
+      prima di Natale 🤫✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - r2_nonna_regalo 0 15.1
+  - nome: lfx03_trovi_regalo_chi
+    testo: 'POV: trovi IL regalo
+
+      per chi ha fede ✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfx04_cosa_farebbe_tua
+    testo: 'Cosa farebbe tua madre
+
+      se la vedesse accesa? 🥹'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfx05_salotto_natale_quest
+    testo: 'Il salotto di Natale quest''anno
+
+      ha una luce in più ✨✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfx06_quando_ho_detto
+    testo: 'Quando le ho detto
+
+      che era per lei 🥹✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04
+  - nome: lfx07_tre_due_uno
+    testo: Tre… due… uno… 🙏✨
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfx08_mia_nonna_ha
+    testo: 'Mia nonna ha pianto.
+
+      Davvero 🥹✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - r2_nonna_regalo 0 15.1
+  - nome: lfx09_spegne_luce_succede
+    testo: 'Si spegne la luce…
+
+      e succede questo ✨✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfx10_lei_valeva_anche
+    testo: Per lei valeva anche la caduta 😂✝️
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfx11_dalla_nativita_resurrezione
+    testo: 'Dalla Natività alla Resurrezione,
+
+      tutto in una croce ✨'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfx12_regalo_dimentica
+    testo: Il regalo che non si dimentica 🙏
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04
+  - nome: lfx13_regalo_cresima_resta
+    testo: 'Regalo per la Cresima
+
+      che resta per sempre 🤍✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfx14_nonna_serviva_niente
+    testo: 'Nonna: «non serviva niente»
+
+      Poi l''ha accesa 🥹'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - r2_nonna_regalo 0 15.1
+  - nome: lfx15_1_10_quanto
+    testo: 'Da 1 a 10, quanto la vorresti
+
+      in salotto? 👇✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfx16_montarla_stato_disastro
+    testo: 'Montarla è stato un disastro.
+
+      Il risultato no 😭✨'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfx17_mamma_ha_spento
+    testo: 'Mamma ha spento tutte le altre luci
+
+      per guardarla ✨'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfx18_tagga_chi_riceverla
+    testo: 'Tagga chi deve riceverla
+
+      a Natale 👇✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04
+  - nome: lfx19_presepe_quest_anno
+    testo: 'Il presepe quest''anno
+
+      è dentro una croce ✝️✨'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfx20_regalo_natale_nonni
+    testo: 'Il regalo di Natale per i nonni:
+
+      trovato ✅🙏'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - r2_nonna_regalo 0 15.1
+  - nome: lfx21_casa_cristiana_merita
+    testo: 'Ogni casa cristiana
+
+      merita questa luce ✨🙏'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfx22_ho_rischiato_grosso
+    testo: 'Ho rischiato grosso
+
+      per questa croce 😂✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfx23_click_sul_telecomando
+    testo: 'Un click sul telecomando…
+
+      e guarda la parete 😳✨'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfx24_sua_faccia_quando
+    testo: 'La sua faccia quando
+
+      l''ha vista accesa 🥹'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04
+  - nome: lfx25_padrino_o_madrina
+    testo: 'Per il padrino o la madrina:
+
+      il regalo giusto 🤍'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfx26_regalo_l_ha
+    testo: 'Questo regalo l''ha fatta
+
+      commuovere 🥹✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - r2_nonna_regalo 0 15.1
+  - nome: lfx27_6_scene_bibliche
+    testo: '6 scene bibliche
+
+      in una sola croce ✨✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfx28_lei_voleva_solo
+    testo: Lei voleva solo appenderla… 😂✨
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfx29_sera_natale_solo
+    testo: 'La sera di Natale,
+
+      solo lei accesa ✨🎄'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfx30_mamma_quest_anno
+    testo: 'Mamma, quest''anno
+
+      il regalo è questo 🙏✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04

@@ -1266,3 +1266,412 @@ reel:
       - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
       - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
       - ../ciabattepazze_massaggio/06_mamma_caffe_ride 0 3.0
+
+  # ---- Ricarica 29/11/2026: 30 reel con hook nuovi (format virali del momento: "Ogni X DEVE avere", "NON fate vedere", "POV: trovi IL", "Cosa farebbe...") ----
+  - nome: msx01_mamma
+    testo: Ogni mamma DEVE avere questo… 🦶✨
+    posizione: 0.42
+    cta: Commenta PIEDI per il link 🦶✨
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_massaggio/03_mamma_apre_pacco 0 3.0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+    - ../ciabattepazze_massaggio/04_mamma_relax_divano 0 3.0
+  - nome: msx02_vostra_madre_prima
+    testo: 'NON fate vedere questo a vostra madre
+
+      prima di Natale 🤫'
+    posizione: 0.42
+    cta: Commenta PIEDI per il link 🦶✨
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 3.0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+    - ../ciabattepazze_massaggio/06_mamma_caffe_ride 0 3.0
+  - nome: msx03_trovi_regalo_mamma
+    testi_scene:
+    - 'POV: trovi IL regalo per la mamma
+
+      che non si siede mai 🎁'
+    - Riscaldamento fino a 45 gradi 🔥
+    - Compressione e vibrazione sui piedi 🤤
+    - Massaggio rotante su tutto il piede 😌
+    - Massaggio rotante su tutto il piede 😌
+    posizione: 0.38
+    pezzi:
+    - ../ciabattepazze_massaggio/f1_regalo_unboxing 0 3.0
+    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0 3.0
+    - ../ciabattepazze_massaggio/f3_frontale 0 3.0
+    - ../ciabattepazze_massaggio/f4_laterale 0 1.5
+    - ../ciabattepazze_massaggio/f5_nonna_divano 0 3.0
+  - nome: msx04_nonna_voleva_venire
+    testo: 'La nonna non voleva venire a pranzo…
+
+      poi questo 😂🦶'
+    posizione: 0.42
+    cta: Commenta PIEDI per il link 🦶✨
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_massaggio/07_pranzo_nonna_non_viene 0 3.0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+    - ../ciabattepazze_massaggio/08_nonna_primo_piano 0 3.0
+  - nome: msx05_zio_addormentato_nuovo
+    testo: 'Lo zio si è addormentato.
+
+      Di nuovo 😴🦶'
+    posizione: 0.42
+    cta: Commenta PIEDI per il link 🦶✨
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_massaggio/09_zio_dorme 0 3.0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+    - ../ciabattepazze_massaggio/10_zia_arrabbiata 0 3.0
+  - nome: msx06_lei_pensava_fossero
+    testo: 'Lei pensava fossero
+
+      ciabatte normali 👀'
+    posizione: 0.42
+    cta: Commenta PIEDI per il link 🦶✨
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_massaggio/11_ciabatte_grigie 0 3.0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+    - ../ciabattepazze_massaggio/12_mamma_scioccata 0 3.0
+  - nome: msx07_tutti_chiedono_dove
+    testo: 'Tutti mi chiedono
+
+      dove l''ho preso 👇🦶'
+    posizione: 0.42
+    cta: Commenta PIEDI per il link 🦶✨
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_massaggio/14_ragazza_parla 0 3.0
+    - ../ciabattepazze_massaggio/13_prodotto_scatola 0 3.0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+  - nome: msx08_cosa_regalare_mamma
+    testo: 'Cosa regalare a una mamma
+
+      che ha già tutto? 🎁'
+    posizione: 0.42
+    cta: Commenta PIEDI per il link 🦶✨
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_massaggio/03_mamma_apre_pacco 0 3.0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+    - ../ciabattepazze_massaggio/04_mamma_relax_divano 0 3.0
+  - nome: msx09_1_10_quanto
+    testi_scene:
+    - 'Da 1 a 10 quanto lo vorresti
+
+      dopo una giornata in piedi? 👇'
+    - Riscaldamento fino a 45 gradi 🔥
+    - Compressione e vibrazione sui piedi 🤤
+    - Massaggio rotante su tutto il piede 😌
+    - Massaggio rotante su tutto il piede 😌
+    posizione: 0.38
+    pezzi:
+    - ../ciabattepazze_massaggio/f1_regalo_unboxing 0 3.0
+    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0 3.0
+    - ../ciabattepazze_massaggio/f3_frontale 0 3.0
+    - ../ciabattepazze_massaggio/f4_laterale 0 1.5
+    - ../ciabattepazze_massaggio/f5_nonna_divano 0 3.0
+  - nome: msx10_regalo_natale_mamma
+    testo: 'Il regalo di Natale
+
+      che la mamma userà ogni sera 🥹'
+    posizione: 0.42
+    cta: Commenta PIEDI per il link 🦶✨
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 3.0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+    - ../ciabattepazze_massaggio/06_mamma_caffe_ride 0 3.0
+  - nome: crx01_freddolosa_queste
+    testi_scene:
+    - Ogni freddolosa DEVE avere queste… 🥶🔥
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.32
+    pezzi:
+    - ../ciabattepazze_calde/c1_negozio_caffe 0 5.0
+    - ../ciabattepazze_calde/c2_apre_scatola 0 2.2
+    - ../ciabattepazze_calde/c3_piedi_tappeto 0 1.5
+    - ../ciabattepazze_calde/c4_pulsante_rosso 0.4 1.6
+    - ../ciabattepazze_calde/c5_divano_gatto 0 5.0
+  - nome: crx02_voleva_neanche_aprirlo
+    testi_scene:
+    - 'Non voleva neanche aprirlo
+
+      il regalo 🙄'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.38
+    pezzi:
+    - ../ciabattepazze_calde/c10_regalo_scettica 0.1 2.95
+    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
+    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
+    - ../ciabattepazze_calde/c11_regalo_sorpresa 0.1 2.95
+  - nome: crx03_pavimento_gelato_alle
+    testi_scene:
+    - 'POV: pavimento gelato
+
+      alle 7 di mattina 🥶'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.38
+    pezzi:
+    - ../ciabattepazze_calde/c6_pavimento_gelato 0.1 2.95
+    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
+    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
+    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
+  - nome: crx04_riscaldamento_spento_miei
+    testi_scene:
+    - 'Riscaldamento spento?
+
+      I miei piedi no 🔥😌'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.38
+    pezzi:
+    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
+    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
+    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
+    - ../ciabattepazze_calde/c11_regalo_sorpresa 0.1 2.95
+  - nome: crx05_ho_regalate_mia
+    testi_scene:
+    - 'Le ho regalate a mia madre…
+
+      e ora le voglio anch''io 😂🔥'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.32
+    pezzi:
+    - ../ciabattepazze_snug/s1_caffe_cade 0 3.04
+    - ../ciabattepazze_snug/s2_apre_scatola 1 3
+    - ../ciabattepazze_snug/s3_infila 0 1.8
+    - ../ciabattepazze_snug/s4_bottone 0 1.5
+    - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
+  - nome: crx06_quella_piedi_sempre
+    testi_scene:
+    - 'Quella con i piedi sempre gelati…
+
+      sei tu? 👀🥶'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.32
+    pezzi:
+    - ../ciabattepazze_snug/s6_piedi_gelati 0 2.5
+    - ../ciabattepazze_snug/s2_apre_scatola 1 3
+    - ../ciabattepazze_snug/s3_infila 0 1.8
+    - ../ciabattepazze_snug/s4_bottone 0 1.5
+    - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
+  - nome: crx07_chi_ha_sempre
+    testi_scene:
+    - 'NON fate vedere questo
+
+      a chi ha sempre freddo ai piedi 😱'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.32
+    pezzi:
+    - ../ciabattepazze_calde/c1_negozio_caffe 0 5.0
+    - ../ciabattepazze_calde/c2_apre_scatola 0 2.2
+    - ../ciabattepazze_calde/c3_piedi_tappeto 0 1.5
+    - ../ciabattepazze_calde/c4_pulsante_rosso 0.4 1.6
+    - ../ciabattepazze_calde/c5_divano_gatto 0 5.0
+  - nome: crx08_regalo_fidanzata_freddolosa
+    testi_scene:
+    - 'Regalo per la fidanzata freddolosa:
+
+      risolto ✅🔥'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.38
+    pezzi:
+    - ../ciabattepazze_calde/c10_regalo_scettica 0.1 2.95
+    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
+    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
+    - ../ciabattepazze_calde/c11_regalo_sorpresa 0.1 2.95
+  - nome: crx09_casa_fredda_piedi
+    testi_scene:
+    - Casa fredda, piedi caldi 🔥🏠
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.38
+    pezzi:
+    - ../ciabattepazze_calde/c6_pavimento_gelato 0.1 2.95
+    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
+    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
+    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
+  - nome: crx10_chi_ha_casa
+    testi_scene:
+    - 'Chi ha la casa con le piastrelle
+
+      capirà 🥲🥶'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.38
+    pezzi:
+    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
+    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
+    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
+    - ../ciabattepazze_calde/c11_regalo_sorpresa 0.1 2.95
+  - nome: crx11_caffe_divano_queste
+    testi_scene:
+    - 'Il caffè, il divano e queste.
+
+      Basta ☕🔥'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.32
+    pezzi:
+    - ../ciabattepazze_snug/s1_caffe_cade 0 3.04
+    - ../ciabattepazze_snug/s2_apre_scatola 1 3
+    - ../ciabattepazze_snug/s3_infila 0 1.8
+    - ../ciabattepazze_snug/s4_bottone 0 1.5
+    - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
+  - nome: crx12_tagga_chi_va
+    testi_scene:
+    - 'Tagga chi va a letto
+
+      con i calzini 👇🥶'
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    - Commenta CALDE se ne vuoi un paio! 🔥🎄
+    posizione: 0.32
+    pezzi:
+    - ../ciabattepazze_snug/s6_piedi_gelati 0 2.5
+    - ../ciabattepazze_snug/s2_apre_scatola 1 3
+    - ../ciabattepazze_snug/s3_infila 0 1.8
+    - ../ciabattepazze_snug/s4_bottone 0 1.5
+    - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
+  - nome: cpx01_mia_madre_ha
+    testo: 'Mia madre ha aperto il regalo…
+
+      silenzio 😶🦶'
+    posizione: 0.58
+    cta: Commenta CIABATTE se ne vuoi un paio 🦶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_regalo/v1_regalo 0 3.0
+    - ../ciabattepazze_regalo/v2_prova 0 3.0
+    - ../ciabattepazze_regalo/v3_cucina 0 3.0
+    - ../ciabattepazze_regalo/v4_strada 0 3.0
+  - nome: cpx02_zio_39_anni
+    testo: 'Lo zio a 39 anni
+
+      ha trovato il suo stile 😂🦶'
+    posizione: 0.58
+    cta: Commenta CIABATTE se ne vuoi un paio 🦶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_39anni/v1_corsia 0 3.0
+    - ../ciabattepazze_39anni/v2_scaffale 0 3.0
+    - ../ciabattepazze_39anni/v3_casa 0 3.0
+  - nome: cpx03_arrivi_dai_suoceri
+    testo: 'POV: arrivi dai suoceri così 😂🦶'
+    posizione: 0.58
+    cta: Commenta CIABATTE se ne vuoi un paio 🦶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - p1_pov_ingresso 0 3.0
+    - p2_nonna_paste 0 3.0
+    - p5_mamma_famiglia 0 3.0
+  - nome: cpx04_mia_reputazione_famiglia
+    testo: 'La mia reputazione in famiglia
+
+      dopo Natale 📉😂'
+    posizione: 0.75
+    cta: Commenta CIABATTE se ne vuoi un paio 🦶
+    cta_posizione: 0.75
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_nov/n1_unboxing 0 3.0
+    - r2_supermercato 0 3.0
+    - m2_zia_cappello 0 3.0
+    - p5_mamma_famiglia 0 3.0
+  - nome: cpx05_sembrano_vere_troppo
+    testo: 'Sembrano vere.
+
+      Troppo vere 😳🦶'
+    posizione: 0.58
+    cta: Commenta CIABATTE se ne vuoi un paio 🦶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_nov/n2_squishy 0 3.0
+    - r2_supermercato 0 3.0
+    - r4_posta 0 3.0
+  - nome: cpx06_nonna
+    testo: 'NON fate vedere questo
+
+      alla nonna 😱🦶'
+    posizione: 0.58
+    cta: Commenta CIABATTE se ne vuoi un paio 🦶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_regalo/v1_regalo 0 3.0
+    - ../ciabattepazze_regalo/v2_prova 0 3.0
+    - ../ciabattepazze_regalo/v3_cucina 0 3.0
+    - ../ciabattepazze_regalo/v4_strada 0 3.0
+  - nome: cpx07_secret_santa_piu
+    testo: 'Il Secret Santa più pericoloso
+
+      dell''anno 🎁😂'
+    posizione: 0.58
+    cta: Commenta CIABATTE se ne vuoi un paio 🦶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - ../ciabattepazze_39anni/v1_corsia 0 3.0
+    - ../ciabattepazze_39anni/v2_scaffale 0 3.0
+    - ../ciabattepazze_39anni/v3_casa 0 3.0
+  - nome: cpx08_tagga_chi_avrebbe
+    testo: 'Tagga chi avrebbe il coraggio
+
+      di metterle a pranzo 👇😂'
+    posizione: 0.58
+    cta: Commenta CIABATTE se ne vuoi un paio 🦶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - p1_pov_ingresso 0 3.0
+    - p2_nonna_paste 0 3.0
+    - p5_mamma_famiglia 0 3.0

@@ -455,3 +455,354 @@ reel:
       - g1_golden_prima 0 3.0
       - c1_ragazza_fascia 0 4.0
       - f1_ragazza_fuochi 0 4.0
+
+  # ---- Ricarica 29/11/2026: 30 reel con hook nuovi (format virali del momento: "Ogni X DEVE avere", "NON fate vedere", "POV: trovi IL", "Cosa farebbe...") ----
+  - nome: bzx01_devi_abituarlo_ai
+    testo: '«Devi abituarlo ai botti»
+
+      Se solo fosse così facile 🥲'
+    posizione: 0.62
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.62
+    cta_secondi: 3.0
+    pezzi:
+    - g1_golden_prima 0 3.0 0.75
+    - g2_golden_durante 0 3.0 0.75
+  - nome: bzx02_ho_comprato_cuffie
+    testo: 'Ho comprato le cuffie ai cani
+
+      per Capodanno 🎧 La loro faccia 😂'
+    posizione: 0.64
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.64
+    cta_secondi: 3.0
+    pezzi:
+    - b1_bassotti_prima 0 3.0 0.75
+    - b2_bassotto_durante 0 3.0 0.75
+  - nome: bzx03_come_faccio_festeggiare
+    testo: 'Come faccio a festeggiare
+
+      se lui trema così? 🥺🎆'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a3_capodanno 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx04_momenti_dimostrano_sei
+    testo: 'Momenti che dimostrano
+
+      che sei un bravo padrone 🐶❤️'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 5.0
+  - nome: bzx05_grazie_cielo_quest
+    testo: 'Grazie al cielo quest''anno
+
+      è tranquillo ai botti 🙏🐶'
+    posizione: 0.62
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.62
+    cta_secondi: 3.0
+    pezzi:
+    - g1_golden_prima 0 3.0 0.75
+    - g2_golden_durante 0 3.0 0.75
+  - nome: bzx06_chi_ha_cane
+    testo: 'NON fate vedere questo
+
+      a chi ha un cane pauroso 😱'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a3_capodanno 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f3_nonna_carezza 0 3.0
+  - nome: bzx07_padrone_cane_averla
+    testo: 'Ogni padrone di cane DEVE averla
+
+      prima di Capodanno 🎆'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a4_nonna_tavolo 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f2_nonna_divano 0 3.0
+  - nome: bzx08_temporale_stanotte_vs
+    testo: 'Il temporale di stanotte
+
+      vs. il mio cane 🐶⛈️'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a2_temporale 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx09_mancano_30_giorni
+    testo: 'Mancano 30 giorni a Capodanno.
+
+      Io sono già pronta 🎧🐶'
+    posizione: 0.64
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.64
+    cta_secondi: 3.0
+    pezzi:
+    - b1_bassotti_prima 0 3.0 0.75
+    - b2_bassotto_durante 0 3.0 0.75
+  - nome: bzx10_capodanno_col_cane
+    testo: 'Capodanno col cane: quest''anno
+
+      lo passa sul divano con noi 🐶❤️'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a3_capodanno 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx11_nonna_ha_trovato
+    testo: 'La nonna ha trovato
+
+      il regalo per il cane 🥹🎁'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a4_nonna_tavolo 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f3_nonna_carezza 0 3.0
+  - nome: bzx12_babbo_natale_quest
+    testo: 'Babbo Natale quest''anno
+
+      porta questa al mio cane 🎅🐶'
+    posizione: 0.58
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - a4_nonna_tavolo 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx13_concerto_sotto_casa
+    testo: 'Concerto sotto casa e lui…
+
+      tranquillo 😮🎧'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a1_palco 0 4.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx14_lui_l_anno
+    testo: 'Lui l''anno scorso
+
+      vs. lui quest''anno 🎆🐶'
+    posizione: 0.62
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.62
+    cta_secondi: 3.0
+    pezzi:
+    - g1_golden_prima 0 3.0 0.75
+    - g2_golden_durante 0 3.0 0.75
+  - nome: bzx15_bassotti_pronti_31
+    testo: 'I bassotti pronti
+
+      per il 31 dicembre 🎧😂'
+    posizione: 0.64
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.64
+    cta_secondi: 3.0
+    pezzi:
+    - b1_bassotti_prima 0 3.0 0.75
+    - b2_bassotto_durante 0 3.0 0.75
+  - nome: bzx16_cose_comprare_prima
+    testo: 'Cose da comprare prima del 31
+
+      se hai un cane 📝🐶'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a3_capodanno 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f3_nonna_carezza 0 3.0
+  - nome: bzx17_tagga_chi_ha
+    testo: 'Tagga chi ha un cane
+
+      che ha paura dei temporali 👇⛈️'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a2_temporale 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx18_mio_cane_ha
+    testo: 'Il mio cane ha paura dei botti.
+
+      Quest''anno ho provato questa 🎧'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a4_nonna_tavolo 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f2_nonna_divano 0 3.0
+  - nome: bzx19_anno_stessa_storia
+    testo: 'Ogni anno la stessa storia
+
+      a mezzanotte… 🥺'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a3_capodanno 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx20_regalo_tuo_cane
+    testo: 'Il regalo che il tuo cane
+
+      vorrebbe davvero 🐶🎧'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 5.0
+  - nome: bzx21_nonna_povero_cane
+    testo: 'Nonna: «povero cane, coi botti»
+
+      Io: ho la soluzione 🎧'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a4_nonna_tavolo 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f3_nonna_carezza 0 3.0
+  - nome: bzx22_golden_pauroso_dei
+    testo: 'Golden pauroso dei botti?
+
+      Guarda qui 🐕🎆'
+    posizione: 0.62
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.62
+    cta_secondi: 3.0
+    pezzi:
+    - g1_golden_prima 0 3.0 0.75
+    - g2_golden_durante 0 3.0 0.75
+  - nome: bzx23_quando_tuo_cane
+    testo: 'Quando il tuo cane è il più elegante
+
+      di Capodanno 😎🎧'
+    posizione: 0.64
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.64
+    cta_secondi: 3.0
+    pezzi:
+    - b1_bassotti_prima 0 3.0 0.75
+    - b2_bassotto_durante 0 3.0 0.75
+  - nome: bzx24_chi_ha_cane
+    testo: 'Per chi ha un cane
+
+      che si nasconde ai botti 🐶👇'
+    posizione: 0.58
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - a4_nonna_tavolo 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx25_feste_paese_fuochi
+    testo: 'Feste di paese, fuochi, concerti…
+
+      e lui sereno 🎆🐶'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a1_palco 0 4.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx26_capodanno_tra_mese
+    testo: 'Capodanno è tra un mese.
+
+      Il tuo cane è pronto? 🐶⏳'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a3_capodanno 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f3_nonna_carezza 0 3.0
+  - nome: bzx27_mezzanotte_tuo_cane
+    testo: 'POV: è mezzanotte e il tuo cane
+
+      dorme sul divano 😴🎆'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a4_nonna_tavolo 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f2_nonna_divano 0 3.0
+  - nome: bzx28_temporale_nascondeva_bagno
+    testo: 'Ogni temporale
+
+      si nascondeva in bagno 🥺⛈️'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a2_temporale 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx29_botto_piu_forte
+    testo: 'Il botto più forte è arrivato…
+
+      e lui? 👀🐶'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - a3_capodanno 0 3.0
+    - c1_ragazza_fascia 0 4.0
+    - f1_ragazza_fuochi 0 4.0
+  - nome: bzx30_vi_giuro_ci
+    testo: 'Vi giuro che non ci credevo
+
+      neanche io 😳🐶'
+    posizione: 0.62
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.62
+    cta_secondi: 3.0
+    pezzi:
+    - g1_golden_prima 0 3.0 0.75
+    - g2_golden_durante 0 3.0 0.75

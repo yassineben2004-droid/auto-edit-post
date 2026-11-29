@@ -220,3 +220,296 @@ reel:
   cta_secondi: 3
   pezzi: [c4_nurse_gift 0 13.7]
   audio: Df3BIAXMvDv.m4a
+
+# ---- Ricarica 29/11/2026: 30 reel con hook nuovi (format virali del momento: "Ogni X DEVE avere", "NON fate vedere", "POV: trovi IL", "Cosa farebbe...") ----
+- nome: itx01_parrucchiera
+  testo: Ogni parrucchiera DEVE avere questo… ✨
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a2_stylist_v2 0 15.6
+- nome: itx02_alle_parrucchiere
+  testo: 'NON fate vedere questo
+
+    alle parrucchiere 😱'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a2_stylist_v2 0 15.6
+- nome: itx03_trovi_regalo_chi
+  testo: 'POV: trovi IL regalo per chi
+
+    sta in piedi 10 ore 💇‍♀️'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a2_stylist_v2 0 15.6
+- nome: itx04_lei_tanto_serve
+  testo: 'Lei: «tanto non mi serve niente»
+
+    Poi l''ha provato 🥹'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a2_stylist_v2 0 15.6
+- nome: itx05_cosa_regalare_parrucchiera
+  testo: 'Cosa regalare a una parrucchiera?
+
+    Fidati, questo 🎁'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a2_stylist_v2 0 15.6
+- nome: itx06_dopo_sabato_salone
+  testo: 'Dopo il sabato in salone
+
+    mi serve solo questo 😮‍💨'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a2_stylist_v2 0 15.6
+- nome: itx07_chi_lavora_salone
+  testo: Chi lavora in salone capirà 💇‍♀️🥲
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a1_stylist_v1 0 15.1
+- nome: itx08_parte_migliore_mia
+  testo: 'La parte migliore della mia giornata?
+
+    Questa 🥹'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a1_stylist_v1 0 15.1
+- nome: itx09_regalo_l_amica
+  testo: 'Regalo per l''amica parrucchiera:
+
+    trovato ✅'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a1_stylist_v1 0 15.1
+- nome: itx10_1_10_quanto
+  testo: 'Da 1 a 10 quanto ti servirebbe
+
+    dopo il turno? 👇'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a1_stylist_v1 0 15.1
+- nome: itx11_tagga_parrucchiera_siede
+  testo: 'Tagga la parrucchiera
+
+    che non si siede mai 👇'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - a1_stylist_v1 0 15.1
+- nome: itx12_magazziniere
+  testo: Ogni magazziniere DEVE avere questo… 📦✨
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b2_warehouse_v2 0 15.6
+- nome: itx13_chi_lavora_magazzino
+  testo: 'NON fate vedere questo
+
+    a chi lavora in magazzino 😱'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b2_warehouse_v2 0 15.6
+- nome: itx14_lui_serve_niente
+  testo: 'Lui: «non mi serve niente»
+
+    Lui dopo 2 minuti: 😮‍💨'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b2_warehouse_v2 0 15.6
+- nome: itx15_20_000_passi
+  testo: 'POV: 20.000 passi in magazzino
+
+    e poi questo 🥹'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b2_warehouse_v2 0 15.6
+- nome: itx16_regalo_natale_mio
+  testo: 'Il regalo di Natale per il mio ragazzo
+
+    che lavora in magazzino 🎄'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b2_warehouse_v2 0 15.6
+- nome: itx17_cosa_vogliono_davvero
+  testo: 'Cosa vogliono davvero
+
+    i magazzinieri a Natale 🎁'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b2_warehouse_v2 0 15.6
+- nome: itx18_turno_finito_ora
+  testo: 'Turno finito.
+
+    Ora tocca al calore 🔥'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b1_warehouse_v1 0 15.1
+- nome: itx19_tagga_chi_sta
+  testo: 'Tagga chi sta in piedi
+
+    tutto il giorno 👇'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b1_warehouse_v1 0 15.1
+- nome: itx20_lui_dopo_turno
+  testo: 'Lui dopo il turno di notte
+
+    vs. dopo questo 😴'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b1_warehouse_v1 0 15.1
+- nome: itx21_regalo_ha_capito
+  testo: Il regalo che ha capito tutto 😭📦
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b1_warehouse_v1 0 15.1
+- nome: itx22_mio_padre_lavora
+  testo: 'Mio padre lavora in magazzino da 25 anni.
+
+    Quest''anno gli regalo questo 🥹'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - b1_warehouse_v1 0 15.1
+- nome: itx23_infermiera
+  testo: Ogni infermiera DEVE avere questo… 🩺✨
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  audio: Df3BIAXMvDv.m4a
+  pezzi:
+  - c4_nurse_gift 0 13.7
+- nome: itx24_alle_infermiere
+  testo: 'NON fate vedere questo
+
+    alle infermiere 😱'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  audio: Df3BIAXMvDv.m4a
+  pezzi:
+  - c4_nurse_gift 0 13.7
+- nome: itx25_tagga_l_infermiera
+  testo: 'Tagga l''infermiera che
+
+    merita una pausa 👇🩺'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  audio: Df3BIAXMvDv.m4a
+  pezzi:
+  - c4_nurse_gift 0 13.7
+- nome: itx26_fine_turno_notte
+  testo: 'Fine del turno di notte…
+
+    finalmente 😮‍💨'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - c2_nurse_corridor 0 12.1
+- nome: itx27_12_ore_corsia
+  testo: '12 ore in corsia
+
+    e i piedi lo sanno 🥲'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - c2_nurse_corridor 0 12.1
+- nome: itx28_lei_appena_tornata
+  testo: 'Lei appena tornata dal turno 🩺
+
+    Lui: ho una sorpresa 🎁'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - c3_nurse_sofa 0 12.1
+- nome: itx29_2_minuti_addormentata
+  testo: 2 minuti e si è addormentata 😴🩺
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - c3_nurse_sofa 0 12.1
+- nome: itx30_regalo_infermiera_risolto
+  testo: 'Regalo per un''infermiera:
+
+    risolto ✅'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - c3_nurse_sofa 0 12.1

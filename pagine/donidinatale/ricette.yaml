@@ -918,3 +918,461 @@ reel:
     cta_secondi: 3.0
     audio: DfxwXrQpgSh.m4a
     pezzi: *stamp2_pezzi
+
+  # ---- Ricarica 29/11/2026: 30 reel con hook nuovi (format virali del momento: "Ogni X DEVE avere", "NON fate vedere", "POV: trovi IL", "Cosa farebbe...") ----
+  - nome: dnx01_amante_natale
+    testo: 'Ogni amante del Natale
+
+      DEVE avere questo… ✨🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: De-DMbQPfLZ.m4a
+    pezzi:
+    - h1_caffe 0 5.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.6
+    - s6_poltrona 0 1.6
+  - nome: dnx02_cosa_farebbe_tua
+    testo: 'Cosa farebbe tua madre se trovasse
+
+      il divano così? 😳🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfZ_7-fJC7N.m4a
+    pezzi:
+    - h2_svenimento 0 5.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.6
+    - s6_poltrona 0 1.6
+  - nome: dnx03_rendi_magico_natale
+    testo: 'Rendi magico il Natale
+
+      in 30 secondi 🎄✨'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: Dfv1Hs6umL4.m4a
+    pezzi:
+    - s6_poltrona 0 1.5
+    - s2_stende 0 2.5
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 1.8
+    - s4_nonni 0 3.04
+  - nome: dnx04_trovi_copridivano_natale
+    testo: 'POV: trovi IL copridivano
+
+      di Natale 🎅🛋️'
+    posizione: 0.64
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.64
+    cta_secondi: 3.0
+    audio: DemuZChuX50.m4a
+    pezzi:
+    - h1_caffe 0.4 5.0 1.15
+    - s2_stende 0.3 2.8 1.1
+    - s3_sistema 0.3 2.0
+    - s4_nonni 0 2.6
+    - s6_poltrona 0 1.4
+  - nome: dnx05_nonni_quando_hanno
+    testo: 'I nonni quando hanno visto
+
+      il divano 🥹🎄'
+    posizione: 0.58
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    audio: DemuZChuX50.m4a
+    pezzi:
+    - s4_nonni 0 1.4
+    - s2_stende 0.2 2.8
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 2.0
+    - s6_poltrona 0 1.6
+    - s4_nonni 1.4 3.04
+  - nome: dnx06_divano_piu_natalizio
+    testo: 'Il divano più natalizio d''Italia?
+
+      Forse 😂🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi:
+    - s5_divano_largo 0 1.8
+    - s2_stende 0 2.6
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s6_poltrona 0 1.8
+  - nome: dnx07_mia_nonna_quasi
+    testo: Mia nonna è quasi svenuta 😂🛋️
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfZ_7-fJC7N.m4a
+    pezzi:
+    - h2_svenimento 0.6 5.0 1.1
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.8
+    - s6_poltrona 0 1.6
+  - nome: dnx08_mamma_o_vorra
+    testo: 'NON fate vedere questo alla mamma…
+
+      o lo vorrà subito 😱🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxfzLtKSwL.m4a
+    pezzi:
+    - h1_caffe 0 5.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.6
+    - s6_poltrona 0 1.6
+  - nome: dnx09_mamma_quest_anno
+    testo: 'Mamma, quest''anno il divano
+
+      lo addobbiamo così 🎅'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi:
+    - h2_svenimento 0 5.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.6
+    - s6_poltrona 0 1.6
+  - nome: dnx10_dal_divano_grigio
+    testo: 'Dal divano grigio
+
+      al divano di Natale 🛋️🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxfzLtKSwL.m4a
+    pezzi:
+    - s6_poltrona 0 1.5
+    - s2_stende 0 2.5
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 1.8
+    - s4_nonni 0 3.04
+  - nome: dnx11_dettaglio_mancava_salotto
+    testo: 'Il dettaglio che mancava
+
+      al salotto di Natale 🎄'
+    posizione: 0.64
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.64
+    cta_secondi: 3.0
+    audio: De-DMbQPfLZ.m4a
+    pezzi:
+    - h1_caffe 0.4 5.0 1.15
+    - s2_stende 0.3 2.8 1.1
+    - s3_sistema 0.3 2.0
+    - s4_nonni 0 2.6
+    - s6_poltrona 0 1.4
+  - nome: dnx12_tagga_chi_trasformerebbe
+    testo: 'Tagga chi trasformerebbe
+
+      casa così 👇🎄'
+    posizione: 0.58
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    audio: DfN_bzwinf5.m4a
+    pezzi:
+    - s4_nonni 0 1.4
+    - s2_stende 0.2 2.8
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 2.0
+    - s6_poltrona 0 1.6
+    - s4_nonni 1.4 3.04
+  - nome: dnx13_decorazione_natale_dell
+    testo: 'La decorazione di Natale
+
+      dell''anno? 👀🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfN_bzwinf5.m4a
+    pezzi:
+    - s5_divano_largo 0 1.8
+    - s2_stende 0 2.6
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s6_poltrona 0 1.8
+  - nome: dnx14_mia_faccia_quando
+    testo: 'La mia faccia quando l''ho visto
+
+      steso sul divano 😳🎅'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfN_bzwinf5.m4a
+    pezzi:
+    - h2_svenimento 0.6 5.0 1.1
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.8
+    - s6_poltrona 0 1.6
+  - nome: stampx01_nonna_ricevere_natale
+    testo: 'Ogni nonna DEVE ricevere questo
+
+      a Natale 🥹📸'
+    posizione: 0.5
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.5
+    cta_secondi: 3.0
+    audio: stampa_voce_A.m4a
+    pezzi:
+    - stamp_01_reveal 0 2.5
+    - stamp_02_cassetto 0 2.5
+    - stamp_03_aggancia 0 2.3
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 1.9
+  - nome: stampx02_ai_nonni_prima
+    testo: 'NON fate vedere questo ai nonni
+
+      prima di Natale 🤫📸'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi:
+    - stamp_06_hook 0 2.4
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 3.0
+    - stamp_07_pacco 0 3.0
+  - nome: stampx03_stampi_foto_dal
+    testo: 'POV: stampi le foto dal telefono,
+
+      sul divano 📸🎄'
+    posizione: 0.5
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.5
+    cta_secondi: 3.0
+    audio: stampa_voce_A.m4a
+    pezzi:
+    - stamp_01_reveal 0 2.5
+    - stamp_02_cassetto 0 2.5
+    - stamp_03_aggancia 0 2.3
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 1.9
+  - nome: stampx04_regalo_fa_piangere
+    testo: Il regalo che fa piangere i nonni 😭📸
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfgRouGID1p.m4a
+    pezzi:
+    - stamp_06_hook 0 2.4
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 3.0
+    - stamp_07_pacco 0 3.0
+  - nome: stampx05_cosa_farebbero_tuoi
+    testo: 'Cosa farebbero i tuoi figli
+
+      con questa? 👀📸'
+    posizione: 0.5
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.5
+    cta_secondi: 3.0
+    audio: stampa_voce_A.m4a
+    pezzi:
+    - stamp_01_reveal 0 2.5
+    - stamp_02_cassetto 0 2.5
+    - stamp_03_aggancia 0 2.3
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 1.9
+  - nome: stampx06_natale_2026_foto
+    testo: 'Natale 2026: le foto non restano
+
+      più nel telefono 📸🎄'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxfzLtKSwL.m4a
+    pezzi:
+    - stamp_06_hook 0 2.4
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 3.0
+    - stamp_07_pacco 0 3.0
+  - nome: stampx07_tagga_chi_ha
+    testo: 'Tagga chi ha 3.000 foto nel telefono
+
+      e 0 stampate 👇'
+    posizione: 0.5
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.5
+    cta_secondi: 3.0
+    audio: stampa_voce_A.m4a
+    pezzi:
+    - stamp_01_reveal 0 2.5
+    - stamp_02_cassetto 0 2.5
+    - stamp_03_aggancia 0 2.3
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 1.9
+  - nome: stampx08_secret_santa_perfetto
+    testo: Il Secret Santa perfetto esiste 📸🎁
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi:
+    - stamp_06_hook 0 2.4
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 3.0
+    - stamp_07_pacco 0 3.0
+  - nome: stampx09_1_10_quanto
+    testo: Da 1 a 10 quanto la vorresti? 👇📸
+    posizione: 0.5
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.5
+    cta_secondi: 3.0
+    audio: stampa_voce_A.m4a
+    pezzi:
+    - stamp_01_reveal 0 2.5
+    - stamp_02_cassetto 0 2.5
+    - stamp_03_aggancia 0 2.3
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 1.9
+  - nome: stampx10_mamma_ha_attaccato
+    testo: 'Mamma ha attaccato le foto
+
+      ovunque 😂📸'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfgRouGID1p.m4a
+    pezzi:
+    - stamp_06_hook 0 2.4
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 3.0
+    - stamp_07_pacco 0 3.0
+  - nome: emx01_amante_natale
+    testo: 'Ogni amante del Natale
+
+      DEVE avere questo… 🔥🎄'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_a1_spento 0 4.2
+    - em_a2_acqua 0.3 1.7
+    - em_a3_olio 0.3 1.7
+    - em_a4_accende 0.2 2.2
+    - em_a5_sera 0.3 1.9
+    - em_a6_coppia 0.3 1.9
+    - em_a7_macro 0.5 2.3
+  - nome: emx02_camino_avevo_miniatura
+    testo: 'Il camino che non avevo…
+
+      ma in miniatura 🔥'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_a1_acceso 0 3.8
+    - em_a2_acqua 0.3 1.7
+    - em_a3_olio 0.3 1.7
+    - em_a4_accende 0.2 2.2
+    - em_a5_sera 0.3 1.9
+    - em_a6_coppia 0.3 1.9
+    - em_a7_macro 0.5 2.3
+  - nome: emx03_casa_profuma_natale
+    testo: 'POV: la casa che profuma
+
+      di Natale 🎄✨'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_b1_spento 0 1.8
+    - em_b2_tronchi 0.3 1.7
+    - em_b3_acqua 0.3 1.7
+    - em_b4_olio 0.3 1.7
+    - em_b5_accende 0.2 2.2
+    - em_b6_sera 0.3 1.9
+    - em_b7_tazza 0.3 1.7
+    - em_b8_macro 0.5 2.1
+  - nome: emx04_chi_ama_natale
+    testo: 'NON fate vedere questo
+
+      a chi ama il Natale 😱🔥'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_b1_acceso 0 1.8
+    - em_b2_tronchi 0.3 1.7
+    - em_b3_acqua 0.3 1.7
+    - em_b4_olio 0.3 1.7
+    - em_b5_accende 0.2 2.2
+    - em_b6_sera 0.3 1.9
+    - em_b7_tazza 0.3 1.7
+    - em_b8_macro 0.5 2.1
+  - nome: emx05_sera_piu_cozy
+    testo: La sera più cozy dell'anno 🔥☕
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_a1_spento 0 4.2
+    - em_a2_acqua 0.3 1.7
+    - em_a3_olio 0.3 1.7
+    - em_a4_accende 0.2 2.2
+    - em_a5_sera 0.3 1.9
+    - em_a6_coppia 0.3 1.9
+    - em_a7_macro 0.5 2.3
+  - nome: emx06_tagga_chi_metterebbe
+    testo: 'Tagga chi lo metterebbe
+
+      in salotto 👇🔥'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_b1_spento 0 1.8
+    - em_b2_tronchi 0.3 1.7
+    - em_b3_acqua 0.3 1.7
+    - em_b4_olio 0.3 1.7
+    - em_b5_accende 0.2 2.2
+    - em_b6_sera 0.3 1.9
+    - em_b7_tazza 0.3 1.7
+    - em_b8_macro 0.5 2.1

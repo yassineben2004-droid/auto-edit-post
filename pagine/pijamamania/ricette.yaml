@@ -1242,3 +1242,314 @@ reel:
     posizione: centro
     cta: "Commenta SQUALO per il link! 🦈"
     pezzi: [sqh_02_specchio 0 3, sqh_04_cammina 0 3, sqh_03_divano 0 3, sqh_05_spiaggiato 0 3]
+
+  # ---- Ricarica 29/11/2026: 30 reel con hook nuovi (format virali del momento: "Ogni X DEVE avere", "NON fate vedere", "POV: trovi IL", "Cosa farebbe...") ----
+  - nome: sqx01_freddoloso
+    testo: Ogni freddoloso DEVE avere questa… 🦈
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq02_tiktok 0 6.1
+  - nome: sqx02_vostro_ragazzo
+    testo: 'NON fate vedere questo
+
+      al vostro ragazzo 😱🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq03_tiktok 0 9.9
+  - nome: sqx03_trovi_regalo_natale
+    testo: 'POV: trovi IL regalo di Natale
+
+      più assurdo 🦈🎁'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq07_tiktok 0 7.6
+  - nome: sqx04_l_ho_presa
+    testo: 'L''ho presa per scherzo…
+
+      ora non me la tolgo più 😂🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq08_tiktok 0 9.7
+  - nome: sqx05_cosa_farebbe_tuo
+    testo: 'Cosa farebbe il tuo ragazzo
+
+      se gliela regalassi? 👀🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    audio: VIRALE_squalo_3M6.mp3
+    pezzi:
+    - sqh_01_pacco 0 3
+    - sqh_02_specchio 0 3
+    - sqh_03_divano 0 3
+    - sqh_04_cammina 0 3
+    - sqh_05_spiaggiato 0 3
+  - nome: sqx06_dopo_pranzo_natale
+    testo: Io dopo il pranzo di Natale 🫠🦈
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq05_tiktok 0 9.1
+  - nome: sqx07_mamma_esci_li
+    testo: 'Mamma: «esci da lì sotto»
+
+      Io: 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq06_tiktok 0 12.8
+  - nome: sqx08_natale_casa_dei
+    testo: 'Natale a casa dei miei
+
+      ma comoda 🦈🎄'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq01_mov 0 11.9
+  - nome: sqx09_l_inverno_arrivato
+    testo: 'L''inverno è arrivato.
+
+      Io sono pronta 🦈❄️'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq09_tiktok 0 6.7
+  - nome: sqx10_mio_ragazzo_vestito
+    testo: 'Il mio ragazzo vestito da squalo
+
+      a cena dai miei 😭🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sqh_02_specchio 0 3
+    - sqh_04_cammina 0 3
+    - sqh_03_divano 0 3
+    - sqh_05_spiaggiato 0 3
+  - nome: sqx11_tagga_chi_metterebbe
+    testo: 'Tagga chi la metterebbe
+
+      a Capodanno 👇🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq04_tiktok 0 8.6
+  - nome: sqx12_sono_stata_mangiata
+    testo: 'Sono stata mangiata da uno squalo.
+
+      Non mi lamento 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    audio: VIRALE_squalo_3M6.mp3
+    pezzi:
+    - sqh_01_pacco 0 3
+    - sqh_02_specchio 0 3
+    - sqh_03_divano 0 3
+    - sqh_04_cammina 0 3
+    - sqh_05_spiaggiato 0 3
+  - nome: sqx13_quando_qualcuno_dice
+    testo: 'Io quando qualcuno dice
+
+      «usciamo stasera?» 🦈🛋️'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq03_tiktok 0 3.97
+    - sq03_tiktok 3.97 8.53
+    - sq03_tiktok 8.53 9.9
+  - nome: sqx14_sera_esisto_nessuno
+    testo: 'Questa sera non esisto
+
+      per nessuno 🦈📵'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq06_tiktok 0 4.1
+    - sq06_tiktok 4.1 8.1
+    - sq06_tiktok 8.1 12.8
+  - nome: bgx01_ragazza_pigiama
+    testo: 'Ogni ragazza DEVE avere
+
+      questo pigiama… ✨💖'
+    posizione: centro
+    cta: Commenta GIRLY per il link! 🥹💖
+    cta_secondi: 3.0
+    audio: Df1AKcmND2p.m4a
+    pezzi:
+    - bg_01_letto 0 2
+    - bg_02_abbottona 0 2.8
+    - bg_03_selfie_luce 0 3
+    - bg_04_buio_reveal 0 3
+    - bg_05_stampa_luminosa 0 1.8
+  - nome: bgx02_spegni_luce_guarda
+    testo: Spegni la luce e guarda 😳✨
+    posizione: 0.58
+    cta: Commenta GIRLY per il link! 🥹💖
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    audio: Df1AKcmND2p.m4a
+    pezzi:
+    - bg_hf_b 0 12.1
+  - nome: bgx03_giorno_pigiama_rosa
+    testo: 'Di giorno: pigiama rosa.
+
+      Di notte: 😳✨'
+    posizione: centro
+    cta: Commenta GIRLY per il link! 🥹💖
+    cta_secondi: 3.0
+    pezzi:
+    - bg_hf_c_giorno_notte 0 9.1
+  - nome: bgx04_pigiama_party_spegne
+    testo: 'Pigiama party,
+
+      ma si spegne la luce 💖✨'
+    posizione: centro
+    cta: Commenta GIRLY per il link! 🥹💖
+    cta_secondi: 3.0
+    pezzi:
+    - bg_hf_d_party 0 9.1
+  - nome: bgx05_regalo_tua_migliore
+    testo: 'Il regalo per la tua migliore amica:
+
+      trovato ✅💖'
+    posizione: centro
+    cta: Commenta GIRLY per il link! 🥹💖
+    cta_secondi: 3.0
+    pezzi:
+    - bg_hf_e_regalo 0 12.1
+  - nome: bgx06_vostra_ragazza
+    testo: 'NON fate vedere questo
+
+      alla vostra ragazza 😱💖'
+    posizione: centro
+    cta: Commenta GIRLY per il link! 🥹💖
+    cta_secondi: 3.0
+    audio: Df1AKcmND2p.m4a
+    pezzi:
+    - bg_hf_a 0 12.1
+  - nome: bgx07_pigiama_brilla_buio
+    testo: 'POV: il pigiama
+
+      che brilla al buio 🌙💖'
+    posizione: centro
+    cta: Commenta GIRLY per il link! 🥹💖
+    cta_secondi: 3.0
+    audio: Df1AKcmND2p.m4a
+    pezzi:
+    - bg_01_letto 0 2
+    - bg_02_abbottona 0 2.8
+    - bg_03_selfie_luce 0 3
+    - bg_04_buio_reveal 0 3
+    - bg_05_stampa_luminosa 0 1.8
+  - nome: bgx08_manda_tua_amica
+    testo: 'Manda questo alla tua amica
+
+      e dille «è il tuo regalo» 👀💖'
+    posizione: centro
+    cta: Commenta GIRLY per il link! 🥹💖
+    cta_secondi: 3.0
+    pezzi:
+    - bg_hf_d_party 0 9.1
+  - nome: ranax01_regalo_piu_brutto
+    testo: 'Il regalo più brutto e più bello
+
+      dell''anno 🐸😂'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_01_pacco 0 3
+    - rana_02_specchio 0 3
+    - rana_03_divano 0 3
+    - rana_04_cammina 0 3
+    - rana_05_spiaggiato 0 3
+  - nome: ranax02_vostro_ragazzo
+    testo: 'NON fate vedere questo
+
+      al vostro ragazzo 🐸😱'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_01_pacco 0 3
+    - rana_02_specchio 0 3
+    - rana_03_divano 0 3
+    - rana_04_cammina 0 3
+    - rana_05_spiaggiato 0 3
+  - nome: ranax03_natale_rana_chi
+    testo: 'Natale da rana 🐸🎄
+
+      chi ci sta?'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_01_pacco 0 3
+    - rana_02_specchio 0 3
+    - rana_03_divano 0 3
+    - rana_04_cammina 0 3
+    - rana_05_spiaggiato 0 3
+  - nome: dtx01_coppia_dorme_insieme
+    testo: 'Coppia che dorme insieme,
+
+      dorme da drago 🐉😂'
+    posizione: centro
+    cta: Commenta DRAGO per il link! 🐉
+    cta_secondi: 3.0
+    pezzi:
+    - dt_01 0 11.1
+  - nome: dtx02_regalo_coppia_piu
+    testo: 'Il regalo di coppia
+
+      più assurdo di Natale 🐉🎁'
+    posizione: centro
+    cta: Commenta DRAGO per il link! 🐉
+    cta_secondi: 3.0
+    pezzi:
+    - dt_01 0 11.1
+  - nome: tartx01_amante_delle_coccole
+    testo: 'Ogni amante delle coccole
+
+      DEVE averla 🐢💚'
+    posizione: 0.17
+    cta: Commenta TARTARUGA per il link! 🐢
+    cta_posizione: 0.17
+    cta_secondi: 3.0
+    pezzi:
+    - tar01_tartaruga 0 9.4
+  - nome: tartx02_tartaruga_piu_comoda
+    testo: 'La tartaruga più comoda
+
+      del mondo 🐢😂'
+    posizione: basso
+    cta: Commenta TARTARUGA per il link! 🐢
+    cta_secondi: 3.0
+    pezzi:
+    - tart_01 0 12.8
+  - nome: tartx03_lei_me_l
+    testo: 'Lei me l''ha rubata
+
+      dopo 5 minuti 🐢😭'
+    posizione: 0.16
+    cta: Commenta TARTARUGA per il link! 🐢
+    cta_posizione: 0.16
+    cta_secondi: 3.0
+    pezzi:
+    - tar02_tartaruga 0 5.8
+    - tar01_tartaruga 0 9.4
