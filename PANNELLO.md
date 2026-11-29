@@ -1,11 +1,11 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 29/11/2026 22:39
+Aggiornato: 29/11/2026 22:53
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 34 | 4.9 gg | dom 23:15 | 11-29 21:45 ✅ | 48 pubblicati, 13 saltati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 11 pubblicati, 17 saltati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 35 | 8.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 11 pubblicati, 17 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 0 | 0.0 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 29 pubblicati, 13 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 15:30 | 11-29 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
@@ -14,7 +14,6 @@ Aggiornato: 29/11/2026 22:39
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
-- **BottiZero**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Ciabatte Pazze**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
