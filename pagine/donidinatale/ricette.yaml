@@ -1376,3 +1376,62 @@ reel:
     - em_b6_sera 0.3 1.9
     - em_b7_tazza 0.3 1.7
     - em_b8_macro 0.5 2.1
+
+  # ---- 29/11/2026: hook nuovi generati su Higgsfield (GPT Image 2.5 + Kling 3.0 3s) + corpo esistente ----
+  - nome: dnk01_figli_entrano
+    testo: 'Cosa farebbero i tuoi figli
+
+      se entrassero in questo salotto? 😳🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi: &id001
+    - dn_bimbi_porta 0 3.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 1.6
+    - dn_bimbi_saltano 0 3.0
+  - nome: dnk02_magia_bimbi
+    testo: 'Rendi magico il Natale
+
+      per i tuoi bimbi 🎄✨'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfZ_7-fJC7N.m4a
+    pezzi: &id002
+    - dn_bimbi_porta 0 3.0
+    - dn_bimbi_saltano 0 3.0
+    - s4_nonni 0 2.6
+    - s6_poltrona 0 2.0
+  - nome: dnk03_mattina
+    testo: 'La mattina in cui hanno visto
+
+      il divano di Natale 🥹🎅'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfZ_7-fJC7N.m4a
+    pezzi: *id001
+  - nome: dnk04_ogni_mamma
+    testo: 'Ogni mamma fissata col Natale
+
+      DEVE avere questo ✨🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi: *id002
+  - nome: dnk05_reazione
+    testo: La loro reazione 😭🎄
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi: *id001

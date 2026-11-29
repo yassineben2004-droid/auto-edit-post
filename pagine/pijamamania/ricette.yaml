@@ -1553,3 +1553,52 @@ reel:
     pezzi:
     - tar02_tartaruga 0 5.8
     - tar01_tartaruga 0 9.4
+
+  # ---- 29/11/2026: hook nuovi generati su Higgsfield (GPT Image 2.5 + Kling 3.0 3s) + corpo esistente ----
+  - nome: sqk01_faccia_regalo
+    testo: 'Il mio ragazzo quando ha aperto
+
+      il regalo di Natale 😂🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi: &id001
+    - sq_n1_lui_apre 0 3.0
+    - sqh_02_specchio 0 3
+    - sqh_04_cammina 0 3
+    - sq_n2_lui_dentro 0 3.0
+  - nome: sqk02_5min_dopo
+    testo: 'Lui: «che roba è?»
+
+      Lui 5 minuti dopo: 🦈😌'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi: &id002
+    - sq_n1_lui_apre 0 3.0
+    - sq_n2_lui_dentro 0 3.0
+    - sqh_05_spiaggiato 0 3
+  - nome: sqk03_cosa_farebbe
+    testo: 'Cosa farebbe il tuo ragazzo
+
+      se gliela regalassi? 👀🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi: *id001
+  - nome: sqk04_non_esce
+    testo: 'Da quando gliel''ho regalata
+
+      non esce più 😭🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi: *id002
+  - nome: sqk05_secret_santa
+    testo: 'Secret Santa per il tuo ragazzo:
+
+      risolto 🎁🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi: *id001

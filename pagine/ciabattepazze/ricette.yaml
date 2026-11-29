@@ -1675,3 +1675,56 @@ reel:
     - p1_pov_ingresso 0 3.0
     - p2_nonna_paste 0 3.0
     - p5_mamma_famiglia 0 3.0
+
+  # ---- 29/11/2026: hook nuovi generati su Higgsfield (GPT Image 2.5 + Kling 3.0 3s) + corpo esistente ----
+  - nome: crk01_lui_nasconde
+    testo: 'Lei ha sempre i piedi gelati.
+
+      Io ho il regalo 🤫🔥'
+    posizione: 0.38
+    cta: Commenta CALDE se ne vuoi un paio! 🔥🎄
+    cta_posizione: 0.38
+    cta_secondi: 3.0
+    pezzi: &id001
+    - ../ciabattepazze_calde/cr_n1_lei_gelata 0 3.0
+    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
+    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
+    - ../ciabattepazze_calde/cr_n2_lei_ciabatte 0 3.0
+  - nome: crk02_freddolosa
+    testo: Ogni freddolosa DEVE avere queste… 🥶🔥
+    posizione: 0.38
+    cta: Commenta CALDE se ne vuoi un paio! 🔥🎄
+    cta_posizione: 0.38
+    cta_secondi: 3.0
+    pezzi: &id002
+    - ../ciabattepazze_calde/cr_n1_lei_gelata 0 3.0
+    - ../ciabattepazze_calde/c2_apre_scatola 0 2.2
+    - ../ciabattepazze_calde/c4_pulsante_rosso 0.4 1.6
+    - ../ciabattepazze_calde/cr_n2_lei_ciabatte 0 3.0
+  - nome: crk03_piastrelle
+    testo: 'Piastrelle gelate a dicembre?
+
+      Risolto 🔥'
+    posizione: 0.38
+    cta: Commenta CALDE se ne vuoi un paio! 🔥🎄
+    cta_posizione: 0.38
+    cta_secondi: 3.0
+    pezzi: *id001
+  - nome: crk04_fidanzata
+    testo: 'Regalo per la fidanzata
+
+      che ha sempre freddo ✅'
+    posizione: 0.38
+    cta: Commenta CALDE se ne vuoi un paio! 🔥🎄
+    cta_posizione: 0.38
+    cta_secondi: 3.0
+    pezzi: *id002
+  - nome: crk05_faccia
+    testo: 'La sua faccia quando
+
+      si sono scaldate 🥹🔥'
+    posizione: 0.38
+    cta: Commenta CALDE se ne vuoi un paio! 🔥🎄
+    cta_posizione: 0.38
+    cta_secondi: 3.0
+    pezzi: *id001

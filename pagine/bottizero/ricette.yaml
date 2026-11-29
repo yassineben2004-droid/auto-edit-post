@@ -806,3 +806,59 @@ reel:
     pezzi:
     - g1_golden_prima 0 3.0 0.75
     - g2_golden_durante 0 3.0 0.75
+
+  # ---- 29/11/2026: hook nuovi generati su Higgsfield (GPT Image 2.5 + Kling 3.0 3s) + corpo esistente ----
+  - nome: bzn01_fascia_faccia
+    testo: 'Ho comprato la fascia per i botti al cane.
+
+      La sua faccia 😂'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi:
+    - n1_cane_fissa 0 3.0
+    - c1_ragazza_fascia 0 3.0
+    - f1_ragazza_fuochi 0 3.0
+  - nome: bzn02_giudica
+    testo: 'Lui che mi giudica
+
+      mentre lo preparo per Capodanno 😂🎧'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi: &id001
+    - n1_cane_fissa 0 3.0
+    - n2_cani_fuochi 0 3.0
+    - f1_ragazza_fuochi 0 3.0
+  - nome: bzn03_fuochi_fuori
+    testo: 'Fuori i fuochi.
+
+      Loro così 😎🎆'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi: &id002
+    - n2_cani_fuochi 0 3.0
+    - c2_nonna_fascia 0 3.0
+    - f2_nonna_divano 0 3.0
+  - nome: bzn04_ogni_padrone
+    testo: 'Ogni padrone di cane
+
+      DEVE vedere questo 🐶🎧'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi: *id001
+  - nome: bzn05_squadra
+    testo: 'La squadra è pronta
+
+      per il 31 dicembre 🎧🐶'
+    posizione: 0.72
+    cta: Commenta BOTTI per il link 🐶
+    cta_posizione: 0.72
+    cta_secondi: 3.0
+    pezzi: *id002

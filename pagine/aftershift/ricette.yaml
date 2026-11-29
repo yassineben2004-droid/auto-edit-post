@@ -513,3 +513,56 @@ reel:
   cta_secondi: 3.0
   pezzi:
   - c3_nurse_sofa 0 12.1
+
+# ---- 29/11/2026: hook nuovi generati su Higgsfield (GPT Image 2.5 + Kling 3.0 3s) + corpo esistente ----
+- nome: itk01_fine_turno
+  testo: 'Fine turno in corsia.
+
+    Ora tocca a me 😮‍💨🩺'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  audio: Df3BIAXMvDv.m4a
+  pezzi: &id001
+  - it_n1_infermiera_corsia 0 3.0
+  - b2_warehouse_v2 8 13
+  - it_n2_infermiera_divano 0 3.0
+- nome: itk02_ogni_infermiera
+  testo: Ogni infermiera DEVE avere questo… 🩺✨
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  audio: Df1rf6GtDi_.m4a
+  pezzi: *id001
+- nome: itk03_12_ore
+  testo: '12 ore in piedi.
+
+    Poi questo 🥹'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  audio: Df3BIAXMvDv.m4a
+  pezzi: *id001
+- nome: itk04_regalo
+  testo: 'Il regalo di Natale
+
+    per un''infermiera 🎄🩺'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  audio: Df1rf6GtDi_.m4a
+  pezzi: *id001
+- nome: itk05_tagga
+  testo: 'Tagga l''infermiera
+
+    che non si siede mai 👇🩺'
+  posizione: 0.58
+  cta: Commenta TURNO per il link 🎁
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  audio: Df3BIAXMvDv.m4a
+  pezzi: *id001
