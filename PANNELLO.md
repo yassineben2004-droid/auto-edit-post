@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 29/11/2026 01:03
+Aggiornato: 29/11/2026 07:53
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 4 | 0.6 gg | dom 07:45 | 11-28 23:15 ✅ | 47 pubblicati, 15 saltati |
+| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 3 | 0.4 gg | dom 12:45 | 11-29 07:45 ✅ | 47 pubblicati, 14 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 08:15 | 11-28 21:00 ⚠ coda_vuota | 15 pubblicati, 13 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 0 | 0.0 gg | dom 08:15 | 11-28 21:00 ⚠ coda_vuota | 34 pubblicati, 8 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 08:15 | 11-28 21:00 ⚠ coda_vuota | 27 pubblicati, 1 saltati |
@@ -14,7 +14,7 @@ Aggiornato: 29/11/2026 01:03
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
-- **AfterShift**: coda quasi finita (4 video ≈ 0.6 giorni)
+- **AfterShift**: coda quasi finita (3 video ≈ 0.4 giorni)
 - **BottiZero**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Ciabatte Pazze**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
@@ -25,6 +25,7 @@ Aggiornato: 29/11/2026 01:03
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-11-29 07:45 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgUOtX3NtLa/ · FB: https://www.facebook.com/reel/1469413248041206 |
 | 2026-11-28 23:15 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgTUPESp0if/ · FB: https://www.facebook.com/reel/1665422478592437 |
 | 2026-11-28 22:30 | PijamaMania | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DgTPEl-yt-R/ |
 | 2026-11-28 21:45 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/DgTKFKSuk6-/ · FB: https://www.facebook.com/reel/1928931004756500 |
@@ -44,4 +45,3 @@ Aggiornato: 29/11/2026 01:03
 | 2026-11-28 12:45 | Doni di Natale | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgSMPZvzjC2/ · FB: https://www.facebook.com/reel/1680083083671476 |
 | 2026-11-28 12:45 | BottiZero | inserito: DfxwXrQpgSh.m4a | https://www.facebook.com/reel/2575215396291274 |
 | 2026-11-28 12:45 | AfterShift | inserito: DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DgSMDkozsay/ · FB: https://www.facebook.com/reel/1933671821378404 |
-| 2026-11-28 11:30 | PijamaMania | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/DgSDio4hf0m/ |
