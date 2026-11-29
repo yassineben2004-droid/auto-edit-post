@@ -2497,6 +2497,17 @@
       "audio_id": null,
       "audio_file": "VIRALE_squalo_3M6.mp3",
       "ora": "2026-11-29T09:53+01:00"
+    },
+    "2026-11-29 11:30": {
+      "esito": "pubblicato",
+      "id": "pijamamania-00152",
+      "file": "pijamamania-00152.mp4",
+      "media_id": "18029816726866542",
+      "link": "https://www.instagram.com/reel/DgUovtQNF3O/",
+      "audio": "inserito: DfxfzLtKSwL.m4a",
+      "audio_id": null,
+      "audio_file": "DfxfzLtKSwL.m4a",
+      "ora": "2026-11-29T11:40+01:00"
     }
   },
   "usati": [
@@ -2682,7 +2693,8 @@
     "pijamamania-00148",
     "pijamamania-00149",
     "pijamamania-00150",
-    "pijamamania-00151"
+    "pijamamania-00151",
+    "pijamamania-00152"
   ],
   "scartati": {},
   "errori": {},
