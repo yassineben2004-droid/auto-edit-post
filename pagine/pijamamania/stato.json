@@ -2486,6 +2486,17 @@
       "audio_id": null,
       "audio_file": "tt_7269010267881688362_comfyshark2.m4a",
       "ora": "2026-11-29T08:06+01:00"
+    },
+    "2026-11-29 09:45": {
+      "esito": "pubblicato",
+      "id": "pijamamania-00151",
+      "file": "pijamamania-00151.mp4",
+      "media_id": "18124200899055840",
+      "link": "https://www.instagram.com/reel/DgUch2jA1Uw/",
+      "audio": "inserito: VIRALE_squalo_3M6.mp3",
+      "audio_id": null,
+      "audio_file": "VIRALE_squalo_3M6.mp3",
+      "ora": "2026-11-29T09:53+01:00"
     }
   },
   "usati": [
@@ -2670,7 +2681,8 @@
     "pijamamania-00147",
     "pijamamania-00148",
     "pijamamania-00149",
-    "pijamamania-00150"
+    "pijamamania-00150",
+    "pijamamania-00151"
   ],
   "scartati": {},
   "errori": {},
