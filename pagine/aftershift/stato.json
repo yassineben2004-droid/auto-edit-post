@@ -847,6 +847,19 @@
     },
     "2026-11-29 20:30": {
       "esito": "coda_vuota"
+    },
+    "2026-11-29 21:45": {
+      "esito": "pubblicato",
+      "id": "aftershift-00066",
+      "file": "aftershift-00066.mp4",
+      "media_id": "18138551833680439",
+      "link": "https://www.instagram.com/reel/DgVwir6CHbO/",
+      "audio": "inserito: DeWAYKMIsHe.m4a",
+      "audio_id": null,
+      "audio_file": "DeWAYKMIsHe.m4a",
+      "ora": "2026-11-29T22:08+01:00",
+      "fb_link": "https://www.facebook.com/reel/1024090226690717",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -908,7 +921,8 @@
     "aftershift-00062",
     "aftershift-00063",
     "aftershift-00064",
-    "aftershift-00065"
+    "aftershift-00065",
+    "aftershift-00066"
   ],
   "scartati": {},
   "errori": {},

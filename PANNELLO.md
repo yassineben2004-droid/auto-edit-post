@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 29/11/2026 21:51
+Aggiornato: 29/11/2026 22:08
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 35 | 5.0 gg | dom 23:15 | 11-29 20:30 ⚠ coda_vuota | 48 pubblicati, 13 saltati |
+| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 34 | 4.9 gg | dom 23:15 | 11-29 21:45 ✅ | 49 pubblicati, 13 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 11 pubblicati, 17 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 0 | 0.0 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 29 pubblicati, 13 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 23 pubblicati, 5 saltati |
@@ -24,6 +24,7 @@ Aggiornato: 29/11/2026 21:51
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-11-29 21:45 | AfterShift | inserito: DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DgVwir6CHbO/ · FB: https://www.facebook.com/reel/1024090226690717 |
 | 2026-11-29 21:00 | PijamaMania | inserito: tt_7268720844577262894_comfyshark.m4a | https://www.instagram.com/reel/DgVpjGGhzZ9/ |
 | 2026-11-29 19:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgVfO9WpnbS/ |
 | 2026-11-29 18:15 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/DgVWUwwI3Fh/ · FB: https://www.facebook.com/reel/3428177727375420 |
@@ -43,4 +44,3 @@ Aggiornato: 29/11/2026 21:51
 | 2026-11-28 22:30 | PijamaMania | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DgTPEl-yt-R/ |
 | 2026-11-28 21:45 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/DgTKFKSuk6-/ · FB: https://www.facebook.com/reel/1928931004756500 |
 | 2026-11-28 21:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgTEzPyAWQg/ |
-| 2026-11-28 21:00 | Luce di Fede | inserito: Df29cLNtRov.m4a | https://www.instagram.com/reel/DgTEvx1AUFT/ |
