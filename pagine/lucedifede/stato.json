@@ -697,6 +697,17 @@
       "audio_id": null,
       "audio_file": "tt_7366328334118096133_barsong.m4a",
       "ora": "2026-11-29T08:20+01:00"
+    },
+    "2026-11-29 12:45": {
+      "esito": "pubblicato",
+      "id": "lucedifede-00064",
+      "file": "lucedifede-00064.mp4",
+      "media_id": "18098601122150080",
+      "link": "https://www.instagram.com/reel/DgUw7XXBx0l/",
+      "audio": "inserito: Dfs2ZdTMnGw.m4a",
+      "audio_id": null,
+      "audio_file": "Dfs2ZdTMnGw.m4a",
+      "ora": "2026-11-29T12:52+01:00"
     }
   },
   "usati": [
@@ -762,7 +773,8 @@
     "lucedifede-00060",
     "lucedifede-00061",
     "lucedifede-00062",
-    "lucedifede-00063"
+    "lucedifede-00063",
+    "lucedifede-00064"
   ],
   "scartati": {},
   "errori": {},
