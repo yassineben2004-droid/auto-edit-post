@@ -987,3 +987,59 @@ reel:
     - c4_appende_divano 0 2.5
     - s1_telecomando_parete_grigia 1 3.5
     - m3_nativita 2 4.04
+
+  # ---- 29/11/2026: hook nuovo Higgsfield (mamma al buio → croce accesa) + corpo esistente ----
+  - nome: lfk01_cosa_farebbe
+    testo: 'Cosa farebbe tua madre
+
+      se la accendessi così? 🥹✝️'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi: &id001
+    - lf_n1_mamma_telecomando 0 3.0
+    - lf_n2_croce_accesa 0 3.0
+    - s3_orbita 0 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfk02_spegni
+    testo: 'Spegni la luce, mamma.
+
+      Ora guarda 😳✨'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi: &id002
+    - lf_n1_mamma_telecomando 0 3.0
+    - lf_n2_croce_accesa 0 3.0
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfk03_reazione
+    testo: 'La sua reazione quando
+
+      l''ha accesa la prima volta 🥹'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi: *id001
+  - nome: lfk04_ogni_mamma
+    testo: 'Ogni mamma credente
+
+      DEVE averla ✝️✨'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi: *id002
+  - nome: lfk05_regalo
+    testo: 'Il regalo di Natale
+
+      che l''ha fatta piangere 😭🙏'
+    posizione: 0.58
+    cta: Commenta AMEN se la vuoi 🙏
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi: *id001
