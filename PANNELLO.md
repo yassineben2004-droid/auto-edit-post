@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 29/11/2026 07:53
+Aggiornato: 29/11/2026 08:06
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Aggiornato: 29/11/2026 07:53
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 08:15 | 11-28 21:00 ⚠ coda_vuota | 27 pubblicati, 1 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | dom 15:30 | 11-28 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 2 | 0.5 gg | dom 08:15 | 11-28 21:00 ✅ | 28 pubblicati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 10 | 1.0 gg | dom 08:00 | 11-28 22:30 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 9 | 0.9 gg | dom 09:45 | 11-29 08:00 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -20,11 +20,12 @@ Aggiornato: 29/11/2026 07:53
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (2 video ≈ 0.5 giorni)
-- **PijamaMania**: coda quasi finita (10 video ≈ 1.0 giorni)
+- **PijamaMania**: coda quasi finita (9 video ≈ 0.9 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-11-29 08:00 | PijamaMania | inserito: tt_7269010267881688362_comfyshark2.m4a | https://www.instagram.com/reel/DgUQQboAQCD/ |
 | 2026-11-29 07:45 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgUOtX3NtLa/ · FB: https://www.facebook.com/reel/1469413248041206 |
 | 2026-11-28 23:15 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgTUPESp0if/ · FB: https://www.facebook.com/reel/1665422478592437 |
 | 2026-11-28 22:30 | PijamaMania | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DgTPEl-yt-R/ |
@@ -44,4 +45,3 @@ Aggiornato: 29/11/2026 07:53
 | 2026-11-28 12:45 | Luce di Fede | inserito: DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DgSMWi5T17e/ |
 | 2026-11-28 12:45 | Doni di Natale | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgSMPZvzjC2/ · FB: https://www.facebook.com/reel/1680083083671476 |
 | 2026-11-28 12:45 | BottiZero | inserito: DfxwXrQpgSh.m4a | https://www.facebook.com/reel/2575215396291274 |
-| 2026-11-28 12:45 | AfterShift | inserito: DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DgSMDkozsay/ · FB: https://www.facebook.com/reel/1933671821378404 |
