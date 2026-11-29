@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 29/11/2026 16:36
+Aggiornato: 29/11/2026 16:48
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 1 | 0.1 gg | dom 18:15 | 11-29 14:30 ✅ | 48 pubblicati, 13 saltati |
+| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 1 | 0.1 gg | dom 18:15 | 11-29 14:30 ✅ | 48 pubblicati, 12 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 18:30 | 11-29 12:45 ⚠ coda_vuota | 13 pubblicati, 15 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 0 | 0.0 gg | dom 18:30 | 11-29 15:30 ⚠ coda_vuota | 30 pubblicati, 12 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 18:30 | 11-29 12:45 ⚠ coda_vuota | 25 pubblicati, 3 saltati |
