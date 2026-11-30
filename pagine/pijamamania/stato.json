@@ -2684,6 +2684,17 @@
       "audio_id": null,
       "audio_file": "DfcePltxWpz.m4a",
       "ora": "2026-11-30T21:12+01:00"
+    },
+    "2026-11-30 22:30": {
+      "esito": "pubblicato",
+      "id": "pijamamania-00169",
+      "file": "pijamamania-00169.mp4",
+      "media_id": "18035209232915097",
+      "link": "https://www.instagram.com/reel/DgYZJ7zC70B/",
+      "audio": "inserito: Df1AKcmND2p.m4a",
+      "audio_id": null,
+      "audio_file": "Df1AKcmND2p.m4a",
+      "ora": "2026-11-30T22:41+01:00"
     }
   },
   "usati": [
@@ -2886,7 +2897,8 @@
     "pijamamania-00165",
     "pijamamania-00166",
     "pijamamania-00167",
-    "pijamamania-00168"
+    "pijamamania-00168",
+    "pijamamania-00169"
   ],
   "scartati": {},
   "errori": {},
