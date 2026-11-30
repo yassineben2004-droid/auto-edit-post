@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/11/2026 07:53
+Aggiornato: 30/11/2026 08:08
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Aggiornato: 30/11/2026 07:53
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 35 | 8.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 15:30 | 11-29 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 35 | 8.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 35 | 3.5 gg | lun 08:00 | 11-29 22:30 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 34 | 3.4 gg | lun 09:45 | 11-30 08:00 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -19,6 +19,7 @@ Aggiornato: 30/11/2026 07:53
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-11-30 08:00 | PijamaMania | inserito: De2HYYvqdNK.m4a | https://www.instagram.com/reel/DgW1QlkPDbh/ |
 | 2026-11-30 07:45 | AfterShift | inserito: Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DgWzeqDi0PA/ · FB: https://www.facebook.com/reel/1650418255933285 |
 | 2026-11-29 23:15 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/DgV4scdtf6q/ · FB: https://www.facebook.com/reel/1180501144542694 |
 | 2026-11-29 22:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgV0JWFsFTO/ |
@@ -38,4 +39,3 @@ Aggiornato: 30/11/2026 07:53
 | 2026-11-29 08:15 | Luce di Fede | inserito: tt_7366328334118096133_barsong.m4a | https://www.instagram.com/reel/DgURyncNbhv/ |
 | 2026-11-29 08:00 | PijamaMania | inserito: tt_7269010267881688362_comfyshark2.m4a | https://www.instagram.com/reel/DgUQQboAQCD/ |
 | 2026-11-29 07:45 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgUOtX3NtLa/ · FB: https://www.facebook.com/reel/1469413248041206 |
-| 2026-11-28 23:15 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgTUPESp0if/ · FB: https://www.facebook.com/reel/1665422478592437 |
