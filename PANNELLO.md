@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/11/2026 01:51
+Aggiornato: 30/11/2026 07:53
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 33 | 4.7 gg | lun 07:45 | 11-29 23:15 ✅ | 48 pubblicati, 12 saltati |
+| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 32 | 4.6 gg | lun 12:45 | 11-30 07:45 ✅ | 48 pubblicati, 11 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 35 | 8.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 11 pubblicati, 17 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 35 | 5.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 29 pubblicati, 13 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 35 | 8.8 gg | lun 08:15 | 11-29 21:00 ⚠ coda_vuota | 23 pubblicati, 5 saltati |
@@ -19,6 +19,7 @@ Aggiornato: 30/11/2026 01:51
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-11-30 07:45 | AfterShift | inserito: Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DgWzeqDi0PA/ · FB: https://www.facebook.com/reel/1650418255933285 |
 | 2026-11-29 23:15 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/DgV4scdtf6q/ · FB: https://www.facebook.com/reel/1180501144542694 |
 | 2026-11-29 22:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgV0JWFsFTO/ |
 | 2026-11-29 21:45 | AfterShift | inserito: DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DgVwir6CHbO/ · FB: https://www.facebook.com/reel/1024090226690717 |
@@ -38,4 +39,3 @@ Aggiornato: 30/11/2026 01:51
 | 2026-11-29 08:00 | PijamaMania | inserito: tt_7269010267881688362_comfyshark2.m4a | https://www.instagram.com/reel/DgUQQboAQCD/ |
 | 2026-11-29 07:45 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgUOtX3NtLa/ · FB: https://www.facebook.com/reel/1469413248041206 |
 | 2026-11-28 23:15 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgTUPESp0if/ · FB: https://www.facebook.com/reel/1665422478592437 |
-| 2026-11-28 22:30 | PijamaMania | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DgTPEl-yt-R/ |
