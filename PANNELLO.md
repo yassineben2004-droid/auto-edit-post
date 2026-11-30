@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/11/2026 14:39
+Aggiornato: 30/11/2026 14:53
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Aggiornato: 30/11/2026 14:39
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 33 | 8.2 gg | lun 18:30 | 11-30 12:45 ✅ | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 15:30 | 11-29 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 33 | 8.2 gg | lun 18:30 | 11-30 12:45 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 31 | 3.1 gg | lun 14:45 | 11-30 13:00 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 30 | 3.0 gg | lun 16:30 | 11-30 14:45 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -19,6 +19,7 @@ Aggiornato: 30/11/2026 14:39
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-11-30 14:45 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgXjmTyPEWj/ |
 | 2026-11-30 14:30 | AfterShift | inserito: Det5jkoxU4q.m4a | https://www.instagram.com/reel/DgXh7TFTqFB/ · FB: https://www.facebook.com/reel/1388298226541375 |
 | 2026-11-30 13:00 | PijamaMania | inserito: DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DgXXTK3Cd_p/ |
 | 2026-11-30 12:45 | Luce di Fede | inserito: Det5jkoxU4q.m4a | https://www.instagram.com/reel/DgXWQb5v8K3/ |
@@ -38,4 +39,3 @@ Aggiornato: 30/11/2026 14:39
 | 2026-11-29 23:15 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/DgV4scdtf6q/ · FB: https://www.facebook.com/reel/1180501144542694 |
 | 2026-11-29 22:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgV0JWFsFTO/ |
 | 2026-11-29 21:45 | AfterShift | inserito: DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DgVwir6CHbO/ · FB: https://www.facebook.com/reel/1024090226690717 |
-| 2026-11-29 21:00 | PijamaMania | inserito: tt_7268720844577262894_comfyshark.m4a | https://www.instagram.com/reel/DgVpjGGhzZ9/ |
