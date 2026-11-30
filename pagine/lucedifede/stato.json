@@ -714,6 +714,17 @@
     },
     "2026-11-29 21:00": {
       "esito": "coda_vuota"
+    },
+    "2026-11-30 08:15": {
+      "esito": "pubblicato",
+      "id": "lucedifede-00065",
+      "file": "lucedifede-00065.mp4",
+      "media_id": "18653824174051795",
+      "link": "https://www.instagram.com/reel/DgW2aqtvutV/",
+      "audio": "inserito: Dfv1Hs6umL4.m4a",
+      "audio_id": null,
+      "audio_file": "Dfv1Hs6umL4.m4a",
+      "ora": "2026-11-30T08:18+01:00"
     }
   },
   "usati": [
@@ -780,7 +791,8 @@
     "lucedifede-00061",
     "lucedifede-00062",
     "lucedifede-00063",
-    "lucedifede-00064"
+    "lucedifede-00064",
+    "lucedifede-00065"
   ],
   "scartati": {},
   "errori": {},
