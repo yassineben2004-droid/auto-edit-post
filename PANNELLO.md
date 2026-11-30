@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/11/2026 11:08
+Aggiornato: 30/11/2026 11:39
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Aggiornato: 30/11/2026 11:08
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 34 | 8.5 gg | lun 12:45 | 11-30 08:15 ✅ | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 15:30 | 11-29 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 34 | 8.5 gg | lun 12:45 | 11-30 08:15 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 33 | 3.3 gg | lun 11:30 | 11-30 09:45 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 32 | 3.2 gg | lun 13:00 | 11-30 11:30 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -19,6 +19,7 @@ Aggiornato: 30/11/2026 11:08
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-11-30 11:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgXNdzYs_aN/ |
 | 2026-11-30 10:45 | Ciabatte Pazze | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgXI11yBjbI/ · FB: https://www.facebook.com/reel/1711739207226637 |
 | 2026-11-30 09:45 | PijamaMania | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgXBSx1TBZu/ |
 | 2026-11-30 08:15 | Luce di Fede | inserito: Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DgW2aqtvutV/ |
@@ -38,4 +39,3 @@ Aggiornato: 30/11/2026 11:08
 | 2026-11-29 14:45 | PijamaMania | inserito: De4UoomsP0B.m4a | https://www.instagram.com/reel/DgU-nMlzjRZ/ |
 | 2026-11-29 14:30 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgU86hKpuwM/ · FB: https://www.facebook.com/reel/1195520069679539 |
 | 2026-11-29 13:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgUyokAoy4B/ |
-| 2026-11-29 12:45 | Luce di Fede | inserito: Dfs2ZdTMnGw.m4a | https://www.instagram.com/reel/DgUw7XXBx0l/ |
