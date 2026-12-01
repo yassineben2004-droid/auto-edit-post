@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/12/2026 18:09
+Aggiornato: 01/12/2026 18:18
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 23 | 3.3 gg | mar 18:15 | 12-01 14:30 ✅ | 47 pubblicati, 4 saltati |
+| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 22 | 3.1 gg | mar 20:30 | 12-01 18:15 ✅ | 48 pubblicati, 3 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 29 | 7.2 gg | mar 18:30 | 12-01 12:45 ✅ | 16 pubblicati, 12 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 25 | 4.2 gg | mar 18:30 | 12-01 15:30 ✅ | 29 pubblicati, 13 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 29 | 7.2 gg | mar 18:30 | 12-01 12:45 ✅ | 23 pubblicati, 5 saltati |
@@ -14,12 +14,14 @@ Aggiornato: 01/12/2026 18:09
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
+- **AfterShift** turno 2026-12-01 18:15: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '5090376627905986' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PijamaMania**: coda quasi finita (18 video ≈ 1.8 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-01 18:15 | AfterShift | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/Dgaf2Hgh83d/ |
 | 2026-12-01 18:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/Dgae0KwBbHS/ |
 | 2026-12-01 16:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgaUdIEP67a/ |
 | 2026-12-01 15:30 | Ciabatte Pazze | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgaNx62Tr9D/ · FB: https://www.facebook.com/reel/1148506398106758 |
@@ -39,4 +41,3 @@ Aggiornato: 01/12/2026 18:09
 | 2026-12-01 08:15 | Ciabatte Pazze | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DgZbfRRTaYK/ · FB: https://www.facebook.com/reel/1444555621061782 |
 | 2026-12-01 08:15 | BottiZero | inserito: DetkbnLv9bW.m4a | https://www.facebook.com/reel/1159234589984996 |
 | 2026-12-01 08:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgZahVqzFEd/ |
-| 2026-12-01 07:45 | AfterShift | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/DgZYRe5KhcV/ · FB: https://www.facebook.com/reel/952669677780876 |
