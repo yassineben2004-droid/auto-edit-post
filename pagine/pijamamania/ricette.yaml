@@ -1602,3 +1602,245 @@ reel:
     cta: Commenta SQUALO per il link! 🦈
     cta_secondi: 3.0
     pezzi: *id001
+
+  # ---- 01/12/2026: nuovi prodotti AliExpress, reel Higgsfield (GPT Image 2.5 + Kling 3.0 3s), 6 varianti di testo/ordine per reel ----
+  - nome: pgx01_inverno
+    testo: "POV: hai trovato il pigiama\nper tutto l'inverno 🐧"
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_01_negozio 0 3
+    - pg_02_cappuccio 0 3
+    - pg_03_auto 0 3
+    - pg_04_balletto 0 3
+    - pg_05_divano 0 3
+  - nome: pgx02_io_e_lui
+    testo: "Io e lui a dicembre 🐧🐧"
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_01_negozio 0 3
+    - pg_04_balletto 0 3
+    - pg_03_auto 0 3
+    - pg_05_divano 0 3
+  - nome: pgx03_tagga
+    testo: "Tagga chi lo metterebbe\ncon te 🐧"
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_01_negozio 0 3
+    - pg_02_cappuccio 0 3
+    - pg_03_auto 0 3
+    - pg_04_balletto 0 3
+    - pg_05_divano 0 3
+  - nome: pgx04_freddo
+    testo: "Quando arriva il freddo\nma hai il pigiama pinguino 🐧"
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_04_balletto 0 3
+    - pg_01_negozio 0 3
+    - pg_03_auto 0 3
+    - pg_05_divano 0 3
+  - nome: pgx05_gruppo
+    testo: "Il gruppo quando trova\nil pigiama coordinato 😂🐧"
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_03_auto 0 3
+    - pg_01_negozio 0 3
+    - pg_02_cappuccio 0 3
+    - pg_05_divano 0 3
+  - nome: pgx06_tenero
+    testo: "Il pigiama più tenero\ndell'inverno 🐧❄️"
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_02_cappuccio 0 3
+    - pg_01_negozio 0 3
+    - pg_04_balletto 0 3
+    - pg_05_divano 0 3
+  - nome: mux01_regalo_perfetto
+    testo: "Il regalo perfetto non esist—"
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_01_magazzino 0 3
+    - mu_02_unboxing 0 3
+    - mu_03_indossata 0 3
+    - mu_04_lui_congelato 0 3
+    - mu_05_coppia 0 3
+  - nome: mux02_lui_visto
+    testo: "Lui quando ha visto\nil mio pigiama 😂🐮"
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_04_lui_congelato 0 3
+    - mu_05_coppia 0 3
+    - mu_03_indossata 0 3
+  - nome: mux03_freddo
+    testo: "Gli ho detto che faceva freddo…\nora lo vuole anche lui 🥶🐮"
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_02_unboxing 0 3
+    - mu_03_indossata 0 3
+    - mu_04_lui_congelato 0 3
+    - mu_05_coppia 0 3
+  - nome: mux04_tagga
+    testo: "Tagga chi ti ruberebbe\nil pigiama 🐮"
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_01_magazzino 0 3
+    - mu_02_unboxing 0 3
+    - mu_03_indossata 0 3
+    - mu_05_coppia 0 3
+  - nome: mux05_comoda
+    testo: "Muuuuolto più comoda\ndi quanto sembri 🐮"
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_03_indossata 0 3
+    - mu_04_lui_congelato 0 3
+    - mu_05_coppia 0 3
+  - nome: mux06_5min
+    testo: "Lui: «che pigiama ridicolo»\nLui 5 minuti dopo: 🐮"
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_03_indossata 0 3
+    - mu_04_lui_congelato 0 3
+    - mu_05_coppia 0 3
+  - nome: blyx01_sorella
+    testo: "Io e mia sorella appena\nabbiamo visto questi 💙🧡"
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_01_cassa 0 3
+    - bly_02_cappucci 0 3
+    - bly_03_balletto 0 3
+    - bly_04_braccia 0 3
+    - bly_05_divano 0 3
+  - nome: blyx02_tagga
+    testo: "Tagga tua sorella 💙🧡"
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_01_cassa 0 3
+    - bly_03_balletto 0 3
+    - bly_04_braccia 0 3
+    - bly_05_divano 0 3
+  - nome: blyx03_adulto
+    testo: "Bluey e Bingo\nma in taglia adulto 💙🧡"
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_02_cappucci 0 3
+    - bly_01_cassa 0 3
+    - bly_03_balletto 0 3
+    - bly_05_divano 0 3
+  - nome: blyx04_coordinato
+    testo: "Le sorelle quando trovano\nil pigiama coordinato 😂"
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_04_braccia 0 3
+    - bly_03_balletto 0 3
+    - bly_05_divano 0 3
+  - nome: blyx05_cresciute
+    testo: "Cresciute? Mai 💙🧡"
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_01_cassa 0 3
+    - bly_02_cappucci 0 3
+    - bly_03_balletto 0 3
+    - bly_04_braccia 0 3
+    - bly_05_divano 0 3
+  - nome: blyx06_per_me
+    testo: "Bluey per me,\nBingo per lei 💙🧡"
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_03_balletto 0 3
+    - bly_04_braccia 0 3
+    - bly_05_divano 0 3
+    - bly_02_cappucci 0 3
+  - nome: hkx01_amiche
+    testo: "Quando le tue amiche\ncapiscono il regalo 🎀"
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_01_lenzuolo 0 3
+    - hk_02_colori 0 3
+    - hk_03_unboxing 0 3
+    - hk_04_balletto 0 3
+    - hk_05_party 0 3
+  - nome: hkx02_ogni_amica
+    testo: "Uno per ogni amica 🎀"
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_02_colori 0 3
+    - hk_04_balletto 0 3
+    - hk_05_party 0 3
+  - nome: hkx03_tagga
+    testo: "Tagga le tue amiche\ndel pigiama party 🎀"
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_01_lenzuolo 0 3
+    - hk_03_unboxing 0 3
+    - hk_04_balletto 0 3
+    - hk_05_party 0 3
+  - nome: hkx04_party
+    testo: "Il pigiama party\nquest'anno è così 🎀"
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_04_balletto 0 3
+    - hk_01_lenzuolo 0 3
+    - hk_02_colori 0 3
+    - hk_05_party 0 3
+  - nome: hkx05_morbidi
+    testo: "Morbidissimi…\ne Hello Kitty dappertutto 🎀"
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_03_unboxing 0 3
+    - hk_02_colori 0 3
+    - hk_04_balletto 0 3
+  - nome: hkx06_secret_santa
+    testo: "Secret Santa tra amiche:\nrisolto 🎁🎀"
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_05_party 0 3
+    - hk_01_lenzuolo 0 3
+    - hk_02_colori 0 3
+    - hk_04_balletto 0 3
