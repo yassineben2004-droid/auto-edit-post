@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/12/2026 11:10
+Aggiornato: 01/12/2026 11:38
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Aggiornato: 01/12/2026 11:10
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 30 | 7.5 gg | mar 12:45 | 12-01 08:15 ✅ | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mar 15:30 | 11-30 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 30 | 7.5 gg | mar 12:45 | 12-01 08:15 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 23 | 2.3 gg | mar 11:30 | 12-01 09:45 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 22 | 2.2 gg | mar 13:00 | 12-01 11:30 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -19,6 +19,7 @@ Aggiornato: 01/12/2026 11:10
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-01 11:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgZyCe-NHbF/ |
 | 2026-12-01 10:45 | Ciabatte Pazze | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgZs1THi7j_/ · FB: https://www.facebook.com/reel/1186883090756488 |
 | 2026-12-01 09:45 | PijamaMania | inserito: Dfc14MBxfoy.m4a | https://www.instagram.com/reel/DgZmDgrpIfk/ |
 | 2026-12-01 08:15 | Luce di Fede | inserito: DelynysP4YQ.m4a | https://www.instagram.com/reel/DgZbrSQz93Q/ |
@@ -38,4 +39,3 @@ Aggiornato: 01/12/2026 11:10
 | 2026-11-30 20:30 | AfterShift | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgYLGajMikG/ · FB: https://www.facebook.com/reel/1805710874529028 |
 | 2026-11-30 19:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgYEbp8hT2l/ |
 | 2026-11-30 18:30 | Luce di Fede | inserito: DeZxXLPiEUV.m4a | https://www.instagram.com/reel/DgX9shjqWYV/ |
-| 2026-11-30 18:30 | Doni di Natale | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DgX9k1iKUmM/ · FB: https://www.facebook.com/reel/1133029123056348 |
