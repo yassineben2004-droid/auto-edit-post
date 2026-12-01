@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/12/2026 19:54
+Aggiornato: 01/12/2026 20:39
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 22 | 3.1 gg | mar 20:30 | 12-01 18:15 ✅ | 47 pubblicati, 3 saltati |
+| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 21 | 3.0 gg | mar 21:45 | 12-01 20:30 ✅ | 48 pubblicati, 2 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 28 | 7.0 gg | mar 21:00 | 12-01 18:30 ✅ | 17 pubblicati, 11 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 24 | 4.0 gg | mar 21:00 | 12-01 18:30 ✅ | 29 pubblicati, 13 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 28 | 7.0 gg | mar 21:00 | 12-01 18:30 ✅ | 23 pubblicati, 5 saltati |
@@ -22,6 +22,7 @@ Aggiornato: 01/12/2026 19:54
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-01 20:30 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/Dgav9CUIklI/ · FB: https://www.facebook.com/reel/2295310961411239 |
 | 2026-12-01 19:30 | PijamaMania | inserito: Dfs2ZdTMnGw.m4a | https://www.instagram.com/reel/DgapFxqTtaz/ |
 | 2026-12-01 18:30 | Luce di Fede | inserito: De9mXGYxfUc.m4a | https://www.instagram.com/reel/DgaiZUnOY_r/ |
 | 2026-12-01 18:30 | Doni di Natale | inserito: DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgaiSeoOhbv/ · FB: https://www.facebook.com/reel/1615160923252169 |
@@ -41,4 +42,3 @@ Aggiornato: 01/12/2026 19:54
 | 2026-12-01 12:45 | AfterShift | inserito: DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DgZ6_LupYbq/ · FB: https://www.facebook.com/reel/1182225724252027 |
 | 2026-12-01 11:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgZyCe-NHbF/ |
 | 2026-12-01 10:45 | Ciabatte Pazze | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgZs1THi7j_/ · FB: https://www.facebook.com/reel/1186883090756488 |
-| 2026-12-01 09:45 | PijamaMania | inserito: Dfc14MBxfoy.m4a | https://www.instagram.com/reel/DgZmDgrpIfk/ |
