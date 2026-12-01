@@ -1,12 +1,12 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/12/2026 21:22
+Aggiornato: 01/12/2026 22:08
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 21 | 3.0 gg | mar 21:45 | 12-01 20:30 ✅ | 48 pubblicati, 2 saltati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 48 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 27 | 6.8 gg | mer 08:15 | 12-01 21:00 ✅ | 18 pubblicati, 10 saltati |
-| Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 23 | 3.8 gg | mer 08:15 | 12-01 21:00 ✅ | 29 pubblicati, 13 saltati |
+| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 44 | 4.4 gg | mar 22:15 | 12-01 21:00 ✅ | 29 pubblicati, 21 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 27 | 6.8 gg | mer 08:15 | 12-01 21:00 ✅ | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mar 22:30 | 12-01 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 27 | 6.8 gg | mer 08:15 | 12-01 21:00 ✅ | 26 pubblicati, 2 saltati |
