@@ -1,15 +1,15 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/12/2026 08:12
+Aggiornato: 01/12/2026 08:22
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 25 | 3.6 gg | mar 12:45 | 12-01 07:45 ✅ | 48 pubblicati, 5 saltati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 31 | 7.8 gg | mar 08:15 | 11-30 21:00 ✅ | 14 pubblicati, 14 saltati |
-| Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 29 | 4.8 gg | mar 08:15 | 11-30 21:00 ✅ | 29 pubblicati, 13 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 31 | 7.8 gg | mar 08:15 | 11-30 21:00 ✅ | 23 pubblicati, 5 saltati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 30 | 7.5 gg | mar 12:45 | 12-01 08:15 ✅ | 15 pubblicati, 13 saltati |
+| Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 28 | 4.7 gg | mar 10:45 | 12-01 08:15 ✅ | 29 pubblicati, 13 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 30 | 7.5 gg | mar 12:45 | 12-01 08:15 ✅ | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mar 15:30 | 11-30 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 31 | 7.8 gg | mar 08:15 | 11-30 21:00 ✅ | 26 pubblicati, 2 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 30 | 7.5 gg | mar 12:45 | 12-01 08:15 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 24 | 2.4 gg | mar 09:45 | 12-01 08:00 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
@@ -19,6 +19,10 @@ Aggiornato: 01/12/2026 08:12
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-01 08:15 | Luce di Fede | inserito: DelynysP4YQ.m4a | https://www.instagram.com/reel/DgZbrSQz93Q/ |
+| 2026-12-01 08:15 | Doni di Natale | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DgZbloCzgVL/ · FB: https://www.facebook.com/reel/2311360242740300 |
+| 2026-12-01 08:15 | Ciabatte Pazze | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DgZbfRRTaYK/ · FB: https://www.facebook.com/reel/1444555621061782 |
+| 2026-12-01 08:15 | BottiZero | inserito: DetkbnLv9bW.m4a | https://www.facebook.com/reel/1159234589984996 |
 | 2026-12-01 08:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgZahVqzFEd/ |
 | 2026-12-01 07:45 | AfterShift | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/DgZYRe5KhcV/ · FB: https://www.facebook.com/reel/952669677780876 |
 | 2026-11-30 23:15 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/DgYd8bstN5T/ · FB: https://www.facebook.com/reel/972736198997925 |
@@ -35,7 +39,3 @@ Aggiornato: 01/12/2026 08:12
 | 2026-11-30 18:30 | Doni di Natale | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DgX9k1iKUmM/ · FB: https://www.facebook.com/reel/1133029123056348 |
 | 2026-11-30 18:30 | Ciabatte Pazze | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgX9dOGKb8p/ · FB: https://www.facebook.com/reel/1695009642414850 |
 | 2026-11-30 18:30 | BottiZero | inserito: Dfc14MBxfoy.m4a | https://www.facebook.com/reel/29056615317368306 |
-| 2026-11-30 18:15 | AfterShift | inserito: De2eB4GxCRg.m4a | https://www.instagram.com/reel/DgX7NiuSr5_/ · FB: https://www.facebook.com/reel/2724098284676706 |
-| 2026-11-30 18:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgX6FOAzNZl/ |
-| 2026-11-30 16:30 | PijamaMania | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DgXvwg3txCV/ |
-| 2026-11-30 15:30 | Ciabatte Pazze | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgXouJDueN4/ · FB: https://www.facebook.com/reel/1680486806916991 |
