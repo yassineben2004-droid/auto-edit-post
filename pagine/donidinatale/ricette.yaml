@@ -1435,3 +1435,55 @@ reel:
     cta_secondi: 3.0
     audio: DfxwXrQpgSh.m4a
     pezzi: *id001
+
+  # ---- 02/12/2026: Babbo Natale ribelle luminoso, 3 clip Higgsfield (GPT Image 2.5 + Kling 3.0 3s) ----
+  - nome: ribx01_vicino
+    testo: "Il mio vicino quando ha visto\nle mie decorazioni 😂"
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    pezzi:
+    - rib_01_appende 0 3
+    - rib_02_vicina 0 3
+    - rib_03_acceso 0 3
+  - nome: ribx02_scelte_io
+    testo: "Quest'anno le decorazioni\nle ho scelte io 🎅"
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    pezzi:
+    - rib_01_appende 0 3
+    - rib_03_acceso 0 3
+    - rib_02_vicina 0 3
+  - nome: ribx03_collega
+    testo: "Il regalo per il collega\nantipatico 🎁😂"
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    pezzi:
+    - rib_03_acceso 0 3
+    - rib_01_appende 0 3
+    - rib_02_vicina 0 3
+  - nome: ribx04_sa_tutto
+    testo: "Babbo Natale sa cosa\nhai fatto quest'anno 😂"
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    pezzi:
+    - rib_03_acceso 0 3
+    - rib_02_vicina 0 3
+    - rib_01_appende 0 3
+  - nome: ribx05_critiche
+    testo: "Quando i vicini criticano\nle tue luci 🎄"
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    pezzi:
+    - rib_02_vicina 0 3
+    - rib_01_appende 0 3
+    - rib_03_acceso 0 3
