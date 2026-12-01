@@ -29,3 +29,4 @@
 - [DfgRouGID1p](DfgRouGID1p/report.md) — autore: MemoryPrint.us  ·  data: 20261109 · views: -  ·  like: 15.833  ·  commenti: 1.034
 - [Daf2I_LxmzJ](Daf2I_LxmzJ/report.md) — autore: Ofertas da Florzinha  ·  data: 20260707 · views: -  ·  like: 321.445  ·  commenti: 28.164
 - [DVdPZhDDi0G](DVdPZhDDi0G/report.md) — autore: CozyCo  ·  data: 20260304 · views: -  ·  like: 2.596.578  ·  commenti: 9.087
+- [DgVnxmMRObV](DgVnxmMRObV/report.md) — autore: Jermaine Francois  ·  data: 20261129 · views: -  ·  like: 2.700  ·  commenti: 1.615
