@@ -990,6 +990,19 @@
       "ora": "2026-12-01T12:56+01:00",
       "fb_link": "https://www.facebook.com/reel/1182225724252027",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-01 14:30": {
+      "esito": "pubblicato",
+      "id": "aftershift-00077",
+      "file": "aftershift-00077.mp4",
+      "media_id": "17915977812477500",
+      "link": "https://www.instagram.com/reel/DgaGsYVIkCZ/",
+      "audio": "inserito: DfVk91wsXyg.m4a",
+      "audio_id": null,
+      "audio_file": "DfVk91wsXyg.m4a",
+      "ora": "2026-12-01T14:38+01:00",
+      "fb_link": "https://www.facebook.com/reel/2059776568044232",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -1062,7 +1075,8 @@
     "aftershift-00073",
     "aftershift-00074",
     "aftershift-00075",
-    "aftershift-00076"
+    "aftershift-00076",
+    "aftershift-00077"
   ],
   "scartati": {},
   "errori": {},

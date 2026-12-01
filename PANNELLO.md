@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/12/2026 13:23
+Aggiornato: 01/12/2026 14:39
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 24 | 3.4 gg | mar 14:30 | 12-01 12:45 ✅ | 48 pubblicati, 4 saltati |
+| AfterShift | ✅ attiva · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 23 | 3.3 gg | mar 18:15 | 12-01 14:30 ✅ | 48 pubblicati, 4 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 29 | 7.2 gg | mar 18:30 | 12-01 12:45 ✅ | 16 pubblicati, 12 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 10:45, 12:45, 15:30, 18:30, 21:00 | 6 | 26 | 4.3 gg | mar 15:30 | 12-01 12:45 ✅ | 29 pubblicati, 13 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 29 | 7.2 gg | mar 18:30 | 12-01 12:45 ✅ | 23 pubblicati, 5 saltati |
@@ -19,6 +19,7 @@ Aggiornato: 01/12/2026 13:23
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-01 14:30 | AfterShift | inserito: DfVk91wsXyg.m4a | https://www.instagram.com/reel/DgaGsYVIkCZ/ · FB: https://www.facebook.com/reel/2059776568044232 |
 | 2026-12-01 13:00 | PijamaMania | inserito: DfoYCD4hnZI.m4a | https://www.instagram.com/reel/DgZ8YfoRc0d/ |
 | 2026-12-01 12:45 | Luce di Fede | inserito: tt_7268720844577262894_comfyshark.m4a | https://www.instagram.com/reel/DgZ7WdYONbv/ |
 | 2026-12-01 12:45 | Doni di Natale | inserito: stampa_voce_A.m4a | https://www.instagram.com/reel/DgZ7PY0pN0E/ · FB: https://www.facebook.com/reel/1903346834167647 |
@@ -38,4 +39,3 @@ Aggiornato: 01/12/2026 13:23
 | 2026-11-30 22:30 | PijamaMania | inserito: Df1AKcmND2p.m4a | https://www.instagram.com/reel/DgYZJ7zC70B/ |
 | 2026-11-30 21:45 | AfterShift | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgYT0DBxlis/ · FB: https://www.facebook.com/reel/1998020147823512 |
 | 2026-11-30 21:00 | PijamaMania | inserito: DfcePltxWpz.m4a | https://www.instagram.com/reel/DgYPCoyOB50/ |
-| 2026-11-30 21:00 | Luce di Fede | inserito: DfcePltxWpz.m4a | https://www.instagram.com/reel/DgYO-g2uIOs/ |
