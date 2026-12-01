@@ -1,23 +1,22 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/12/2026 22:54
+Aggiornato: 02/12/2026 00:06
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 47 pubblicati, 1 saltati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 46 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 27 | 6.8 gg | mer 08:15 | 12-01 21:00 ✅ | 18 pubblicati, 10 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 43 | 4.3 gg | mer 08:15 | 12-01 22:15 ✅ | 30 pubblicati, 21 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 27 | 6.8 gg | mer 08:15 | 12-01 21:00 ✅ | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mer 15:30 | 12-01 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 27 | 6.8 gg | mer 08:15 | 12-01 21:00 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 15 | 1.5 gg | mer 08:00 | 12-01 22:30 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 39 | 3.9 gg | mer 08:00 | 12-01 22:30 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
 - **AfterShift** turno 2026-12-01 18:15: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '5090376627905986' does not exist, cannot be loaded due to missing permission
 - **Ciabatte Pazze** turno 2026-12-01 18:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1156504720465675' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **PijamaMania**: coda quasi finita (15 video ≈ 1.5 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
