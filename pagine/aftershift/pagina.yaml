@@ -2,7 +2,7 @@
 # (prima brand worldwide in inglese per gli USA). Nicchia: chi lavora in piedi tutto il giorno (angle principale: infermiere)
 # Primo prodotto: massaggiatore riscaldato per caviglia
 nome: "AfterShift"
-attiva: true
+attiva: false   # 01/12/2026: fermata, i reel del massaggiatore caviglia passano a Ciabatte Pazze
 ig_user_id: "17841429655295961"   # @shop.aftershift
 token_env: TOKEN_META_STORE        # token del portafoglio Business del profilo personale (tutti gli store tranne PijamaMania)
 anche_nel_feed: true
