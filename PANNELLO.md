@@ -1,16 +1,16 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/12/2026 09:39
+Aggiornato: 02/12/2026 09:59
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 45 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 26 | 6.5 gg | mer 12:45 | 12-02 08:15 ✅ | 19 pubblicati, 9 saltati |
-| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 42 | 4.2 gg | mer 09:45 | 12-02 08:15 ✅ | 30 pubblicati, 21 saltati |
+| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 41 | 4.1 gg | mer 10:45 | 12-02 09:45 ✅ | 31 pubblicati, 21 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 31 | 7.8 gg | mer 12:45 | 12-02 08:15 ✅ | 23 pubblicati, 5 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mer 15:30 | 12-01 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 26 | 6.5 gg | mer 12:45 | 12-02 08:15 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 38 | 3.8 gg | mer 09:45 | 12-02 08:00 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 37 | 3.7 gg | mer 11:30 | 12-02 09:45 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -21,6 +21,8 @@ Aggiornato: 02/12/2026 09:39
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-02 09:45 | PijamaMania | inserito: tt_fuochi_19M.m4a | https://www.instagram.com/reel/DgcLg0lvAfJ/ |
+| 2026-12-02 09:45 | Ciabatte Pazze | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgcLX1bByiv/ · FB: https://www.facebook.com/reel/4529018893978680 |
 | 2026-12-02 08:15 | Luce di Fede | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DgcAuEzABhc/ |
 | 2026-12-02 08:15 | Doni di Natale | inserito: tt_7268720844577262894_comfyshark.m4a | https://www.instagram.com/reel/DgcAnsngp4-/ · FB: https://www.facebook.com/reel/1125933296938812 |
 | 2026-12-02 08:15 | Ciabatte Pazze | inserito: tt_7366328334118096133_barsong.m4a | https://www.instagram.com/reel/DgcAgcggsgH/ · FB: https://www.facebook.com/reel/2577590372767667 |
@@ -39,5 +41,3 @@ Aggiornato: 02/12/2026 09:39
 | 2026-12-01 18:30 | Doni di Natale | inserito: DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgaiSeoOhbv/ · FB: https://www.facebook.com/reel/1615160923252169 |
 | 2026-12-01 18:30 | Ciabatte Pazze | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgaiNgZuqdc/ |
 | 2026-12-01 18:30 | BottiZero | inserito: tt_7269010267881688362_comfyshark2.m4a | https://www.facebook.com/reel/1882301413085161 |
-| 2026-12-01 18:15 | AfterShift | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/Dgaf2Hgh83d/ |
-| 2026-12-01 18:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/Dgae0KwBbHS/ |

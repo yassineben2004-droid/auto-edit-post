@@ -2816,6 +2816,17 @@
       "audio_id": null,
       "audio_file": "tt_7256508873501183278_casadi.m4a",
       "ora": "2026-12-02T08:09+01:00"
+    },
+    "2026-12-02 09:45": {
+      "esito": "pubblicato",
+      "id": "pijamamania-00181",
+      "file": "pijamamania-00181.mp4",
+      "media_id": "18099216182656414",
+      "link": "https://www.instagram.com/reel/DgcLg0lvAfJ/",
+      "audio": "inserito: tt_fuochi_19M.m4a",
+      "audio_id": null,
+      "audio_file": "tt_fuochi_19M.m4a",
+      "ora": "2026-12-02T09:59+01:00"
     }
   },
   "usati": [
@@ -3030,7 +3041,8 @@
     "pijamamania-00177",
     "pijamamania-00178",
     "pijamamania-00179",
-    "pijamamania-00180"
+    "pijamamania-00180",
+    "pijamamania-00181"
   ],
   "scartati": {},
   "errori": {},
