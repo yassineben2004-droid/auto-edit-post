@@ -1823,6 +1823,18 @@
       "ora": "2026-12-02T12:54+01:00",
       "fb_link": "https://www.facebook.com/reel/2119539352001623",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-02 14:00": {
+      "esito": "pubblicato",
+      "id": "ciabattepazze-00131",
+      "file": "ciabattepazze-00131.mp4",
+      "media_id": "18093311525312116",
+      "link": "https://www.instagram.com/reel/DgcoOjEuFby/",
+      "audio": "inserito: DfjoCIMhKuO.m4a",
+      "audio_id": null,
+      "audio_file": "DfjoCIMhKuO.m4a",
+      "ora": "2026-12-02T14:10+01:00",
+      "fb_errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '1142120152061286' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
     }
   },
   "usati": [
@@ -1957,7 +1969,8 @@
     "ciabattepazze-00129",
     "ciabattepazze-00153",
     "ciabattepazze-00130",
-    "ciabattepazze-00154"
+    "ciabattepazze-00154",
+    "ciabattepazze-00131"
   ],
   "scartati": {
     "ciabattepazze-00011": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"

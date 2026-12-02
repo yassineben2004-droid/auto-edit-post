@@ -1,13 +1,13 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/12/2026 13:27
+Aggiornato: 02/12/2026 14:10
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 44 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 25 | 6.2 gg | mer 18:30 | 12-02 12:45 ✅ | 20 pubblicati, 8 saltati |
-| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 39 | 3.9 gg | mer 14:00 | 12-02 12:45 ✅ | 31 pubblicati, 21 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 29 | 2.9 gg | mer 14:00 | 12-02 12:45 ✅ | 24 pubblicati, 16 saltati |
+| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 38 | 3.8 gg | mer 15:30 | 12-02 14:00 ✅ | 32 pubblicati, 21 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 28 | 2.8 gg | mer 15:30 | 12-02 14:00 ✅ | 25 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mer 15:30 | 12-01 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 25 | 6.2 gg | mer 18:30 | 12-02 12:45 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 35 | 3.5 gg | mer 14:45 | 12-02 13:00 ✅ | 70 pubblicati |
@@ -16,11 +16,14 @@ Aggiornato: 02/12/2026 13:27
 ## ⚠ Da guardare
 - **AfterShift** turno 2026-12-01 18:15: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '5090376627905986' does not exist, cannot be loaded due to missing permission
 - **Ciabatte Pazze** turno 2026-12-01 18:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1156504720465675' does not exist, cannot be loaded due to missing permission
+- **Ciabatte Pazze** turno 2026-12-02 14:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1142120152061286' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-02 14:00 | Doni di Natale | inserito: DelynysP4YQ.m4a | https://www.instagram.com/reel/DgcoTLVBaMo/ · FB: https://www.facebook.com/reel/5246480055579085 |
+| 2026-12-02 14:00 | Ciabatte Pazze | inserito: DfjoCIMhKuO.m4a | https://www.instagram.com/reel/DgcoOjEuFby/ |
 | 2026-12-02 13:00 | PijamaMania | inserito: tt_7324039866268912902_mitski.m4a | https://www.instagram.com/reel/DgchF4khxbc/ |
 | 2026-12-02 12:45 | Luce di Fede | inserito: De9-6_5vUNU.m4a | https://www.instagram.com/reel/Dgcfv1ZOd5J/ |
 | 2026-12-02 12:45 | Doni di Natale | inserito: DetkbnLv9bW.m4a | https://www.instagram.com/reel/DgcfpW7u2gM/ · FB: https://www.facebook.com/reel/1167526896003905 |
@@ -39,5 +42,3 @@ Aggiornato: 02/12/2026 13:27
 | 2026-12-01 22:30 | PijamaMania | inserito: De2eB4GxCRg.m4a | https://www.instagram.com/reel/Dga9sjfJLgC/ |
 | 2026-12-01 22:15 | Ciabatte Pazze | inserito: DfdTxVtAxLK.m4a | https://www.instagram.com/reel/Dga9l7rJRWy/ · FB: https://www.facebook.com/reel/2376731456433228 |
 | 2026-12-01 21:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/Dgaz2UQzcTA/ |
-| 2026-12-01 21:00 | Luce di Fede | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DgazyfOz93p/ |
-| 2026-12-01 21:00 | Doni di Natale | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgazr5LzSkK/ · FB: https://www.facebook.com/reel/2729132157541207 |
