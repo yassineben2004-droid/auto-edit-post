@@ -14,7 +14,7 @@ facebook:
 
 # ORARI FISSI (ora italiana): gli stessi di Ciabatte Pazze, così partono con i timer cron-job.org già esistenti
 orari:
-  ogni_giorno: ["08:15", "12:45", "18:30", "21:00"]
+  ogni_giorno: ["08:15", "09:45", "10:45", "12:45", "14:00", "15:30", "17:15", "18:30", "21:00", "22:15"]   # 10 al giorno dal 02/12 (prima 4), stessi orari di Ciabatte Pazze
 
 # PRODOTTI SOSPESI: i video dei reel montati che iniziano con questi prefissi restano in coda ma NON escono.
 # 22/11/2026: proiettore ologrammi (pr) sospeso in attesa della risposta del fornitore → per riattivarlo togli "pr".
