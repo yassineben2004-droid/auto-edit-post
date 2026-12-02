@@ -21,6 +21,7 @@ Comandi:
   python piattaforma.py prossimo               secondi al prossimo turno (lo usa la sveglia .github/workflows/sveglia.yml)
   python piattaforma.py verifica               controlla token, account e quota di ogni pagina
   python piattaforma.py audio <pagina> [parole...]   elenca gli audio disponibili
+  python piattaforma.py rispondi [pagina...] [--prova]   DM col link a chi commenta la parola chiave (gira anche dentro esegui)
   python piattaforma.py metti-audio <pagina> --rinnova   rifà i video in coda dai reel rimontati (stesso audio)
 """
 import argparse, csv, json, os, random, re, subprocess, sys
@@ -289,6 +290,13 @@ def esegui(prova=False, adesso=None):
                     # problema del VIDEO (es. elaborazione fallita): lo scarto, il turno userà il successivo
                     st.setdefault("scartati", {})[r["id"]] = str(e)[:300]
         scrivi_stato(nome, st)
+    if not prova:
+        # risposte automatiche ai commenti con la parola chiave (DM col link): mai bloccanti
+        try:
+            import risposte
+            risposte.rispondi(sys.modules[__name__])
+        except Exception as e:  # noqa: BLE001
+            print(f"risposte automatiche non riuscite: {str(e)[:200]}")
     pannello(stampa=False)
 
 
@@ -893,6 +901,7 @@ def main():
     ma = sub.add_parser("metti-audio"); ma.add_argument("pagina"); ma.add_argument("--rifai", action="store_true")
     ma.add_argument("--rinnova", action="store_true", help="rifà i video in coda dal reel montato aggiornato")
     inf = sub.add_parser("info"); inf.add_argument("pagina"); inf.add_argument("media_id")
+    ri = sub.add_parser("rispondi"); ri.add_argument("pagine", nargs="*"); ri.add_argument("--prova", action="store_true")
     sta = sub.add_parser("statistiche"); sta.add_argument("pagine", nargs="*"); sta.add_argument("--giorni", type=int, default=7)
     x = ap.parse_args()
     if x.cmd == "esegui":
@@ -920,6 +929,9 @@ def main():
     elif x.cmd == "statistiche":
         import statistiche as S
         S.statistiche(sys.modules[__name__], x.pagine or None, x.giorni)
+    elif x.cmd == "rispondi":
+        import risposte
+        risposte.rispondi(sys.modules[__name__], x.pagine or None, x.prova)
     elif x.cmd == "audio":
         audio(x.pagina, x.parole + (["--grezzo"] if x.grezzo else []))
     else:
