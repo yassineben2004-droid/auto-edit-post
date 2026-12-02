@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/12/2026 19:08
+Aggiornato: 02/12/2026 19:39
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Aggiornato: 02/12/2026 19:08
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 25 | 2.5 gg | mer 21:00 | 12-02 18:30 ✅ | 27 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mer 22:30 | 12-02 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 24 | 6.0 gg | mer 21:00 | 12-02 18:30 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 32 | 3.2 gg | mer 19:30 | 12-02 18:00 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 31 | 3.1 gg | mer 21:00 | 12-02 19:30 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -20,6 +20,7 @@ Aggiornato: 02/12/2026 19:08
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-02 19:30 | PijamaMania | inserito: DelynysP4YQ.m4a | https://www.instagram.com/reel/DgdN5RBTA_-/ |
 | 2026-12-02 18:30 | Luce di Fede | inserito: DfblaVNxHsY.m4a | https://www.instagram.com/reel/DgdHP1ApYS1/ |
 | 2026-12-02 18:30 | Doni di Natale | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DgdHI4BQcHl/ · FB: https://www.facebook.com/reel/2219360312351679 |
 | 2026-12-02 18:30 | Ciabatte Pazze | inserito: DeZxXLPiEUV.m4a | https://www.instagram.com/reel/DgdHB3YpjG-/ · FB: https://www.facebook.com/reel/1599597978518889 |
@@ -39,4 +40,3 @@ Aggiornato: 02/12/2026 19:08
 | 2026-12-02 12:45 | Ciabatte Pazze | inserito: Det5jkoxU4q.m4a | https://www.instagram.com/reel/DgcfiqnOLuw/ · FB: https://www.facebook.com/reel/2119539352001623 |
 | 2026-12-02 12:45 | BottiZero | inserito: DeuSp1UAWbb.m4a | https://www.facebook.com/reel/2447262112348357 |
 | 2026-12-02 11:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgcW_yVSM2L/ |
-| 2026-12-02 10:45 | Doni di Natale | inserito: De2eB4GxCRg.m4a | https://www.instagram.com/reel/DgcR28eTUvM/ · FB: https://www.facebook.com/reel/2625752084573370 |
