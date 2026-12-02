@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/12/2026 11:16
+Aggiornato: 02/12/2026 11:39
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Aggiornato: 02/12/2026 11:16
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 30 | 3.0 gg | mer 12:45 | 12-02 10:45 ✅ | 24 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mer 15:30 | 12-01 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 26 | 6.5 gg | mer 12:45 | 12-02 08:15 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 37 | 3.7 gg | mer 11:30 | 12-02 09:45 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 36 | 3.6 gg | mer 13:00 | 12-02 11:30 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -21,6 +21,7 @@ Aggiornato: 02/12/2026 11:16
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-02 11:30 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgcW_yVSM2L/ |
 | 2026-12-02 10:45 | Doni di Natale | inserito: De2eB4GxCRg.m4a | https://www.instagram.com/reel/DgcR28eTUvM/ · FB: https://www.facebook.com/reel/2625752084573370 |
 | 2026-12-02 10:45 | Ciabatte Pazze | inserito: Dfs2ZdTMnGw.m4a | https://www.instagram.com/reel/DgcRwR7zQMB/ · FB: https://www.facebook.com/reel/1680391943825858 |
 | 2026-12-02 09:45 | PijamaMania | inserito: tt_fuochi_19M.m4a | https://www.instagram.com/reel/DgcLg0lvAfJ/ |
@@ -40,4 +41,3 @@ Aggiornato: 02/12/2026 11:16
 | 2026-12-01 20:30 | AfterShift | inserito: Df1rf6GtDi_.m4a | https://www.instagram.com/reel/Dgav9CUIklI/ · FB: https://www.facebook.com/reel/2295310961411239 |
 | 2026-12-01 19:30 | PijamaMania | inserito: Dfs2ZdTMnGw.m4a | https://www.instagram.com/reel/DgapFxqTtaz/ |
 | 2026-12-01 18:30 | Luce di Fede | inserito: De9mXGYxfUc.m4a | https://www.instagram.com/reel/DgaiZUnOY_r/ |
-| 2026-12-01 18:30 | Doni di Natale | inserito: DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgaiSeoOhbv/ · FB: https://www.facebook.com/reel/1615160923252169 |
