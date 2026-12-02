@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/12/2026 18:09
+Aggiornato: 02/12/2026 18:22
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 43 pubblicati, 1 saltati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 42 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 25 | 6.2 gg | mer 18:30 | 12-02 12:45 ✅ | 20 pubblicati, 8 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 36 | 3.6 gg | mer 18:30 | 12-02 17:15 ✅ | 33 pubblicati, 21 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 26 | 2.6 gg | mer 18:30 | 12-02 17:15 ✅ | 27 pubblicati, 16 saltati |
@@ -14,7 +14,6 @@ Aggiornato: 02/12/2026 18:09
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
-- **AfterShift** turno 2026-12-01 18:15: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '5090376627905986' does not exist, cannot be loaded due to missing permission
 - **Ciabatte Pazze** turno 2026-12-01 18:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1156504720465675' does not exist, cannot be loaded due to missing permission
 - **Ciabatte Pazze** turno 2026-12-02 14:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1142120152061286' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
