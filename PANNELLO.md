@@ -1,15 +1,15 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 03/12/2026 08:13
+Aggiornato: 03/12/2026 08:29
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 38 pubblicati, 1 saltati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 23 | 5.8 gg | gio 08:15 | 12-02 21:00 ✅ | 22 pubblicati, 6 saltati |
-| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 33 | 3.3 gg | gio 08:15 | 12-02 22:15 ✅ | 34 pubblicati, 21 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 23 | 2.3 gg | gio 08:15 | 12-02 22:15 ✅ | 28 pubblicati, 16 saltati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 22 | 5.5 gg | gio 12:45 | 12-03 08:15 ✅ | 22 pubblicati, 6 saltati |
+| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 32 | 3.2 gg | gio 09:45 | 12-03 08:15 ✅ | 34 pubblicati, 21 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 22 | 2.2 gg | gio 09:45 | 12-03 08:15 ✅ | 28 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | gio 15:30 | 12-02 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 23 | 5.8 gg | gio 08:15 | 12-02 21:00 ✅ | 26 pubblicati, 2 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 22 | 5.5 gg | gio 12:45 | 12-03 08:15 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 28 | 2.8 gg | gio 09:45 | 12-03 08:00 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
@@ -20,6 +20,10 @@ Aggiornato: 03/12/2026 08:13
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-03 08:15 | Luce di Fede | inserito: DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DgemAoHy--m/ |
+| 2026-12-03 08:15 | Doni di Natale | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgel51uSxm0/ · FB: https://www.facebook.com/reel/1148369254453630 |
+| 2026-12-03 08:15 | Ciabatte Pazze | inserito: DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgelzANykAR/ · FB: https://www.facebook.com/reel/1533150958869067 |
+| 2026-12-03 08:15 | BottiZero | inserito: rif_fuochi_19M.m4a | https://www.facebook.com/reel/1995766905162016 |
 | 2026-12-03 08:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgekOPeBU8Y/ |
 | 2026-12-02 22:30 | PijamaMania | inserito: Dezk9XiP4Nf.m4a | https://www.instagram.com/reel/DgdidlPMXNS/ |
 | 2026-12-02 22:15 | Doni di Natale | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/Dgdg6RXgqJs/ · FB: https://www.facebook.com/reel/1600038275262795 |
@@ -36,7 +40,3 @@ Aggiornato: 03/12/2026 08:13
 | 2026-12-02 18:30 | BottiZero | inserito: rif_fuochi_19M.m4a | https://www.facebook.com/reel/926931850413940 |
 | 2026-12-02 18:00 | PijamaMania | inserito: DfblOSux_I5.m4a | https://www.instagram.com/reel/DgdDnfNoJm5/ |
 | 2026-12-02 17:15 | Doni di Natale | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/Dgc-7JVTcUy/ · FB: https://www.facebook.com/reel/2309055576539358 |
-| 2026-12-02 17:15 | Ciabatte Pazze | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/Dgc-z4uTL_m/ · FB: https://www.facebook.com/reel/1478526711072002 |
-| 2026-12-02 16:30 | PijamaMania | inserito: tt_7462129664396496134_messy.m4a | https://www.instagram.com/reel/Dgc5c6ESG8t/ |
-| 2026-12-02 15:30 | Doni di Natale | inserito: DfjoCIMhKuO.m4a | https://www.instagram.com/reel/Dgcyk9hRbBe/ · FB: https://www.facebook.com/reel/1158653730464399 |
-| 2026-12-02 15:30 | Ciabatte Pazze | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/Dgcyed7xyiW/ · FB: https://www.facebook.com/reel/1117500157944134 |
