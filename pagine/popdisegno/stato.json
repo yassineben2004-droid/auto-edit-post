@@ -3,10 +3,26 @@
   "turni": {
     "2026-12-03 15:30": {
       "esito": "coda_vuota"
+    },
+    "2026-12-03 16:15": {
+      "esito": "pubblicato",
+      "id": "popdisegno-00001",
+      "file": "popdisegno-00001.mp4",
+      "media_id": "18119674673116813",
+      "link": "https://www.instagram.com/reel/Dgfc5XQstY3/",
+      "audio": "inserito: DgVc1TWpjHc.m4a",
+      "audio_id": null,
+      "audio_file": "DgVc1TWpjHc.m4a",
+      "ora": "2026-12-03T16:28+01:00",
+      "fb_link": "https://www.facebook.com/reel/1412257110751350",
+      "fb_stato": "pubblicato"
     }
   },
-  "usati": [],
+  "usati": [
+    "popdisegno-00001"
+  ],
   "scartati": {},
   "errori": {},
-  "audio_usati": []
+  "audio_usati": [],
+  "risposte": {}
 }
