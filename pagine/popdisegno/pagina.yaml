@@ -32,6 +32,6 @@ audio:
 risposte:
   attivo: true
   link:
-    altro: ""          # da compilare col link del prodotto su popdisegno.art: vuoto = non risponde
+    altro: "https://popdisegno.art"   # pagina prodotto (homepage = pennarelli)
   messaggio: "Ciao {nome}! 🎨 Ecco il link dei Pennarelli Magici 3D: {link}"
   risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉", "Ti ho mandato il link in DM ✨"]
