@@ -23,7 +23,7 @@ caption: []
 # AUDIO INSERITI: ogni ricetta ha il suo audio fisso (ricette.yaml), niente libreria comune
 audio_inseriti:
   comuni: false
-  pesi: {"Dgb90LHhBXO.m4a": 5, "DgVc1TWpjHc.m4a": 3, "DgcwugmxyJM.m4a": 2, "DgdDYgmoUIU.m4a": 0.001}
+  pesi: {"Dgb90LHhBXO.m4a": 5, "DgVc1TWpjHc.m4a": 3, "DgcwugmxyJM.m4a": 2, "DgdDYgmoUIU.m4a": 0.001, "Dgc-EQGSnkS.m4a": 0.001}
 
 audio:
   attivo: false

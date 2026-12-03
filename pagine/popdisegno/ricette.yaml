@@ -691,3 +691,72 @@ reel:
   - p_dito 0 1.2
   - a_mostra 0.5 1.5
   - p_mostra 0 1.4
+# Remake reel nonna + unicorno (04/12/2026)
+- nome: pdn01_nonna
+  testo: Il regalo perfetto per tua nipote questo Natale 🎄
+  posizione: 0.48
+  cta: Commenta DISEGNA se ne hai bisogno 🎁
+  cta_posizione: 0.48
+  cta_secondi: 3.4
+  audio: Dgc-EQGSnkS.m4a
+  pezzi: &id001
+  - n_negozio 0 5.0
+  - n_scatola 1.0 3.0
+  - n_colora 0.3 2.1
+  - n_phon 0 4.5
+  - n_dito 0 4.7
+- nome: pdn02_nonna
+  testo: Nonne, questo è il regalo che non si aspetta 🎁
+  posizione: 0.48
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.48
+  cta_secondi: 3.4
+  audio: Dgc-EQGSnkS.m4a
+  pezzi: *id001
+- nome: pdn03_faccia
+  testo: La faccia di mia nipote quando li ha visti 🥹
+  posizione: 0.48
+  cta: Commenta DISEGNA se ne vuoi uno 🎨💗
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - n_negozio 1.0 5.0
+  - n_phon 0 4.5
+  - n_dito 0 3.0
+- nome: pdn04_gonfia
+  testo: Aspetta di vedere come si gonfia… 😳
+  posizione: 0.48
+  cta: Commenta DISEGNA se vuoi il kit 🎄
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: DgVc1TWpjHc.m4a
+  pezzi:
+  - n_dito 0 1.6
+  - n_negozio 1.8 5.0
+  - n_scatola 1.0 3.0
+  - n_colora 0.3 2.1
+  - n_phon 0 4.5
+- nome: pdn05_pop
+  testo: Disegni, scaldi col phon e… POP 🎨
+  posizione: 0.48
+  cta: Commenta DISEGNA e ti mando il link 🎁
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: DgcwugmxyJM.m4a
+  pezzi:
+  - n_phon 0 4.5
+  - n_dito 0 3.5
+  - n_scatola 1.0 3.0
+- nome: pdn06_idea
+  testo: Idea regalo per bimbe che amano disegnare 🎨💗
+  posizione: 0.48
+  cta: Commenta DISEGNA se ne vuoi uno 🎁
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - n_scatola 1.0 3.0
+  - n_colora 0.3 2.1
+  - n_phon 0 4.5
+  - n_dito 0 3.0
