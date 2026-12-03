@@ -41,9 +41,9 @@ audio:
 risposte:
   attivo: true
   link:
-    stamp: ""
-    em: ""
-    rib: ""
-    altro: ""
+    stamp: "https://www.donidinatale.it/stampante-foto-smartphone.html"
+    em: "https://www.donidinatale.it/diffusore-falo-natale.html"
+    rib: "https://www.donidinatale.it/babbo-natale-ribelle.html"
+    altro: "https://www.donidinatale.it/"
   messaggio: "Ciao {nome}! 🎄 Ecco il link per l'offerta: {link}"
   risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉", "Ti ho mandato il link in DM ✨"]

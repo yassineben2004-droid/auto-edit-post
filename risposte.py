@@ -16,6 +16,7 @@ Configurazione in pagine/<pagina>/pagina.yaml:
     risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉"]   # [] = niente risposta pubblica
 
 La parola chiave di ogni prodotto si prende da caption_cta ("… Commenta CALDE …" → CALDE = prefisso cr).
+Parole in più (es. reel spostati da un'altra pagina): risposte.parole_extra: {TURNO: caviglia} + link.caviglia.
 
 LIMITI DI META:
 - la risposta privata si può mandare una sola volta per commento ed entro 7 giorni dal commento;
@@ -135,6 +136,8 @@ def rispondi_pagina(P, nome, prova=False, rng=random):
     if not pag.get("attiva") or not cfg.get("attivo"):
         return
     parole = _parole_prodotti(pag)
+    for p, pref in (cfg.get("parole_extra") or {}).items():
+        parole[str(p).upper()] = str(pref)
     collegati = {p: _link_per(cfg, pref) for p, pref in parole.items()}
     collegati = {p: l for p, l in collegati.items() if l}
     if not collegati:

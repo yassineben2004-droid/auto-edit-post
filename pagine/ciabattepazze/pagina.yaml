@@ -55,9 +55,11 @@ audio:
 # Un link per prodotto (stesso prefisso di caption_cta). Link vuoto = per quel prodotto non risponde.
 risposte:
   attivo: true
+  parole_extra: {TURNO: caviglia}   # parole di reel in coda non presenti in caption_cta
   link:
-    ms: ""
-    cr: ""
-    altro: ""
+    caviglia: "https://www.soleostore.eu/massaggiatore-caviglia.html"
+    ms: "https://www.soleostore.eu/massaggiatore-piedi.html"
+    cr: "https://www.soleostore.eu/ciabatte-riscaldate.html"
+    altro: "https://www.soleostore.eu/ciabatte-a-piede.html"
   messaggio: "Ciao {nome}! 🦶 Ecco il link per l'offerta: {link}"
   risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉", "Ti ho mandato il link in DM ✨"]
