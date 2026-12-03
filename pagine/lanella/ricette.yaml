@@ -230,3 +230,123 @@ reel:
       - h2b_prendono_scatole 0.3 2.3
       - h5_nonna_regalo 0 2.4
       - c7_hero_cucina 0 2.6
+
+  # ---- 03/12 sera: remix sensati solo delle nostre clip (stessa storia per reel, colori diversi)
+  - nome: ln19_regalo_mamma
+    testo: "POV: hai trovato il regalo perfetto per tua mamma 🥹🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h5_nonna_regalo 0 2.8
+      - b2_campagna_rosa 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln20_cosa_regalarle
+    testo: "Lei fa l'uncinetto? Ecco cosa regalarle a Natale 🎁🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - c1_pov_lui_entra_regalo 0 2.4
+      - c2_apre_scatola 0.3 2.1
+      - c3_alza_pecora 0.5 2.3
+      - b1_milano_azzurro 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln21_regalo_piu_bello
+    testo: "Il regalo più bello che ho ricevuto quest'anno 🥹🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c2_apre_scatola 0 2.2
+      - c3_alza_pecora 0.5 2.3
+      - c6_berretto_rosso 0.3 2.1
+      - b2_campagna_rosa 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln22_amiche_la_vogliono
+    testo: "Tutte le mie amiche che fanno l'uncinetto la vogliono 😂🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - h2b_prendono_scatole 0 2.3
+      - b1_milano_azzurro 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - c5_divano_senape 0.5 2.1
+      - b2_campagna_rosa 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln23_non_sono_unica
+    testo: "Ditemi che non sono l'unica a cui scappa il gomitolo 😭🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per la soluzione 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h4_gomitolo_scappa 0 2.0
+      - h3_telo_reveal 0.9 1.9
+      - c4_tavolo_verde 0.5 2.1
+      - b1_milano_azzurro 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln24_natale_perfetto
+    testo: "Uncinetto + cioccolata calda + lei = Natale perfetto ☕🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c7_hero_cucina 0 2.4
+      - c4_tavolo_verde 0.5 2.1
+      - b1_milano_azzurro 0.5 2.1
+      - b2_campagna_rosa 0.5 2.1
+      - c5_divano_senape 0.5 2.1
+
+  - nome: ln25_ogni_gomitolo_casa
+    testo: "Ogni gomitolo merita una casa 🐑🏡"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - b2_campagna_rosa 0 2.4
+      - c5_divano_senape 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - b1_milano_azzurro 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln26_quale_colore
+    testo: "Quale colore scegli? 💙💗💚💛❤️💜"
+    posizione: 0.58
+    cta: "Commenta PECORA + il tuo colore 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - b1_milano_azzurro 0.3 1.9
+      - b2_campagna_rosa 0.3 1.9
+      - c4_tavolo_verde 0.5 2.0
+      - c5_divano_senape 0.5 2.0
+      - c6_berretto_rosso 0.3 1.9
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln27_nonna_pacco
+    testo: "La nonna quando ha aperto il pacco 😭🎁"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h5_nonna_regalo 0 2.8
+      - c4_tavolo_verde 0.5 2.1
+      - b2_campagna_rosa 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln28_trend_natale
+    testo: "Il regalo-trend dell'uncinetto di questo Natale 🎄🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - h2_caffe_cade_supermercato 0 4.5
+      - c3_alza_pecora 0.5 2.3
+      - c6_berretto_rosso 0.3 2.1
+      - c7_hero_cucina 0 2.6
