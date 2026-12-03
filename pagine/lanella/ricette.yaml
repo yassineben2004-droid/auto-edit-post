@@ -1,0 +1,84 @@
+# Ricette dei reel Lanella — si montano con: python monta.py lanella
+# Testo a metà-basso come nei reel nativi (0.58), mai in cima.
+# pezzi: clip  inizio  fine   (clip in clip_originali/lanella/, Kling 3s, generate su Higgsfield)
+# c1 POV lui entra col regalo | c2 apre scatola Lanella | c3 alza la pecora (verde) | c4 tavolo verde
+# c5 divano senape | c6 berretto rosso | c7 hero cucina lilla (chiusura/CTA)
+reel:
+  - nome: ln01_regalo_non_esiste
+    testo: "Il regalo PERFETTO per chi fa l'uncinetto non esist- 😮‍💨🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per avere la tua 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - c1_pov_lui_entra_regalo 0 2.4
+      - c2_apre_scatola 0.3 2.1
+      - c3_alza_pecora 0.5 2.3
+      - c4_tavolo_verde 0.5 2.1
+      - c5_divano_senape 0.5 2.1
+      - c6_berretto_rosso 0.3 2.1
+      - c7_hero_cucina 0 2.8
+
+  - nome: ln02_pov_ragazzo
+    testo: "POV: il tuo ragazzo sa che ami l'uncinetto 🥹🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c1_pov_lui_entra_regalo 0 2.4
+      - c2_apre_scatola 0.3 2.1
+      - c3_alza_pecora 0.5 2.3
+      - c6_berretto_rosso 0.3 2.1
+      - c5_divano_senape 0.5 2.1
+      - c7_hero_cucina 0 2.8
+
+  - nome: ln03_gomitolo_non_scappa
+    testo: "Il gomitolo non ti scappa più 🐑🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - c7_hero_cucina 0 2.4
+      - c4_tavolo_verde 0.5 2.3
+      - c5_divano_senape 0.5 2.1
+      - c3_alza_pecora 0.5 2.3
+      - c6_berretto_rosso 0.3 2.1
+      - c7_hero_cucina 1.2 3.0
+
+  - nome: ln04_tagga
+    testo: "Tagga chi fa l'uncinetto e merita questo regalo 🎁🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c2_apre_scatola 0 2.2
+      - c3_alza_pecora 0.5 2.3
+      - c4_tavolo_verde 0.5 2.1
+      - c6_berretto_rosso 0.3 2.1
+      - c5_divano_senape 0.5 2.1
+      - c7_hero_cucina 0 2.8
+
+  - nome: ln05_non_mi_serve_niente
+    testo: "Lei: “per Natale non mi serve niente” 🙄\nIo:"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c1_pov_lui_entra_regalo 0 2.4
+      - c2_apre_scatola 0.3 2.1
+      - c3_alza_pecora 0.5 2.3
+      - c5_divano_senape 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - c7_hero_cucina 0 2.8
+
+  - nome: ln06_must_have
+    testo: "La cosa che OGNI amante dell'uncinetto deve avere 🧶✨"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - c3_alza_pecora 0.3 2.3
+      - c4_tavolo_verde 0.5 2.1
+      - c5_divano_senape 0.5 2.1
+      - c6_berretto_rosso 0.3 2.1
+      - c2_apre_scatola 0.3 2.1
+      - c7_hero_cucina 0 2.8

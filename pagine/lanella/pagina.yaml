@@ -1,7 +1,7 @@
 # Pagina: Lanella
 nome: "Lanella"
-attiva: false                     # true quando l'IG è collegato al token (ID sotto)
-ig_user_id: "DA_INSERIRE"         # @lanella — si legge col comando: account
+attiva: true
+ig_user_id: "17841428956522290"         # @lanella.shop
 token_env: TOKEN_META_STORE       # portafoglio Business del profilo personale
 anche_nel_feed: true
 elimina_dopo: true
