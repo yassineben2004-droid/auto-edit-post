@@ -1,13 +1,13 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 03/12/2026 13:57
+Aggiornato: 03/12/2026 14:11
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 37 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 21 | 5.2 gg | gio 18:30 | 12-03 12:45 ✅ | 22 pubblicati, 6 saltati |
-| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 29 | 2.9 gg | gio 14:00 | 12-03 12:45 ✅ | 35 pubblicati, 21 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 18 | 1.8 gg | gio 14:00 | 12-03 12:45 ✅ | 30 pubblicati, 16 saltati |
+| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 28 | 2.8 gg | gio 15:30 | 12-03 14:00 ✅ | 36 pubblicati, 21 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 17 | 1.7 gg | gio 15:30 | 12-03 14:00 ✅ | 31 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | gio 15:30 | 12-02 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 08:15, 11:30, 13:45, 17:15, 19:30, 21:45 | 6 | 5 | 0.8 gg | gio 17:15 | 12-03 13:45 ✅ | 1 pubblicati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 21 | 5.2 gg | gio 18:30 | 12-03 12:45 ✅ | 26 pubblicati, 2 saltati |
@@ -15,14 +15,15 @@ Aggiornato: 03/12/2026 13:57
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
-- **Ciabatte Pazze** turno 2026-12-02 14:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1142120152061286' does not exist, cannot be loaded due to missing permission
-- **Doni di Natale**: coda quasi finita (18 video ≈ 1.8 giorni)
+- **Doni di Natale**: coda quasi finita (17 video ≈ 1.7 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (5 video ≈ 0.8 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-03 14:00 | Doni di Natale | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgfNHpivivn/ · FB: https://www.facebook.com/reel/27219512317745816 |
+| 2026-12-03 14:00 | Ciabatte Pazze | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgfNAgZub65/ · FB: https://www.facebook.com/reel/29485031097824535 |
 | 2026-12-03 13:45 | Lanella | inserito: DeZxXLPiEUV.m4a | https://www.instagram.com/reel/DgfLh-siA2Z/ |
 | 2026-12-03 13:00 | PijamaMania | inserito: DeuSp1UAWbb.m4a | https://www.instagram.com/reel/DgfFiXZoFou/ |
 | 2026-12-03 12:45 | Luce di Fede | inserito: DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DgfEfvYBeVO/ |
@@ -41,5 +42,3 @@ Aggiornato: 03/12/2026 13:57
 | 2026-12-03 08:15 | BottiZero | inserito: rif_fuochi_19M.m4a | https://www.facebook.com/reel/1995766905162016 |
 | 2026-12-03 08:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgekOPeBU8Y/ |
 | 2026-12-02 22:30 | PijamaMania | inserito: Dezk9XiP4Nf.m4a | https://www.instagram.com/reel/DgdidlPMXNS/ |
-| 2026-12-02 22:15 | Doni di Natale | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/Dgdg6RXgqJs/ · FB: https://www.facebook.com/reel/1600038275262795 |
-| 2026-12-02 22:15 | Ciabatte Pazze | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/Dgdgz0EAha_/ · FB: https://www.facebook.com/reel/1541508841145652 |
