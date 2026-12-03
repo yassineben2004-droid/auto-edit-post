@@ -932,8 +932,18 @@
     "donidinatale-00075"
   ],
   "scartati": {
-    "donidinatale-00030": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+    "donidinatale-00030": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+    "donidinatale-00076": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
-  "errori": {},
+  "errori": {
+    "2026-12-03 10:45": [
+      {
+        "quando": "2026-12-03T10:54+01:00",
+        "video": "donidinatale-00076",
+        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+        "temporaneo": false
+      }
+    ]
+  },
   "audio_usati": []
 }
