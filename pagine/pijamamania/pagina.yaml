@@ -70,11 +70,15 @@ caption:
   # Dragon Trainer
   - "Pigiama Sdentato 🐉 Dragon Trainer approva! pijamamania.it"
 
+# PRODOTTI SOSPESI (prefisso del nome reel): restano in coda ma non escono
+sospesi: ["bg"]                   # Barbie: manca la conferma di produzione del fornitore (3/12/2026)
+
 # AUDIO INSERITI NEI VIDEO (cartella audio/, comando metti-audio). Sono quelli che si sentono davvero.
 # pesi: un audio con peso 3 esce 3 volte più spesso degli altri (default 1)
 audio_inseriti:
   pesi:
-    VIRALE_squalo_3M6.mp3: 20     # audio del reel squalo da 3,6M views: circa 1 video su 2 (mai due di fila), anche con la libreria comune più grande
+    VIRALE_squalo_3M6.mp3: 1      # 3/12/2026: ridotto da 20 (in classifica rende poco)
+    Df1AKcmND2p.m4a: 6            # 3/12/2026: in test su squalo, rana e pinguino
 
 # Musica di tendenza di Meta: SPENTA (il 27/10 Meta l'ha ignorata e coprirebbe l'audio inserito)
 audio:
