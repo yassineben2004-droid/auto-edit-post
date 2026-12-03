@@ -1,7 +1,21 @@
 {
   "dal": "2026-12-03T12:52+01:00",
-  "turni": {},
-  "usati": [],
+  "turni": {
+    "2026-12-03 13:45": {
+      "esito": "pubblicato",
+      "id": "lanella-00001",
+      "file": "lanella-00001.mp4",
+      "media_id": "17917760595515094",
+      "link": "https://www.instagram.com/reel/DgfLh-siA2Z/",
+      "audio": "inserito: DeZxXLPiEUV.m4a",
+      "audio_id": null,
+      "audio_file": "DeZxXLPiEUV.m4a",
+      "ora": "2026-12-03T13:57+01:00"
+    }
+  },
+  "usati": [
+    "lanella-00001"
+  ],
   "scartati": {},
   "errori": {},
   "audio_usati": [],
