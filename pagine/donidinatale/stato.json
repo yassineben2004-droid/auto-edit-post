@@ -1020,5 +1020,15 @@
     "donidinatale-00076": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
   "errori": {},
-  "audio_usati": []
+  "audio_usati": [],
+  "risposte": {
+    "18135752816497777": {
+      "esito": "in_attesa",
+      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"APlLb-r6OgLZ8"
+    }
+  },
+  "risposte_avviso": {
+    "quando": "2026-12-03T19:44+00:00",
+    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"APlLb-r6OgLZ8"
+  }
 }
