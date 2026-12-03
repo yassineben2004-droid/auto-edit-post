@@ -1,0 +1,43 @@
+# Pagina: Lanella
+nome: "Lanella"
+attiva: false                     # true quando l'IG è collegato al token (ID sotto)
+ig_user_id: "DA_INSERIRE"         # @lanella — si legge col comando: account
+token_env: TOKEN_META_STORE       # portafoglio Business del profilo personale
+anche_nel_feed: true
+elimina_dopo: true
+
+# ORARI FISSI (ora italiana). Settimana 1: 6 al giorno, poi si sale a 10 e 20.
+orari:
+  ogni_giorno: ["08:15", "11:30", "13:45", "17:15", "19:30", "21:45"]
+
+caption_cta: "Commenta PECORA per ricevere il link 🐑"
+
+hashtag: "#uncinetto #crochet #lavoroamaglia #maglia #uncinettoitalia #crochetitalia #gomitolo #ideeregalo #regalodinatale #natale2026"
+
+caption:
+  - "Link in Bio o Commenta PECORA 🐑 e ti mando il link"
+  - "Link in Bio o Commenta PECORA 🧶 il regalo perfetto per chi fa l'uncinetto"
+  - "Link in Bio o Commenta PECORA 🐑 il gomitolo non scappa più"
+  - "Link in Bio o Commenta PECORA 🎁 tagga chi fa l'uncinetto"
+  - "Link in Bio o Commenta PECORA 🧶 uncinetto e forbici sempre a portata di mano"
+
+audio_inseriti:
+  pesi: {}
+
+audio:
+  attivo: false
+  tipo: music
+  ricerca: []
+  tra_i_primi: 5
+  no_ripetere_ultimi: 10
+  volume_audio: 100
+  volume_video: 1
+  vietati: []
+  pubblica_senza_audio: false
+
+risposte:
+  attivo: true
+  link:
+    altro: "https://lanella.art"
+  messaggio: "Ciao {nome}! 🐑 Ecco il link per la tua pecorella porta-gomitolo: {link}"
+  risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉", "Ti ho mandato il link in DM 🧶"]
