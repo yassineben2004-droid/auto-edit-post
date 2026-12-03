@@ -1038,11 +1038,11 @@
   "risposte": {
     "18135752816497777": {
       "esito": "in_attesa",
-      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AQ23BuuHLtE4r"
+      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AUCqNtAqe8xiZ"
     }
   },
   "risposte_avviso": {
-    "quando": "2026-12-03T20:24+00:00",
-    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AQ23BuuHLtE4r"
+    "quando": "2026-12-03T21:10+00:00",
+    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AUCqNtAqe8xiZ"
   }
 }

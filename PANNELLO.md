@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 03/12/2026 21:24
+Aggiornato: 03/12/2026 22:11
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 34 pubblicati, 1 saltati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 33 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 19 | 4.8 gg | ven 08:15 | 12-03 21:00 ✅ | 22 pubblicati, 6 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 24 | 2.4 gg | gio 22:15 | 12-03 21:00 ✅ | 37 pubblicati, 21 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 13 | 1.3 gg | gio 22:15 | 12-03 21:00 ✅ | 33 pubblicati, 16 saltati |
@@ -12,7 +12,7 @@ Aggiornato: 03/12/2026 21:24
 | Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 31 | 3.1 gg | ven 07:30 | 12-03 21:00 ✅ | 9 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 19 | 4.8 gg | ven 08:15 | 12-03 21:00 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 20 | 2.0 gg | gio 22:30 | 12-03 21:00 ✅ | 70 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 39 | 3.9 gg | gio 22:00 | 12-03 20:30 ✅ | 6 pubblicati, 3 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 38 | 3.8 gg | ven 08:30 | 12-03 22:00 ✅ | 7 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -24,6 +24,7 @@ Aggiornato: 03/12/2026 21:24
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-03 22:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DggD9oSqcev/ · FB: https://www.facebook.com/reel/1132283896072985 |
 | 2026-12-03 21:00 | PijamaMania | inserito: VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/Dgf9htQpvx_/ |
 | 2026-12-03 21:00 | Luce di Fede | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/Dgf9eE-pwuv/ |
 | 2026-12-03 21:00 | Lanella | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/Dgf9adXpFR8/ |
@@ -43,4 +44,3 @@ Aggiornato: 03/12/2026 21:24
 | 2026-12-03 18:00 | PijamaMania | inserito: DetkbnLv9bW.m4a | https://www.instagram.com/reel/Dgfn6kOhdBY/ |
 | 2026-12-03 18:00 | Lanella | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/Dgfn2hkTkqR/ |
 | 2026-12-03 17:45 | PopDisegno | inserito: DgdDYgmoUIU.m4a | https://www.instagram.com/reel/Dgfn-xPv7TR/ · FB: https://www.facebook.com/reel/2014126983055587 |
-| 2026-12-03 17:15 | Lanella | inserito: DfcePltxWpz.m4a | https://www.instagram.com/reel/DgfitgTCeeY/ |
