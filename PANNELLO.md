@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 03/12/2026 16:00
+Aggiornato: 03/12/2026 16:13
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Aggiornato: 03/12/2026 16:00
 | Lanella | ✅ attiva · IG | 07:30, 08:15, 09:00, 09:45, 10:30, 11:15, 12:00, 12:45, 13:30, 14:15, 15:00, 15:45, 16:30, 17:15, 18:00, 18:45, 19:30, 20:15, 21:00, 21:45 | 20 | 15 | 0.8 gg | gio 16:30 | 12-03 15:45 ✅ | 3 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 21 | 5.2 gg | gio 18:30 | 12-03 12:45 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 24 | 2.4 gg | gio 16:30 | 12-03 14:45 ✅ | 70 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:00, 08:45, 09:30, 10:15, 11:00, 11:45, 12:30, 13:15, 14:00, 14:45, 15:30, 16:15, 17:00, 17:45, 18:30, 19:15, 20:00, 20:45, 21:30, 22:15 | 20 | 0 | 0.0 gg | gio 16:15 | 12-03 15:30 ⚠ coda_vuota | 0 pubblicati, 1 saltati |
+| PopDisegno | ✅ attiva · IG | 08:00, 08:45, 09:30, 10:15, 11:00, 11:45, 12:30, 13:15, 14:00, 14:45, 15:30, 16:15, 17:00, 17:45, 18:30, 19:15, 20:00, 20:45, 21:30, 22:15 | 20 | 45 | 2.2 gg | gio 16:15 | 12-03 15:30 ⚠ coda_vuota | 0 pubblicati, 1 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -20,7 +20,6 @@ Aggiornato: 03/12/2026 16:00
 - **Doni di Natale**: coda quasi finita (16 video ≈ 1.6 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (15 video ≈ 0.8 giorni)
-- **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
