@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 03/12/2026 12:55
+Aggiornato: 03/12/2026 13:04
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Aggiornato: 03/12/2026 12:55
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | gio 15:30 | 12-02 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 08:15, 11:30, 13:45, 17:15, 19:30, 21:45 | 6 | 0 | 0.0 gg | gio 13:45 | - | 0 pubblicati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 21 | 5.2 gg | gio 18:30 | 12-03 12:45 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 26 | 2.6 gg | gio 13:00 | 12-03 11:30 ✅ | 70 pubblicati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 25 | 2.5 gg | gio 14:45 | 12-03 13:00 ✅ | 70 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -23,6 +23,7 @@ Aggiornato: 03/12/2026 12:55
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-03 13:00 | PijamaMania | inserito: DeuSp1UAWbb.m4a | https://www.instagram.com/reel/DgfFiXZoFou/ |
 | 2026-12-03 12:45 | Luce di Fede | inserito: DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DgfEfvYBeVO/ |
 | 2026-12-03 12:45 | Doni di Natale | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/DgfEZftB1Gb/ · FB: https://www.facebook.com/reel/2120791125102635 |
 | 2026-12-03 12:45 | Ciabatte Pazze | inserito: De2eB4GxCRg.m4a | https://www.instagram.com/reel/DgfESmihmqe/ · FB: https://www.facebook.com/reel/1134550279381230 |
@@ -42,4 +43,3 @@ Aggiornato: 03/12/2026 12:55
 | 2026-12-02 22:15 | Doni di Natale | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/Dgdg6RXgqJs/ · FB: https://www.facebook.com/reel/1600038275262795 |
 | 2026-12-02 22:15 | Ciabatte Pazze | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/Dgdgz0EAha_/ · FB: https://www.facebook.com/reel/1541508841145652 |
 | 2026-12-02 21:00 | PijamaMania | inserito: Df1AKcmND2p.m4a | https://www.instagram.com/reel/DgdYkznKBAs/ |
-| 2026-12-02 21:00 | Luce di Fede | inserito: De4UoomsP0B.m4a | https://www.instagram.com/reel/DgdYg1AqGdI/ |
