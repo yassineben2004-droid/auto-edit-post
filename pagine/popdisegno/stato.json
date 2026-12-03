@@ -1,6 +1,10 @@
 {
   "dal": "2026-12-03T15:17+01:00",
-  "turni": {},
+  "turni": {
+    "2026-12-03 15:30": {
+      "esito": "coda_vuota"
+    }
+  },
   "usati": [],
   "scartati": {},
   "errori": {},
