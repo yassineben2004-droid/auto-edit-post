@@ -1,23 +1,25 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 03/12/2026 14:21
+Aggiornato: 03/12/2026 14:43
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 37 pubblicati, 1 saltati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 36 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 21 | 5.2 gg | gio 18:30 | 12-03 12:45 ✅ | 22 pubblicati, 6 saltati |
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 28 | 2.8 gg | gio 15:30 | 12-03 14:00 ✅ | 36 pubblicati, 21 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 17 | 1.7 gg | gio 15:30 | 12-03 14:00 ✅ | 31 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | gio 15:30 | 12-02 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 08:15, 11:30, 13:45, 17:15, 19:30, 21:45 | 6 | 5 | 0.8 gg | gio 17:15 | 12-03 13:45 ✅ | 1 pubblicati |
+| Lanella | ✅ attiva · IG | 07:30, 08:15, 09:00, 09:45, 10:30, 11:15, 12:00, 12:45, 13:30, 14:15, 15:00, 15:45, 16:30, 17:15, 18:00, 18:45, 19:30, 20:15, 21:00, 21:45 | 20 | 17 | 0.8 gg | gio 15:00 | 12-03 13:45 ✅ | 1 pubblicati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 21 | 5.2 gg | gio 18:30 | 12-03 12:45 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 25 | 2.5 gg | gio 14:45 | 12-03 13:00 ✅ | 70 pubblicati |
+| PopDisegno | ✅ attiva · IG | 08:00, 08:45, 09:30, 10:15, 11:00, 11:45, 12:30, 13:15, 14:00, 14:45, 15:30, 16:15, 17:00, 17:45, 18:30, 19:15, 20:00, 20:45, 21:30, 22:15 | 20 | 0 | 0.0 gg | gio 14:45 | - | 0 pubblicati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
 - **Doni di Natale**: coda quasi finita (17 video ≈ 1.7 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Lanella**: coda quasi finita (5 video ≈ 0.8 giorni)
+- **Lanella**: coda quasi finita (17 video ≈ 0.8 giorni)
+- **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
