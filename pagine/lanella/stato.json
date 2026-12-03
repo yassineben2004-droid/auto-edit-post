@@ -123,5 +123,12 @@
   "scartati": {},
   "errori": {},
   "audio_usati": [],
-  "risposte": {}
+  "risposte": {
+    "18053216225817958": {
+      "esito": "inviato",
+      "parola": "PECORA",
+      "quando": "2026-12-03T23:12+00:00",
+      "piattaforma": "ig"
+    }
+  }
 }

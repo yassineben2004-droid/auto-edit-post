@@ -1051,12 +1051,16 @@
   "audio_usati": [],
   "risposte": {
     "18135752816497777": {
-      "esito": "in_attesa",
-      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AAdoB_1FnITZH"
+      "esito": "inviato",
+      "parola": "NATALE",
+      "quando": "2026-12-03T23:12+00:00",
+      "piattaforma": "ig"
+    },
+    "18029307020936966": {
+      "esito": "inviato",
+      "parola": "NATALE",
+      "quando": "2026-12-03T23:12+00:00",
+      "piattaforma": "ig"
     }
-  },
-  "risposte_avviso": {
-    "quando": "2026-12-03T21:52+00:00",
-    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AAdoB_1FnITZH"
   }
 }

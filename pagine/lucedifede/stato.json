@@ -985,12 +985,25 @@
       "esito": "scaduto"
     },
     "18120863687009334": {
-      "esito": "in_attesa",
-      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AagMOBuVbpo42"
+      "esito": "inviato",
+      "parola": "AMEN",
+      "quando": "2026-12-03T23:12+00:00",
+      "piattaforma": "ig"
+    },
+    "18645058867013404": {
+      "esito": "ignorato"
+    },
+    "17945220789381084": {
+      "esito": "inviato",
+      "parola": "AMEN",
+      "quando": "2026-12-03T23:12+00:00",
+      "piattaforma": "ig"
+    },
+    "18464164867124971": {
+      "esito": "inviato",
+      "parola": "AMEN",
+      "quando": "2026-12-03T23:12+00:00",
+      "piattaforma": "ig"
     }
-  },
-  "risposte_avviso": {
-    "quando": "2026-12-03T21:52+00:00",
-    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AagMOBuVbpo42"
   }
 }

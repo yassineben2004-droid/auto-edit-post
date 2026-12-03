@@ -3282,12 +3282,60 @@
       "esito": "ignorato"
     },
     "17979370704160983": {
-      "esito": "in_attesa",
-      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AqGcU1cha6w5K"
+      "esito": "errore",
+      "tentativi": 1,
+      "errore": "HTTP 400: {\"message\": \"(#100) Missing Permission\", \"code\": 100, \"type\": \"OAuthException\", \"fbtrace_id\": \"A0e-EEMbT7ebPm-JeUuPLu3\"}"
+    },
+    "18076551698754348": {
+      "esito": "errore",
+      "tentativi": 1,
+      "errore": "HTTP 400: {\"message\": \"(#100) Missing Permission\", \"code\": 100, \"type\": \"OAuthException\", \"fbtrace_id\": \"AZSokcjyAp_Ouc0Zq_oR5Ec\"}"
+    },
+    "18094966292228518": {
+      "esito": "errore",
+      "tentativi": 1,
+      "errore": "HTTP 400: {\"message\": \"(#100) Missing Permission\", \"code\": 100, \"type\": \"OAuthException\", \"fbtrace_id\": \"ALUjtTixr6BQNgj1eKk1XXV\"}"
+    },
+    "18151131118604015": {
+      "esito": "ignorato"
+    },
+    "17906602029371229": {
+      "esito": "ignorato"
+    },
+    "18118370384519943": {
+      "esito": "ignorato"
+    },
+    "17976434640176819": {
+      "esito": "ignorato"
+    },
+    "18181978813432787": {
+      "esito": "ignorato"
+    },
+    "18152931988537954": {
+      "esito": "ignorato"
+    },
+    "18131824189654256": {
+      "esito": "ignorato"
+    },
+    "18229722859336806": {
+      "esito": "ignorato"
+    },
+    "18084502415355010": {
+      "esito": "ignorato"
+    },
+    "18129852592912491": {
+      "esito": "ignorato"
+    },
+    "18118892153025247": {
+      "esito": "errore",
+      "tentativi": 1,
+      "errore": "HTTP 400: {\"message\": \"(#100) Missing Permission\", \"code\": 100, \"type\": \"OAuthException\", \"fbtrace_id\": \"A-QH51IakgKx83oKIZELiPp\"}"
+    },
+    "18117158744611623": {
+      "esito": "ignorato"
+    },
+    "17920218969495283": {
+      "esito": "ignorato"
     }
-  },
-  "risposte_avviso": {
-    "quando": "2026-12-03T21:52+00:00",
-    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AqGcU1cha6w5K"
   }
 }
