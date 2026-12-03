@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 03/12/2026 16:47
+Aggiornato: 03/12/2026 17:04
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,17 +9,17 @@ Aggiornato: 03/12/2026 16:47
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 27 | 2.7 gg | gio 17:15 | 12-03 15:30 ✅ | 36 pubblicati, 21 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 16 | 1.6 gg | gio 17:15 | 12-03 15:30 ✅ | 32 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | gio 22:30 | 12-03 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:30, 08:15, 09:00, 09:45, 10:30, 11:15, 12:00, 12:45, 13:30, 14:15, 15:00, 15:45, 16:30, 17:15, 18:00, 18:45, 19:30, 20:15, 21:00, 21:45 | 20 | 14 | 0.7 gg | gio 17:15 | 12-03 16:30 ✅ | 4 pubblicati, 2 saltati |
+| Lanella | ✅ attiva · IG | 07:30, 08:15, 09:00, 09:45, 10:30, 11:15, 12:00, 12:45, 13:30, 14:15, 15:00, 15:45, 16:30, 17:15, 18:00, 18:45, 19:30, 20:15, 21:00, 21:45 | 20 | 36 | 1.8 gg | gio 17:15 | 12-03 16:30 ✅ | 4 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 21 | 5.2 gg | gio 18:30 | 12-03 12:45 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 23 | 2.3 gg | gio 18:00 | 12-03 16:30 ✅ | 70 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:00, 08:45, 09:30, 10:15, 11:00, 11:45, 12:30, 13:15, 14:00, 14:45, 15:30, 16:15, 17:00, 17:45, 18:30, 19:15, 20:00, 20:45, 21:30, 22:15 | 20 | 44 | 2.2 gg | gio 17:00 | 12-03 16:15 ✅ | 1 pubblicati, 1 saltati |
+| PopDisegno | ✅ attiva · IG | 08:00, 08:45, 09:30, 10:15, 11:00, 11:45, 12:30, 13:15, 14:00, 14:45, 15:30, 16:15, 17:00, 17:45, 18:30, 19:15, 20:00, 20:45, 21:30, 22:15 | 20 | 44 | 2.2 gg | gio 17:45 | 12-03 16:15 ✅ | 1 pubblicati, 1 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
 - **Ciabatte Pazze** turno 2026-12-03 15:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '4434853520060920' does not exist, cannot be loaded due to missing permission
 - **Doni di Natale**: coda quasi finita (16 video ≈ 1.6 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Lanella**: coda quasi finita (14 video ≈ 0.7 giorni)
+- **Lanella**: coda quasi finita (36 video ≈ 1.8 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
