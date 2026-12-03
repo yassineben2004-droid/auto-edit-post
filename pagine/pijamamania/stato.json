@@ -3003,6 +3003,17 @@
       "audio_id": null,
       "audio_file": "DeZxXLPiEUV.m4a",
       "ora": "2026-12-03T19:50+01:00"
+    },
+    "2026-12-03 21:00": {
+      "esito": "pubblicato",
+      "id": "pijamamania-00198",
+      "file": "pijamamania-00198.mp4",
+      "media_id": "18138480742669251",
+      "link": "https://www.instagram.com/reel/Dgf9htQpvx_/",
+      "audio": "inserito: VIRALE_squalo_3M6.mp3",
+      "audio_id": null,
+      "audio_file": "VIRALE_squalo_3M6.mp3",
+      "ora": "2026-12-03T21:13+01:00"
     }
   },
   "usati": [
@@ -3234,7 +3245,8 @@
     "pijamamania-00194",
     "pijamamania-00195",
     "pijamamania-00196",
-    "pijamamania-00197"
+    "pijamamania-00197",
+    "pijamamania-00198"
   ],
   "scartati": {},
   "errori": {},
@@ -3259,11 +3271,11 @@
     },
     "17979370704160983": {
       "esito": "in_attesa",
-      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AcI9j7q1Qw9Zn"
+      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"A5zVpj2wuhZSP"
     }
   },
   "risposte_avviso": {
-    "quando": "2026-12-03T19:44+00:00",
-    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AcI9j7q1Qw9Zn"
+    "quando": "2026-12-03T20:14+00:00",
+    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"A5zVpj2wuhZSP"
   }
 }

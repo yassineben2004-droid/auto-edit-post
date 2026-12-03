@@ -879,6 +879,17 @@
       "audio_id": null,
       "audio_file": "Dfn9wfYR-6A.m4a",
       "ora": "2026-12-03T18:45+01:00"
+    },
+    "2026-12-03 21:00": {
+      "esito": "pubblicato",
+      "id": "lucedifede-00080",
+      "file": "lucedifede-00080.mp4",
+      "media_id": "18418193461089284",
+      "link": "https://www.instagram.com/reel/Dgf9eE-pwuv/",
+      "audio": "inserito: DfN_bzwinf5.m4a",
+      "audio_id": null,
+      "audio_file": "DfN_bzwinf5.m4a",
+      "ora": "2026-12-03T21:13+01:00"
     }
   },
   "usati": [
@@ -960,7 +971,8 @@
     "lucedifede-00076",
     "lucedifede-00077",
     "lucedifede-00078",
-    "lucedifede-00079"
+    "lucedifede-00079",
+    "lucedifede-00080"
   ],
   "scartati": {},
   "errori": {},
@@ -974,11 +986,11 @@
     },
     "18120863687009334": {
       "esito": "in_attesa",
-      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AlyjpvqhhIddl"
+      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"Ai06--1-aAVRc"
     }
   },
   "risposte_avviso": {
-    "quando": "2026-12-03T19:44+00:00",
-    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AlyjpvqhhIddl"
+    "quando": "2026-12-03T20:14+00:00",
+    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"Ai06--1-aAVRc"
   }
 }

@@ -943,6 +943,19 @@
       "ora": "2026-12-03T18:44+01:00",
       "fb_link": "https://www.facebook.com/reel/1166149639606582",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-03 21:00": {
+      "esito": "pubblicato",
+      "id": "donidinatale-00083",
+      "file": "donidinatale-00083.mp4",
+      "media_id": "18048502985835281",
+      "link": "https://www.instagram.com/reel/Dgf9Ua2J61J/",
+      "audio": "inserito: embermist_natale.m4a",
+      "audio_id": null,
+      "audio_file": "embermist_natale.m4a",
+      "ora": "2026-12-03T21:12+01:00",
+      "fb_link": "https://www.facebook.com/reel/1501910725212076",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -1013,7 +1026,8 @@
     "donidinatale-00079",
     "donidinatale-00080",
     "donidinatale-00081",
-    "donidinatale-00082"
+    "donidinatale-00082",
+    "donidinatale-00083"
   ],
   "scartati": {
     "donidinatale-00030": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
@@ -1024,11 +1038,11 @@
   "risposte": {
     "18135752816497777": {
       "esito": "in_attesa",
-      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"APlLb-r6OgLZ8"
+      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AbZHsK63L8xag"
     }
   },
   "risposte_avviso": {
-    "quando": "2026-12-03T19:44+00:00",
-    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"APlLb-r6OgLZ8"
+    "quando": "2026-12-03T20:13+00:00",
+    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AbZHsK63L8xag"
   }
 }

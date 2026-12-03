@@ -2002,6 +2002,19 @@
       "ora": "2026-12-03T18:43+01:00",
       "fb_link": "https://www.facebook.com/reel/1291502696516768",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-03 21:00": {
+      "esito": "pubblicato",
+      "id": "ciabattepazze-00138",
+      "file": "ciabattepazze-00138.mp4",
+      "media_id": "17927187423450884",
+      "link": "https://www.instagram.com/reel/Dgf9OjVp6Aj/",
+      "audio": "inserito: DfcePltxWpz.m4a",
+      "audio_id": null,
+      "audio_file": "DfcePltxWpz.m4a",
+      "ora": "2026-12-03T21:11+01:00",
+      "fb_link": "https://www.facebook.com/reel/1669397831897235",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -2150,7 +2163,8 @@
     "ciabattepazze-00136",
     "ciabattepazze-00160",
     "ciabattepazze-00137",
-    "ciabattepazze-00161"
+    "ciabattepazze-00161",
+    "ciabattepazze-00138"
   ],
   "scartati": {
     "ciabattepazze-00011": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
@@ -2175,11 +2189,11 @@
     },
     "18117920702163640": {
       "esito": "in_attesa",
-      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AfTxF2JCP0RZI"
+      "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"A6y9GPHzJmoVp"
     }
   },
   "risposte_avviso": {
-    "quando": "2026-12-03T19:44+00:00",
-    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"AfTxF2JCP0RZI"
+    "quando": "2026-12-03T20:13+00:00",
+    "errore": "HTTP 403: {\"message\": \"(#200) Il titolare dell'account ha disabilitato l'accesso ai direct di Instagram.\", \"type\": \"OAuthException\", \"code\": 200, \"error_subcode\": 2534041, \"fbtrace_id\": \"A6y9GPHzJmoVp"
   }
 }
