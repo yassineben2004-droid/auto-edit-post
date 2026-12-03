@@ -35,9 +35,7 @@ audio:
   vietati: []
   pubblica_senza_audio: false
 
+# RISPOSTA AUTOMATICA AI COMMENTI (risposte.py): solo risposta pubblica sotto il commento, niente DM.
 risposte:
   attivo: true
-  link:
-    altro: "https://lanella.art"
-  messaggio: "Ciao {nome}! 🐑 Ecco il link per la tua pecorella porta-gomitolo: {link}"
-  risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉", "Ti ho mandato il link in DM 🧶"]
+  sito: "lanella.art"

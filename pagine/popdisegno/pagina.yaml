@@ -28,9 +28,7 @@ audio_inseriti:
 audio:
   attivo: false
 
+# RISPOSTA AUTOMATICA AI COMMENTI (risposte.py): solo risposta pubblica sotto il commento, niente DM.
 risposte:
   attivo: true
-  link:
-    altro: "https://popdisegno.art"   # pagina prodotto (homepage = pennarelli)
-  messaggio: "Ciao {nome}! 🎨 Ecco il link dei Pennarelli Magici 3D: {link}"
-  risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉", "Ti ho mandato il link in DM ✨"]
+  sito: "popdisegno.art"

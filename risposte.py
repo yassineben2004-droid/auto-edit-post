@@ -1,39 +1,35 @@
-"""Risposte automatiche ai commenti con la parola chiave ("Commenta PIEDI…").
+"""Risposta automatica ai commenti con la parola chiave ("Commenta PIEDI…").
 
-Chi commenta la parola riceve in DM (risposta privata di Meta) il link del prodotto giusto,
-e sotto al commento compare una risposta pubblica tipo "Ti ho scritto in DM 📩".
-Funziona su Instagram e sui Reel delle Pagine Facebook. Gira da solo alla fine di ogni `esegui`
-(cioè a ogni turno di Pubblica Reel) e a mano con:  python piattaforma.py rispondi [pagina ...] [--prova]
+Chi commenta la parola riceve SOLO una risposta pubblica sotto il suo commento (niente DM, dal 03/12/2026),
+che gli dice di trovare il sito nella descrizione del profilo o cercando il dominio sul web.
+Funziona su Instagram e sui Reel delle Pagine Facebook. Gira alla fine di ogni `esegui`
+e a mano con:  python piattaforma.py rispondi [pagina ...] [--prova]
 
 Configurazione in pagine/<pagina>/pagina.yaml:
 
   risposte:
     attivo: true
-    link:                       # una stringa per tutta la pagina, oppure {prefisso clip: link} come caption_cta
-      ms: "https://.../massaggiatore"
-      altro: "https://..."
-    messaggio: "Ciao {nome}! 🦶 Ecco il link per l'offerta: {link}"
-    risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉"]   # [] = niente risposta pubblica
+    sito: "soleostore.eu"       # senza sito la pagina viene saltata
+    testi: ["... {sito} ..."]   # facoltativo, se manca usa TESTI
 
-La parola chiave di ogni prodotto si prende da caption_cta ("… Commenta CALDE …" → CALDE = prefisso cr).
-Parole in più (es. reel spostati da un'altra pagina): risposte.parole_extra: {TURNO: caviglia} + link.caviglia.
+Le parole chiave si prendono da caption_cta, più eventuali risposte.parole_extra: [TURNO].
 
-LIMITI DI META:
-- la risposta privata si può mandare una sola volta per commento ed entro 7 giorni dal commento;
-- servono i permessi instagram_manage_messages, instagram_manage_comments, pages_messaging e pages_read_engagement;
-- finché l'app Meta ha solo l'accesso "Standard", Meta lascia scrivere solo a chi ha un ruolo sull'app (es. Yasso):
-  per scrivere a tutti serve l'accesso "Avanzato" (App Review). Fino ad allora i commenti degli altri restano
-  in attesa e vengono ripresi da soli appena l'accesso arriva (se hanno meno di 7 giorni).
+PERMESSI DEL TOKEN: instagram_manage_comments (Instagram); pages_read_user_content e pages_manage_engagement (Facebook).
 """
 import json, random, re
 from datetime import datetime, timedelta, timezone
 
 from lib_meta import ErroreAPI, Meta
 
-GIORNI_MAX = 7          # Meta: risposta privata entro 7 giorni dal commento
-MAX_DM_PER_GIRO = 30    # per pagina, per non sembrare spam
+GIORNI_MAX = 7          # rispondo solo ai commenti degli ultimi 7 giorni
+MAX_PER_GIRO = 30       # risposte per pagina a ogni giro, per non sembrare spam
 MAX_TENTATIVI = 3       # errori non di permesso sullo stesso commento → poi lo lascio stare
-ERRORI_PERMESSO = (3, 10, 200, 230, 190, 551, 2018001, 2534022)  # accesso/permessi mancanti: inutile insistere ora
+ERRORI_PERMESSO = (3, 10, 200, 230, 190)  # permessi mancanti: inutile insistere in questo giro
+TESTI = [
+    "Trovi il sito nella descrizione del profilo, oppure cerca sul web \"{sito}\" 😊",
+    "Il sito è nella descrizione del nostro profilo ✨ oppure cerca \"{sito}\" sul web",
+    "Cerca \"{sito}\" sul web, o apri il link nella descrizione del profilo 🎁",
+]
 
 
 def _parole_prodotti(pag):
@@ -45,14 +41,6 @@ def _parole_prodotti(pag):
         for p in re.findall(r"[Cc]ommenta\s+[\"“«]?([A-ZÀ-Ü]{3,})", str(testo)):
             out.setdefault(p.upper(), str(pref))
     return out
-
-
-def _link_per(cfg, pref):
-    link = cfg.get("link")
-    if isinstance(link, dict):
-        link = link.get(pref) or link.get("altro")
-    link = str(link or "").strip()
-    return link if link.startswith("http") else ""
 
 
 def _trova_parola(testo, parole):
@@ -135,13 +123,12 @@ def rispondi_pagina(P, nome, prova=False, rng=random):
     cfg = pag.get("risposte") or {}
     if not pag.get("attiva") or not cfg.get("attivo"):
         return
+    sito = str(cfg.get("sito") or "").strip()
     parole = _parole_prodotti(pag)
-    for p, pref in (cfg.get("parole_extra") or {}).items():
-        parole[str(p).upper()] = str(pref)
-    collegati = {p: _link_per(cfg, pref) for p, pref in parole.items()}
-    collegati = {p: l for p, l in collegati.items() if l}
-    if not collegati:
-        print(f"[{nome}] risposte: nessun link impostato in risposte.link → salto")
+    for p in cfg.get("parole_extra") or []:
+        parole[str(p).upper()] = "altro"
+    if not sito or not parole:
+        print(f"[{nome}] risposte: manca risposte.sito o la parola chiave → salto")
         return
     g = P.cfg_generale()
     token = P.token_per(pag)
@@ -150,36 +137,40 @@ def rispondi_pagina(P, nome, prova=False, rng=random):
         return
     m = Meta(token, g["api_version"])
     page_id = _pagina_fb_di(m, pag)
-    if not page_id:
-        print(f"[{nome}] risposte: non trovo la Pagina Facebook collegata (serve per le risposte private)")
-        return
-    mp = Meta(m.token_pagina(page_id), g["api_version"])
-    io = set()
+    mp = None
+    if page_id:
+        try:
+            mp = Meta(m.token_pagina(page_id), g["api_version"])
+        except ErroreAPI as e:
+            print(f"[{nome}] risposte: niente accesso alla Pagina Facebook — {str(e)[:120]}")
+    io = {page_id} if page_id else set()
     if pag.get("ig_user_id"):
         try:
             io.add(m.get(str(pag["ig_user_id"]), fields="username").get("username", ""))
         except ErroreAPI:
             pass
-    io.add(page_id)
 
     st = P.leggi_stato(nome)
     fatti = st.setdefault("risposte", {})      # comment_id → {esito, quando, ...}
     adesso = datetime.now(timezone.utc)
     limite_reel = datetime.now() - timedelta(days=GIORNI_MAX + 1)
-    testo_dm = cfg.get("messaggio") or "Ciao {nome}! 😊 Ecco il link per l'offerta: {link}"
-    pubbliche = cfg.get("risposta_pubblica", ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉", "Ti ho mandato il link in DM ✨"])
+    testi = cfg.get("testi") or TESTI
     inviati = attesa = 0
-    stop = ""
+    bloccate = {}                              # piattaforma → errore di permesso
     for piatt, mid in _recenti(st, limite_reel):
-        if stop or inviati >= MAX_DM_PER_GIRO:
+        if inviati >= MAX_PER_GIRO:
             break
+        if piatt in bloccate or (piatt == "fb" and not mp):
+            continue
         try:
             commenti = _commenti(m, mp, piatt, mid)
         except ErroreAPI as e:
             print(f"[{nome}] risposte: non leggo i commenti di {piatt}:{mid} — {str(e)[:160]}")
+            if _codice(e) in ERRORI_PERMESSO:
+                bloccate[piatt] = str(e)[:200]
             continue
         for c in commenti:
-            if inviati >= MAX_DM_PER_GIRO:
+            if inviati >= MAX_PER_GIRO:
                 break
             prec = fatti.get(c["id"], {})
             if prec.get("esito") in ("inviato", "ignorato", "fallito", "scaduto"):
@@ -187,29 +178,28 @@ def rispondi_pagina(P, nome, prova=False, rng=random):
             if c["autore"] in io:
                 fatti[c["id"]] = {"esito": "ignorato", "motivo": "commento della pagina"}
                 continue
-            p = _trova_parola(c["testo"], collegati)
+            p = _trova_parola(c["testo"], parole)
             if not p:
                 fatti[c["id"]] = {"esito": "ignorato"}
                 continue
             if c["quando"] and adesso - c["quando"] > timedelta(days=GIORNI_MAX):
                 fatti[c["id"]] = {"esito": "scaduto"}
                 continue
-            nome_utente = c["nome"] or ""
-            msg = testo_dm.format(nome=nome_utente, link=collegati[p], parola=p).replace("Ciao !", "Ciao!")
-            print(f"[{nome}] {piatt} commento {c['id']} di {nome_utente or '?'}: «{c['testo'][:40]}» → {p}")
+            testo = rng.choice(testi).format(sito=sito)
+            print(f"[{nome}] {piatt} commento {c['id']}: «{c['testo'][:40]}» → {p}")
             if prova:
-                print(f"   (prova) DM: {msg}")
+                print(f"   (prova) risposta: {testo}")
                 continue
             try:
-                mp.post(f"{page_id}/messages", recipient=json.dumps({"comment_id": c["id"]}),
-                        message=json.dumps({"text": msg}))
+                if piatt == "ig":
+                    m.post(f"{c['id']}/replies", message=testo)
+                else:
+                    mp.post(f"{c['id']}/comments", message=testo)
             except ErroreAPI as e:
-                cod = _codice(e)
-                if cod in ERRORI_PERMESSO:
-                    # accesso Standard / permesso mancante: resta in attesa, lo riprovo ai giri dopo
+                if _codice(e) in ERRORI_PERMESSO:
                     fatti[c["id"]] = {"esito": "in_attesa", "errore": str(e)[:200]}
+                    bloccate[piatt] = str(e)[:200]
                     attesa += 1
-                    stop = str(e)[:200]
                     break
                 n = int(prec.get("tentativi", 0)) + 1
                 fatti[c["id"]] = {"esito": "fallito" if n >= MAX_TENTATIVI else "errore", "tentativi": n,
@@ -219,27 +209,19 @@ def rispondi_pagina(P, nome, prova=False, rng=random):
             fatti[c["id"]] = {"esito": "inviato", "parola": p, "quando": adesso.isoformat(timespec="minutes"),
                               "piattaforma": piatt}
             inviati += 1
-            print("   ✅ DM inviato")
-            if pubbliche:
-                try:
-                    testo_pub = rng.choice(pubbliche)
-                    if piatt == "ig":
-                        m.post(f"{c['id']}/replies", message=testo_pub)
-                    else:
-                        mp.post(f"{c['id']}/comments", message=testo_pub)
-                except ErroreAPI as e:
-                    print(f"   ⚠ risposta pubblica non riuscita: {str(e)[:120]}")
-    if stop:
-        print(f"[{nome}] risposte in pausa: Meta non dà ancora il permesso di scrivere a tutti → {stop}")
-        st["risposte_avviso"] = {"quando": adesso.isoformat(timespec="minutes"), "errore": stop}
-    elif inviati:
+            print("   ✅ risposto")
+    if bloccate:
+        errore = " | ".join(f"{k}: {v}" for k, v in bloccate.items())
+        print(f"[{nome}] risposte: permesso mancante → {errore}")
+        st["risposte_avviso"] = {"quando": adesso.isoformat(timespec="minutes"), "errore": errore}
+    else:
         st.pop("risposte_avviso", None)
     # tengo solo gli ultimi 3000 commenti visti
     if len(fatti) > 3000:
         st["risposte"] = dict(list(fatti.items())[-3000:])
     if not prova:
         P.scrivi_stato(nome, st)
-    print(f"[{nome}] risposte: {inviati} DM inviati" + (f", {attesa} in attesa di permesso" if attesa else ""))
+    print(f"[{nome}] risposte: {inviati} commenti risposti" + (f", {attesa} in attesa di permesso" if attesa else ""))
 
 
 def rispondi(P, pagine=None, prova=False):

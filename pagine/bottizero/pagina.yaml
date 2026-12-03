@@ -28,11 +28,7 @@ audio_inseriti:
 audio:
   attivo: false                   # musica di tendenza non disponibile via API sui Reel Facebook
 
-# RISPOSTE AUTOMATICHE AI COMMENTI (risposte.py): chi commenta la parola della caption_cta riceve il link in DM.
-# Un link per prodotto (stesso prefisso di caption_cta). Link vuoto = per quel prodotto non risponde.
+# RISPOSTA AUTOMATICA AI COMMENTI (risposte.py): solo risposta pubblica sotto il commento, niente DM.
 risposte:
   attivo: true
-  link:
-    altro: ""
-  messaggio: "Ciao {nome}! 🐶 Ecco il link per l'offerta: {link}"
-  risposta_pubblica: ["Ti ho scritto in DM 📩", "Controlla i messaggi 😉", "Ti ho mandato il link in DM ✨"]
+  sito: ""
