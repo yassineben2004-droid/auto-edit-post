@@ -82,3 +82,151 @@ reel:
       - c6_berretto_rosso 0.3 2.1
       - c2_apre_scatola 0.3 2.1
       - c7_hero_cucina 0 2.8
+
+  # ---- 03/12 pomeriggio: hook validati (3-2-1, supermercato, telo, gomitolo che scappa, nonna) + B1/B2
+  - nome: ln07_countdown_321
+    testo: "3… 2… 1… il regalo che ogni amante dell'uncinetto sogna 🧶🎁"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c2_apre_scatola 0.3 1.3
+      - c1_pov_lui_entra_regalo 0.5 1.5
+      - c3_alza_pecora 0.3 1.3
+      - c3_alza_pecora 1.3 2.8
+      - b1_milano_azzurro 0.5 2.1
+      - c5_divano_senape 0.5 2.1
+      - b2_campagna_rosa 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln08_supermercato
+    testo: "Quando trovi QUESTO al negozio 😱🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - h2_caffe_cade_supermercato 0 4.5
+      - h2b_prendono_scatole 0.3 2.3
+      - b1_milano_azzurro 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln09_amiche_negozio
+    testo: "Le mie amiche quando hanno visto la pecora porta-gomitolo 😂🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h2_caffe_cade_supermercato 0 4.5
+      - h2b_prendono_scatole 0.3 2.3
+      - b2_campagna_rosa 0.5 2.1
+      - c6_berretto_rosso 0.3 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln10_telo_321
+    testo: "3, 2, 1… via il telo 👀🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - h3_telo_reveal 0 1.9
+      - c3_alza_pecora 0.5 2.3
+      - b1_milano_azzurro 0.5 2.1
+      - c5_divano_senape 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln11_telo_sotto
+    testo: "Non sei pronta per quello che c'è sotto 👀🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h3_telo_reveal 0 1.9
+      - b2_campagna_rosa 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - c6_berretto_rosso 0.3 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln12_gomitolo_dolore
+    testo: "Se fai l'uncinetto conosci questo dolore 😩🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per la soluzione 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h4_gomitolo_scappa 0 2.0
+      - c7_hero_cucina 0 2.0
+      - b1_milano_azzurro 0.5 2.1
+      - b2_campagna_rosa 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - c3_alza_pecora 0.5 2.3
+
+  - nome: ln13_gomitolo_mai_piu
+    testo: "Il gomitolo che scappa sotto il divano… MAI PIÙ 🙅‍♀️🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - h4_gomitolo_scappa 0 2.0
+      - c4_tavolo_verde 0.5 2.1
+      - c5_divano_senape 0.5 2.1
+      - b2_campagna_rosa 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln14_nonna_piange
+    testo: "Il regalo che ha fatto commuovere la nonna 🥹🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h5_nonna_regalo 0 2.8
+      - b2_campagna_rosa 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - b1_milano_azzurro 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln15_nonna_fidati
+    testo: "Regalo per la nonna che fa l'uncinetto? Fidati 🥹🎁"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - h5_nonna_regalo 0 2.8
+      - c3_alza_pecora 0.5 2.3
+      - c5_divano_senape 0.5 2.1
+      - c6_berretto_rosso 0.3 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln16_piu_carino
+    testo: "Il porta-gomitolo più carino che esista? 🐑✨"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - b1_milano_azzurro 0 2.4
+      - b2_campagna_rosa 0.5 2.1
+      - c4_tavolo_verde 0.5 2.1
+      - c6_berretto_rosso 0.3 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln17_senza_grovigli
+    testo: "Uncinetto senza grovigli? Si può 🧶✨"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - b2_campagna_rosa 0 2.4
+      - c4_tavolo_verde 0.5 2.1
+      - b1_milano_azzurro 0.5 2.1
+      - c5_divano_senape 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln18_corsa_regali
+    testo: "Corsa ai regali di Natale per chi fa l'uncinetto 🎄🏃‍♀️"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h2_caffe_cade_supermercato 0 4.5
+      - h2b_prendono_scatole 0.3 2.3
+      - h5_nonna_regalo 0 2.4
+      - c7_hero_cucina 0 2.6
