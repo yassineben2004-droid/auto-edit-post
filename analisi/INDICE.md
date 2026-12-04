@@ -33,3 +33,6 @@
 - [Dgb90LHhBXO](Dgb90LHhBXO/report.md) — autore: puffdraw  ·  data: 20261202 · views: -  ·  like: 8.278  ·  commenti: 414
 - [Dgc-EQGSnkS](Dgc-EQGSnkS/report.md) — autore: Flipora  ·  data: 20261202 · views: -  ·  like: 1.543  ·  commenti: 552
 - [DfaVp8IRrTb](DfaVp8IRrTb/report.md) — autore: PlushWalk  ·  data: 20261106 · views: -  ·  like: 7.321  ·  commenti: 1.367
+- [DgiDW5_BtGu](DgiDW5_BtGu/report.md) — autore: Omar | Building with AI  ·  data: 20261204 · views: -  ·  like: 174  ·  commenti: 335
+- [DgfYFitShio](DgfYFitShio/report.md) — autore: gabrisp  ·  data: 20261203 · views: -  ·  like: 3.090  ·  commenti: 3.860
+- [DeIOVbSpFY8](DeIOVbSpFY8/report.md) — autore: Luis Machado  ·  data: 20261005 · views: -  ·  like: 21.641  ·  commenti: 2.771
