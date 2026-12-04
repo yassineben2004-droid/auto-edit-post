@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 04/12/2026 18:48
+Aggiornato: 04/12/2026 19:24
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Aggiornato: 04/12/2026 18:48
 | Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 23 | 2.3 gg | ven 19:30 | 12-04 18:00 ✅ | 17 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 16 | 4.0 gg | ven 21:00 | 12-04 18:30 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 0 | 0.0 gg | ven 19:30 | 12-04 18:00 ⚠ coda_vuota | 63 pubblicati, 7 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 37 | 3.7 gg | ven 19:00 | 12-04 17:30 ✅ | 14 pubblicati, 3 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 36 | 3.6 gg | ven 20:30 | 12-04 19:00 ✅ | 15 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -25,6 +25,7 @@ Aggiornato: 04/12/2026 18:48
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-04 19:00 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/DgiVhtvvK4W/ · FB: https://www.facebook.com/reel/1086388894485023 |
 | 2026-12-04 18:30 | Luce di Fede | inserito: DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgiRjYaiJ54/ |
 | 2026-12-04 18:30 | Doni di Natale | inserito: stampa_voce_A.m4a | https://www.instagram.com/reel/DgiRbYhCdVw/ · FB: https://www.facebook.com/reel/1820517032554072 |
 | 2026-12-04 18:30 | Ciabatte Pazze | inserito: DfblOSux_I5.m4a | https://www.instagram.com/reel/DgiRTtNq_nH/ · FB: https://www.facebook.com/reel/2600268500453882 |
@@ -44,4 +45,3 @@ Aggiornato: 04/12/2026 18:48
 | 2026-12-04 13:30 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/Dghub8MgSBd/ |
 | 2026-12-04 13:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DghrIvhilU2/ · FB: https://www.facebook.com/reel/2183834345562946 |
 | 2026-12-04 12:45 | Luce di Fede | inserito: DelhYk8vORs.m4a | https://www.instagram.com/reel/DghpakwB_fO/ |
-| 2026-12-04 12:45 | Doni di Natale | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DghpTRqgB_U/ · FB: https://www.facebook.com/reel/2389196188575757 |
