@@ -316,6 +316,12 @@ def esegui(prova=False, adesso=None):
             risposte.rispondi(sys.modules[__name__])
         except Exception as e:  # noqa: BLE001
             print(f"risposte automatiche non riuscite: {str(e)[:200]}")
+        # scout virale dei competitor, una volta al giorno: mai bloccante
+        try:
+            import scout
+            scout.una_volta_al_giorno(sys.modules[__name__])
+        except Exception as e:  # noqa: BLE001
+            print(f"scout non riuscito: {str(e)[:200]}")
     pannello(stampa=False)
 
 
@@ -906,6 +912,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd")
     e = sub.add_parser("esegui"); e.add_argument("--prova", action="store_true")
     sub.add_parser("pannello")
+    sub.add_parser("scout")
     n = sub.add_parser("nuova"); n.add_argument("pagina"); n.add_argument("titolo", nargs="?", default="")
     a = sub.add_parser("aggiungi"); a.add_argument("pagina"); a.add_argument("cartelle", nargs="+")
     a.add_argument("--testi", nargs="*", default=[]); a.add_argument("--ricerca-audio", default="")
@@ -927,6 +934,9 @@ def main():
         esegui(prova=x.prova)
     elif x.cmd == "pannello":
         pannello()
+    elif x.cmd == "scout":
+        import scout
+        scout.scout(sys.modules[__name__])
     elif x.cmd == "nuova":
         nuova(x.pagina, x.titolo)
     elif x.cmd == "aggiungi":
