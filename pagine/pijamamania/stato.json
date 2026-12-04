@@ -3041,6 +3041,9 @@
     "2026-12-04 13:00": {
       "esito": "mancato",
       "motivo": "più turni arretrati: pubblicato solo il più recente"
+    },
+    "2026-12-04 14:45": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
