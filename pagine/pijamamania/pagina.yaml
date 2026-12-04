@@ -96,3 +96,10 @@ audio:
 risposte:
   attivo: true
   sito: "pijamamania.it"
+
+# TRIAL REEL: in questi turni il reel esce come prova (visto prima da chi non segue la pagina).
+# SS_PERFORMANCE = se va bene Instagram lo passa da solo anche ai follower. attivo: false per spegnere.
+trial:
+  attivo: true
+  graduazione: SS_PERFORMANCE
+  orari: ["09:45", "14:45", "18:00", "22:30"]
