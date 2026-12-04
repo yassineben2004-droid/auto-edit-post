@@ -3025,6 +3025,10 @@
       "audio_id": null,
       "audio_file": "DfcePltxWpz.m4a",
       "ora": "2026-12-03T22:38+01:00"
+    },
+    "2026-12-04 08:00": {
+      "esito": "mancato",
+      "motivo": "più turni arretrati: pubblicato solo il più recente"
     }
   },
   "usati": [
@@ -3266,7 +3270,8 @@
     "pijamamania-00201": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AvLwfAarfXMmolYGL1nnrD5\"}",
     "pijamamania-00202": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A7abFMoSM6BGuKXWdf-othn\"}",
     "pijamamania-00222": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ALsVnRXP2NT50jQRGEegfNJ\"}",
-    "pijamamania-00204": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A_p7gaJ1PkXEw5FhE6X6qTt\"}"
+    "pijamamania-00204": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A_p7gaJ1PkXEw5FhE6X6qTt\"}",
+    "pijamamania-00205": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ADS2wLSe58WAZyvgn4P54Q4\"}"
   },
   "errori": {
     "2026-12-04 08:00": [
@@ -3304,6 +3309,14 @@
         "quando": "2026-12-04T09:34+01:00",
         "video": "pijamamania-00204",
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A_p7gaJ1PkXEw5FhE6X6qTt\"}",
+        "temporaneo": false
+      }
+    ],
+    "2026-12-04 09:45": [
+      {
+        "quando": "2026-12-04T09:56+01:00",
+        "video": "pijamamania-00205",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ADS2wLSe58WAZyvgn4P54Q4\"}",
         "temporaneo": false
       }
     ]
