@@ -1008,6 +1008,19 @@
       "ora": "2026-12-04T10:55+01:00",
       "fb_link": "https://www.facebook.com/reel/1705078104452385",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-04 12:45": {
+      "esito": "pubblicato",
+      "id": "donidinatale-00088",
+      "file": "donidinatale-00088.mp4",
+      "media_id": "17961996969289616",
+      "link": "https://www.instagram.com/reel/DghpTRqgB_U/",
+      "audio": "inserito: DemuZChuX50.m4a",
+      "audio_id": null,
+      "audio_file": "DemuZChuX50.m4a",
+      "ora": "2026-12-04T12:55+01:00",
+      "fb_link": "https://www.facebook.com/reel/2389196188575757",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -1083,7 +1096,8 @@
     "donidinatale-00084",
     "donidinatale-00085",
     "donidinatale-00086",
-    "donidinatale-00087"
+    "donidinatale-00087",
+    "donidinatale-00088"
   ],
   "scartati": {
     "donidinatale-00030": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
