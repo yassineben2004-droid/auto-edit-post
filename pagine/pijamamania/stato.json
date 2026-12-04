@@ -3261,7 +3261,8 @@
     "pijamamania-00199"
   ],
   "scartati": {
-    "pijamamania-00200": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AnardRp59TH64qXK__IhSTE\"}"
+    "pijamamania-00200": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AnardRp59TH64qXK__IhSTE\"}",
+    "pijamamania-00219": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A12M1Bj6bk6Rt_cAUf4RpTt\"}"
   },
   "errori": {
     "2026-12-04 08:00": [
@@ -3269,6 +3270,12 @@
         "quando": "2026-12-04T08:09+01:00",
         "video": "pijamamania-00200",
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AnardRp59TH64qXK__IhSTE\"}",
+        "temporaneo": false
+      },
+      {
+        "quando": "2026-12-04T08:24+01:00",
+        "video": "pijamamania-00219",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A12M1Bj6bk6Rt_cAUf4RpTt\"}",
         "temporaneo": false
       }
     ]
