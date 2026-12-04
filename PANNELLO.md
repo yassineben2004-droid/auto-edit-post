@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 04/12/2026 10:25
+Aggiornato: 04/12/2026 10:40
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,9 +9,9 @@ Aggiornato: 04/12/2026 10:25
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 21 | 2.1 gg | ven 10:45 | 12-04 09:45 ✅ | 39 pubblicati, 21 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 10 | 1.0 gg | ven 10:45 | 12-04 09:45 ✅ | 35 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | ven 15:30 | 12-03 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 29 | 2.9 gg | ven 10:30 | 12-04 09:00 ✅ | 11 pubblicati, 2 saltati |
+| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 28 | 2.8 gg | ven 12:00 | 12-04 10:30 ✅ | 12 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 18 | 4.5 gg | ven 12:45 | 12-04 08:15 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 16 | 1.6 gg | ven 11:30 | 12-04 08:00 ⚠ mancato | 68 pubblicati, 1 saltati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 15 | 1.5 gg | ven 11:30 | 12-04 08:00 ⚠ mancato | 68 pubblicati, 1 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 42 | 4.2 gg | ven 11:30 | 12-04 10:00 ✅ | 9 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
@@ -21,12 +21,13 @@ Aggiornato: 04/12/2026 10:25
 - **Ciabatte Pazze** turno 2026-12-04 08:15: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1518726220114621' does not exist, cannot be loaded due to missing permission
 - **Doni di Natale**: coda quasi finita (10 video ≈ 1.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **PijamaMania**: coda quasi finita (16 video ≈ 1.6 giorni)
-- **PijamaMania** turno 2026-12-04 09:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AmL
+- **PijamaMania**: coda quasi finita (15 video ≈ 1.5 giorni)
+- **PijamaMania** turno 2026-12-04 09:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AMT
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-04 10:30 | Lanella | inserito: DfVk91wsXyg.m4a | https://www.instagram.com/reel/DghZwoKNCJG/ |
 | 2026-12-04 10:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DghWxC-BhiV/ · FB: https://www.facebook.com/reel/1746431747197907 |
 | 2026-12-04 09:45 | Doni di Natale | inserito: embermist_natale.m4a | https://www.instagram.com/reel/DghUuqqOXih/ · FB: https://www.facebook.com/reel/1955885152059988 |
 | 2026-12-04 09:45 | Ciabatte Pazze | inserito: DfVk91wsXyg.m4a | https://www.instagram.com/reel/DghUn-lMobi/ · FB: https://www.facebook.com/reel/1158014197085798 |
@@ -46,4 +47,3 @@ Aggiornato: 04/12/2026 10:25
 | 2026-12-03 21:00 | Lanella | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/Dgf9adXpFR8/ |
 | 2026-12-03 21:00 | Doni di Natale | inserito: embermist_natale.m4a | https://www.instagram.com/reel/Dgf9Ua2J61J/ · FB: https://www.facebook.com/reel/1501910725212076 |
 | 2026-12-03 21:00 | Ciabatte Pazze | inserito: DfcePltxWpz.m4a | https://www.instagram.com/reel/Dgf9OjVp6Aj/ · FB: https://www.facebook.com/reel/1669397831897235 |
-| 2026-12-03 21:00 | BottiZero | inserito: DfXlxErt7yv.m4a | https://www.facebook.com/reel/1974932806823962 |
