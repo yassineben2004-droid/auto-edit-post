@@ -107,6 +107,17 @@
       "audio_id": null,
       "audio_file": "Dfn9wfYR-6A.m4a",
       "ora": "2026-12-03T21:12+01:00"
+    },
+    "2026-12-04 07:30": {
+      "esito": "pubblicato",
+      "id": "lanella-00010",
+      "file": "lanella-00010.mp4",
+      "media_id": "17911943277330320",
+      "link": "https://www.instagram.com/reel/DghFKWSvVTU/",
+      "audio": "inserito: DfN_bzwinf5.m4a",
+      "audio_id": null,
+      "audio_file": "DfN_bzwinf5.m4a",
+      "ora": "2026-12-04T07:39+01:00"
     }
   },
   "usati": [
@@ -118,7 +129,8 @@
     "lanella-00006",
     "lanella-00007",
     "lanella-00008",
-    "lanella-00009"
+    "lanella-00009",
+    "lanella-00010"
   ],
   "scartati": {},
   "errori": {},
@@ -128,6 +140,12 @@
       "esito": "inviato",
       "parola": "PECORA",
       "quando": "2026-12-03T23:12+00:00",
+      "piattaforma": "ig"
+    },
+    "18176099521419444": {
+      "esito": "inviato",
+      "parola": "PECORA",
+      "quando": "2026-12-04T06:40+00:00",
       "piattaforma": "ig"
     }
   }
