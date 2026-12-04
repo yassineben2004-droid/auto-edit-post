@@ -152,8 +152,24 @@ def prossimo_video(nome, coda, st):
     return None
 
 
+def reel_di_prova(pag, k):
+    """Strategia del trial reel per il turno k (es. "2026-12-05 09:45"), oppure None = reel normale.
+    In pagina.yaml:  trial: {attivo: true, orari: ["09:45", "14:45"], graduazione: SS_PERFORMANCE}
+    graduazione: SS_PERFORMANCE (Instagram lo passa ai follower se va bene) | MANUAL (lo decidi tu dall'app)."""
+    t = pag.get("trial") or {}
+    if not t.get("attivo") or not k:
+        return None
+    orari = t.get("orari", "tutti")
+    if orari != "tutti" and k[-5:] not in {str(x) for x in orari}:
+        return None
+    g = str(t.get("graduazione", "SS_PERFORMANCE")).upper()
+    if g not in ("SS_PERFORMANCE", "MANUAL"):
+        raise ValueError(f"trial.graduazione non valida: {g}")
+    return g
+
+
 # ================================================================ esecuzione
-def pubblica_video(meta, pag, nome, r, st, prova):
+def pubblica_video(meta, pag, nome, r, st, prova, k=None):
     video = PAGINE / nome / "coda" / r["file"]
     if su_facebook(pag):
         return pubblica_video_fb(meta, pag, r, video, prova)
@@ -168,11 +184,12 @@ def pubblica_video(meta, pag, nome, r, st, prova):
     cfg_audio = {"audio_id": str(aid), "audio_volume": int(a.get("volume_audio", 100)),
                  "video_volume": int(a.get("volume_video", 1))} if aid else None
     descr = descrivi_audio(audio) if audio else (aid or (f"inserito: {r['audio_file']}" if r.get("audio_file") else "-"))
-    print(f"   {r['id']} ({r['file']}) | audio: {descr} [{info}]")
+    grad = reel_di_prova(pag, k)
+    print(f"   {r['id']} ({r['file']}) | audio: {descr} [{info}]" + (f" | TRIAL {grad}" if grad else ""))
     if prova:
         return {"esito": "prova", "id": r["id"], "audio": descr}
     cid = meta.crea_container(pag["ig_user_id"], r.get("caption", ""), cfg_audio,
-                              share_to_feed=pag.get("anche_nel_feed", True))
+                              share_to_feed=pag.get("anche_nel_feed", True), prova_grad=grad)
     meta.carica_file(cid, str(video))
     meta.aspetta_pronto(cid)
     media_id = meta.pubblica(pag["ig_user_id"], cid)
@@ -184,7 +201,7 @@ def pubblica_video(meta, pag, nome, r, st, prova):
     if aid:
         st["audio_usati"] = (st["audio_usati"] + [str(aid)])[-200:]
     return {"esito": "pubblicato", "id": r["id"], "file": r["file"], "media_id": media_id,
-            "link": link, "audio": descr, "audio_id": aid, "audio_file": r.get("audio_file", "")}
+            "link": link, "audio": descr, "audio_id": aid, "audio_file": r.get("audio_file", ""), **({"trial": grad} if grad else {})}
 
 
 def pubblica_video_fb(meta, pag, r, video, prova):
@@ -205,6 +222,8 @@ def anche_su_facebook(meta, pag, r, k, ris):
     """Pagine Instagram con `facebook:` in pagina.yaml: lo stesso reel esce anche sulla Pagina Facebook collegata,
     ma solo agli orari in facebook.orari (es. 4 su 10). Un errore Facebook non tocca il post Instagram."""
     fb = pag.get("facebook") or {}
+    if ris.get("trial"):  # un trial reel resta una prova: non va anche su Facebook
+        return
     if su_facebook(pag) or not fb.get("attivo") or str(fb.get("fb_page_id", "DA_")).startswith("DA_"):
         return
     orari = fb.get("orari", "tutti")
@@ -269,7 +288,7 @@ def esegui(prova=False, adesso=None):
                 print(f"   ❌ manca il token ({pag['token_env']})")
                 continue
             try:
-                ris = pubblica_video(meta, pag, nome, r, st, prova)
+                ris = pubblica_video(meta, pag, nome, r, st, prova, k)
                 if prova:
                     continue
                 ris["ora"] = datetime.now(tz).isoformat(timespec="minutes")

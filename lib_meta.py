@@ -51,8 +51,10 @@ class Meta:
         return res.get("audio") or res.get("data") or []
 
     # --- reel
-    def crea_container(self, ig_user_id, caption, audio_cfg, share_to_feed=True, video_url=None):
+    def crea_container(self, ig_user_id, caption, audio_cfg, share_to_feed=True, video_url=None, prova_grad=None):
         data = {"media_type": "REELS", "caption": caption, "share_to_feed": "true" if share_to_feed else "false"}
+        if prova_grad:  # trial reel: visto prima solo da chi non segue la pagina
+            data["trial_params"] = json.dumps({"graduation_strategy": prova_grad})
         if video_url:
             data["video_url"] = video_url
         else:
