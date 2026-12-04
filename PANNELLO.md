@@ -1,13 +1,13 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 04/12/2026 16:56
+Aggiornato: 04/12/2026 17:29
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 29 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 17 | 4.2 gg | ven 18:30 | 12-04 12:45 ✅ | 22 pubblicati, 6 saltati |
-| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 17 | 1.7 gg | ven 17:15 | 12-04 15:30 ✅ | 40 pubblicati, 21 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 6 | 0.6 gg | ven 17:15 | 12-04 15:30 ✅ | 38 pubblicati, 16 saltati |
+| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 16 | 1.6 gg | ven 18:30 | 12-04 17:15 ✅ | 41 pubblicati, 21 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 5 | 0.5 gg | ven 18:30 | 12-04 17:15 ✅ | 39 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | ven 22:30 | 12-04 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 24 | 2.4 gg | ven 18:00 | 12-04 16:30 ✅ | 16 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 17 | 4.2 gg | ven 18:30 | 12-04 12:45 ✅ | 26 pubblicati, 2 saltati |
@@ -16,16 +16,17 @@ Aggiornato: 04/12/2026 16:56
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
-- **Ciabatte Pazze**: coda quasi finita (17 video ≈ 1.7 giorni)
-- **Ciabatte Pazze** turno 2026-12-03 17:15: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1821477279059458' does not exist, cannot be loaded due to missing permission
+- **Ciabatte Pazze**: coda quasi finita (16 video ≈ 1.6 giorni)
 - **Ciabatte Pazze** turno 2026-12-04 08:15: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1518726220114621' does not exist, cannot be loaded due to missing permission
-- **Doni di Natale**: coda quasi finita (6 video ≈ 0.6 giorni)
+- **Doni di Natale**: coda quasi finita (5 video ≈ 0.5 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PijamaMania**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-04 17:15 | Doni di Natale | inserito: DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DgiIaGDJn7o/ · FB: https://www.facebook.com/reel/1863289498315221 |
+| 2026-12-04 17:15 | Ciabatte Pazze | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DgiIQ6Mp1KI/ · FB: https://www.facebook.com/reel/3884631975011048 |
 | 2026-12-04 16:30 | Lanella | inserito: DfoYCD4hnZI.m4a | https://www.instagram.com/reel/DgiDhPPBMtj/ |
 | 2026-12-04 16:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/Dgh-kbrowsV/ · FB: https://www.facebook.com/reel/1130583316486602 |
 | 2026-12-04 15:30 | Doni di Natale | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/Dgh84X3qqP1/ · FB: https://www.facebook.com/reel/1154399536951416 |
@@ -44,5 +45,3 @@ Aggiornato: 04/12/2026 16:56
 | 2026-12-04 11:30 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/Dghgpd-OUV-/ · FB: https://www.facebook.com/reel/1177567344959736 |
 | 2026-12-04 10:45 | Doni di Natale | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/Dghbk3jMFqP/ · FB: https://www.facebook.com/reel/1705078104452385 |
 | 2026-12-04 10:45 | Ciabatte Pazze | inserito: DfVk91wsXyg.m4a | https://www.instagram.com/reel/DghbePbMClp/ · FB: https://www.facebook.com/reel/1542003414427976 |
-| 2026-12-04 10:30 | Lanella | inserito: DfVk91wsXyg.m4a | https://www.instagram.com/reel/DghZwoKNCJG/ |
-| 2026-12-04 10:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DghWxC-BhiV/ · FB: https://www.facebook.com/reel/1746431747197907 |
