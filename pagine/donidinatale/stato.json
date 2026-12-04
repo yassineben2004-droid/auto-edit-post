@@ -1171,9 +1171,19 @@
   ],
   "scartati": {
     "donidinatale-00030": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
-    "donidinatale-00076": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+    "donidinatale-00076": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+    "donidinatale-00094": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
-  "errori": {},
+  "errori": {
+    "2026-12-04 22:15": [
+      {
+        "quando": "2026-12-04T22:28+01:00",
+        "video": "donidinatale-00094",
+        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+        "temporaneo": false
+      }
+    ]
+  },
   "audio_usati": [],
   "risposte": {
     "18135752816497777": {

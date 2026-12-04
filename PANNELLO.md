@@ -1,13 +1,13 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 04/12/2026 22:15
+Aggiornato: 04/12/2026 22:28
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 26 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 15 | 3.8 gg | sab 08:15 | 12-04 21:00 ✅ | 22 pubblicati, 6 saltati |
-| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 14 | 1.4 gg | sab 08:15 | 12-04 21:00 ✅ | 42 pubblicati, 20 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 3 | 0.3 gg | sab 08:15 | 12-04 21:00 ✅ | 39 pubblicati, 16 saltati |
+| Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 13 | 1.3 gg | sab 08:15 | 12-04 21:00 ✅ | 42 pubblicati, 20 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 2 | 0.2 gg | sab 08:15 | 12-04 21:00 ✅ | 39 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | ven 22:30 | 12-04 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 21 | 2.1 gg | sab 07:30 | 12-04 21:00 ✅ | 19 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 15 | 3.8 gg | sab 08:15 | 12-04 21:00 ✅ | 26 pubblicati, 2 saltati |
@@ -16,9 +16,11 @@ Aggiornato: 04/12/2026 22:15
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
-- **Ciabatte Pazze**: coda quasi finita (14 video ≈ 1.4 giorni)
+- **Ciabatte Pazze**: coda quasi finita (13 video ≈ 1.3 giorni)
 - **Ciabatte Pazze** turno 2026-12-04 08:15: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1518726220114621' does not exist, cannot be loaded due to missing permission
-- **Doni di Natale**: coda quasi finita (3 video ≈ 0.3 giorni)
+- **Ciabatte Pazze** turno 2026-12-04 22:15: HTTP 400: {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
+- **Doni di Natale**: coda quasi finita (2 video ≈ 0.2 giorni)
+- **Doni di Natale** turno 2026-12-04 22:15: HTTP 400: {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PijamaMania**: coda quasi finita (0 video ≈ 0.0 giorni)
 

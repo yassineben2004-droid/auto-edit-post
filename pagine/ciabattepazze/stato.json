@@ -2306,9 +2306,19 @@
     "ciabattepazze-00143"
   ],
   "scartati": {
-    "ciabattepazze-00011": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+    "ciabattepazze-00011": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+    "ciabattepazze-00167": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
-  "errori": {},
+  "errori": {
+    "2026-12-04 22:15": [
+      {
+        "quando": "2026-12-04T22:27+01:00",
+        "video": "ciabattepazze-00167",
+        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+        "temporaneo": false
+      }
+    ]
+  },
   "audio_usati": [],
   "risposte": {
     "18221979148346848": {
