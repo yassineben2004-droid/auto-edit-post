@@ -3328,7 +3328,8 @@
     "pijamamania-00226": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A_DONc1TcTo85aM6pg1_tY5\"}",
     "pijamamania-00227": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AbGGzJHmy7njVAeGFXA1V-T\"}",
     "pijamamania-00228": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A6scgLZSS2ipCbFDgAlh1q5\"}",
-    "pijamamania-00229": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Ao0VgzaHrrELqBkOI1JNIk4\"}"
+    "pijamamania-00229": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Ao0VgzaHrrELqBkOI1JNIk4\"}",
+    "pijamamania-00230": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AvbzD9-wPzBk7pBdHS1JJwp\"}"
   },
   "errori": {
     "2026-12-04 08:00": [
@@ -3522,6 +3523,12 @@
         "quando": "2026-12-05T10:13+01:00",
         "video": "pijamamania-00229",
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Ao0VgzaHrrELqBkOI1JNIk4\"}",
+        "temporaneo": false
+      },
+      {
+        "quando": "2026-12-05T10:42+01:00",
+        "video": "pijamamania-00230",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AvbzD9-wPzBk7pBdHS1JJwp\"}",
         "temporaneo": false
       }
     ]
