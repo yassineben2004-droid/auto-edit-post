@@ -1,0 +1,761 @@
+{
+ "aggiornato": "2026-12-05T07:07",
+ "prodotti": [
+  {
+   "pagina": "ciabattepazze",
+   "nome_pagina": "Ciabatte Pazze",
+   "prodotto": "TURNO",
+   "sito": "soleostore.eu",
+   "reel": 15,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "itx24_alle_infermiere.mp4",
+     "link": "https://www.instagram.com/reel/Dgcyed7xyiW/",
+     "valore": 2
+    },
+    {
+     "reel": "itx09_regalo_l_amica.mp4",
+     "link": "https://www.instagram.com/reel/DgfsVCvhbAU/",
+     "valore": 2
+    },
+    {
+     "reel": "itx30_regalo_infermiera_risolto.mp4",
+     "link": "https://www.instagram.com/reel/DgdHB3YpjG-/",
+     "valore": 1
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "itk",
+    "itx"
+   ],
+   "verdetto": "kill",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "lanella",
+   "nome_pagina": "Lanella",
+   "prodotto": "PECORA",
+   "sito": "lanella.art",
+   "reel": 19,
+   "metrica": "like",
+   "mediana": 1,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "ln09_amiche_negozio.mp4",
+     "link": "https://www.instagram.com/reel/Dgf9adXpFR8/",
+     "valore": 7
+    },
+    {
+     "reel": "ln18_corsa_regali.mp4",
+     "link": "https://www.instagram.com/reel/DgiXhtpTAWi/",
+     "valore": 6
+    },
+    {
+     "reel": "ln12_gomitolo_dolore.mp4",
+     "link": "https://www.instagram.com/reel/DghZwoKNCJG/",
+     "valore": 4
+    }
+   ],
+   "cta": 4,
+   "cta_7g": 4,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "ln"
+   ],
+   "verdetto": "kill",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "lucedifede",
+   "nome_pagina": "Luce di Fede",
+   "prodotto": "AMEN",
+   "sito": "lucedifede.it",
+   "reel": 54,
+   "metrica": "like",
+   "mediana": 10,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "lfk04_ogni_mamma.mp4",
+     "link": "https://www.instagram.com/reel/DgcAuEzABhc/",
+     "valore": 78
+    },
+    {
+     "reel": "lfk02_spegni.mp4",
+     "link": "https://www.instagram.com/reel/DgaiZUnOY_r/",
+     "valore": 64
+    },
+    {
+     "reel": "lf60_battesimo.mp4",
+     "link": "https://www.instagram.com/reel/DgTEvx1AUFT/",
+     "valore": 62
+    }
+   ],
+   "cta": 7,
+   "cta_7g": 3,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "lf",
+    "lfk",
+    "lfx"
+   ],
+   "verdetto": "kill",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "SQUALO",
+   "sito": "pijamamania.it",
+   "reel": 54,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "sq06f_scemo.mp4",
+     "link": "https://www.instagram.com/reel/Df_psYzEYyW/",
+     "valore": 0
+    },
+    {
+     "reel": "sq04e_aiuto.mp4",
+     "link": "https://www.instagram.com/reel/DgALzKgk_YQ/",
+     "valore": 0
+    },
+    {
+     "reel": "sq02e_regalati.mp4",
+     "link": "https://www.instagram.com/reel/DgAuNpjAZgm/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "sq",
+    "sqh",
+    "sqk",
+    "sqx"
+   ],
+   "verdetto": "kill",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "GIRLY",
+   "sito": "pijamamania.it",
+   "reel": 50,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "bg01a_barbie.mp4",
+     "link": "https://www.instagram.com/reel/DgABtnLjqOJ/",
+     "valore": 0
+    },
+    {
+     "reel": "bg01b_non_guardare.mp4",
+     "link": "https://www.instagram.com/reel/DgAj9BIgH4B/",
+     "valore": 0
+    },
+    {
+     "reel": "bg01c_spegni.mp4",
+     "link": "https://www.instagram.com/reel/DgBDGThDbbh/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "bg",
+    "bgx"
+   ],
+   "verdetto": "kill",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "popdisegno",
+   "nome_pagina": "PopDisegno",
+   "prodotto": "DISEGNA",
+   "sito": "popdisegno.art",
+   "reel": 17,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "pdn02_nonna.mp4",
+     "link": "https://www.instagram.com/reel/DgipQQLTWHb/",
+     "valore": 2
+    },
+    {
+     "reel": "pd03_super_pres.mp4",
+     "link": "https://www.instagram.com/reel/Dgfixisq5kE/",
+     "valore": 1
+    },
+    {
+     "reel": "pdn01_nonna.mp4",
+     "link": "https://www.instagram.com/reel/DghLmWrs60o/",
+     "valore": 1
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "pd",
+    "pdn"
+   ],
+   "verdetto": "kill",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "ciabattepazze",
+   "nome_pagina": "Ciabatte Pazze",
+   "prodotto": "PIEDI",
+   "sito": "soleostore.eu",
+   "reel": 23,
+   "metrica": "like",
+   "mediana": 6,
+   "outlier": 1,
+   "migliori": [
+    {
+     "reel": "ms04_non_ditelo_B.mp4",
+     "link": "https://www.instagram.com/reel/DgCP_p3kyEV/",
+     "valore": 115
+    },
+    {
+     "reel": "ms25_mamma_sempre_piedi.mp4",
+     "link": "https://www.instagram.com/reel/DgM19oBBbEW/",
+     "valore": 20
+    },
+    {
+     "reel": "ms02_regalo_mamma_B.mp4",
+     "link": "https://www.instagram.com/reel/DgAKFIzlt9P/",
+     "valore": 19
+    }
+   ],
+   "cta": 15,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "ms",
+    "msx"
+   ],
+   "verdetto": "continua_esteso",
+   "mancano_al_kill": 2
+  },
+  {
+   "pagina": "ciabattepazze",
+   "nome_pagina": "Ciabatte Pazze",
+   "prodotto": "CIABATTE",
+   "sito": "soleostore.eu",
+   "reel": 14,
+   "metrica": "like",
+   "mediana": 2,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "cp44_anche_il_cane.mp4",
+     "link": "https://www.instagram.com/reel/DgAc-AjkXRQ/",
+     "valore": 13
+    },
+    {
+     "reel": "cp50_scherzo_natale.mp4",
+     "link": "https://www.instagram.com/reel/DgKd0zetYAh/",
+     "valore": 8
+    },
+    {
+     "reel": "cp51_fratello.mp4",
+     "link": "https://www.instagram.com/reel/DgLWhQWTw4y/",
+     "valore": 8
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "cp",
+    "cpx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 1
+  },
+  {
+   "pagina": "ciabattepazze",
+   "nome_pagina": "Ciabatte Pazze",
+   "prodotto": "CALDE",
+   "sito": "soleostore.eu",
+   "reel": 31,
+   "metrica": "like",
+   "mediana": 1,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "cr29_madre_le_ha_rubate.mp4",
+     "link": "https://www.instagram.com/reel/DgKQFABhAuA/",
+     "valore": 18
+    },
+    {
+     "reel": "crx03_pavimento_gelato_alle.mp4",
+     "link": "https://www.instagram.com/reel/DgaNx62Tr9D/",
+     "valore": 13
+    },
+    {
+     "reel": "crk01_lui_nasconde.mp4",
+     "link": "https://www.instagram.com/reel/DgXWC12v4yU/",
+     "valore": 11
+    }
+   ],
+   "cta": 10,
+   "cta_7g": 2,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "cr",
+    "crk",
+    "crx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "donidinatale",
+   "nome_pagina": "Doni di Natale",
+   "prodotto": "NATALE",
+   "sito": "donidinatale.it",
+   "reel": 40,
+   "metrica": "like",
+   "mediana": 1,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "dn10_svienecor_impazzira.mp4",
+     "link": "https://www.instagram.com/reel/DgBC8F-hYwE/",
+     "valore": 9
+    },
+    {
+     "reel": "dn20_revealpri_risolto.mp4",
+     "link": "https://www.instagram.com/reel/DgDorCnBAi3/",
+     "valore": 6
+    },
+    {
+     "reel": "dn28_sviene_reazione.mp4",
+     "link": "https://www.instagram.com/reel/DgSzwd7OfF0/",
+     "valore": 5
+    }
+   ],
+   "cta": 12,
+   "cta_7g": 2,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "dn",
+    "dnk",
+    "dnx",
+    "pr"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "donidinatale",
+   "nome_pagina": "Doni di Natale",
+   "prodotto": "STAMPA",
+   "sito": "donidinatale.it",
+   "reel": 14,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "stamp01a_mamme.mp4",
+     "link": "https://www.instagram.com/reel/DgCQFITzkWS/",
+     "valore": 8
+    },
+    {
+     "reel": "stampx02_ai_nonni_prima.mp4",
+     "link": "https://www.instagram.com/reel/DgXWJqCMYlG/",
+     "valore": 1
+    },
+    {
+     "reel": "stamp01b_non_guardare.mp4",
+     "link": "https://www.instagram.com/reel/DgFUPili-NA/",
+     "valore": 0
+    }
+   ],
+   "cta": 3,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "stamp",
+    "stampx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 1
+  },
+  {
+   "pagina": "donidinatale",
+   "nome_pagina": "Doni di Natale",
+   "prodotto": "FUOCO",
+   "sito": "donidinatale.it",
+   "reel": 9,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "em01_negozio_spento.mp4",
+     "link": "https://www.instagram.com/reel/DgDWxp3yd_M/",
+     "valore": 3
+    },
+    {
+     "reel": "em02_negozio_acceso.mp4",
+     "link": "https://www.instagram.com/reel/DgGM9QOhykT/",
+     "valore": 1
+    },
+    {
+     "reel": "em04_babbo_acceso.mp4",
+     "link": "https://www.instagram.com/reel/DgH49zDx9Xy/",
+     "valore": 1
+    }
+   ],
+   "cta": 1,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "em",
+    "emx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 6
+  },
+  {
+   "pagina": "donidinatale",
+   "nome_pagina": "Doni di Natale",
+   "prodotto": "BABBO",
+   "sito": "donidinatale.it",
+   "reel": 5,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "ribx01_vicino.mp4",
+     "link": "https://www.instagram.com/reel/DgcAnsngp4-/",
+     "valore": 0
+    },
+    {
+     "reel": "ribx02_scelte_io.mp4",
+     "link": "https://www.instagram.com/reel/DgcR28eTUvM/",
+     "valore": 0
+    },
+    {
+     "reel": "ribx03_collega.mp4",
+     "link": "https://www.instagram.com/reel/DgcfpW7u2gM/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "ribx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 10
+  },
+  {
+   "pagina": "insegnia",
+   "nome_pagina": "Insegnia",
+   "prodotto": "12_",
+   "sito": "",
+   "reel": 1,
+   "metrica": "like",
+   "mediana": 4,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "12_ep4.mp4",
+     "link": "https://www.instagram.com/reel/DgAdFI3JRgU/",
+     "valore": 4
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "12_"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 14
+  },
+  {
+   "pagina": "insegnia",
+   "nome_pagina": "Insegnia",
+   "prodotto": "13_",
+   "sito": "",
+   "reel": 1,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "13_rbx4.mp4",
+     "link": "https://www.instagram.com/reel/DgBMxo8lael/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "13_"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 14
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "DRAGO",
+   "sito": "pijamamania.it",
+   "reel": 5,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "dt05_coppia_tutto.mp4",
+     "link": "https://www.instagram.com/reel/Df_1tv5DIVG/",
+     "valore": 0
+    },
+    {
+     "reel": "dt04_lui_lei.mp4",
+     "link": "https://www.instagram.com/reel/DgAX1ULCnVR/",
+     "valore": 0
+    },
+    {
+     "reel": "dt06_drago_casa.mp4",
+     "link": "https://www.instagram.com/reel/DgCOR1WErje/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "dt",
+    "dtx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 10
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "RANA",
+   "sito": "pijamamania.it",
+   "reel": 13,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "rana02_321.mp4",
+     "link": "https://www.instagram.com/reel/DgLBzWjKANa/",
+     "valore": 0
+    },
+    {
+     "reel": "rana04_mamma.mp4",
+     "link": "https://www.instagram.com/reel/DgLWw5gzXRI/",
+     "valore": 0
+    },
+    {
+     "reel": "rana06_come_finito.mp4",
+     "link": "https://www.instagram.com/reel/DgMiG-mTcNc/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "rana",
+    "ranax"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 2
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "TARTARUGA",
+   "sito": "pijamamania.it",
+   "reel": 3,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "tartx01_amante_delle_coccole.mp4",
+     "link": "https://www.instagram.com/reel/Dge7xE1sVoT/",
+     "valore": 0
+    },
+    {
+     "reel": "tartx02_tartaruga_piu_comoda.mp4",
+     "link": "https://www.instagram.com/reel/DgfFiXZoFou/",
+     "valore": 0
+    },
+    {
+     "reel": "tartx03_lei_me_l.mp4",
+     "link": "https://www.instagram.com/reel/DgfU4RMo9Ak/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "tartx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 12
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "PINGUINO",
+   "sito": "pijamamania.it",
+   "reel": 2,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "pgx06_tenero.mp4",
+     "link": "https://www.instagram.com/reel/DgffCuYBMo3/",
+     "valore": 0
+    },
+    {
+     "reel": "pgx05_gruppo.mp4",
+     "link": "https://www.instagram.com/reel/DggHNFNMYjZ/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "pgx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 13
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "MUCCA",
+   "sito": "pijamamania.it",
+   "reel": 1,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "mux05_comoda.mp4",
+     "link": "https://www.instagram.com/reel/Dgfn6kOhdBY/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "mux"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 14
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "SORELLE",
+   "sito": "pijamamania.it",
+   "reel": 1,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "blyx04_coordinato.mp4",
+     "link": "https://www.instagram.com/reel/Dgf0BQYTN6K/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "blyx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 14
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "KITTY",
+   "sito": "pijamamania.it",
+   "reel": 1,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "hkx03_tagga.mp4",
+     "link": "https://www.instagram.com/reel/Dgf9htQpvx_/",
+     "valore": 0
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "hkx"
+   ],
+   "verdetto": "continua",
+   "mancano_al_kill": 14
+  }
+ ]
+}
