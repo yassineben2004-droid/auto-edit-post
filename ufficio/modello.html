@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ufficio Dropshipping 3D</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0b1020;color:#eef1ff;font:14px/1.45 system-ui,sans-serif}
+canvas{display:block;touch-action:none}
+#top{position:fixed;top:0;left:0;right:0;padding:10px 12px;background:linear-gradient(#0b1020ee,#0b102000);pointer-events:none}
+#top b{font-size:16px}#top div{color:#9fabd8;font-size:12px}
+#nav{z-index:3;position:fixed;left:0;right:0;bottom:0;display:flex;gap:6px;overflow-x:auto;padding:10px;background:#0b1020e6}
+button{flex:none;background:#1b2447;color:#eef1ff;border:1px solid #34407a;border-radius:20px;padding:8px 13px;font:inherit}
+button.on{background:#4b63d8}
+#p{position:fixed;left:8px;right:8px;bottom:62px;max-height:46%;overflow:auto;z-index:2;background:#121936;border:1px solid #34407a;border-radius:14px;padding:12px 14px;display:none}
+@media(min-width:800px){#p{left:auto;width:390px;top:60px;max-height:none}}
+#p h2{margin:0 26px 6px 0;font-size:16px}#p h3{margin:12px 0 4px;font-size:12px;color:#9fabd8;text-transform:uppercase}
+#p ul{margin:0;padding-left:17px}#p a{color:#9fc0ff}#x{position:absolute;right:8px;top:8px;padding:3px 10px}
+.lab{position:fixed;transform:translate(-50%,-50%);background:#0b1020cc;border:1px solid;border-radius:8px;padding:2px 7px;font-size:11px;white-space:nowrap;pointer-events:none}
+</style></head><body>
+<div id="top"><b>Ufficio Dropshipping</b><div id="sub"></div></div>
+<div id="p"><button id="x" aria-label="chiudi">✕</button><div id="c"></div></div><div id="nav"></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+const D=/*DATI*/null;
+const T=THREE,R=new T.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));document.body.prepend(R.domElement);
+const S=new T.Scene();S.background=new T.Color('#0b1020');const C=new T.PerspectiveCamera(40,1,.1,400);
+S.add(new T.HemisphereLight('#dfe6ff','#2a2038',1.5));const L=new T.DirectionalLight('#fff2dd',1.4);L.position.set(8,20,10);S.add(L);
+const M=(c,e)=>new T.MeshStandardMaterial({color:c,flatShading:true,roughness:.8,emissive:e?c:0,emissiveIntensity:e?.8:0});
+const add=(g,c,x,y,z,p,e)=>{const o=new T.Mesh(g,M(c,e));o.position.set(x,y,z);(p||S).add(o);return o};
+const box=(w,h,d,...a)=>add(new T.BoxGeometry(w,h,d),...a),ball=(r,...a)=>add(new T.IcosahedronGeometry(r,1),...a);
+const stanze=D.stanze,W=10,H=8,col=2,anim=[],labs=[],hit=[];
+stanze.forEach((s,i)=>{
+ const g=new T.Group(),x=(i%col-(col-1)/2)*(W+1),z=Math.floor(i/col)*(H+1);g.position.set(x,0,z);S.add(g);s.pos=[x,z];
+ const f=box(W,.3,H,'#232c55',0,-.15,0,g);f.userData.i=i;hit.push(f);
+ box(W,1.7,.2,s.colore,0,.85,-H/2,g);box(.2,1.7,H,'#323c70',-W/2,.85,0,g);
+ box(2.8,1.2,.08,'#0b1020',0,1.5,-H/2+.18,g);const led=box(2.4,.16,.05,s.allarmi.length?'#ff5d5d':'#4ee38f',0,1.5,-H/2+.24,g,true);anim.push(t=>led.visible=!s.allarmi.length||Math.sin(t*6)>-.2);
+ s.team.forEach((a,j)=>{const n=s.team.length,cx=(j%2?2.1:-2.1),cz=-1.9+Math.floor(j/2)*3+(n<3?1:0);
+  const d=new T.Group();d.position.set(cx,0,cz);g.add(d);
+  box(2,.12,1,'#a9784f',0,.8,0,d);[-.9,.9].forEach(k=>box(.1,.8,.8,'#6d4a33',k,.4,0,d));
+  box(.8,.5,.06,'#10162e',0,1.18,-.2,d);const sc=box(.7,.4,.02,s.colore,0,1.18,-.16,d,true);
+  const u=new T.Group();u.position.set(0,0,.85);d.add(u);box(.55,.75,.35,s.colore,0,.85,0,u);
+  const capo=ball(.3,['#f2c29b','#c98f65','#8d5a3b','#e8b48c'][(i+j)%4],0,1.53,0,u);ball(.31,['#2b1a12','#6b4226','#111','#b8863b'][(i*3+j)%4],0,1.63,.06,u);
+  const br=[-.36,.36].map(k=>box(.13,.13,.6,s.colore,k,.95,-.3,u));box(.7,.1,.6,'#39426f',0,.42,.05,u);box(.7,.8,.1,'#39426f',0,.8,.36,u);
+  anim.push(t=>{br.forEach((b,k)=>b.position.y=.95+Math.sin(t*11+k*3+j+i)*.04);capo.position.y=1.53+Math.sin(t*2+j*2+i)*.025;sc.material.emissiveIntensity=.55+.3*Math.sin(t*3+j*1.7+i)});
+ });
+ const l=document.createElement('div');l.className='lab';l.style.borderColor=s.colore;l.textContent=(s.allarmi.length?'🔴 ':'🟢 ')+(s.breve||s.nome);document.body.appendChild(l);labs.push([l,new T.Vector3(x,2.7,z-H/2)]);
+});
+// corrieri che portano i report tra gli store e il coordinamento
+const co=stanze.findIndex(s=>s.id==='coordinamento');
+stanze.forEach((s,i)=>{if(i===co)return;const p=ball(.2,s.colore,0,2.2,0,null,true),a=stanze[co].pos;anim.push(t=>{const k=(t*.12+i*.17)%1;p.position.set(s.pos[0]+(a[0]-s.pos[0])*k,1+Math.sin(k*Math.PI)*3,s.pos[1]+(a[1]-s.pos[1])*k)})});
+const fondo=Math.floor((stanze.length-1)/col)*(H+1);
+let tg=new T.Vector3(),dist=30,goal=tg.clone(),gd=30,az=0;
+function tutto(){goal.set(0,0,fondo/2+3);gd=Math.max(34,(fondo+H)*1.45/Math.min(1,C.aspect*1.6))}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const li=a=>'<ul>'+a.map(x=>'<li>'+esc(x).replace(/https:\/\/[^\s]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">apri</a>`)+'</li>').join('')+'</ul>';
+function apri(i){document.querySelectorAll('#nav button').forEach((b,k)=>b.classList.toggle('on',k===i+1));
+ if(i<0){p.style.display='none';tutto();return}
+ const s=stanze[i];goal.set(s.pos[0],0,s.pos[1]+(C.aspect<1?4:0));gd=C.aspect<1?27:17;p.style.display='block';p.scrollTop=0;
+ c.innerHTML=`<h2>${esc(s.nome)}</h2>`+(s.allarmi.length?'<h3>Da sistemare</h3>'+li(s.allarmi):'')+s.team.map(a=>`<h3>${esc(a.ruolo)}</h3>`+li(a.righe)).join('')}
+const p=document.getElementById('p'),c=document.getElementById('c');document.getElementById('x').onclick=()=>apri(-1);
+['Tutto',...stanze.map(s=>s.breve||s.nome)].forEach((n,k)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>apri(k-1);document.getElementById('nav').appendChild(b)});
+document.getElementById('sub').textContent='Dati del bot al '+D.aggiornato+' · tocca una stanza';
+let giu=null;R.domElement.onpointerdown=e=>giu=[e.clientX,e.clientY,e.clientX,e.clientY];
+R.domElement.onpointermove=e=>{if(!giu)return;const k=gd/innerHeight;goal.x-=(e.clientX-giu[2])*k;goal.z-=(e.clientY-giu[3])*k;giu[2]=e.clientX;giu[3]=e.clientY};
+R.domElement.onpointerup=e=>{if(giu&&Math.hypot(e.clientX-giu[0],e.clientY-giu[1])<7){const r=new T.Raycaster();r.setFromCamera(new T.Vector2(e.clientX/innerWidth*2-1,-e.clientY/innerHeight*2+1),C);const h=r.intersectObjects(hit)[0];if(h)apri(h.object.userData.i)}giu=null};
+R.domElement.onwheel=e=>gd=Math.max(10,Math.min(90,gd+e.deltaY*.03));
+function size(){R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();tutto()}onresize=size;size();tg.copy(goal);dist=gd;
+const v=new T.Vector3();R.setAnimationLoop(ms=>{const t=ms/1000;anim.forEach(f=>f(t));tg.lerp(goal,.08);dist+=(gd-dist)*.08;
+ C.position.set(tg.x,dist*.82,tg.z+dist*.66);C.lookAt(tg);C.updateMatrixWorld();
+ labs.forEach(([l,q])=>{v.copy(q).project(C);l.style.left=(v.x+1)/2*innerWidth+'px';l.style.top=(1-v.y)/2*innerHeight+'px';l.style.display=v.y>.85||v.y<-.8?'none':''});R.render(S,C)});
+</script></body></html>

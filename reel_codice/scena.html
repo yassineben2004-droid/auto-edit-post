@@ -1,0 +1,83 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:tt;src:url(../fonts/TikTokSans-SemiBold.ttf)}
+body{margin:0;width:720px;height:1280px;overflow:hidden;background:#101633}
+#t{position:absolute;left:50px;right:50px;top:290px;text-align:center;color:#fff;font:50px/1.18 tt,sans-serif;word-spacing:3px;
+-webkit-text-stroke:8px #111;paint-order:stroke fill}
+</style></head><body><div id="t"></div><script src="three.min.js"></script><script>
+const T=THREE,R=new T.WebGLRenderer({antialias:true});R.setSize(720,1280);R.shadowMap.enabled=true;document.body.appendChild(R.domElement);
+const S=new T.Scene();S.background=new T.Color('#1b2250');
+const C=new T.PerspectiveCamera(38,720/1280,.1,100);
+const mat=(c,e)=>new T.MeshStandardMaterial({color:c,flatShading:true,roughness:.85,emissive:e||0,emissiveIntensity:e?1:0});
+function m(g,c,x,y,z,p,e){const o=new T.Mesh(g,mat(c,e));o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;(p||S).add(o);return o}
+const box=(w,h,d,...a)=>m(new T.BoxGeometry(w,h,d),...a), ball=(r,...a)=>m(new T.IcosahedronGeometry(r,1),...a), cone=(r,h,...a)=>m(new T.ConeGeometry(r,h,7),...a);
+S.add(new T.HemisphereLight('#cdd6ff','#6a4a34',1.15));
+const sun=new T.DirectionalLight('#ffe9cc',1.15);sun.position.set(3,7,6);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);S.add(sun);
+const fuoco=new T.PointLight('#ff9a3c',1.1,9);fuoco.position.set(-2.4,1.4,-1.2);S.add(fuoco);
+// stanza
+box(16,.2,12,'#8a5a3b',0,-.1,0);box(16,9,.2,'#2c3a78',0,4.4,-3);
+box(2.3,2.3,.1,'#e9e2d0',1.6,3.7,-2.86);box(2.05,2.05,.1,'#0b1030',1.6,3.7,-2.8,null,'#0b1030');box(.08,2.05,.1,'#e9e2d0',1.6,3.7,-2.74);box(2.05,.08,.1,'#e9e2d0',1.6,3.7,-2.74);
+const neve=[];for(let i=0;i<40;i++){const f=ball(.028,'#ffffff',.65+(i*.37%1.9),0,-2.72,null,'#ffffff');neve.push(f)}
+for(let i=0;i<3;i++)cone(.95-i*.22,1,'#1f7a4d',-1.9,1.1+i*.6,-2.1);box(.3,.6,.3,'#6b4226',-1.9,.3,-2.1);
+const luci=[];for(let i=0;i<18;i++){const a=i*2.1,h=.8+i*.1,r=.92-i*.042;luci.push(ball(.06,'#ffd34d',-1.9+Math.sin(a)*r,h,-2.1+Math.abs(Math.cos(a))*r,null,'#ffb300'))}
+ball(.17,'#ffd34d',-1.9,3.05,-2.1,null,'#ffb300');
+const tappeto=m(new T.CylinderGeometry(2.6,2.6,.04,24),'#b8433f',0,.02,.2);
+// Squalino, la mascotte
+const sq=new T.Group();S.add(sq);
+const corpo=ball(1,'#3f86d9',0,.78,0,sq);corpo.scale.set(1.05,.78,.95);
+const pancia=ball(.93,'#e8f2ff',0,.62,.2,sq);pancia.scale.set(.95,.62,.86);
+const testa=new T.Group();testa.position.set(0,1.05,-.1);sq.add(testa);
+const cr=ball(.92,'#4a93e6',0,.55,0,testa);cr.scale.set(1.08,.72,.95);
+const bocca=ball(.7,'#8e2f45',0,.12,.28,testa);bocca.scale.set(1.05,.34,.8);
+for(let i=-3;i<=3;i++){const d=cone(.075,.2,'#ffffff',i*.18,.22,.9-Math.abs(i)*.05,testa);d.rotation.x=Math.PI}
+const occhi=[-.42,.42].map(x=>{const g=new T.Group();g.position.set(x,.78,.73);testa.add(g);ball(.21,'#ffffff',0,0,0,g);ball(.11,'#10131f',0,0,.16,g);ball(.035,'#ffffff',.04,.05,.26,g,'#ffffff');return g});
+[-.72,.72].forEach(x=>ball(.12,'#ff9db0',x,.45,.68,testa).scale.set(1,.6,.4));
+const pinna=cone(.34,.85,'#3f86d9',0,1.35,-.25,testa);pinna.rotation.x=-.35;
+const braccia=[-1,1].map(s=>{const f=cone(.27,.8,'#3f86d9',s*1.15,.75,.15,sq);f.rotation.z=-s*1.9;return f});
+const coda=new T.Group();coda.position.set(0,.5,-.8);sq.add(coda);[1,-1].forEach(s=>{const f=cone(.24,.8,'#3f86d9',s*.28,.35,-.45,coda);f.rotation.z=-s*.75});
+// la ragazza
+const lei=new T.Group();S.add(lei);
+const busto=m(new T.CylinderGeometry(.27,.38,.95,8),'#e0679c',0,1.15,0,lei);
+const gambe=[-.17,.17].map(x=>box(.22,.7,.24,'#33405f',x,.35,0,lei));
+const capo=new T.Group();capo.position.set(0,2.02,0);lei.add(capo);
+ball(.42,'#f2c29b',0,0,0,capo);ball(.47,'#4a2a1c',0,.12,-.12,capo);ball(.25,'#4a2a1c',0,.55,-.18,capo);
+const occ=[-.14,.14].map(x=>ball(.055,'#1a1210',x,.02,.39,capo));const labbra=ball(.08,'#8e2f45',0,-.18,.38,capo);
+const arti=[-1,1].map(s=>{const g=new T.Group();g.position.set(s*.34,1.52,0);lei.add(g);box(.15,.7,.15,'#e0679c',0,-.32,0,g);ball(.1,'#f2c29b',0,-.7,0,g);return g});
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>{x=cl(x);return x*x*(3-2*x)},mix=(a,b,k)=>a+(b-a)*k;
+// copione: inizio, fine, chi parla, testo, camera [x,y,z, guarda x,y,z]
+const B=[
+[0,2.3,'lei','In questa casa si gela…',[0,2.4,10.2,0,1.5,0]],
+[2.3,4.2,'sq','Ti stavo aspettando.',[1,1.8,5.6,1,1.45,0]],
+[4.2,5.9,'lei','Tu? Sei una coperta.',[-1.05,2.2,5.2,-1.05,1.9,0]],
+[5.9,7.7,'sq','Sono LA coperta.',[1,1.5,4.3,1,1.55,0]],
+[7.7,9.5,'','',[0,2.6,9.6,0,1.3,0]],
+[9.5,12,'lei','Ok. Esco a marzo.',[.55,2.1,6.2,.55,1.25,0]],
+[12,14,'sq','Era il mio piano.',[.55,2,5.2,.55,1.4,0]]];
+window.DURATA=14;
+window.render=(t,testo)=>{
+ const b=B.find(x=>t>=x[0]&&t<x[1])||B[B.length-1],k=t-b[0],c=b[4];
+ C.position.set(c[0],c[1],c[2]-ease(k/2.5)*.35);C.lookAt(c[3],c[4],c[5]);
+ document.getElementById('t').textContent=testo?b[3]:'';
+ neve.forEach((f,i)=>f.position.y=2.75+((i*.53-t*.35)%1.9+1.9)%1.9);
+ luci.forEach((l,i)=>l.visible=Math.sin(t*5+i*1.7)>-.5);fuoco.intensity=1+.15*Math.sin(t*13);
+ const parla=w=>b[2]===w&&k<(b[1]-b[0])*.8?Math.abs(Math.sin(t*15)):0;
+ const salto=cl((t-7.9)/1.2),dentro=t>=9.1;
+ sq.position.set(1,Math.abs(Math.sin(t*3))*.04,0);sq.rotation.y=-.25;
+ testa.rotation.x=-parla('sq')*.2-(t>=7.7&&!dentro?ease((t-7.7)/.5)*.55:0);
+ bocca.scale.y=.34+parla('sq')*.25;coda.rotation.y=Math.sin(t*4)*.3;
+ braccia.forEach((f,i)=>f.rotation.x=Math.sin(t*3+i*3)*.15);
+ const sbatti=(t%3.1)<.12?.15:1;occhi.forEach(o=>o.scale.y=sbatti);occ.forEach(o=>o.scale.y=sbatti);
+ if(!dentro){const e=ease(salto);lei.position.set(mix(-1.05,1,e),Math.sin(salto*Math.PI)*1.8,mix(.2,.15,e));
+   lei.rotation.set(e*.4,(1-e)*.3,0);lei.scale.setScalar(mix(1,.7,e));capo.rotation.z=Math.sin(t*2)*.05;
+   const freddo=t<2.3;lei.position.x+=freddo?Math.sin(t*45)*.02:0;
+   arti.forEach((a,i)=>{const s=i?1:-1;a.rotation.z=freddo?-s*.55:salto>0?s*2.4:s*.15;a.rotation.x=freddo?-.9:0});
+   gambe.forEach(g=>g.visible=true);busto.visible=true;
+ }else{ // dentro lo squalo: spunta solo la testa
+   lei.position.set(1,-.28+ease((t-9.1)/.5)*.12,.72);lei.rotation.set(0,-.25,0);lei.scale.setScalar(.82);
+   gambe.forEach(g=>g.visible=false);busto.visible=false;arti.forEach(a=>a.visible=false);
+   testa.rotation.x=-.5-parla('sq')*.1;capo.rotation.z=.12*Math.sin(t*1.6);
+   if(t>=9.5)occ.forEach(o=>o.scale.y=.18);
+ }
+ if(!dentro)arti.forEach(a=>a.visible=true);
+ labbra.scale.set(1,.5+parla('lei')*.9,1);
+ R.render(S,C)};
+</script></body></html>
