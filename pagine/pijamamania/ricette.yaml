@@ -1844,3 +1844,413 @@ reel:
     - hk_01_lenzuolo 0 3
     - hk_02_colori 0 3
     - hk_04_balletto 0 3
+
+  # ── ricarica coda 5/12/2026 ──
+  - nome: sqy01_ric
+    testo: 'Io che fingo di non avere
+  
+      freddo vs io adesso 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sqh_02_specchio 0 3
+    - sqh_03_divano 0 3
+    - sqh_05_spiaggiato 0 3
+  - nome: sqy02_ric
+    testo: 'La mia personalità
+  
+      da ottobre a marzo 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq02_tiktok 0 6.1
+  - nome: sqy03_ric
+    testo: 'Regalatela a quella amica
+  
+      che ha sempre i piedi gelati 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq06_tiktok 0 12.8
+  - nome: sqy04_ric
+    testo: «Solo cinque minuti sul divano» 🦈
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sqh_03_divano 0 3
+    - sqh_05_spiaggiato 0 3
+    - sqh_04_cammina 0 3
+  - nome: sqy05_ric
+    testo: 'Il riscaldamento: spento
+  
+      Io: 🦈😌'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq04_tiktok 0 8.6
+  - nome: sqy06_ric
+    testo: 'Non è una coperta,
+  
+      è uno stile di vita 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sqh_01_pacco 0 3
+    - sqh_02_specchio 0 3
+    - sqh_04_cammina 0 3
+    - sqh_05_spiaggiato 0 3
+  - nome: sqy07_ric
+    testo: 'Tagga chi si addormenta
+  
+      sempre sul divano 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq03_tiktok 0 9.9
+  - nome: sqy08_ric
+    testo: 'Ho aperto il pacco
+  
+      e sono sparito 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sqh_01_pacco 0 3
+    - sqh_05_spiaggiato 0 3
+    - sqh_03_divano 0 3
+  - nome: sqy09_ric
+    testo: 'Serata film:
+  
+      dress code obbligatorio 🦈'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sq08_tiktok 0 9.7
+  - nome: sqy10_ric
+    testo: 'Il regalo che fa ridere
+  
+      e poi si usa davvero 🦈🎁'
+    posizione: centro
+    cta: Commenta SQUALO per il link! 🦈
+    cta_secondi: 3.0
+    pezzi:
+    - sqh_01_pacco 0 3
+    - sqh_02_specchio 0 3
+    - sqh_03_divano 0 3
+    - sqh_04_cammina 0 3
+  - nome: ranay01_ric
+    testo: 'Io alle 7 di mattina
+  
+      con zero voglia 🐸'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_02_specchio 0 3
+    - rana_04_cammina 0 3
+    - rana_05_spiaggiato 0 3
+  - nome: ranay02_ric
+    testo: 'Tagga chi aprirebbe
+  
+      la porta vestito così 🐸'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_01_pacco 0 3
+    - rana_02_specchio 0 3
+    - rana_04_cammina 0 3
+  - nome: ranay03_ric
+    testo: 'Il mio outfit da
+  
+      «non esco» 🐸'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_03_divano 0 3
+    - rana_05_spiaggiato 0 3
+    - rana_02_specchio 0 3
+  - nome: ranay04_ric
+    testo: 'Qualcuno lo deve regalare
+  
+      a quel tuo amico 🐸'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_01_pacco 0 3
+    - rana_03_divano 0 3
+    - rana_05_spiaggiato 0 3
+  - nome: ranay05_ric
+    testo: 'Doveva essere uno scherzo…
+  
+      ci vivo dentro 🐸'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_04_cammina 0 3
+    - rana_03_divano 0 3
+    - rana_05_spiaggiato 0 3
+  - nome: ranay06_ric
+    testo: 'Manda questo a chi
+  
+      ha il tuo stesso umore 🐸'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_05_spiaggiato 0 3
+    - rana_01_pacco 0 3
+    - rana_02_specchio 0 3
+  - nome: ranay07_ric
+    testo: 'La domenica ha
+  
+      la sua divisa 🐸'
+    posizione: centro
+    cta: Commenta RANA per il link! 🐸
+    cta_secondi: 3.0
+    pezzi:
+    - rana_02_specchio 0 3
+    - rana_03_divano 0 3
+    - rana_04_cammina 0 3
+    - rana_05_spiaggiato 0 3
+  - nome: pgy01_ric
+    testo: 'Il pinguino che è in me
+  
+      esce a dicembre 🐧'
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_02_cappuccio 0 3
+    - pg_04_balletto 0 3
+    - pg_05_divano 0 3
+  - nome: pgy02_ric
+    testo: 'Tagga il tuo gruppo:
+  
+      vi servono tutti uguali 🐧'
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_03_auto 0 3
+    - pg_04_balletto 0 3
+    - pg_05_divano 0 3
+  - nome: pgy03_ric
+    testo: 'Pigiama party livello:
+  
+      Polo Sud 🐧'
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_01_negozio 0 3
+    - pg_04_balletto 0 3
+    - pg_05_divano 0 3
+  - nome: pgy04_ric
+    testo: '«Siamo troppo grandi
+  
+      per queste cose» 🐧'
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_01_negozio 0 3
+    - pg_02_cappuccio 0 3
+    - pg_03_auto 0 3
+    - pg_04_balletto 0 3
+  - nome: pgy05_ric
+    testo: 'Sotto l''albero
+  
+      voglio questo 🐧🎄'
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_02_cappuccio 0 3
+    - pg_05_divano 0 3
+    - pg_01_negozio 0 3
+  - nome: pgy06_ric
+    testo: Freddo? Mai sentito 🐧
+    posizione: centro
+    cta: Commenta PINGUINO per il link! 🐧
+    cta_secondi: 3.0
+    pezzi:
+    - pg_04_balletto 0 3
+    - pg_02_cappuccio 0 3
+    - pg_05_divano 0 3
+  - nome: muy01_ric
+    testo: 'Il pacco era grande…
+  
+      non mi aspettavo questo 🐮'
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_01_magazzino 0 3
+    - mu_02_unboxing 0 3
+    - mu_03_indossata 0 3
+  - nome: muy02_ric
+    testo: 'Lei al caldo,
+  
+      lui che trema 🐮🥶'
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_04_lui_congelato 0 3
+    - mu_03_indossata 0 3
+    - mu_05_coppia 0 3
+  - nome: muy03_ric
+    testo: 'Tagga chi deve avere
+  
+      quella a macchie 🐮'
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_02_unboxing 0 3
+    - mu_03_indossata 0 3
+    - mu_05_coppia 0 3
+  - nome: muy04_ric
+    testo: 'Regalo scherzo?
+  
+      Aspetta di provarla 🐮'
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_01_magazzino 0 3
+    - mu_03_indossata 0 3
+    - mu_04_lui_congelato 0 3
+    - mu_05_coppia 0 3
+  - nome: muy05_ric
+    testo: 'La divisa ufficiale
+  
+      del divano 🐮'
+    posizione: centro
+    cta: Commenta MUCCA per il link! 🐮
+    cta_secondi: 3.0
+    pezzi:
+    - mu_03_indossata 0 3
+    - mu_05_coppia 0 3
+    - mu_04_lui_congelato 0 3
+  - nome: blyy01_ric
+    testo: 'Litighiamo su tutto
+  
+      tranne che su questi 💙🧡'
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_02_cappucci 0 3
+    - bly_03_balletto 0 3
+    - bly_05_divano 0 3
+  - nome: blyy02_ric
+    testo: 'Il regalo che mette
+  
+      d''accordo le sorelle 💙🧡'
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_01_cassa 0 3
+    - bly_04_braccia 0 3
+    - bly_05_divano 0 3
+  - nome: blyy03_ric
+    testo: 'Serata sorelle:
+  
+      si inizia dal pigiama 💙🧡'
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_05_divano 0 3
+    - bly_02_cappucci 0 3
+    - bly_03_balletto 0 3
+  - nome: blyy04_ric
+    testo: 'Tagga chi è Bluey
+  
+      e chi è Bingo 💙🧡'
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_02_cappucci 0 3
+    - bly_04_braccia 0 3
+    - bly_03_balletto 0 3
+  - nome: blyy05_ric
+    testo: Dovevamo comprarne uno… 💙🧡
+    posizione: centro
+    cta: Commenta SORELLE per il link! 💙🧡
+    cta_secondi: 3.0
+    pezzi:
+    - bly_01_cassa 0 3
+    - bly_02_cappucci 0 3
+    - bly_04_braccia 0 3
+    - bly_05_divano 0 3
+  - nome: hky01_ric
+    testo: 'Il gruppo whatsapp
+  
+      dopo averli visti 🎀'
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_01_lenzuolo 0 3
+    - hk_03_unboxing 0 3
+    - hk_04_balletto 0 3
+  - nome: hky02_ric
+    testo: 'Tagga la prima amica
+  
+      a cui hai pensato 🎀'
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_02_colori 0 3
+    - hk_04_balletto 0 3
+    - hk_05_party 0 3
+  - nome: hky03_ric
+    testo: 'Pigiama party:
+  
+      regola numero uno 🎀'
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_04_balletto 0 3
+    - hk_03_unboxing 0 3
+    - hk_05_party 0 3
+  - nome: hky04_ric
+    testo: 'Un regalo, tre amiche
+  
+      felicissime 🎀'
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_01_lenzuolo 0 3
+    - hk_02_colori 0 3
+    - hk_05_party 0 3
+  - nome: hky05_ric
+    testo: 'Quelli che finiscono
+  
+      per diventare tuta di casa 🎀'
+    posizione: centro
+    cta: Commenta KITTY per il link! 🎀
+    cta_secondi: 3.0
+    pezzi:
+    - hk_03_unboxing 0 3
+    - hk_04_balletto 0 3
+    - hk_02_colori 0 3
