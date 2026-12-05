@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-05T16:24",
+ "generato": "2026-12-05T16:43",
  "eventi": [
+  {
+   "t": "2026-12-05T16:41",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00026)",
+   "link": "https://www.instagram.com/reel/DgkoAMkMNdM/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-05T16:41",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 16:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-05T16:23",
    "tipo": "reel",
@@ -334,58 +351,20 @@
    "link": "https://www.instagram.com/reel/DgisVAIhTAi/",
    "piano": "donidinatale",
    "nome_piano": "Doni di Natale"
-  },
-  {
-   "t": "2026-12-04T22:40",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ciabattepazze-00144)",
-   "link": "https://www.instagram.com/reel/DgisO_WhLTz/",
-   "piano": "ciabattepazze",
-   "nome_piano": "Ciabatte Pazze"
-  },
-  {
-   "t": "2026-12-04T22:14",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00050)",
-   "link": "https://www.instagram.com/reel/DgipQQLTWHb/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
   {
-   "id": "cantiere-0",
-   "tipo": "cantiere",
-   "nome": "Brand e sito",
-   "sottotitolo": "Nome, logo, store generato dal fascicolo",
-   "stato": "grigio",
-   "allarmi": [],
-   "kpi": [],
-   "agenti": []
-  },
-  {
-   "id": "cantiere-1",
-   "tipo": "cantiere",
-   "nome": "Customer care",
-   "sottotitolo": "Bozze di risposta ai clienti, rimborsi, chargeback",
-   "stato": "grigio",
-   "allarmi": [],
-   "kpi": [],
-   "agenti": []
-  },
-  {
    "id": "direzione",
    "tipo": "team",
-   "nome": "Direzione",
-   "sottotitolo": "Coordinamento e controllo",
+   "nome": "Direzione · Boss",
+   "sottotitolo": "Il Boss e i 4 manager",
    "stato": "rosso",
    "allarmi": [
     "Ciabatte Pazze: Coda quasi vuota: 8 video",
     "Ciabatte Pazze: 🪦 Verso il kill: Turno",
     "Doni di Natale: Coda per 1.9 giorni",
-    "Lanella: Coda per 1.5 giorni",
+    "Lanella: Coda per 1.4 giorni",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: 🪦 Verso il kill: Amen",
     "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
@@ -398,7 +377,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 160
+     "v": 159
     },
     {
      "l": "Reel 7 gg",
@@ -411,15 +390,85 @@
    ],
    "agenti": [
     {
-     "nome": "Direttore operativo",
-     "tipo": "cervello",
-     "compito": "Briefing ogni mattina alle 08:52, allarmi e priorità",
+     "nome": "Boss",
+     "tipo": "boss",
+     "compito": "Briefing alle 08:20 e alle 21:30, assegna i lavori gratis ai piani, richiama chi è fermo",
      "stato": "rosso",
      "righe": [
       "7 store attivi, 2 in pausa",
       "In pausa: AfterShift, Raven & Resin by Cole"
      ],
      "link": []
+    },
+    {
+     "nome": "Manager Prodotti",
+     "tipo": "manager",
+     "compito": "Guida Ricerca prodotto e Validazione: cosa testare, cosa uccidere",
+     "stato": "rosso",
+     "righe": [
+      "Ricerca prodotto: Ad Library: permesso Meta mancante — serve la verifica dell'identità su facebook.com/ads/library/api",
+      "Validazione: da controllare"
+     ],
+     "link": [],
+     "gestisce": [
+      "ricerca",
+      "validazione"
+     ]
+    },
+    {
+     "nome": "Manager Marketing",
+     "tipo": "manager",
+     "compito": "Guida lo Studio creativo: reel, varianti, pagine e ads",
+     "stato": "verde",
+     "righe": [
+      "Studio creativo: tutto ok"
+     ],
+     "link": [],
+     "gestisce": [
+      "studio"
+     ]
+    },
+    {
+     "nome": "Manager Store",
+     "tipo": "manager",
+     "compito": "Guida i piani degli store e i cantieri: code, pubblicazione, siti",
+     "stato": "rosso",
+     "righe": [
+      "BottiZero: tutto ok",
+      "Ciabatte Pazze: Coda quasi vuota: 8 video",
+      "Doni di Natale: Coda per 1.9 giorni",
+      "Lanella: Coda per 1.4 giorni",
+      "Luce di Fede: 🪦 Verso il kill: Amen",
+      "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
+      "PopDisegno: 🪦 Verso il kill: Disegna",
+      "Brand e sito: tutto ok",
+      "Customer care: tutto ok"
+     ],
+     "link": [],
+     "gestisce": [
+      "bottizero",
+      "ciabattepazze",
+      "donidinatale",
+      "lanella",
+      "lucedifede",
+      "pijamamania",
+      "popdisegno",
+      "cantiere-0",
+      "cantiere-1"
+     ]
+    },
+    {
+     "nome": "Manager Finanza",
+     "tipo": "manager",
+     "compito": "Guida la Finanza: incassi, costi, margini",
+     "stato": "verde",
+     "righe": [
+      "Finanza: tutto ok"
+     ],
+     "link": [],
+     "gestisce": [
+      "finanza"
+     ]
     },
     {
      "nome": "Controllo code",
@@ -430,7 +479,7 @@
       "BottiZero: 13 video, 3.2 giorni",
       "Ciabatte Pazze: 8 video, 0.8 giorni",
       "Doni di Natale: 19 video, 1.9 giorni",
-      "Lanella: 15 video, 1.5 giorni",
+      "Lanella: 14 video, 1.4 giorni",
       "Luce di Fede: 14 video, 3.5 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
       "PopDisegno: 28 video, 2.8 giorni"
@@ -446,15 +495,23 @@
       "BottiZero: 22 reel in 7 giorni",
       "Ciabatte Pazze: 49 reel in 7 giorni",
       "Doni di Natale: 44 reel in 7 giorni",
-      "Lanella: 25 reel in 7 giorni",
+      "Lanella: 26 reel in 7 giorni",
       "Luce di Fede: 26 reel in 7 giorni",
-      "PijamaMania: 55 reel in 7 giorni",
+      "PijamaMania: 54 reel in 7 giorni",
       "PopDisegno: 23 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-05T16:41",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 16:30 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-05T16:22",
      "tipo": "errore",
@@ -502,6 +559,69 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
+    }
+   ]
+  },
+  {
+   "id": "cantiere-0",
+   "tipo": "cantiere",
+   "nome": "Brand e sito",
+   "sottotitolo": "Nome, logo, store generato dal fascicolo",
+   "stato": "grigio",
+   "allarmi": [],
+   "kpi": [],
+   "agenti": []
+  },
+  {
+   "id": "cantiere-1",
+   "tipo": "cantiere",
+   "nome": "Customer care",
+   "sottotitolo": "Bozze di risposta ai clienti, rimborsi, chargeback",
+   "stato": "grigio",
+   "allarmi": [],
+   "kpi": [],
+   "agenti": []
+  },
+  {
+   "id": "finanza",
+   "tipo": "finanza",
+   "nome": "Finanza",
+   "sottotitolo": "Incassi · costi · profitto",
+   "stato": "verde",
+   "allarmi": [],
+   "kpi": [],
+   "agenti": [
+    {
+     "nome": "Contabile",
+     "tipo": "operaio",
+     "compito": "Incassi veri da Stripe, rimborsi e commissioni per ogni store",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
+     "nome": "Analista costi",
+     "tipo": "cervello",
+     "compito": "Stima il costo fornitore dal link e dai prezzi dei competitor (Gemini + Google)",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
+     "nome": "Controllo margini",
+     "tipo": "operaio",
+     "compito": "Profitto e margine per prodotto: segnala quelli in perdita",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
+     "nome": "Report serale",
+     "tipo": "operaio",
+     "compito": "Ogni sera alle 21:30 ti manda il riepilogo della giornata sul telefono",
+     "stato": "verde",
+     "righe": [],
+     "link": []
     }
    ]
   },
@@ -739,7 +859,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 160
+     "v": 159
     },
     {
      "l": "Crediti usati",
@@ -1181,10 +1301,17 @@
    "sottotitolo": "lanella.art",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.5 giorni",
+    "Coda per 1.4 giorni",
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
+    {
+     "t": "2026-12-05T16:41",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00026)",
+     "link": "https://www.instagram.com/reel/DgkoAMkMNdM/"
+    },
     {
      "t": "2026-12-05T15:51",
      "tipo": "reel",
@@ -1233,31 +1360,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00019)",
      "link": "https://www.instagram.com/reel/DgiiPk9t0sY/"
-    },
-    {
-     "t": "2026-12-04T19:39",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00018)",
-     "link": "https://www.instagram.com/reel/DgiXhtpTAWi/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 15
+     "v": 14
     },
     {
      "l": "Giorni",
-     "v": 1.5
+     "v": 1.4
     },
     {
      "l": "Oggi",
-     "v": "6/10"
+     "v": "7/10"
     },
     {
      "l": "7 giorni",
-     "v": 25
+     "v": 26
     }
    ],
    "agenti": [
@@ -1266,8 +1386,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "15 video pronti, 1.5 giorni di copertura",
-      "Prossimo: ln26_quale_colore"
+      "14 video pronti, 1.4 giorni di copertura",
+      "Prossimo: ln27_nonna_pacco"
      ]
     },
     {
@@ -1275,13 +1395,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "25 reel usciti in 7 giorni, 2 turni non andati",
+      "26 reel usciti in 7 giorni, 2 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 15:00",
-       "u": "https://www.instagram.com/reel/DgkiPvOtPJ2/"
+       "t": "Ultimo reel · 12-05 16:30",
+       "u": "https://www.instagram.com/reel/DgkoAMkMNdM/"
       }
      ]
     },
@@ -1446,6 +1566,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-05T16:41",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 16:30 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-05T16:22",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1502,13 +1628,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (pijamamania-00196)",
      "link": "https://www.instagram.com/reel/Dgfn6kOhdBY/"
-    },
-    {
-     "t": "2026-12-03T16:47",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (pijamamania-00195)",
-     "link": "https://www.instagram.com/reel/DgffCuYBMo3/"
     }
    ],
    "kpi": [
@@ -1526,7 +1645,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 55
+     "v": 54
     }
    ],
    "agenti": [
@@ -1544,7 +1663,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "55 reel usciti in 7 giorni, 14 turni non andati",
+      "54 reel usciti in 7 giorni, 15 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"

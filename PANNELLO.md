@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 05/12/2026 16:24
+Aggiornato: 05/12/2026 16:43
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,9 +9,9 @@ Aggiornato: 05/12/2026 16:24
 | Ciabatte Pazze | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 8 | 0.8 gg | sab 17:15 | 12-05 15:30 ✅ | 49 pubblicati, 16 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 19 | 1.9 gg | sab 17:15 | 12-05 15:30 ✅ | 44 pubblicati, 16 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | sab 22:30 | 12-05 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 15 | 1.5 gg | sab 16:30 | 12-05 15:00 ✅ | 25 pubblicati, 2 saltati |
+| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 14 | 1.4 gg | sab 18:00 | 12-05 16:30 ✅ | 26 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 14 | 3.5 gg | sab 18:30 | 12-05 12:45 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | sab 16:30 | 12-05 13:00 ⚠ mancato | 55 pubblicati, 14 saltati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | sab 18:00 | 12-05 14:45 ⚠ mancato | 54 pubblicati, 15 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 28 | 2.8 gg | sab 17:30 | 12-05 16:00 ✅ | 23 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
@@ -20,12 +20,13 @@ Aggiornato: 05/12/2026 16:24
 - **Doni di Natale**: coda quasi finita (19 video ≈ 1.9 giorni)
 - **Doni di Natale** turno 2026-12-05 14:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1496614409228449' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Lanella**: coda quasi finita (15 video ≈ 1.5 giorni)
-- **PijamaMania** turno 2026-12-05 14:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AXO
+- **Lanella**: coda quasi finita (14 video ≈ 1.4 giorni)
+- **PijamaMania** turno 2026-12-05 16:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Ajq
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-05 16:30 | Lanella | inserito: DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DgkoAMkMNdM/ |
 | 2026-12-05 16:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/Dgkl3r4OxPQ/ · FB: https://www.facebook.com/reel/2637687966644353 |
 | 2026-12-05 15:30 | Doni di Natale | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgkiIzcNMGX/ · FB: https://www.facebook.com/reel/1150530367600823 |
 | 2026-12-05 15:30 | Ciabatte Pazze | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgkiCU3NDYW/ · FB: https://www.facebook.com/reel/1178496458225296 |
@@ -45,4 +46,3 @@ Aggiornato: 05/12/2026 16:24
 | 2026-12-05 10:45 | Ciabatte Pazze | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DgkBAEXNJWu/ · FB: https://www.facebook.com/reel/990092020516680 |
 | 2026-12-05 10:30 | Lanella | inserito: DeWAYKMIsHe.m4a | https://www.instagram.com/reel/Dgj-5WqNk0a/ |
 | 2026-12-05 10:00 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/Dgj7nD1TQGJ/ · FB: https://www.facebook.com/reel/2449613032446617 |
-| 2026-12-05 09:45 | Doni di Natale | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgj5tdRBcub/ · FB: https://www.facebook.com/reel/1184131310720348 |
