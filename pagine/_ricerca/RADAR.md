@@ -1,33 +1,25 @@
-# Radar prodotti — giro 1, 05/12 13:16 UTC
-75 video letti, 75 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 2, 05/12 16:28 UTC
+75 video letti, 25 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 42 | 202,600 | 143 | @mycozysharkblanket | ….🥹 #t#trendingv#viralc#couplegoalsc#cozysharkfyp | https://www.tiktok.com/@mycozysharkblanket/video/7637237749698891026 |
-| 40 | 26,000 | 16 | @mycozysharkblanket | I can’t 😂 #trending #viral #couplegoals #cozyshark #fyp | https://www.tiktok.com/@mycozysharkblanket/video/7624724837356801287 |
-| 40 | 9,487 | 5 | @mycozysharkblanket | She’s nuts 😂 #trending #viral #couplegoals #cozyshark #fyp | https://www.tiktok.com/@mycozysharkblanket/video/7596905392991522055 |
-| 34 | 8,818 | 6 | @mycozysharkblanket | Omg 😂 #trending #viral #couplegoals #cozyshark #fyp | https://www.tiktok.com/@mycozysharkblanket/video/7637237086281731335 |
-| 30 | 5,378 | 1 | @sharkblankieshop | Shark blanket or Orca Blanket? Which is better… | https://www.tiktok.com/@sharkblankieshop/video/7331127650356071726 |
-| 30 | 1,012 | 0 | @sharkblankieshop | For that special someone ❤️ Link in bio! 🦈 | https://www.tiktok.com/@sharkblankieshop/video/7323349032334544159 |
-| 29 | 8,029 | 1 | @mrcomfyshark | My bf knows my anxiety kicks in #blanket #pajamas #onsies #onsie #anx. | https://www.tiktok.com/@mrcomfyshark/video/7270310063284391214 |
-| 29 | 6,526 | 4 | @mycozysharkblanket | She’s always up to something 😌 #trending #viral #couplegoals #cozysha. | https://www.tiktok.com/@mycozysharkblanket/video/7624724683744644359 |
-| 29 | 2,142 | 0 | @sharkblankieshop | Link in bio! 🦈 | https://www.tiktok.com/@sharkblankieshop/video/7332995617234472235 |
-| 29 | 4,096 | 1 | @sharkblankieshop | Link in bio to get your sharkies 🦈 | https://www.tiktok.com/@sharkblankieshop/video/7327771117773425963 |
-| 29 | 1,370 | 0 | @sharkblankieshop | Get matching shark blankies for valentines link in bio! 💘 | https://www.tiktok.com/@sharkblankieshop/video/7321474241877118239 |
-| 28 | 5,941 | 1 | @sharkblankieshop | The shark blankie took control of her 😓 | https://www.tiktok.com/@sharkblankieshop/video/7320736647039995167 |
-| 27 | 1,918 | 0 | @sharkblankieshop | Link in bio 🎄 | https://www.tiktok.com/@sharkblankieshop/video/7316299991172009247 |
-| 26 | 538 | 0 | @mycozysharkblanket | This is her bday gift 🥹🤍 #trending #viral #couplegoals #cozyshark #fyp | https://www.tiktok.com/@mycozysharkblanket/video/7597569336823254279 |
-| 25 | 5,351 | 1 | @sharkblankieshop | Didn’t think hers would be this life-changing 😳 | https://www.tiktok.com/@sharkblankieshop/video/7317786519509552415 |
+| 66 | 19,600,000 | 9,298 | @sheldonandgeorgie | Anti Anxiety Wrap for Dogs is in our Showcase y’all 😁 Happy new year!. | https://www.tiktok.com/@sheldonandgeorgie/video/7590059060465093906 |
+| 33 | 5,063 | 2 | @sheldonandgeorgie | Can’t wait to fill this tree with gifts #goldenretrieverlife #golde... | https://www.tiktok.com/@sheldonandgeorgie/video/7581417895872187656 |
+| 33 | 9,052 | 4 | @sheldonandgeorgie | Na para bang wala ako sa harap nila #goldenretriever #goldenretriever. | https://www.tiktok.com/@sheldonandgeorgie/video/7562521169178397970 |
+| 29 | 8,331 | 3 | @sheldonandgeorgie | Bakit naman ganito ‘tay #goldenretriever #goldenretrieverlife #golden. | https://www.tiktok.com/@sheldonandgeorgie/video/7562900350034889991 |
+| 28 | 6,381 | 3 | @sheldonandgeorgie | Napatang kasalanan ko pa aba #goldenretriever #postura #sadlife #sadb. | https://www.tiktok.com/@sheldonandgeorgie/video/7563962707653692679 |
+| 24 | 5,206 | 2 | @sheldonandgeorgie | Opening presents at Christmas morning #goldenretriever #xmas2025 #chr. | https://www.tiktok.com/@sheldonandgeorgie/video/7587703140330245384 |
+| 21 | 5,787 | 4 | @sheldonandgeorgie | Guess who won this #dogchallenge #furparents #goldenretriever #golden. | https://www.tiktok.com/@sheldonandgeorgie/video/7624311950914145543 |
+| 20 | 390 | 1 | @sheldonandgeorgie | Georgie does #holymoly challenge #holymolly #goldenretriever #funnydo. | https://www.tiktok.com/@sheldonandgeorgie/video/7700007009969655048 |
+| 20 | 347 | 1 | @sheldonandgeorgie | Sheldon tries #holymolly challenge #goldenretriever #funnydog #golde.. | https://www.tiktok.com/@sheldonandgeorgie/video/7700006465947356434 |
+| 20 | 340 | 1 | @sheldonandgeorgie | #goldenretriever #goldenretrieverpuppy #georgiethegolden #goldenretri. | https://www.tiktok.com/@sheldonandgeorgie/video/7684174947681340690 |
+| 20 | 360 | 1 | @sheldonandgeorgie | #onthisday #goldenretriever #goldenretrieverlife #georgiethegolden #g. | https://www.tiktok.com/@sheldonandgeorgie/video/7682342882975534354 |
+| 20 | 426 | 0 | @sheldonandgeorgie | #goldenretriever #goldenretrieverlife #slowmotion #dogslowmotion | https://www.tiktok.com/@sheldonandgeorgie/video/7657167114926624007 |
+| 20 | 694 | 1 | @sheldonandgeorgie | ok thanks bye #goldenretriever #goldenretrieverlife #goldenretrieverp. | https://www.tiktok.com/@sheldonandgeorgie/video/7651008462398246165 |
+| 20 | 674 | 1 | @sheldonandgeorgie | Our daily morning walk view looking like 😍#tabukcity #goldenretriever. | https://www.tiktok.com/@sheldonandgeorgie/video/7650641356574051592 |
+| 20 | 761 | 1 | @sheldonandgeorgie | Georgie called dibs on you #goldenretriever #goldenretrieverlife #gol. | https://www.tiktok.com/@sheldonandgeorgie/video/7645442501507091720 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-
-## Errori
-- #tiktokmademebuyit: ERROR: No working app info is available
-- #amazonfinds: ERROR: No working app info is available
-- #founditonamazon: ERROR: No working app info is available
-- #viralproducts: ERROR: No working app info is available
-- #gadgets: ERROR: No working app info is available
-- #homefinds: ERROR: No working app info is available

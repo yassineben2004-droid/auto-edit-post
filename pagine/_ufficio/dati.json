@@ -1,13 +1,40 @@
 {
- "generato": "2026-12-05T17:04",
+ "generato": "2026-12-05T17:29",
  "eventi": [
   {
-   "t": "2026-12-05T17:03",
+   "t": "2026-12-05T17:28",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 2: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-05T17:27",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 16:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-05T17:26",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (donidinatale-00107)",
+   "link": "https://www.instagram.com/reel/DgktJPYgiX3/",
+   "piano": "donidinatale",
+   "nome_piano": "Doni di Natale"
+  },
+  {
+   "t": "2026-12-05T17:25",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00171)",
+   "link": "https://www.instagram.com/reel/DgktB62Bmrw/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
   },
   {
    "t": "2026-12-05T16:41",
@@ -60,7 +87,7 @@
    "testo": "Reel pubblicato (ciabattepazze-00147)",
    "link": "https://www.instagram.com/reel/DgkiCU3NDYW/",
    "piano": "ciabattepazze",
-   "nome_piano": "Ciabatte Pazze"
+   "nome_piano": "Soleo"
   },
   {
    "t": "2026-12-05T14:41",
@@ -80,15 +107,6 @@
    "nome_piano": "PopDisegno"
   },
   {
-   "t": "2026-12-05T14:16",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 1: 75 video letti, 0 caldi",
-   "link": null
-  },
-  {
    "t": "2026-12-05T14:15",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -104,7 +122,7 @@
    "testo": "Reel pubblicato (ciabattepazze-00170)",
    "link": "https://www.instagram.com/reel/DgkXFlHBmqP/",
    "piano": "ciabattepazze",
-   "nome_piano": "Ciabatte Pazze"
+   "nome_piano": "Soleo"
   },
   {
    "t": "2026-12-05T13:31",
@@ -166,7 +184,7 @@
    "testo": "Reel pubblicato (ciabattepazze-00146)",
    "link": "https://www.instagram.com/reel/DgkODaoBZVI/",
    "piano": "ciabattepazze",
-   "nome_piano": "Ciabatte Pazze"
+   "nome_piano": "Soleo"
   },
   {
    "t": "2026-12-05T12:54",
@@ -210,7 +228,7 @@
    "testo": "Reel pubblicato (ciabattepazze-00169)",
    "link": "https://www.instagram.com/reel/DgkBAEXNJWu/",
    "piano": "ciabattepazze",
-   "nome_piano": "Ciabatte Pazze"
+   "nome_piano": "Soleo"
   },
   {
    "t": "2026-12-05T10:42",
@@ -246,7 +264,7 @@
    "testo": "Reel pubblicato (ciabattepazze-00145)",
    "link": "https://www.instagram.com/reel/Dgj5mjjB5j5/",
    "piano": "ciabattepazze",
-   "nome_piano": "Ciabatte Pazze"
+   "nome_piano": "Soleo"
   },
   {
    "t": "2026-12-05T09:27",
@@ -308,7 +326,7 @@
    "testo": "Reel pubblicato (ciabattepazze-00168)",
    "link": "https://www.instagram.com/reel/Dgjvsx5JAN8/",
    "piano": "ciabattepazze",
-   "nome_piano": "Ciabatte Pazze"
+   "nome_piano": "Soleo"
   },
   {
    "t": "2026-12-05T07:30",
@@ -334,23 +352,6 @@
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
    "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
-   "t": "2026-12-05T01:15",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
-  },
-  {
-   "t": "2026-12-04T22:41",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (donidinatale-00095)",
-   "link": "https://www.instagram.com/reel/DgisVAIhTAi/",
-   "piano": "donidinatale",
-   "nome_piano": "Doni di Natale"
   }
  ],
  "piani": [
@@ -361,9 +362,9 @@
    "sottotitolo": "Il Boss e i 4 manager",
    "stato": "rosso",
    "allarmi": [
-    "Ciabatte Pazze: Coda quasi vuota: 8 video",
-    "Ciabatte Pazze: 🪦 Verso il kill: Turno",
-    "Doni di Natale: Coda per 1.9 giorni",
+    "Soleo: Coda quasi vuota: 7 video",
+    "Soleo: 🪦 Verso il kill: Turno",
+    "Doni di Natale: Coda per 1.8 giorni",
     "Lanella: Coda per 1.4 giorni",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: 🪦 Verso il kill: Amen",
@@ -377,11 +378,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 159
+     "v": 157
     },
     {
      "l": "Reel 7 gg",
-     "v": 244
+     "v": 246
     },
     {
      "l": "Allarmi",
@@ -435,8 +436,8 @@
      "stato": "rosso",
      "righe": [
       "BottiZero: tutto ok",
-      "Ciabatte Pazze: Coda quasi vuota: 8 video",
-      "Doni di Natale: Coda per 1.9 giorni",
+      "Soleo: Coda quasi vuota: 7 video",
+      "Doni di Natale: Coda per 1.8 giorni",
       "Lanella: Coda per 1.4 giorni",
       "Luce di Fede: 🪦 Verso il kill: Amen",
       "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
@@ -477,8 +478,8 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 13 video, 3.2 giorni",
-      "Ciabatte Pazze: 8 video, 0.8 giorni",
-      "Doni di Natale: 19 video, 1.9 giorni",
+      "Soleo: 7 video, 0.7 giorni",
+      "Doni di Natale: 18 video, 1.8 giorni",
       "Lanella: 14 video, 1.4 giorni",
       "Luce di Fede: 14 video, 3.5 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
@@ -493,8 +494,8 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 22 reel in 7 giorni",
-      "Ciabatte Pazze: 49 reel in 7 giorni",
-      "Doni di Natale: 44 reel in 7 giorni",
+      "Soleo: 50 reel in 7 giorni",
+      "Doni di Natale: 45 reel in 7 giorni",
       "Lanella: 26 reel in 7 giorni",
       "Luce di Fede: 26 reel in 7 giorni",
       "PijamaMania: 54 reel in 7 giorni",
@@ -505,7 +506,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T17:03",
+     "t": "2026-12-05T17:27",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 16:30 non uscito: permesso Meta mancante",
@@ -650,7 +651,7 @@
     },
     {
      "l": "Errori",
-     "v": 23
+     "v": 17
     }
    ],
    "agenti": [
@@ -660,28 +661,28 @@
      "compito": "Ogni 3 ore scorre gli hashtag dei prodotti virali e delle nicchie",
      "stato": "rosso",
      "righe": [
-      "Primo giro entro 3 ore"
+      "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
      ],
      "link": [
       {
-       "t": "42 pt · 202,600",
-       "u": "https://www.tiktok.com/@mycozysharkblanket/video/7637237749698891026"
+       "t": "66 pt · 19,600,000",
+       "u": "https://www.tiktok.com/@sheldonandgeorgie/video/7590059060465093906"
       },
       {
-       "t": "40 pt · 26,000",
-       "u": "https://www.tiktok.com/@mycozysharkblanket/video/7624724837356801287"
+       "t": "33 pt · 5,063",
+       "u": "https://www.tiktok.com/@sheldonandgeorgie/video/7581417895872187656"
       },
       {
-       "t": "40 pt · 9,487",
-       "u": "https://www.tiktok.com/@mycozysharkblanket/video/7596905392991522055"
+       "t": "33 pt · 9,052",
+       "u": "https://www.tiktok.com/@sheldonandgeorgie/video/7562521169178397970"
       },
       {
-       "t": "34 pt · 8,818",
-       "u": "https://www.tiktok.com/@mycozysharkblanket/video/7637237086281731335"
+       "t": "29 pt · 8,331",
+       "u": "https://www.tiktok.com/@sheldonandgeorgie/video/7562900350034889991"
       },
       {
-       "t": "30 pt · 5,378",
-       "u": "https://www.tiktok.com/@sharkblankieshop/video/7331127650356071726"
+       "t": "28 pt · 6,381",
+       "u": "https://www.tiktok.com/@sheldonandgeorgie/video/7563962707653692679"
       }
      ]
     },
@@ -691,12 +692,12 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video",
-      "42 pt · @mycozysharkblanket ×154.1",
-      "40 pt · @mycozysharkblanket ×19.8",
-      "40 pt · @mycozysharkblanket ×7.2"
+      "66 pt · @sheldonandgeorgie ×14648.7",
+      "33 pt · @sheldonandgeorgie ×3.8",
+      "33 pt · @sheldonandgeorgie ×6.8"
      ],
      "link": []
     },
@@ -753,12 +754,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T14:16",
+     "t": "2026-12-05T17:28",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 1: 75 video letti, 0 caldi",
+     "testo": "Radar giro 2: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -859,7 +860,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 159
+     "v": 157
     },
     {
      "l": "Crediti usati",
@@ -1032,14 +1033,21 @@
   {
    "id": "ciabattepazze",
    "tipo": "store",
-   "nome": "Ciabatte Pazze",
+   "nome": "Soleo",
    "sottotitolo": "soleostore.eu",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 8 video",
+    "Coda quasi vuota: 7 video",
     "🪦 Verso il kill: Turno"
    ],
    "eventi": [
+    {
+     "t": "2026-12-05T17:25",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00171)",
+     "link": "https://www.instagram.com/reel/DgktB62Bmrw/"
+    },
     {
      "t": "2026-12-05T15:49",
      "tipo": "reel",
@@ -1088,31 +1096,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ciabattepazze-00144)",
      "link": "https://www.instagram.com/reel/DgisO_WhLTz/"
-    },
-    {
-     "t": "2026-12-04T21:11",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ciabattepazze-00143)",
-     "link": "https://www.instagram.com/reel/DgiiC9jSCxl/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 8
+     "v": 7
     },
     {
      "l": "Giorni",
-     "v": 0.8
+     "v": 0.7
     },
     {
      "l": "Oggi",
-     "v": "6/10"
+     "v": "7/10"
     },
     {
      "l": "7 giorni",
-     "v": 49
+     "v": 50
     }
    ],
    "agenti": [
@@ -1121,8 +1122,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "8 video pronti, 0.8 giorni di copertura",
-      "Prossimo: itx29_2_minuti_addormentata"
+      "7 video pronti, 0.7 giorni di copertura",
+      "Prossimo: msx06_lei_pensava_fossero"
      ]
     },
     {
@@ -1130,13 +1131,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "49 reel usciti in 7 giorni, 16 turni non andati",
+      "50 reel usciti in 7 giorni, 16 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 15:30",
-       "u": "https://www.instagram.com/reel/DgkiCU3NDYW/"
+       "t": "Ultimo reel · 12-05 17:15",
+       "u": "https://www.instagram.com/reel/DgktB62Bmrw/"
       }
      ]
     },
@@ -1169,9 +1170,16 @@
    "sottotitolo": "donidinatale.it",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.9 giorni"
+    "Coda per 1.8 giorni"
    ],
    "eventi": [
+    {
+     "t": "2026-12-05T17:26",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (donidinatale-00107)",
+     "link": "https://www.instagram.com/reel/DgktJPYgiX3/"
+    },
     {
      "t": "2026-12-05T15:50",
      "tipo": "reel",
@@ -1220,31 +1228,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (donidinatale-00095)",
      "link": "https://www.instagram.com/reel/DgisVAIhTAi/"
-    },
-    {
-     "t": "2026-12-04T21:12",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (donidinatale-00093)",
-     "link": "https://www.instagram.com/reel/DgiiJsCuArt/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 19
+     "v": 18
     },
     {
      "l": "Giorni",
-     "v": 1.9
+     "v": 1.8
     },
     {
      "l": "Oggi",
-     "v": "6/10"
+     "v": "7/10"
     },
     {
      "l": "7 giorni",
-     "v": 44
+     "v": 45
     }
    ],
    "agenti": [
@@ -1253,8 +1254,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "19 video pronti, 1.9 giorni di copertura",
-      "Prossimo: dnz06_mamma"
+      "18 video pronti, 1.8 giorni di copertura",
+      "Prossimo: dnz07_nonni"
      ]
     },
     {
@@ -1262,13 +1263,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "44 reel usciti in 7 giorni, 16 turni non andati",
+      "45 reel usciti in 7 giorni, 16 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 15:30",
-       "u": "https://www.instagram.com/reel/DgkiIzcNMGX/"
+       "t": "Ultimo reel · 12-05 17:15",
+       "u": "https://www.instagram.com/reel/DgktJPYgiX3/"
       }
      ]
     },
@@ -1566,7 +1567,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T17:03",
+     "t": "2026-12-05T17:27",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 16:30 non uscito: permesso Meta mancante"
