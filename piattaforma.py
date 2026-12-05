@@ -328,6 +328,12 @@ def esegui(prova=False, adesso=None):
             ricerca.una_volta_al_giorno(sys.modules[__name__])
         except Exception as e:  # noqa: BLE001
             print(f"ricerca non riuscita: {str(e)[:200]}")
+        # agente validazione (kill / store / scala), una volta al giorno: mai bloccante
+        try:
+            import validazione
+            validazione.una_volta_al_giorno(sys.modules[__name__])
+        except Exception as e:  # noqa: BLE001
+            print(f"validazione non riuscita: {str(e)[:200]}")
     pannello(stampa=False)
 
 
@@ -919,6 +925,7 @@ def main():
     e = sub.add_parser("esegui"); e.add_argument("--prova", action="store_true")
     sub.add_parser("pannello")
     sub.add_parser("scout")
+    va = sub.add_parser("validazione"); va.add_argument("--senza-invio", action="store_true"); va.add_argument("--senza-statistiche", action="store_true")
     rc = sub.add_parser("ricerca"); rc.add_argument("--senza-invio", action="store_true")
     n = sub.add_parser("nuova"); n.add_argument("pagina"); n.add_argument("titolo", nargs="?", default="")
     a = sub.add_parser("aggiungi"); a.add_argument("pagina"); a.add_argument("cartelle", nargs="+")
@@ -944,6 +951,9 @@ def main():
     elif x.cmd == "scout":
         import scout
         scout.scout(sys.modules[__name__])
+    elif x.cmd == "validazione":
+        import validazione
+        validazione.validazione(sys.modules[__name__], invia=not x.senza_invio, aggiorna_statistiche=not x.senza_statistiche)
     elif x.cmd == "ricerca":
         import ricerca
         ricerca.ricerca(sys.modules[__name__], invia=not x.senza_invio)
