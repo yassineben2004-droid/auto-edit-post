@@ -1,0 +1,40 @@
+# Agente Ricerca prodotto (ricerca.py) — Meta Ad Library, annunci ATTIVI consegnati in questi paesi.
+paesi: ["IT"]
+
+# Frasi esatte cercate nel testo degli annunci. Mix di:
+#  - segnali da store dropshipping italiano (contrassegno, spedizione gratis, sconto)
+#  - nicchie con pubblico appassionato e regalabile (metodo Mani + TTPAnt)
+termini:
+  - "pagamento alla consegna"
+  - "paga alla consegna"
+  - "spedizione gratuita"
+  - "idea regalo"
+  - "regalo perfetto"
+  - "per il tuo gatto"
+  - "per il tuo cane"
+  - "amanti dei gatti"
+  - "amanti dei cani"
+  - "uncinetto"
+  - "per la mamma"
+  - "per la nonna"
+  - "per i bambini"
+  - "in cucina"
+  - "per la tua auto"
+  - "dolore ai piedi"
+  - "mal di schiena"
+  - "lavori in piedi"
+  - "skincare"
+  - "ciglia"
+  - "camper"
+  - "giardino"
+  - "pesca"
+  - "palestra"
+
+# Store da ignorare (regex su nome pagina + dominio): grandi marchi, marketplace, servizi, politica
+escludi:
+  - "amazon|zalando|temu|shein|aliexpress|ebay|ikea|lidl|aldi|esselunga|carrefour|conad|coop|decathlon|mediaworld|unieuro"
+  - "enel|eni|tim|vodafone|wind|iliad|fastweb|poste|banca|assicura|bet|casino|partito|comune|regione"
+  - "pijamamania|donidinatale|soleo|lucedifede|lanella|popdisegno|miciodojo|aftershift"   # i tuoi store
+
+soglia_proposta: 60     # da questo punteggio in su lo store va all'Ufficio come proposta
+proposte_max: 5         # proposte nuove al massimo per giro (le stesse non vengono ripetute nello stesso mese)
