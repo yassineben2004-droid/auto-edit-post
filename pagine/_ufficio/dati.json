@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-05T23:41",
+ "generato": "2026-12-06T00:05",
  "eventi": [
+  {
+   "t": "2026-12-06T00:04",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-05T23:41",
    "tipo": "analisi",
@@ -9,14 +17,6 @@
    "nome_piano": "Ricerca prodotto",
    "testo": "Radar giro 4: 75 video letti, 0 caldi",
    "link": null
-  },
-  {
-   "t": "2026-12-05T23:40",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-05T22:23",
@@ -508,7 +508,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T23:40",
+     "t": "2026-12-06T00:04",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante",
@@ -1016,7 +1016,7 @@
     },
     {
      "l": "Oggi",
-     "v": "4/4"
+     "v": "0/4"
     },
     {
      "l": "7 giorni",
@@ -1146,7 +1146,7 @@
     },
     {
      "l": "Oggi",
-     "v": "10/10"
+     "v": "0/10"
     },
     {
      "l": "7 giorni",
@@ -1278,7 +1278,7 @@
     },
     {
      "l": "Oggi",
-     "v": "10/10"
+     "v": "0/10"
     },
     {
      "l": "7 giorni",
@@ -1411,7 +1411,7 @@
     },
     {
      "l": "Oggi",
-     "v": "10/10"
+     "v": "0/10"
     },
     {
      "l": "7 giorni",
@@ -1540,7 +1540,7 @@
     },
     {
      "l": "Oggi",
-     "v": "4/4"
+     "v": "0/4"
     },
     {
      "l": "7 giorni",
@@ -1604,7 +1604,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T23:40",
+     "t": "2026-12-06T00:04",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante"
@@ -1814,7 +1814,7 @@
     },
     {
      "l": "Oggi",
-     "v": "10/10"
+     "v": "0/10"
     },
     {
      "l": "7 giorni",
