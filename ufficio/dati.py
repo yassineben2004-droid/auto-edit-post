@@ -239,7 +239,27 @@ def scrivi():
     if {k: v for k, v in prima.items() if k != "generato"} == {k: v for k, v in out.items() if k != "generato"}:
         return False
     f.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    _manda_allarmi(out)
     return True
+
+
+GRAVE = re.compile(r"bloccat|vuota|permesso|scadut", re.I)
+
+
+def _manda_allarmi(out):
+    """Allarmi gravi dei piani (coda vuota, pubblicazione bloccata, permessi/token) → notifica sul telefono."""
+    lista = [{"piano": p["id"], "nome": p["nome"], "testo": a} for p in out["piani"]
+             if p["id"] != "direzione" for a in (p.get("allarmi") or []) if GRAVE.search(a)]
+    if not lista:
+        return
+    try:
+        import sys
+        sys.path.insert(0, str(BASE))
+        import ufficio_client
+        r = ufficio_client.allarmi(lista)
+        print("ufficio: allarmi", r)
+    except Exception as e:
+        print("ufficio: allarmi non inviati:", e)
 
 
 if __name__ == "__main__":

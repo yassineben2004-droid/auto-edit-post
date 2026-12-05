@@ -44,6 +44,11 @@ def prodotto(nome=None, id=None, brand=None, stato=None, punteggio=None, scheda=
                   "scheda": scheda or {}, "evento": evento, "agente": agente})
 
 
+def allarmi(lista):
+    """Allarmi gravi → notifica sul telefono (la Centrale non ripete lo stesso allarme prima di 12 ore)."""
+    return _post({"azione": "allarmi", "lista": lista})
+
+
 def decisioni(dopo="1970-01-01T00:00:00Z"):
     k = chiave()
     if not k:
