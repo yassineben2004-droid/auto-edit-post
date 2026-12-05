@@ -141,7 +141,7 @@ def costruisci():
     direzione = fisso("direzione", "rosso" if rossi else "giallo" if tutti_allarmi else "verde", tutti_allarmi[:8],
                       [{"l": "Store attivi", "v": len(stores)}, {"l": "Video pronti", "v": pronti}, {"l": "Reel 7 gg", "v": usciti},
                        {"l": "Allarmi", "v": len(tutti_allarmi)}],
-                      {"Direttore operativo": [f"{len(stores)} store attivi, {len(pausa)} in pausa"] + ([f"In pausa: {', '.join(pausa)}"] if pausa else []),
+                      {"Boss": [f"{len(stores)} store attivi, {len(pausa)} in pausa"] + ([f"In pausa: {', '.join(pausa)}"] if pausa else []),
                        "Controllo code": [f"{s['nome']}: {s['kpi'][0]['v']} video, {s['kpi'][1]['v']} giorni" for s in stores],
                        "Controllo qualità": [f"{s['nome']}: {s['kpi'][3]['v']} reel in 7 giorni" for s in stores]})
     # Ricerca
@@ -211,10 +211,21 @@ def costruisci():
     direzione["eventi"] = [e for e in eventi if e["tipo"] == "errore"][:10]
     # Finanza: i numeri veri (Stripe) li legge l'app dalla Centrale, qui solo il team
     finanza = {**fisso("finanza", "verde", [], [], {}), "tipo": "finanza"}
+    cantieri = [{"id": f"cantiere-{i}", "tipo": "cantiere", "nome": c["nome"], "sottotitolo": c["sottotitolo"], "stato": "grigio",
+                 "allarmi": [], "kpi": [], "agenti": []} for i, c in enumerate(cfg.get("in_costruzione", []))]
+    # i 4 manager: ognuno vede lo stato dei suoi piani (il Boss li legge per i briefing)
+    sotto = [finanza, ricerca, validaz, studio] + stores + cantieri
+    for a, conf in zip(direzione["agenti"], cfg["direzione"]["agenti"]):
+        g = conf.get("gestisce")
+        if not g:
+            continue
+        miei = [p for p in sotto if p["id"] in g or p["tipo"] in g]
+        a["gestisce"] = [p["id"] for p in miei]
+        a["stato"] = "rosso" if any(p["stato"] == "rosso" for p in miei) else "giallo" if any(p["stato"] == "giallo" for p in miei) else "verde"
+        a["righe"] = [f"{p['nome']}: " + ("tutto ok" if p["stato"] in ("verde", "grigio") and not p["allarmi"] else (p["allarmi"] or ["da controllare"])[0])
+                      for p in miei][:10]
     out = {"generato": adesso.strftime("%Y-%m-%dT%H:%M"), "eventi": eventi[:40],
-           "piani": [{"id": f"cantiere-{i}", "tipo": "cantiere", "nome": c["nome"], "sottotitolo": c["sottotitolo"], "stato": "grigio",
-                      "allarmi": [], "kpi": [], "agenti": []} for i, c in enumerate(cfg.get("in_costruzione", []))]
-                    + [direzione, finanza, ricerca, validaz, studio] + stores
+           "piani": [direzione] + cantieri + [finanza, ricerca, validaz, studio] + stores
                     + [{"id": "lobby", "tipo": "lobby", "nome": "Lobby", "sottotitolo": "Approvazioni · Centrale", "stato": "verde",
                         "allarmi": [], "kpi": [], "agenti": []}]}
     return out

@@ -4,10 +4,14 @@
 # stato: attivo | in_costruzione   (i piani in costruzione compaiono in cima, tratteggiati)
 
 direzione:
-  nome: Direzione
-  sottotitolo: Coordinamento e controllo
+  nome: Direzione · Boss
+  sottotitolo: Il Boss e i 4 manager
   agenti:
-    - {nome: Direttore operativo, compito: "Briefing ogni mattina alle 08:52, allarmi e priorità", tipo: cervello}
+    - {nome: Boss, compito: "Briefing alle 08:20 e alle 21:30, assegna i lavori gratis ai piani, richiama chi è fermo", tipo: boss}
+    - {nome: Manager Prodotti, compito: "Guida Ricerca prodotto e Validazione: cosa testare, cosa uccidere", tipo: manager, gestisce: [ricerca, validazione]}
+    - {nome: Manager Marketing, compito: "Guida lo Studio creativo: reel, varianti, pagine e ads", tipo: manager, gestisce: [studio]}
+    - {nome: Manager Store, compito: "Guida i piani degli store e i cantieri: code, pubblicazione, siti", tipo: manager, gestisce: [store, cantiere]}
+    - {nome: Manager Finanza, compito: "Guida la Finanza: incassi, costi, margini", tipo: manager, gestisce: [finanza]}
     - {nome: Controllo code, compito: "Video pronti e giorni di copertura per ogni store", tipo: operaio}
     - {nome: Controllo qualità, compito: "Turni pubblicati e saltati, errori di Meta", tipo: operaio}
 
