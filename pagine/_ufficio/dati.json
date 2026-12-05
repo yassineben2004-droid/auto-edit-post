@@ -1,8 +1,17 @@
 {
- "generato": "2026-12-05T21:24",
+ "generato": "2026-12-05T22:07",
  "eventi": [
   {
-   "t": "2026-12-05T21:23",
+   "t": "2026-12-05T22:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00021)",
+   "link": "https://www.instagram.com/reel/DglM_7wTANe/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-05T22:04",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -344,15 +353,6 @@
    "link": "https://www.facebook.com/reel/1695699015331497",
    "piano": "bottizero",
    "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-05T11:41",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00047)",
-   "link": "https://www.instagram.com/reel/DgkFlZmMfFb/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -379,11 +379,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 143
+     "v": 142
     },
     {
      "l": "Reel 7 gg",
-     "v": 254
+     "v": 255
     },
     {
      "l": "Allarmi",
@@ -486,7 +486,7 @@
       "Lanella: 11 video, 1.1 giorni",
       "Luce di Fede: 12 video, 3.0 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
-      "PopDisegno: 25 video, 2.5 giorni"
+      "PopDisegno: 24 video, 2.4 giorni"
      ],
      "link": []
     },
@@ -502,14 +502,14 @@
       "Lanella: 29 reel in 7 giorni",
       "Luce di Fede: 26 reel in 7 giorni",
       "PijamaMania: 51 reel in 7 giorni",
-      "PopDisegno: 26 reel in 7 giorni"
+      "PopDisegno: 27 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
     {
-     "t": "2026-12-05T21:23",
+     "t": "2026-12-05T22:04",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -898,7 +898,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 143
+     "v": 142
     },
     {
      "l": "Crediti usati",
@@ -1605,7 +1605,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T21:23",
+     "t": "2026-12-05T22:04",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
@@ -1749,6 +1749,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-05T22:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00021)",
+     "link": "https://www.instagram.com/reel/DglM_7wTANe/"
+    },
+    {
      "t": "2026-12-05T20:35",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1796,31 +1803,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00047)",
      "link": "https://www.instagram.com/reel/DgkFlZmMfFb/"
-    },
-    {
-     "t": "2026-12-05T10:14",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00015)",
-     "link": "https://www.instagram.com/reel/Dgj7nD1TQGJ/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 25
+     "v": 24
     },
     {
      "l": "Giorni",
-     "v": 2.5
+     "v": 2.4
     },
     {
      "l": "Oggi",
-     "v": "9/10"
+     "v": "10/10"
     },
     {
      "l": "7 giorni",
-     "v": 26
+     "v": 27
     }
    ],
    "agenti": [
@@ -1829,8 +1829,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "25 video pronti, 2.5 giorni di copertura",
-      "Prossimo: pd38_unic_pres"
+      "24 video pronti, 2.4 giorni di copertura",
+      "Prossimo: pd05_super_mix"
      ]
     },
     {
@@ -1838,13 +1838,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "26 reel usciti in 7 giorni, 3 turni non andati",
+      "27 reel usciti in 7 giorni, 3 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 20:30",
-       "u": "https://www.instagram.com/reel/DglCskPKqbT/"
+       "t": "Ultimo reel · 12-05 22:00",
+       "u": "https://www.instagram.com/reel/DglM_7wTANe/"
       }
      ]
     },
