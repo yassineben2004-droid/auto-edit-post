@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-05T12:58",
+ "generato": "2026-12-05T13:15",
  "piani": [
   {
    "id": "cantiere-0",
@@ -44,7 +44,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 166
+     "v": 165
     },
     {
      "l": "Reel 7 gg",
@@ -79,7 +79,7 @@
       "Lanella: 17 video, 1.7 giorni",
       "Luce di Fede: 13 video, 3.2 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
-      "PopDisegno: 31 video, 3.1 giorni"
+      "PopDisegno: 30 video, 3.0 giorni"
      ],
      "link": []
     },
@@ -94,8 +94,8 @@
       "Doni di Natale: 42 reel in 7 giorni",
       "Lanella: 23 reel in 7 giorni",
       "Luce di Fede: 26 reel in 7 giorni",
-      "PijamaMania: 57 reel in 7 giorni",
-      "PopDisegno: 20 reel in 7 giorni"
+      "PijamaMania: 56 reel in 7 giorni",
+      "PopDisegno: 21 reel in 7 giorni"
      ],
      "link": []
     }
@@ -232,7 +232,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 166
+     "v": 165
     },
     {
      "l": "Crediti usati",
@@ -659,7 +659,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 57
+     "v": 56
     }
    ],
    "agenti": [
@@ -677,7 +677,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "57 reel usciti in 7 giorni, 12 turni non andati",
+      "56 reel usciti in 7 giorni, 13 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
@@ -728,19 +728,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 31
+     "v": 30
     },
     {
      "l": "Giorni",
-     "v": 3.1
+     "v": 3.0
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 20
+     "v": 21
     }
    ],
    "agenti": [
@@ -749,8 +749,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "31 video pronti, 3.1 giorni di copertura",
-      "Prossimo: pd22_diretto_mix"
+      "30 video pronti, 3.0 giorni di copertura",
+      "Prossimo: pd32_colora_mix"
      ]
     },
     {
@@ -758,13 +758,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 reel usciti in 7 giorni, 3 turni non andati",
+      "21 reel usciti in 7 giorni, 3 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 11:30",
-       "u": "https://www.instagram.com/reel/DgkFlZmMfFb/"
+       "t": "Ultimo reel · 12-05 13:00",
+       "u": "https://www.instagram.com/reel/DgkQNQag8mv/"
       }
      ]
     },
