@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-05T18:36",
+ "generato": "2026-12-05T18:52",
  "eventi": [
+  {
+   "t": "2026-12-05T18:50",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-05T18:35",
    "tipo": "reel",
@@ -9,14 +17,6 @@
    "link": "https://www.instagram.com/reel/Dgk0-lAhWxK/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-05T18:35",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-05T18:34",
@@ -509,7 +509,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T18:35",
+     "t": "2026-12-05T18:50",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante",
@@ -1613,7 +1613,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T18:35",
+     "t": "2026-12-05T18:50",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante"
