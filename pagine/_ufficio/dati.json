@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-05T12:02",
+ "generato": "2026-12-05T12:58",
  "piani": [
   {
    "id": "cantiere-0",
@@ -28,9 +28,9 @@
    "sottotitolo": "Coordinamento e controllo",
    "stato": "rosso",
    "allarmi": [
-    "Ciabatte Pazze: Coda quasi vuota: 9 video",
+    "Ciabatte Pazze: Coda quasi vuota: 8 video",
     "Ciabatte Pazze: 🪦 Verso il kill: Turno",
-    "Lanella: Coda per 1.8 giorni",
+    "Lanella: Coda per 1.7 giorni",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: 🪦 Verso il kill: Amen",
     "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
@@ -44,11 +44,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 171
+     "v": 166
     },
     {
      "l": "Reel 7 gg",
-     "v": 235
+     "v": 237
     },
     {
      "l": "Allarmi",
@@ -73,11 +73,11 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 14 video, 3.5 giorni",
-      "Ciabatte Pazze: 9 video, 0.9 giorni",
-      "Doni di Natale: 22 video, 2.2 giorni",
-      "Lanella: 18 video, 1.8 giorni",
-      "Luce di Fede: 14 video, 3.5 giorni",
+      "BottiZero: 13 video, 3.2 giorni",
+      "Ciabatte Pazze: 8 video, 0.8 giorni",
+      "Doni di Natale: 21 video, 2.1 giorni",
+      "Lanella: 17 video, 1.7 giorni",
+      "Luce di Fede: 13 video, 3.2 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
       "PopDisegno: 31 video, 3.1 giorni"
      ],
@@ -90,9 +90,9 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 22 reel in 7 giorni",
-      "Ciabatte Pazze: 46 reel in 7 giorni",
+      "Ciabatte Pazze: 47 reel in 7 giorni",
       "Doni di Natale: 42 reel in 7 giorni",
-      "Lanella: 22 reel in 7 giorni",
+      "Lanella: 23 reel in 7 giorni",
       "Luce di Fede: 26 reel in 7 giorni",
       "PijamaMania: 57 reel in 7 giorni",
       "PopDisegno: 20 reel in 7 giorni"
@@ -232,7 +232,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 171
+     "v": 166
     },
     {
      "l": "Crediti usati",
@@ -284,15 +284,15 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 14
+     "v": 13
     },
     {
      "l": "Giorni",
-     "v": 3.5
+     "v": 3.2
     },
     {
      "l": "Oggi",
-     "v": "1/4"
+     "v": "2/4"
     },
     {
      "l": "7 giorni",
@@ -305,8 +305,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 video pronti, 3.5 giorni di copertura",
-      "Prossimo: bzx23_quando_tuo_cane"
+      "13 video pronti, 3.2 giorni di copertura",
+      "Prossimo: bzx06_chi_ha_cane"
      ]
     },
     {
@@ -319,8 +319,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 08:15",
-       "u": "https://www.facebook.com/reel/2861631487571567"
+       "t": "Ultimo reel · 12-05 12:45",
+       "u": "https://www.facebook.com/reel/1695699015331497"
       }
      ]
     },
@@ -350,25 +350,25 @@
    "sottotitolo": "soleostore.eu",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 9 video",
+    "Coda quasi vuota: 8 video",
     "🪦 Verso il kill: Turno"
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 9
+     "v": 8
     },
     {
      "l": "Giorni",
-     "v": 0.9
+     "v": 0.8
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 46
+     "v": 47
     }
    ],
    "agenti": [
@@ -377,8 +377,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "9 video pronti, 0.9 giorni di copertura",
-      "Prossimo: msx04_nonna_voleva_venire"
+      "8 video pronti, 0.8 giorni di copertura",
+      "Prossimo: itx19_tagga_chi_sta"
      ]
     },
     {
@@ -386,13 +386,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "46 reel usciti in 7 giorni, 18 turni non andati",
+      "47 reel usciti in 7 giorni, 17 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 10:45",
-       "u": "https://www.instagram.com/reel/DgkBAEXNJWu/"
+       "t": "Ultimo reel · 12-05 12:45",
+       "u": "https://www.instagram.com/reel/DgkODaoBZVI/"
       }
      ]
     },
@@ -428,15 +428,15 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 22
+     "v": 21
     },
     {
      "l": "Giorni",
-     "v": 2.2
+     "v": 2.1
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
@@ -449,8 +449,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "22 video pronti, 2.2 giorni di copertura",
-      "Prossimo: dnz03_rispondo"
+      "21 video pronti, 2.1 giorni di copertura",
+      "Prossimo: dnz04_suocera"
      ]
     },
     {
@@ -463,8 +463,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 10:45",
-       "u": "https://www.instagram.com/reel/DgkBIblt-li/"
+       "t": "Ultimo reel · 12-05 12:45",
+       "u": "https://www.instagram.com/reel/DgkOKTcgJnP/"
       }
      ]
     },
@@ -497,25 +497,25 @@
    "sottotitolo": "lanella.art",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.8 giorni",
+    "Coda per 1.7 giorni",
     "🪦 Verso il kill: Pecora"
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 18
+     "v": 17
     },
     {
      "l": "Giorni",
-     "v": 1.8
+     "v": 1.7
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 22
+     "v": 23
     }
    ],
    "agenti": [
@@ -524,8 +524,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "18 video pronti, 1.8 giorni di copertura",
-      "Prossimo: ln23_non_sono_unica"
+      "17 video pronti, 1.7 giorni di copertura",
+      "Prossimo: ln24_natale_perfetto"
      ]
     },
     {
@@ -533,13 +533,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "22 reel usciti in 7 giorni, 2 turni non andati",
+      "23 reel usciti in 7 giorni, 2 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 10:30",
-       "u": "https://www.instagram.com/reel/Dgj-5WqNk0a/"
+       "t": "Ultimo reel · 12-05 12:00",
+       "u": "https://www.instagram.com/reel/DgkOQWEhYoV/"
       }
      ]
     },
@@ -574,15 +574,15 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 14
+     "v": 13
     },
     {
      "l": "Giorni",
-     "v": 3.5
+     "v": 3.2
     },
     {
      "l": "Oggi",
-     "v": "1/4"
+     "v": "2/4"
     },
     {
      "l": "7 giorni",
@@ -595,8 +595,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 video pronti, 3.5 giorni di copertura",
-      "Prossimo: lfk03_reazione"
+      "13 video pronti, 3.2 giorni di copertura",
+      "Prossimo: lfx18_tagga_chi_riceverla"
      ]
     },
     {
@@ -609,8 +609,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-05 08:15",
-       "u": "https://www.instagram.com/reel/Dgjv6iHJNbu/"
+       "t": "Ultimo reel · 12-05 12:45",
+       "u": "https://www.instagram.com/reel/DgkOUXrhF41/"
       }
      ]
     },
