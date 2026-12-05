@@ -211,10 +211,11 @@ def costruisci():
     direzione["eventi"] = [e for e in eventi if e["tipo"] == "errore"][:10]
     # Finanza: i numeri veri (Stripe) li legge l'app dalla Centrale, qui solo il team
     finanza = {**fisso("finanza", "verde", [], [], {}), "tipo": "finanza"}
+    ads = {**fisso("ads", "grigio", [], [], {}), "tipo": "ads"}   # numeri veri da Meta: li legge l'app dalla Centrale
     cantieri = [{"id": f"cantiere-{i}", "tipo": "cantiere", "nome": c["nome"], "sottotitolo": c["sottotitolo"], "stato": "grigio",
                  "allarmi": [], "kpi": [], "agenti": []} for i, c in enumerate(cfg.get("in_costruzione", []))]
     # i 4 manager: ognuno vede lo stato dei suoi piani (il Boss li legge per i briefing)
-    sotto = [finanza, ricerca, validaz, studio] + stores + cantieri
+    sotto = [finanza, ads, ricerca, validaz, studio] + stores + cantieri
     for a, conf in zip(direzione["agenti"], cfg["direzione"]["agenti"]):
         g = conf.get("gestisce")
         if not g:
@@ -225,7 +226,7 @@ def costruisci():
         a["righe"] = [f"{p['nome']}: " + ("tutto ok" if p["stato"] in ("verde", "grigio") and not p["allarmi"] else (p["allarmi"] or ["da controllare"])[0])
                       for p in miei][:10]
     out = {"generato": adesso.strftime("%Y-%m-%dT%H:%M"), "eventi": eventi[:40],
-           "piani": [direzione] + cantieri + [finanza, ricerca, validaz, studio] + stores
+           "piani": [direzione] + cantieri + [finanza, ads, ricerca, validaz, studio] + stores
                     + [{"id": "lobby", "tipo": "lobby", "nome": "Lobby", "sottotitolo": "Approvazioni · Centrale", "stato": "verde",
                         "allarmi": [], "kpi": [], "agenti": []}]}
     return out

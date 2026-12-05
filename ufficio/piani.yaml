@@ -9,7 +9,7 @@ direzione:
   agenti:
     - {nome: Boss, compito: "Briefing alle 08:20 e alle 21:30, assegna i lavori gratis ai piani, richiama chi è fermo", tipo: boss}
     - {nome: Manager Prodotti, compito: "Guida Ricerca prodotto e Validazione: cosa testare, cosa uccidere", tipo: manager, gestisce: [ricerca, validazione]}
-    - {nome: Manager Marketing, compito: "Guida lo Studio creativo: reel, varianti, pagine e ads", tipo: manager, gestisce: [studio]}
+    - {nome: Manager Marketing, compito: "Guida lo Studio creativo e l'Ads manager: reel, varianti, pagine e campagne", tipo: manager, gestisce: [studio, ads]}
     - {nome: Manager Store, compito: "Guida i piani degli store e i cantieri: code, pubblicazione, siti", tipo: manager, gestisce: [store, cantiere]}
     - {nome: Manager Finanza, compito: "Guida la Finanza: incassi, costi, margini", tipo: manager, gestisce: [finanza]}
     - {nome: Controllo code, compito: "Video pronti e giorni di copertura per ogni store", tipo: operaio}
@@ -23,6 +23,14 @@ finanza:
     - {nome: Analista costi, compito: "Stima il costo fornitore dal link e dai prezzi dei competitor (Gemini + Google)", tipo: cervello}
     - {nome: Controllo margini, compito: "Profitto e margine per prodotto: segnala quelli in perdita", tipo: operaio}
     - {nome: Report serale, compito: "Ogni sera alle 21:30 ti manda il riepilogo della giornata sul telefono", tipo: operaio}
+
+ads:
+  nome: Ads manager
+  sottotitolo: Campagne Meta · kill · scala
+  agenti:
+    - {nome: Media buyer, compito: "Ogni mattina giudica le campagne: kill se spendono senza vendere, scala se il ROAS batte il pareggio. Solo col tuo ok", tipo: cervello}
+    - {nome: Controllo budget, compito: "Spesa di oggi e degli ultimi 7 giorni per store, niente sorprese", tipo: operaio}
+    - {nome: Analista creatività, compito: "CTR e costo per clic delle campagne: quali creatività stancano", tipo: operaio}
 
 ricerca:
   nome: Ricerca prodotto
