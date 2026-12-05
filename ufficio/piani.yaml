@@ -1,0 +1,42 @@
+# UFFICIO DROPSHIPPING — il palazzo. Ogni piano è un team; gli store si aggiungono da soli (uno per pagina attiva).
+# Per potenziare l'ufficio basta aggiungere qui un piano o un agente: l'app lo mostra al giro dopo.
+# escludi: pagine del bot che non sono store dropshipping
+# stato: attivo | in_costruzione   (i piani in costruzione compaiono in cima, tratteggiati)
+
+direzione:
+  nome: Direzione
+  sottotitolo: Coordinamento e controllo
+  agenti:
+    - {nome: Direttore operativo, compito: "Briefing ogni mattina alle 08:52, allarmi e priorità", tipo: cervello}
+    - {nome: Controllo code, compito: "Video pronti e giorni di copertura per ogni store", tipo: operaio}
+    - {nome: Controllo qualità, compito: "Turni pubblicati e saltati, errori di Meta", tipo: operaio}
+
+ricerca:
+  nome: Ricerca prodotto
+  sottotitolo: Nuovi prodotti da testare
+  agenti:
+    - {nome: Agente Ad Library, compito: "Annunci attivi in Italia da 30+ giorni = prodotti che vendono", tipo: operaio}
+    - {nome: Scout virale, compito: "Video dei competitor sopra la loro media (IG + TikTok)", tipo: operaio}
+    - {nome: Analista prodotto, compito: "Scheda Mani + TTPAnt sui prodotti approvati", tipo: cervello}
+
+validazione:
+  nome: Validazione
+  sottotitolo: Kill · Store · Scala
+  agenti:
+    - {nome: Agente validazione, compito: "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala", tipo: operaio}
+    - {nome: Statistiche, compito: "Like, commenti, commenti con la parola chiave per ogni reel", tipo: operaio}
+
+studio:
+  nome: Studio creativo
+  sottotitolo: Reel e contenuti
+  agenti:
+    - {nome: Motore reel v2, compito: "Clip vere a tempo di musica, testo animato, 0 crediti", tipo: operaio}
+    - {nome: Reel in codice, compito: "Mascotte 3D animate, 0 crediti", tipo: operaio}
+    - {nome: Montaggio varianti, compito: "5-6 varianti per clip: testi e audio diversi", tipo: operaio}
+    - {nome: Higgsfield, compito: "Immagini e video AI, solo dopo il tuo ok sui crediti", tipo: cervello}
+
+in_costruzione:
+  - {nome: Brand e sito, sottotitolo: "Nome, logo, store generato dal fascicolo"}
+  - {nome: Customer care, sottotitolo: "Bozze di risposta ai clienti, rimborsi, chargeback"}
+
+escludi: [insegnia]

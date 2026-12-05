@@ -301,6 +301,8 @@ def esegui(prova=False, adesso=None):
                     (PAGINE / nome / "coda" / r["file"]).unlink(missing_ok=True)
             except Exception as e:  # noqa: BLE001 — qualsiasi errore va registrato, non deve fermare le altre pagine
                 temp = getattr(e, "temporaneo", False) or e.__class__.__module__.startswith("requests")
+                # permessi/token/limiti di Meta NON sono colpa del video: non lo scarto (prima bruciava la coda)
+                temp = temp or bool(re.search(r'"code": (4|10|17|32|190|200|613|80004)\b', str(e)))
                 st["errori"].setdefault(k, []).append({"quando": datetime.now(tz).isoformat(timespec="minutes"),
                                                        "video": r["id"], "errore": str(e)[:500], "temporaneo": temp})
                 st["errori"][k] = st["errori"][k][-10:]
@@ -334,6 +336,14 @@ def esegui(prova=False, adesso=None):
             validazione.una_volta_al_giorno(sys.modules[__name__])
         except Exception as e:  # noqa: BLE001
             print(f"validazione non riuscita: {str(e)[:200]}")
+        # dati dell'app Ufficio (pijamamania.it/ufficio): veloce, scrive solo se è cambiato qualcosa
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("ufficio_dati", BASE / "ufficio" / "dati.py")
+            mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+            mod.scrivi()
+        except Exception as e:  # noqa: BLE001
+            print(f"dati ufficio non riusciti: {str(e)[:200]}")
     pannello(stampa=False)
 
 

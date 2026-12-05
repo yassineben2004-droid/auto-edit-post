@@ -1,0 +1,801 @@
+{
+ "generato": "2026-12-05T12:02",
+ "piani": [
+  {
+   "id": "cantiere-0",
+   "tipo": "cantiere",
+   "nome": "Brand e sito",
+   "sottotitolo": "Nome, logo, store generato dal fascicolo",
+   "stato": "grigio",
+   "allarmi": [],
+   "kpi": [],
+   "agenti": []
+  },
+  {
+   "id": "cantiere-1",
+   "tipo": "cantiere",
+   "nome": "Customer care",
+   "sottotitolo": "Bozze di risposta ai clienti, rimborsi, chargeback",
+   "stato": "grigio",
+   "allarmi": [],
+   "kpi": [],
+   "agenti": []
+  },
+  {
+   "id": "direzione",
+   "tipo": "team",
+   "nome": "Direzione",
+   "sottotitolo": "Coordinamento e controllo",
+   "stato": "rosso",
+   "allarmi": [
+    "Ciabatte Pazze: Coda quasi vuota: 9 video",
+    "Ciabatte Pazze: 🪦 Verso il kill: Turno",
+    "Lanella: Coda per 1.8 giorni",
+    "Lanella: 🪦 Verso il kill: Pecora",
+    "Luce di Fede: 🪦 Verso il kill: Amen",
+    "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
+    "PijamaMania: 🪦 Verso il kill: Squalo",
+    "PijamaMania: 🪦 Verso il kill: Girly"
+   ],
+   "kpi": [
+    {
+     "l": "Store attivi",
+     "v": 7
+    },
+    {
+     "l": "Video pronti",
+     "v": 171
+    },
+    {
+     "l": "Reel 7 gg",
+     "v": 235
+    },
+    {
+     "l": "Allarmi",
+     "v": 9
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Direttore operativo",
+     "tipo": "cervello",
+     "compito": "Briefing ogni mattina alle 08:52, allarmi e priorità",
+     "stato": "rosso",
+     "righe": [
+      "7 store attivi, 2 in pausa",
+      "In pausa: AfterShift, Raven & Resin by Cole"
+     ],
+     "link": []
+    },
+    {
+     "nome": "Controllo code",
+     "tipo": "operaio",
+     "compito": "Video pronti e giorni di copertura per ogni store",
+     "stato": "verde",
+     "righe": [
+      "BottiZero: 14 video, 3.5 giorni",
+      "Ciabatte Pazze: 9 video, 0.9 giorni",
+      "Doni di Natale: 22 video, 2.2 giorni",
+      "Lanella: 18 video, 1.8 giorni",
+      "Luce di Fede: 14 video, 3.5 giorni",
+      "PijamaMania: 63 video, 6.3 giorni",
+      "PopDisegno: 31 video, 3.1 giorni"
+     ],
+     "link": []
+    },
+    {
+     "nome": "Controllo qualità",
+     "tipo": "operaio",
+     "compito": "Turni pubblicati e saltati, errori di Meta",
+     "stato": "verde",
+     "righe": [
+      "BottiZero: 22 reel in 7 giorni",
+      "Ciabatte Pazze: 46 reel in 7 giorni",
+      "Doni di Natale: 42 reel in 7 giorni",
+      "Lanella: 22 reel in 7 giorni",
+      "Luce di Fede: 26 reel in 7 giorni",
+      "PijamaMania: 57 reel in 7 giorni",
+      "PopDisegno: 20 reel in 7 giorni"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "ricerca",
+   "tipo": "team",
+   "nome": "Ricerca prodotto",
+   "sottotitolo": "Nuovi prodotti da testare",
+   "stato": "rosso",
+   "allarmi": [
+    "Ad Library: permesso Meta mancante — serve la verifica dell'identità su facebook.com/ads/library/api",
+    "Scout: 16 profili Instagram non leggibili"
+   ],
+   "kpi": [
+    {
+     "l": "Annunci letti",
+     "v": 0
+    },
+    {
+     "l": "Store trovati",
+     "v": 0
+    },
+    {
+     "l": "Video virali",
+     "v": 0
+    },
+    {
+     "l": "Errori",
+     "v": 17
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Agente Ad Library",
+     "tipo": "operaio",
+     "compito": "Annunci attivi in Italia da 30+ giorni = prodotti che vendono",
+     "stato": "rosso",
+     "righe": [
+      "Bloccato: permesso Meta mancante"
+     ],
+     "link": []
+    },
+    {
+     "nome": "Scout virale",
+     "tipo": "operaio",
+     "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
+     "stato": "verde",
+     "righe": [
+      "Niente sopra la media · aggiornato 2026-12-05 01:15"
+     ],
+     "link": []
+    },
+    {
+     "nome": "Analista prodotto",
+     "tipo": "cervello",
+     "compito": "Scheda Mani + TTPAnt sui prodotti approvati",
+     "stato": "verde",
+     "righe": [
+      "Compila la scheda quando approvi un GO nella Centrale"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "validazione",
+   "tipo": "team",
+   "nome": "Validazione",
+   "sottotitolo": "Kill · Store · Scala",
+   "stato": "giallo",
+   "allarmi": [],
+   "kpi": [
+    {
+     "l": "Prodotti",
+     "v": 22
+    },
+    {
+     "l": "Kill",
+     "v": 6
+    },
+    {
+     "l": "Store",
+     "v": 0
+    },
+    {
+     "l": "Scala",
+     "v": 0
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Agente validazione",
+     "tipo": "operaio",
+     "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
+     "stato": "giallo",
+     "righe": [
+      "🪦 Ciabatte Pazze · Turno · 15 reel",
+      "🪦 Lanella · Pecora · 19 reel",
+      "🪦 Luce di Fede · Amen · 54 reel",
+      "🪦 PijamaMania · Squalo · 54 reel",
+      "🪦 PijamaMania · Girly · 50 reel",
+      "🪦 PopDisegno · Disegna · 17 reel",
+      "⭐ Ciabatte Pazze · Piedi · 23 reel",
+      "🧪 Ciabatte Pazze · Ciabatte · 14 reel",
+      "🧪 Ciabatte Pazze · Calde · 31 reel",
+      "🧪 Doni di Natale · Natale · 40 reel",
+      "🧪 Doni di Natale · Stampa · 14 reel",
+      "🧪 Doni di Natale · Fuoco · 9 reel"
+     ],
+     "link": []
+    },
+    {
+     "nome": "Statistiche",
+     "tipo": "operaio",
+     "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
+     "stato": "verde",
+     "righe": [
+      "Aggiornate 2026-12-05 07:07",
+      "Views non disponibili: si misura sui like"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "studio",
+   "tipo": "team",
+   "nome": "Studio creativo",
+   "sottotitolo": "Reel e contenuti",
+   "stato": "verde",
+   "allarmi": [],
+   "kpi": [
+    {
+     "l": "Video pronti",
+     "v": 171
+    },
+    {
+     "l": "Crediti usati",
+     "v": 0
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Motore reel v2",
+     "tipo": "operaio",
+     "compito": "Clip vere a tempo di musica, testo animato, 0 crediti",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
+     "nome": "Reel in codice",
+     "tipo": "operaio",
+     "compito": "Mascotte 3D animate, 0 crediti",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
+     "nome": "Montaggio varianti",
+     "tipo": "operaio",
+     "compito": "5-6 varianti per clip: testi e audio diversi",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
+     "nome": "Higgsfield",
+     "tipo": "cervello",
+     "compito": "Immagini e video AI, solo dopo il tuo ok sui crediti",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "bottizero",
+   "tipo": "store",
+   "nome": "BottiZero",
+   "sottotitolo": "senza sito",
+   "stato": "verde",
+   "allarmi": [],
+   "kpi": [
+    {
+     "l": "In coda",
+     "v": 14
+    },
+    {
+     "l": "Giorni",
+     "v": 3.5
+    },
+    {
+     "l": "Oggi",
+     "v": "1/4"
+    },
+    {
+     "l": "7 giorni",
+     "v": 22
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Contenuti",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "14 video pronti, 3.5 giorni di copertura",
+      "Prossimo: bzx23_quando_tuo_cane"
+     ]
+    },
+    {
+     "nome": "Pubblicazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "22 reel usciti in 7 giorni, 6 turni non andati",
+      "4 turni al giorno"
+     ],
+     "link": [
+      {
+       "t": "Ultimo reel · 12-05 08:15",
+       "u": "https://www.facebook.com/reel/2861631487571567"
+      }
+     ]
+    },
+    {
+     "nome": "Validazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "Ancora nessuna valutazione"
+     ]
+    },
+    {
+     "nome": "Competitor",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "Nessun competitor in scout.yaml"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "ciabattepazze",
+   "tipo": "store",
+   "nome": "Ciabatte Pazze",
+   "sottotitolo": "soleostore.eu",
+   "stato": "rosso",
+   "allarmi": [
+    "Coda quasi vuota: 9 video",
+    "🪦 Verso il kill: Turno"
+   ],
+   "kpi": [
+    {
+     "l": "In coda",
+     "v": 9
+    },
+    {
+     "l": "Giorni",
+     "v": 0.9
+    },
+    {
+     "l": "Oggi",
+     "v": "3/10"
+    },
+    {
+     "l": "7 giorni",
+     "v": 46
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Contenuti",
+     "tipo": "operaio",
+     "stato": "rosso",
+     "righe": [
+      "9 video pronti, 0.9 giorni di copertura",
+      "Prossimo: msx04_nonna_voleva_venire"
+     ]
+    },
+    {
+     "nome": "Pubblicazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "46 reel usciti in 7 giorni, 18 turni non andati",
+      "10 turni al giorno"
+     ],
+     "link": [
+      {
+       "t": "Ultimo reel · 12-05 10:45",
+       "u": "https://www.instagram.com/reel/DgkBAEXNJWu/"
+      }
+     ]
+    },
+    {
+     "nome": "Validazione",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "Turno: Kill · 15 reel, 0 outlier, 0 commenti-parola",
+      "Piedi: Continua fino a 25 · 23 reel, 1 outlier, 15 commenti-parola",
+      "Ciabatte: In test · 14 reel, 0 outlier, 0 commenti-parola",
+      "Calde: In test · 31 reel, 0 outlier, 10 commenti-parola"
+     ]
+    },
+    {
+     "nome": "Competitor",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "4 profili non leggibili (permesso Meta mancante)"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "donidinatale",
+   "tipo": "store",
+   "nome": "Doni di Natale",
+   "sottotitolo": "donidinatale.it",
+   "stato": "verde",
+   "allarmi": [],
+   "kpi": [
+    {
+     "l": "In coda",
+     "v": 22
+    },
+    {
+     "l": "Giorni",
+     "v": 2.2
+    },
+    {
+     "l": "Oggi",
+     "v": "3/10"
+    },
+    {
+     "l": "7 giorni",
+     "v": 42
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Contenuti",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "22 video pronti, 2.2 giorni di copertura",
+      "Prossimo: dnz03_rispondo"
+     ]
+    },
+    {
+     "nome": "Pubblicazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "42 reel usciti in 7 giorni, 16 turni non andati",
+      "10 turni al giorno"
+     ],
+     "link": [
+      {
+       "t": "Ultimo reel · 12-05 10:45",
+       "u": "https://www.instagram.com/reel/DgkBIblt-li/"
+      }
+     ]
+    },
+    {
+     "nome": "Validazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "Natale: In test · 40 reel, 0 outlier, 12 commenti-parola",
+      "Stampa: In test · 14 reel, 0 outlier, 3 commenti-parola",
+      "Fuoco: In test · 9 reel, 0 outlier, 1 commenti-parola",
+      "Babbo: In test · 5 reel, 0 outlier, 0 commenti-parola"
+     ]
+    },
+    {
+     "nome": "Competitor",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "4 profili non leggibili (permesso Meta mancante)"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "lanella",
+   "tipo": "store",
+   "nome": "Lanella",
+   "sottotitolo": "lanella.art",
+   "stato": "giallo",
+   "allarmi": [
+    "Coda per 1.8 giorni",
+    "🪦 Verso il kill: Pecora"
+   ],
+   "kpi": [
+    {
+     "l": "In coda",
+     "v": 18
+    },
+    {
+     "l": "Giorni",
+     "v": 1.8
+    },
+    {
+     "l": "Oggi",
+     "v": "3/10"
+    },
+    {
+     "l": "7 giorni",
+     "v": 22
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Contenuti",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "18 video pronti, 1.8 giorni di copertura",
+      "Prossimo: ln23_non_sono_unica"
+     ]
+    },
+    {
+     "nome": "Pubblicazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "22 reel usciti in 7 giorni, 2 turni non andati",
+      "10 turni al giorno"
+     ],
+     "link": [
+      {
+       "t": "Ultimo reel · 12-05 10:30",
+       "u": "https://www.instagram.com/reel/Dgj-5WqNk0a/"
+      }
+     ]
+    },
+    {
+     "nome": "Validazione",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "Pecora: Kill · 19 reel, 0 outlier, 4 commenti-parola"
+     ]
+    },
+    {
+     "nome": "Competitor",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "Nessun competitor in scout.yaml"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "lucedifede",
+   "tipo": "store",
+   "nome": "Luce di Fede",
+   "sottotitolo": "lucedifede.it",
+   "stato": "giallo",
+   "allarmi": [
+    "🪦 Verso il kill: Amen"
+   ],
+   "kpi": [
+    {
+     "l": "In coda",
+     "v": 14
+    },
+    {
+     "l": "Giorni",
+     "v": 3.5
+    },
+    {
+     "l": "Oggi",
+     "v": "1/4"
+    },
+    {
+     "l": "7 giorni",
+     "v": 26
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Contenuti",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "14 video pronti, 3.5 giorni di copertura",
+      "Prossimo: lfk03_reazione"
+     ]
+    },
+    {
+     "nome": "Pubblicazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "26 reel usciti in 7 giorni, 2 turni non andati",
+      "4 turni al giorno"
+     ],
+     "link": [
+      {
+       "t": "Ultimo reel · 12-05 08:15",
+       "u": "https://www.instagram.com/reel/Dgjv6iHJNbu/"
+      }
+     ]
+    },
+    {
+     "nome": "Validazione",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "Amen: Kill · 54 reel, 0 outlier, 7 commenti-parola"
+     ]
+    },
+    {
+     "nome": "Competitor",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "1 profili non leggibili (permesso Meta mancante)"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "pijamamania",
+   "tipo": "store",
+   "nome": "PijamaMania",
+   "sottotitolo": "pijamamania.it",
+   "stato": "rosso",
+   "allarmi": [
+    "Pubblicazione bloccata: permesso Meta mancante",
+    "🪦 Verso il kill: Squalo",
+    "🪦 Verso il kill: Girly"
+   ],
+   "kpi": [
+    {
+     "l": "In coda",
+     "v": 63
+    },
+    {
+     "l": "Giorni",
+     "v": 6.3
+    },
+    {
+     "l": "Oggi",
+     "v": "0/10"
+    },
+    {
+     "l": "7 giorni",
+     "v": 57
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Contenuti",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "63 video pronti, 6.3 giorni di copertura",
+      "Prossimo: mux02_lui_visto"
+     ]
+    },
+    {
+     "nome": "Pubblicazione",
+     "tipo": "operaio",
+     "stato": "rosso",
+     "righe": [
+      "57 reel usciti in 7 giorni, 12 turni non andati",
+      "10 turni al giorno",
+      "Ultimo errore: permesso Meta mancante",
+      "Trial reel alle 09:45, 14:45, 18:00, 22:30"
+     ],
+     "link": [
+      {
+       "t": "Ultimo reel · 12-03 22:30",
+       "u": "https://www.instagram.com/reel/DggHNFNMYjZ/"
+      }
+     ]
+    },
+    {
+     "nome": "Validazione",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "Squalo: Kill · 54 reel, 0 outlier, 0 commenti-parola",
+      "Girly: Kill · 50 reel, 0 outlier, 0 commenti-parola",
+      "Drago: In test · 5 reel, 0 outlier, 0 commenti-parola",
+      "Rana: In test · 13 reel, 0 outlier, 0 commenti-parola",
+      "Tartaruga: In test · 3 reel, 0 outlier, 0 commenti-parola",
+      "Pinguino: In test · 2 reel, 0 outlier, 0 commenti-parola",
+      "Mucca: In test · 1 reel, 0 outlier, 0 commenti-parola",
+      "Sorelle: In test · 1 reel, 0 outlier, 0 commenti-parola",
+      "Kitty: In test · 1 reel, 0 outlier, 0 commenti-parola"
+     ]
+    },
+    {
+     "nome": "Competitor",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "5 profili non leggibili (permesso Meta mancante)"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "popdisegno",
+   "tipo": "store",
+   "nome": "PopDisegno",
+   "sottotitolo": "popdisegno.art",
+   "stato": "giallo",
+   "allarmi": [
+    "🪦 Verso il kill: Disegna"
+   ],
+   "kpi": [
+    {
+     "l": "In coda",
+     "v": 31
+    },
+    {
+     "l": "Giorni",
+     "v": 3.1
+    },
+    {
+     "l": "Oggi",
+     "v": "3/10"
+    },
+    {
+     "l": "7 giorni",
+     "v": 20
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Contenuti",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "31 video pronti, 3.1 giorni di copertura",
+      "Prossimo: pd22_diretto_mix"
+     ]
+    },
+    {
+     "nome": "Pubblicazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "20 reel usciti in 7 giorni, 3 turni non andati",
+      "10 turni al giorno"
+     ],
+     "link": [
+      {
+       "t": "Ultimo reel · 12-05 11:30",
+       "u": "https://www.instagram.com/reel/DgkFlZmMfFb/"
+      }
+     ]
+    },
+    {
+     "nome": "Validazione",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "Disegna: Kill · 17 reel, 0 outlier, 0 commenti-parola"
+     ]
+    },
+    {
+     "nome": "Competitor",
+     "tipo": "operaio",
+     "stato": "giallo",
+     "righe": [
+      "2 profili non leggibili (permesso Meta mancante)"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "lobby",
+   "tipo": "lobby",
+   "nome": "Lobby",
+   "sottotitolo": "Approvazioni · Centrale",
+   "stato": "verde",
+   "allarmi": [],
+   "kpi": [],
+   "agenti": []
+  }
+ ]
+}
