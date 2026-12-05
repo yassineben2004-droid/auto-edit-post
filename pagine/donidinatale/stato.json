@@ -1151,6 +1151,18 @@
       "ora": "2026-12-05T12:56+01:00",
       "fb_link": "https://www.facebook.com/reel/1160496313035711",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-05 14:00": {
+      "esito": "pubblicato",
+      "id": "donidinatale-00105",
+      "file": "donidinatale-00105.mp4",
+      "media_id": "18121162091041565",
+      "link": "https://www.instagram.com/reel/DgkXMPEAM1r/",
+      "audio": "inserito: De-DMbQPfLZ.m4a",
+      "audio_id": null,
+      "audio_file": "De-DMbQPfLZ.m4a",
+      "ora": "2026-12-05T14:15+01:00",
+      "fb_errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '1496614409228449' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
     }
   },
   "usati": [
@@ -1237,7 +1249,8 @@
     "donidinatale-00096",
     "donidinatale-00102",
     "donidinatale-00103",
-    "donidinatale-00104"
+    "donidinatale-00104",
+    "donidinatale-00105"
   ],
   "scartati": {
     "donidinatale-00030": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
