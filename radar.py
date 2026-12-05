@@ -32,7 +32,7 @@ SEGNALI_NEGOZIO = re.compile(r"(tiktokmademebuyit|amazonfinds|founditonamazon|li
 
 def _ytdlp(url, n=30):
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--playlist-end", str(n), "-J", url],
-                       capture_output=True, text=True, timeout=240)
+                       capture_output=True, text=True, timeout=120)
     if r.returncode:
         raise RuntimeError((r.stderr.strip().splitlines() or ["yt-dlp non riuscito"])[-1][-160:])
     return json.loads(r.stdout).get("entries") or []
@@ -121,10 +121,14 @@ def radar(P, invia=True, adesso=None):
     tags_g = [tags[(giro * k + i) % len(tags)] for i in range(min(k, len(tags)))] if tags else []
     prof_g = [profili[(giro * 3 + i) % len(profili)] for i in range(min(3, len(profili)))] if profili else []
     video, errori, squadre = [], [], {}
-    for t in tags_g:
+    token = os.environ.get("APIFY_TOKEN") or json.loads(os.environ.get("SEGRETI", "{}") or "{}").get("APIFY_TOKEN")
+    for t in ([] if token else tags_g):    # con Apify gli hashtag li legge Apify (più affidabile)
         try:
             vv = tiktok_tag(t); video += vv; squadre.setdefault("Radar TikTok hashtag", []).append(f"#{t}: {len(vv)} video")
         except Exception as e:  # noqa: BLE001
+            if "No working app info" in str(e):   # TikTok blocca la lettura gratis degli hashtag: inutile insistere
+                squadre["Radar TikTok hashtag"] = ["TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"]
+                break
             errori.append(f"#{t}: {str(e)[:140]}")
     for p in prof_g:
         try:
@@ -132,7 +136,6 @@ def radar(P, invia=True, adesso=None):
         except Exception as e:  # noqa: BLE001
             errori.append(f"@{p}: {str(e)[:140]}")
     # Apify (facoltativo, con tetto mensile)
-    token = os.environ.get("APIFY_TOKEN") or json.loads(os.environ.get("SEGRETI", "{}") or "{}").get("APIFY_TOKEN")
     mese = adesso.strftime("%Y-%m")
     usati = storico["apify_mese"].get(mese, 0)
     if token and usati < cfg.get("apify_risultati_mese", 1500):
