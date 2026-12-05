@@ -181,6 +181,15 @@ def costruisci():
     if ric.get("aggiornato"):
         eventi.append({"t": str(ric["aggiornato"])[:16], "tipo": "errore" if r_err else "analisi", "agente": "Agente Ad Library", "piano": "ricerca",
                        "nome_piano": "Ricerca prodotto", "testo": f"Ad Library: {r_err[0]}" if r_err else f"{ric.get('annunci', 0)} annunci letti, {len(ric.get('store', []))} store"})
+    # profili analizzati su ordine dall'Ufficio
+    for md in sorted((PAGINE / "_scout" / "profili").glob("*.md")):
+        righe = md.read_text(encoding="utf-8").splitlines()
+        m = re.search(r"Analisi del (\d\d)/(\d\d)/(\d{4}) (\d\d:\d\d)", righe[1] if len(righe) > 1 else "")
+        if m:
+            t = datetime(int(m[3]), int(m[2]), int(m[1]), int(m[4][:2]), int(m[4][3:]), tzinfo=ZoneInfo("UTC")).astimezone(ZoneInfo("Europe/Rome"))
+            eventi.append({"t": t.strftime("%Y-%m-%dT%H:%M"), "tipo": "analisi", "agente": "Scout virale", "piano": "ricerca", "nome_piano": "Ricerca prodotto",
+                           "testo": righe[0].lstrip("# "),
+                           "link": f"https://github.com/yassineben2004-droid/auto-edit-post/blob/main/pagine/_scout/profili/{md.name}"})
     eventi.sort(key=lambda e: e["t"], reverse=True)
     for p in (direzione, ricerca, validaz, studio):
         p["eventi"] = [e for e in eventi if e.get("piano") == p["id"]][:10]

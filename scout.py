@@ -146,3 +146,44 @@ def una_volta_al_giorno(P):
     if f.exists() and json.loads(f.read_text())["aggiornato"][:10] == ora.strftime("%Y-%m-%d"):
         return
     scout(P)
+
+
+def profilo(P, utente, adesso=None):
+    """Ordine 'Analizza un profilo' dall'Ufficio: un solo profilo (IG o tiktok:nome), video degli ultimi 30 giorni.
+    Scrive pagine/_scout/profili/<nome>.md e lo aggiunge al registro dell'ufficio."""
+    adesso = adesso or datetime.now(timezone.utc)
+    utente = utente.strip().lstrip("@")
+    righe, errore = [], ""
+    try:
+        if utente.startswith("tiktok:"):
+            nome = utente[7:].lstrip("@")
+            video = [v for v in tiktok_di(nome) if v.get("view_count") is not None and v.get("timestamp")]
+            base = max(median(v["view_count"] for v in video), 1) if video else 1
+            for v in sorted(video, key=lambda v: -v["view_count"])[:12]:
+                righe.append(f"| {datetime.fromtimestamp(v['timestamp'], timezone.utc):%d/%m} | {v['view_count']:,} views | ×{v['view_count'] / base:.1f} | "
+                             f"{' '.join((v.get('title') or '').split())[:80].replace('|', '/')} | {v.get('url') or v.get('webpage_url') or ''} |")
+            testa = f"TikTok @{nome}: {len(video)} video letti, mediana {int(base):,} views"
+        else:
+            nome = utente
+            g = P.cfg_generale()
+            for n in P.elenco_pagine():
+                pag = P.cfg_pagina(n); tok = P.token_per(pag)
+                if tok and str(pag.get("ig_user_id", "")).isdigit():
+                    foll, posts = media_di(Meta(tok, g["api_version"]), str(pag["ig_user_id"]), nome)
+                    break
+            else:
+                raise RuntimeError("nessun token Meta disponibile")
+            video = [p for p in posts if p.get("media_type") == "VIDEO"]
+            base = max(median(map(punti, video)), 1) if video else 1
+            for p in sorted(video, key=lambda p: -punti(p))[:12]:
+                righe.append(f"| {p['timestamp'][8:10]}/{p['timestamp'][5:7]} | {p.get('like_count') or 0} like, {p.get('comments_count') or 0} comm. | "
+                             f"×{punti(p) / base:.1f} | {' '.join((p.get('caption') or '').split())[:80].replace('|', '/')} | {p.get('permalink', '')} |")
+            testa = f"Instagram @{nome}: {foll:,} follower, {len(video)} video letti"
+    except Exception as e:  # noqa: BLE001
+        nome, testa, errore = utente.replace("tiktok:", ""), f"Profilo {utente} non letto", str(e)[:300]
+    out = P.PAGINE / "_scout" / "profili"
+    out.mkdir(parents=True, exist_ok=True)
+    md = [f"# {testa}", f"Analisi del {adesso:%d/%m/%Y %H:%M} UTC (ordine dall'Ufficio). ×N = quante volte la mediana del profilo.", ""]
+    md += [f"Errore: {errore}"] if errore else ["| data | numeri | × | caption | link |", "|---|---|---|---|---|", *righe]
+    (out / f"{nome}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    print("\n".join(md))

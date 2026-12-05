@@ -570,6 +570,7 @@ def aggiungi(nome, cartelle, testi=None, ricerca_audio="", seed=None, quanti=Non
     pag, rng = cfg_pagina(nome), random.Random(seed)
     coda = leggi_coda(nome)
     gia = {r.get("origine") for r in coda}
+    gia_nomi = {Path(str(r.get("origine") or "")).name for r in coda}
     caps, tags = list(pag.get("caption") or []), pag.get("hashtag") or ""
     for t in testi or []:
         c, h = _captions_da_testi(t)
@@ -579,7 +580,8 @@ def aggiungi(nome, cartelle, testi=None, ricerca_audio="", seed=None, quanti=Non
     # alterna i video tra le cartelle (prodotti diversi non escono mai tutti di fila)
     pool = []
     for d in cartelle:
-        v = sorted(str(p.resolve()) for p in ([Path(d)] if Path(d).is_file() else Path(d).glob("*.mp4")) if str(p.resolve()) not in gia)
+        v = sorted(str(p.resolve()) for p in ([Path(d)] if Path(d).is_file() else Path(d).glob("*.mp4"))
+                   if str(p.resolve()) not in gia and p.name not in gia_nomi)
         if not pag.get("ordine_fisso"):      # ordine_fisso: true → escono in ordine di nome file
             rng.shuffle(v)
         else:
@@ -934,13 +936,14 @@ def main():
     sub = ap.add_subparsers(dest="cmd")
     e = sub.add_parser("esegui"); e.add_argument("--prova", action="store_true")
     sub.add_parser("pannello")
-    sub.add_parser("scout")
+    sc = sub.add_parser("scout"); sc.add_argument("--profilo", help="analizza un solo profilo (username IG o tiktok:username)")
     va = sub.add_parser("validazione"); va.add_argument("--senza-invio", action="store_true"); va.add_argument("--senza-statistiche", action="store_true")
     rc = sub.add_parser("ricerca"); rc.add_argument("--senza-invio", action="store_true")
     n = sub.add_parser("nuova"); n.add_argument("pagina"); n.add_argument("titolo", nargs="?", default="")
     a = sub.add_parser("aggiungi"); a.add_argument("pagina"); a.add_argument("cartelle", nargs="+")
     a.add_argument("--testi", nargs="*", default=[]); a.add_argument("--ricerca-audio", default="")
     a.add_argument("--quanti", type=int); a.add_argument("--seed", type=int)
+    a.add_argument("--ricarica", action="store_true", help="dopo l'aggiunta mette subito l'audio (ordine 'Ricarica la coda' dall'Ufficio)")
     sub.add_parser("cron")
     sub.add_parser("prossimo")
     su = sub.add_parser("subito"); su.add_argument("pagina"); su.add_argument("--prova", action="store_true")
@@ -960,7 +963,7 @@ def main():
         pannello()
     elif x.cmd == "scout":
         import scout
-        scout.scout(sys.modules[__name__])
+        scout.profilo(sys.modules[__name__], x.profilo) if x.profilo else scout.scout(sys.modules[__name__])
     elif x.cmd == "validazione":
         import validazione
         validazione.validazione(sys.modules[__name__], invia=not x.senza_invio, aggiorna_statistiche=not x.senza_statistiche)
@@ -971,6 +974,8 @@ def main():
         nuova(x.pagina, x.titolo)
     elif x.cmd == "aggiungi":
         aggiungi(x.pagina, x.cartelle, x.testi, x.ricerca_audio, x.seed, x.quanti)
+        if x.ricarica:
+            metti_audio(x.pagina)
     elif x.cmd == "subito":
         sys.exit(subito(x.pagina, x.prova))
     elif x.cmd == "cron":
