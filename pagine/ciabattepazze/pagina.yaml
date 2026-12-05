@@ -1,7 +1,7 @@
-# Pagina: Ciabatte Pazze
-nome: "Ciabatte Pazze"
+# Pagina: Soleo (ex Ciabatte Pazze, rebrand del 03/12/2026 — la cartella resta "ciabattepazze")
+nome: "Soleo"
 attiva: true
-ig_user_id: "17841414476658494"         # @ciabattepazze.it
+ig_user_id: "17841414476658494"         # profilo IG di Soleo (ex @ciabattepazze.it)
 token_env: TOKEN_META_STORE        # token del portafoglio Business del profilo personale (tutti gli store tranne PijamaMania)
 anche_nel_feed: true
 elimina_dopo: true                # cancella il video dopo averlo pubblicato
@@ -25,7 +25,7 @@ caption_cta:                       # caption = CTA diretta, per prodotto (prefis
   cr: "Link in Bio o Commenta CALDE per l'offerta delle ciabatte riscaldate 🔥🦶"
   altro: "Link in Bio o Commenta CIABATTE per l'offerta 🦶"
 
-hashtag: "#ciabattepazze #ciabatte #pantofole #regalodinatale #ideeregalo #regalodivertente #natale2026 #perte"
+hashtag: "#soleostore #ciabatte #pantofole #regalodinatale #ideeregalo #regalodivertente #natale2026 #perte"
 
 # Caption a rotazione (una diversa per ogni post, poi ricomincia)
 caption:
