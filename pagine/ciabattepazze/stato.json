@@ -2157,6 +2157,19 @@
       "ora": "2026-12-04T22:40+01:00",
       "fb_link": "https://www.facebook.com/reel/1205880778787349",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-05 08:15": {
+      "esito": "pubblicato",
+      "id": "ciabattepazze-00168",
+      "file": "ciabattepazze-00168.mp4",
+      "media_id": "18109508621649749",
+      "link": "https://www.instagram.com/reel/Dgjvsx5JAN8/",
+      "audio": "inserito: DfdTxVtAxLK.m4a",
+      "audio_id": null,
+      "audio_file": "DfdTxVtAxLK.m4a",
+      "ora": "2026-12-05T08:29+01:00",
+      "fb_link": "https://www.facebook.com/reel/1909670180466349",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -2317,7 +2330,8 @@
     "ciabattepazze-00142",
     "ciabattepazze-00166",
     "ciabattepazze-00143",
-    "ciabattepazze-00144"
+    "ciabattepazze-00144",
+    "ciabattepazze-00168"
   ],
   "scartati": {
     "ciabattepazze-00011": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
