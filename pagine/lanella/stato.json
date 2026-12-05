@@ -274,6 +274,17 @@
       "audio_file": "DetkbnLv9bW.m4a",
       "ora": "2026-12-05T13:31+01:00",
       "nota": "stato ripristinato a mano (salvataggio del bot rifiutato)"
+    },
+    "2026-12-05 15:00": {
+      "esito": "pubblicato",
+      "id": "lanella-00025",
+      "file": "lanella-00025.mp4",
+      "media_id": "18479931526189823",
+      "link": "https://www.instagram.com/reel/DgkiPvOtPJ2/",
+      "audio": "inserito: De9-6_5vUNU.m4a",
+      "audio_id": null,
+      "audio_file": "De9-6_5vUNU.m4a",
+      "ora": "2026-12-05T15:51+01:00"
     }
   },
   "usati": [
@@ -300,7 +311,8 @@
     "lanella-00021",
     "lanella-00022",
     "lanella-00023",
-    "lanella-00024"
+    "lanella-00024",
+    "lanella-00025"
   ],
   "scartati": {},
   "errori": {},
