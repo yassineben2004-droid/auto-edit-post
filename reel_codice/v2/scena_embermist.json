@@ -1,0 +1,97 @@
+{
+ "nome": "embermist_v2",
+ "durata": 12.3,
+ "fps": 30,
+ "clip_fps": 24,
+ "audio": "pagine/donidinatale/audio/embermist_natale.m4a",
+ "segmenti": [
+  {
+   "clip": "em_b1_spento",
+   "t0": 0.0,
+   "t1": 1.9,
+   "da_clip": 0.0,
+   "entrata": "punch",
+   "deriva": 1
+  },
+  {
+   "clip": "em_b2_tronchi",
+   "t0": 1.9,
+   "t1": 3.4,
+   "da_clip": 0.3,
+   "entrata": "whip",
+   "deriva": -1
+  },
+  {
+   "clip": "em_b3_acqua",
+   "t0": 3.4,
+   "t1": 4.9,
+   "da_clip": 0.3,
+   "entrata": "whip",
+   "deriva": 1
+  },
+  {
+   "clip": "em_b4_olio",
+   "t0": 4.9,
+   "t1": 6.45,
+   "da_clip": 0.3,
+   "entrata": "whip",
+   "deriva": -1,
+   "luce": 0.92
+  },
+  {
+   "clip": "em_b5_accende",
+   "t0": 6.45,
+   "t1": 8.45,
+   "da_clip": 0.2,
+   "entrata": "drop",
+   "deriva": 0
+  },
+  {
+   "clip": "em_b6_sera",
+   "t0": 8.45,
+   "t1": 9.95,
+   "da_clip": 0.3,
+   "entrata": "punch",
+   "deriva": 1
+  },
+  {
+   "clip": "em_b7_tazza",
+   "t0": 9.95,
+   "t1": 11.0,
+   "da_clip": 0.3,
+   "entrata": "punch",
+   "deriva": -1
+  },
+  {
+   "clip": "em_b8_macro",
+   "t0": 11.0,
+   "t1": 12.3,
+   "da_clip": 0.5,
+   "entrata": "punch",
+   "deriva": 0,
+   "velocita": 0.8
+  }
+ ],
+ "testi": [
+  {
+   "t0": 0.05,
+   "t1": 3.3,
+   "y": 0.6,
+   "testo": "NON fate vedere questo\na una mamma *fissata*\ncol Natale"
+  },
+  {
+   "t0": 6.5,
+   "t1": 9.9,
+   "y": 0.62,
+   "testo": "il *falò* che profuma\ndi Natale",
+   "passo": 0.12
+  }
+ ],
+ "fine": {
+  "t0": 11.1,
+  "brand": "Doni di Natale",
+  "sub": "Il falò di Babbo Natale per la sera più cozy dell'anno",
+  "cta": "Commenta FUOCO"
+ },
+ "pagina": "donidinatale"
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<!-- MOTORE REEL v2 — composizione in HTML, renderizzata fotogramma per fotogramma (render.py).
+     Livelli: clip vere (fotogrammi JPG) con color grade, zoom-punch e whip sui tagli a tempo di musica,
+     luce/grana/vignetta, testo stile TikTok che entra parola per parola, cartello finale col brand.
+     Tutto deterministico: window.vai(t, conTesto) disegna esattamente l'istante t. -->
+<style>
+@font-face{font-family:TT;src:url(../../fonts/TikTokSans-Bold.ttf);font-weight:700}
+@font-face{font-family:TT;src:url(../../fonts/TikTokSans-SemiBold.ttf);font-weight:600}
+html,body{margin:0;width:720px;height:1280px;overflow:hidden;background:#000}
+canvas{position:absolute;inset:0}
+#cap{position:absolute;left:36px;right:36px;text-align:center;font:700 47px/1.14 TT,sans-serif;color:#fff;letter-spacing:-.3px;
+  -webkit-text-stroke:9px #000;paint-order:stroke fill;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+#cap .w{display:inline-block;margin:0 .06em;transform-origin:50% 70%}
+#cap .k{color:#ffd93d}
+#fine{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;opacity:0}
+#fine .brand{font:700 64px/1 TT,sans-serif;color:#fff;letter-spacing:-1px;text-shadow:0 8px 40px rgba(255,170,60,.55)}
+#fine .sub{font:600 30px/1.2 TT,sans-serif;color:#ffe9c7;text-align:center;padding:0 60px}
+#fine .pill{font:700 40px/1 TT,sans-serif;color:#1b1206;background:linear-gradient(90deg,#ffd93d,#ffb347);padding:20px 34px;border-radius:999px;box-shadow:0 12px 50px rgba(255,180,60,.55)}
+#fine .bio{font:600 26px/1 TT,sans-serif;color:#fff;opacity:.85}
+</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<canvas id="fx" width="720" height="1280"></canvas>
+<div id="cap"></div>
+<div id="fine"><div class="brand"></div><div class="sub"></div><div class="pill"></div><div class="bio">Link in bio</div></div>
+<script>
+const S = window.SCENA;                       // iniettata da render.py
+const c = document.getElementById('c'), g = c.getContext('2d');
+const fx = document.getElementById('fx'), h = fx.getContext('2d');
+const W = 720, H = 1280, CLIP_FPS = S.clip_fps || 24;
+const ease = { out3: k => 1 - Math.pow(1 - k, 3), inout: k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2,
+  back: k => { const c1 = 1.9, c3 = c1 + 1; return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); } };
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+
+/* ---------- immagini (cache) ---------- */
+const cache = new Map();
+function img(src) {
+  if (cache.has(src)) return cache.get(src);
+  const p = new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = src; });
+  cache.set(src, p); if (cache.size > 120) cache.delete(cache.keys().next().value);
+  return p;
+}
+const fotogramma = (seg, t) => {
+  const loc = seg.da_clip + (t - seg.t0) * (seg.velocita || 1);
+  const n = Math.max(1, Math.min(seg.n_fotogrammi, Math.floor(loc * CLIP_FPS) + 1));
+  return `fotogrammi/${seg.clip}/${String(n).padStart(4, '0')}.jpg`;
+};
+
+/* ---------- grana (pre-calcolata, cambia ogni fotogramma) ---------- */
+const grane = [...Array(6)].map((_, k) => { const o = document.createElement('canvas'); o.width = o.height = 256;
+  const x = o.getContext('2d'), d = x.createImageData(256, 256); let s = 1234 + k * 99;
+  for (let i = 0; i < d.data.length; i += 4) { s = (s * 16807) % 2147483647; const v = s % 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 18; }
+  x.putImageData(d, 0, 0); return o; });
+
+/* ---------- testo parola per parola ---------- */
+const cap = document.getElementById('cap');
+let capCorrente = null;
+function testo(t, on) {
+  const tx = on ? S.testi.find(x => t >= x.t0 && t < x.t1) : null;
+  if (!tx) { cap.innerHTML = ''; capCorrente = null; return; }
+  if (capCorrente !== tx) {
+    capCorrente = tx;
+    cap.style.top = (tx.y || .6) * H + 'px';
+    cap.innerHTML = tx.testo.split('\n').map(r => r.split(' ').map(w => {
+      const k = /^\*.*\*$/.test(w); return `<span class="w${k ? ' k' : ''}">${(k ? w.slice(1, -1) : w).replace(/&/g, '&amp;').replace(/</g, '&lt;')}</span>`;
+    }).join(' ')).join('<br>');
+  }
+  const ws = cap.querySelectorAll('.w'), passo = tx.passo || .09;
+  ws.forEach((w, i) => {
+    const k = cl((t - tx.t0 - i * passo) / .22);
+    w.style.opacity = k > 0 ? 1 : 0;
+    w.style.transform = `translateY(${(1 - ease.out3(k)) * 26}px) scale(${.6 + .4 * ease.back(k)})`;
+  });
+  // piccolo "respiro" sulle battute, uscita veloce
+  const out = cl((tx.t1 - t) / .12);
+  cap.style.opacity = out;
+}
+
+/* ---------- disegno di un istante ---------- */
+window.vai = async (t, conTesto) => {
+  const segs = S.segmenti, i = Math.max(0, segs.findIndex(s => t >= s.t0 && t < s.t1));
+  const seg = segs[i] || segs[segs.length - 1];
+  const im = await img(fotogramma(seg, t));
+  const dt = t - seg.t0, dur = seg.t1 - seg.t0;
+  // camera: punch all'ingresso del taglio (sul beat), poi deriva lenta
+  let z = 1.04 + .05 * (dt / dur);
+  if (seg.entrata === 'punch') z += .16 * (1 - ease.out3(cl(dt / .28)));
+  if (seg.entrata === 'drop') z += .32 * (1 - ease.out3(cl(dt / .4)));
+  let ox = (seg.deriva || 0) * 22 * (dt / dur - .5), blur = 0;
+  if (seg.entrata === 'whip' && dt < .16) { const k = 1 - dt / .16; ox += k * 260 * (i % 2 ? -1 : 1); blur = 14 * k; }
+  const shake = seg.entrata === 'drop' && dt < .35 ? (1 - dt / .35) * 9 : 0;
+  ox += shake * Math.sin(t * 91); const oy = shake * Math.cos(t * 77);
+  g.save();
+  g.filter = `contrast(1.07) saturate(1.14) brightness(${seg.luce || 1})${blur ? ` blur(${blur}px)` : ''}`;
+  g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+  g.translate(W / 2 + ox, H / 2 + oy); g.scale(z, z);
+  g.drawImage(im, -W / 2, -H / 2, W, H);
+  if (Math.abs(ox) > 1) g.drawImage(im, -W / 2 - Math.sign(ox) * W, -H / 2, W, H);   // whip: niente bordi vuoti
+  g.restore();
+  // effetti: flash sul taglio, luce calda, vignetta, grana
+  h.clearRect(0, 0, W, H);
+  const fl = seg.entrata === 'drop' ? cl(1 - dt / .18) : seg.entrata === 'punch' ? cl(1 - dt / .1) * .55 : 0;
+  if (fl > 0) { h.fillStyle = `rgba(255,244,225,${fl})`; h.fillRect(0, 0, W, H); }
+  const lk = h.createRadialGradient(W * (.15 + .1 * Math.sin(t * .7)), H * .12, 10, W * .2, H * .15, H * .7);
+  lk.addColorStop(0, `rgba(255,170,80,${.16 + .05 * Math.sin(t * 1.3)})`); lk.addColorStop(1, 'rgba(255,170,80,0)');
+  h.fillStyle = lk; h.fillRect(0, 0, W, H);
+  const vg = h.createRadialGradient(W / 2, H * .48, H * .28, W / 2, H * .5, H * .78);
+  vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.5)');
+  h.fillStyle = vg; h.fillRect(0, 0, W, H);
+  h.globalCompositeOperation = 'overlay';
+  const gr = grane[Math.floor(t * 24) % grane.length];
+  for (let y = 0; y < H; y += 256) for (let x = 0; x < W; x += 256) h.drawImage(gr, x, y);
+  h.globalCompositeOperation = 'source-over';
+  // cartello finale
+  const F = S.fine, fine = document.getElementById('fine');
+  if (F && t >= F.t0) {
+    const k = ease.out3(cl((t - F.t0) / .35));
+    if (conTesto) { h.fillStyle = `rgba(12,6,2,${.62 * k})`; h.fillRect(0, 0, W, H); }
+    fine.style.opacity = k; fine.style.transform = `scale(${.94 + .06 * k})`;
+    if (conTesto) {
+      fine.querySelector('.brand').textContent = F.brand; fine.querySelector('.sub').textContent = F.sub;
+      const p = fine.querySelector('.pill'); p.textContent = F.cta; p.style.transform = `scale(${1 + .045 * Math.sin((t - F.t0) * 7)})`;
+    } else fine.style.opacity = 0;
+  } else fine.style.opacity = 0;
+  testo(t, conTesto && !(F && t >= F.t0));
+};
+window.pronto = true;
+</script></body></html>
