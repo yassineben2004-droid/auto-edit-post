@@ -75,12 +75,18 @@ def store(nome, adesso, validazione, scout):
             allarmi.append({"kill": "🪦 Verso il kill", "store": "🛒 Pronto per lo store", "scala": "🚀 Pronto per scalare"}[p["verdetto"]]
                            + f": {p['prodotto'].title()}")
     sc = scout.get(nome, {})
+    eventi = [{"t": (v.get("ora") or k.replace(" ", "T"))[:16], "tipo": "reel", "agente": "Pubblicazione",
+               "testo": f"Reel pubblicato ({v.get('id', '')})", "link": v.get("link")} for k, v in ok[-8:]]
+    eventi += [{"t": str(e.get("quando", ""))[:16], "tipo": "errore", "agente": "Pubblicazione",
+                "testo": f"Turno {k[11:]} non uscito: {_errore_meta(e.get('errore'))}"} for k, lst in (st.get("errori") or {}).items()
+               for e in lst[-1:] if str(e.get("quando", ""))[:16] >= (adesso - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M")]
+    eventi.sort(key=lambda e: e["t"], reverse=True)
     stato = "rosso" if errore_recente or copertura < 1 else "giallo" if allarmi else "verde"
     ETI = {"scala": "Scala", "store": "Apri store", "kill": "Kill", "continua_esteso": "Continua fino a 25",
            "continua": "In test", "dati_mancanti": "Senza numeri"}
     return {
         "id": nome, "tipo": "store", "nome": pag.get("nome", nome), "sottotitolo": (pag.get("risposte") or {}).get("sito") or "senza sito",
-        "stato": stato, "allarmi": allarmi,
+        "stato": stato, "allarmi": allarmi, "eventi": eventi[:10],
         "kpi": [{"l": "In coda", "v": len(pronti)}, {"l": "Giorni", "v": copertura}, {"l": "Oggi", "v": f"{oggi_ok}/{len(orari)}"},
                 {"l": "7 giorni", "v": len(ok)}],
         "agenti": [
@@ -165,7 +171,21 @@ def costruisci():
                      "Statistiche": [f"Aggiornate {str(val.get('aggiornato', 'mai'))[:16].replace('T', ' ')}",
                                      "Views non disponibili: si misura sui like" if any(p.get("metrica") == "like" for p in validazione) else "Misura sulle views"]})
     studio = fisso("studio", "verde", [], [{"l": "Video pronti", "v": pronti}, {"l": "Crediti usati", "v": 0}], {})
-    out = {"generato": adesso.strftime("%Y-%m-%dT%H:%M"),
+    eventi = [dict(e, piano=s["id"], nome_piano=s["nome"]) for s in stores for e in s["eventi"]]
+    if val.get("aggiornato"):
+        eventi.append({"t": str(val["aggiornato"])[:16], "tipo": "analisi", "agente": "Agente validazione", "piano": "validazione",
+                       "nome_piano": "Validazione", "testo": f"Valutati {len(validazione)} prodotti: {conta['kill']} verso il kill, {conta['store']} store, {conta['scala']} scala"})
+    if scout.get("aggiornato"):
+        eventi.append({"t": str(scout["aggiornato"]).replace(" ", "T")[:16], "tipo": "analisi", "agente": "Scout virale", "piano": "ricerca",
+                       "nome_piano": "Ricerca prodotto", "testo": f"Giro dello scout: {len(sc_top)} video sopra la media, {sc_err} profili non letti"})
+    if ric.get("aggiornato"):
+        eventi.append({"t": str(ric["aggiornato"])[:16], "tipo": "errore" if r_err else "analisi", "agente": "Agente Ad Library", "piano": "ricerca",
+                       "nome_piano": "Ricerca prodotto", "testo": f"Ad Library: {r_err[0]}" if r_err else f"{ric.get('annunci', 0)} annunci letti, {len(ric.get('store', []))} store"})
+    eventi.sort(key=lambda e: e["t"], reverse=True)
+    for p in (direzione, ricerca, validaz, studio):
+        p["eventi"] = [e for e in eventi if e.get("piano") == p["id"]][:10]
+    direzione["eventi"] = [e for e in eventi if e["tipo"] == "errore"][:10]
+    out = {"generato": adesso.strftime("%Y-%m-%dT%H:%M"), "eventi": eventi[:40],
            "piani": [{"id": f"cantiere-{i}", "tipo": "cantiere", "nome": c["nome"], "sottotitolo": c["sottotitolo"], "stato": "grigio",
                       "allarmi": [], "kpi": [], "agenti": []} for i, c in enumerate(cfg.get("in_costruzione", []))]
                     + [direzione, ricerca, validaz, studio] + stores
