@@ -1,0 +1,8 @@
+{
+ "aggiornato": "2026-12-05T03:10:38.802887+00:00",
+ "annunci": 0,
+ "store": [],
+ "errori": [
+  "«pagamento alla consegna»: HTTP 400: {\"message\": \"Application does not have permission for this action\", \"type\": \"OAuthException\", \"code\": 10, \"error_subcode\": 2332002, \"is_transient\": false, \"error_user_title\": \"Autorizzazione e accesso necessari"
+ ]
+}
