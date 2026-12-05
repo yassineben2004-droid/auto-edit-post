@@ -1,0 +1,44 @@
+# RADAR PRODOTTI (radar.py) — la squadra della Ricerca prodotto. Gira da sola ogni 3 ore dentro il bot.
+# Ogni giro lavora "per_giro" hashtag diversi (rotazione): in un giorno copre tutta la lista.
+
+hashtag_tiktok:
+  # broad: dove escono i prodotti virali
+  - tiktokmademebuyit
+  - amazonfinds
+  - founditonamazon
+  - viralproducts
+  - gadgets
+  - homefinds
+  - kitchengadgets
+  - giftideas
+  # italiano
+  - amazonitalia
+  - regaloperfetto
+  - ideeregalo
+  - cosechenonsapevidiavere
+  - gadgetutili
+  - casa
+  # nicchie con pubblico appassionato (metodo Mani + TTPAnt)
+  - catsoftiktok
+  - doglover
+  - crochet
+  - lashextensions
+  - nurselife
+  - gymtok
+  - momlife
+  - carinterior
+  - campervan
+  - christmasgifts
+
+# profili TikTok in più da tenere d'occhio (oltre ai competitor di scout.yaml). Solo username, senza @.
+profili_tiktok: []
+
+# Apify (facoltativo): serve il secret APIFY_TOKEN su GitHub. Piano gratis = 5 $ al mese.
+# Tetto prudente di risultati al mese per restare nel gratis (TikTok gratuito + Instagram a pagamento per risultato).
+hashtag_instagram: [tiktokmademebuyit, amazonfinds, gadget, ideeregalo, catsofinstagram]
+apify_per_giro: 15
+apify_risultati_mese: 1500
+
+per_giro: 6           # hashtag TikTok per giro (ogni 3 ore → ~48 al giorno, la lista gira tutta)
+soglia_caldo: 70      # da questo punteggio in su il video va all'Ufficio come "prodotto caldo" (con notifica)
+proposte_max: 3       # proposte al massimo per giro

@@ -336,6 +336,12 @@ def esegui(prova=False, adesso=None):
             validazione.una_volta_al_giorno(sys.modules[__name__])
         except Exception as e:  # noqa: BLE001
             print(f"validazione non riuscita: {str(e)[:200]}")
+        # radar prodotti (squadra della Ricerca), un giro ogni 3 ore: mai bloccante
+        try:
+            import radar
+            radar.forse(sys.modules[__name__])
+        except Exception as e:  # noqa: BLE001
+            print(f"radar non riuscito: {str(e)[:200]}")
         # dati dell'app Ufficio (pijamamania.it/ufficio): veloce, scrive solo se è cambiato qualcosa
         try:
             import importlib.util
@@ -938,6 +944,7 @@ def main():
     sub.add_parser("pannello")
     sc = sub.add_parser("scout"); sc.add_argument("--profilo", help="analizza un solo profilo (username IG o tiktok:username)")
     va = sub.add_parser("validazione"); va.add_argument("--senza-invio", action="store_true"); va.add_argument("--senza-statistiche", action="store_true")
+    ra = sub.add_parser("radar"); ra.add_argument("--senza-invio", action="store_true")
     rc = sub.add_parser("ricerca"); rc.add_argument("--senza-invio", action="store_true")
     n = sub.add_parser("nuova"); n.add_argument("pagina"); n.add_argument("titolo", nargs="?", default="")
     a = sub.add_parser("aggiungi"); a.add_argument("pagina"); a.add_argument("cartelle", nargs="+")
@@ -967,6 +974,9 @@ def main():
     elif x.cmd == "validazione":
         import validazione
         validazione.validazione(sys.modules[__name__], invia=not x.senza_invio, aggiorna_statistiche=not x.senza_statistiche)
+    elif x.cmd == "radar":
+        import radar
+        radar.radar(sys.modules[__name__], invia=not x.senza_invio)
     elif x.cmd == "ricerca":
         import ricerca
         ricerca.ricerca(sys.modules[__name__], invia=not x.senza_invio)

@@ -15,6 +15,10 @@ ricerca:
   nome: Ricerca prodotto
   sottotitolo: Nuovi prodotti da testare
   agenti:
+    - {nome: Radar TikTok hashtag, compito: "Ogni 3 ore scorre gli hashtag dei prodotti virali e delle nicchie", tipo: operaio}
+    - {nome: Radar TikTok profili, compito: "Video dei competitor e degli account 'finds' che battono la loro media", tipo: operaio}
+    - {nome: Radar Apify, compito: "TikTok + Instagram hashtag via Apify, entro il piano gratis", tipo: operaio}
+    - {nome: Trend, compito: "Hashtag che crescono giorno per giorno: nicchia o broad", tipo: operaio}
     - {nome: Agente Ad Library, compito: "Annunci attivi in Italia da 30+ giorni = prodotti che vendono", tipo: operaio}
     - {nome: Scout virale, compito: "Video dei competitor sopra la loro media (IG + TikTok)", tipo: operaio}
     - {nome: Analista prodotto, compito: "Scheda Mani + TTPAnt sui prodotti approvati", tipo: cervello}

@@ -116,6 +116,7 @@ def costruisci():
     val = _json("_validazione/report.json")
     scout = _json("_scout/report.json")
     ric = _json("_ricerca/report.json")
+    rad = _json("_ricerca/radar.json")
     validazione = val.get("prodotti", [])
     attive, pausa = [], []
     for y in sorted(PAGINE.glob("*/pagina.yaml")):
@@ -151,13 +152,21 @@ def costruisci():
     ricerca = fisso("ricerca", "rosso" if r_err else "giallo" if sc_err else "verde",
                     ([f"Ad Library: {r_err[0]} — serve la verifica dell'identità su facebook.com/ads/library/api"] if r_err else [])
                     + ([f"Scout: {sc_err} profili Instagram non leggibili"] if sc_err else []),
-                    [{"l": "Annunci letti", "v": ric.get("annunci", 0)}, {"l": "Store trovati", "v": len(ric.get("store", []))},
-                     {"l": "Video virali", "v": len(sc_top)}, {"l": "Errori", "v": len(r_err) + sc_err}],
+                    [{"l": "Video letti", "v": rad.get("video_letti", 0)}, {"l": "Caldi", "v": sum(v["punti"] >= rad.get("soglia", 70) for v in rad.get("caldi", []))},
+                     {"l": "Trend", "v": len(rad.get("trend", []))}, {"l": "Errori", "v": len(r_err) + sc_err + len(rad.get("errori", []))}],
                     {"Agente Ad Library": [f"{s['punteggio']} pt · {s['pagina']} · {s['annunci']} ads · {s['giorni_max']} gg" for s in ric.get("store", [])[:5]]
                                           or ([f"Bloccato: {r_err[0]}"] if r_err else ["Primo giro domani mattina"]),
                      "Scout virale": [f"{n}: @{r['profilo']} ×{r['x']}" for n, r in sc_top[:5]] or [f"Niente sopra la media · aggiornato {str(scout.get('aggiornato', 'mai'))[:16]}"],
-                     "Analista prodotto": ["Compila la scheda quando approvi un GO nella Centrale"]},
-                    {"Agente Ad Library": [{"t": s["pagina"], "u": s["link"][0]} for s in ric.get("store", [])[:5] if s.get("link")],
+                     "Analista prodotto": ["Compila la scheda quando approvi un GO nella Centrale"],
+                     "Radar TikTok hashtag": (rad.get("squadre", {}).get("Radar TikTok hashtag") or ["Primo giro entro 3 ore"])
+                                             + [f"{v['punti']} pt · {v['views']:,} views · {v['testo'][:50]}" for v in rad.get("caldi", [])[:4] if v["fonte"].startswith("#")],
+                     "Radar TikTok profili": (rad.get("squadre", {}).get("Radar TikTok profili") or ["In attesa del giro"])
+                                             + [f"{v['punti']} pt · @{v['autore']} ×{v.get('x_profilo')}" for v in rad.get("caldi", []) if v["fonte"].startswith("@")][:3],
+                     "Radar Apify": rad.get("squadre", {}).get("Radar Apify") or ["In attesa del giro"],
+                     "Trend": [f"#{t['tag']} · {'nuovo' if t['crescita'] is None else ('+' if t['crescita'] >= 0 else '') + str(t['crescita']) + '%'} · {t['tipo']}" for t in rad.get("trend", [])[:6]]
+                              or ["Servono almeno 2 giorni di dati per vedere la crescita"]},
+                    {"Radar TikTok hashtag": [{"t": f"{v['punti']} pt · {v['views']:,}", "u": v["link"]} for v in rad.get("caldi", [])[:5] if v.get("link")],
+                     "Agente Ad Library": [{"t": s["pagina"], "u": s["link"][0]} for s in ric.get("store", [])[:5] if s.get("link")],
                      "Scout virale": [{"t": f"@{r['profilo']} ×{r['x']}", "u": r["link"]} for _, r in sc_top[:5]]})
     # Validazione
     conta = {k: sum(p["verdetto"] == k for p in validazione) for k in ("kill", "store", "scala", "continua", "continua_esteso", "dati_mancanti")}
@@ -178,6 +187,12 @@ def costruisci():
     if scout.get("aggiornato"):
         eventi.append({"t": str(scout["aggiornato"]).replace(" ", "T")[:16], "tipo": "analisi", "agente": "Scout virale", "piano": "ricerca",
                        "nome_piano": "Ricerca prodotto", "testo": f"Giro dello scout: {len(sc_top)} video sopra la media, {sc_err} profili non letti"})
+    if rad.get("aggiornato"):
+        caldi = [v for v in rad.get("caldi", []) if v["punti"] >= rad.get("soglia", 70)]
+        eventi.append({"t": datetime.fromisoformat(rad["aggiornato"]).astimezone(ZoneInfo("Europe/Rome")).strftime("%Y-%m-%dT%H:%M"),
+                       "tipo": "analisi", "agente": "Radar", "piano": "ricerca", "nome_piano": "Ricerca prodotto",
+                       "testo": f"Radar giro {rad.get('giro')}: {rad.get('video_letti', 0)} video letti, {len(caldi)} caldi"
+                                + (f" — il top: {caldi[0]['testo'][:40]}" if caldi else ""), "link": caldi[0]["link"] if caldi else None})
     if ric.get("aggiornato"):
         eventi.append({"t": str(ric["aggiornato"])[:16], "tipo": "errore" if r_err else "analisi", "agente": "Agente Ad Library", "piano": "ricerca",
                        "nome_piano": "Ricerca prodotto", "testo": f"Ad Library: {r_err[0]}" if r_err else f"{ric.get('annunci', 0)} annunci letti, {len(ric.get('store', []))} store"})
