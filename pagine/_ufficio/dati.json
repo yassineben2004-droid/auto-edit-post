@@ -1,8 +1,17 @@
 {
- "generato": "2026-12-05T22:39",
+ "generato": "2026-12-05T23:41",
  "eventi": [
   {
-   "t": "2026-12-05T22:38",
+   "t": "2026-12-05T23:41",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 4: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-05T23:40",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 22:30 non uscito: permesso Meta mancante",
@@ -88,15 +97,6 @@
    "link": "https://www.instagram.com/reel/DglGMfzq8xt/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2026-12-05T20:36",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 3: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-05T20:35",
@@ -508,7 +508,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T22:38",
+     "t": "2026-12-05T23:40",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante",
@@ -732,9 +732,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -791,12 +791,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T20:36",
+     "t": "2026-12-05T23:41",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 3: 75 video letti, 0 caldi",
+     "testo": "Radar giro 4: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1604,7 +1604,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-05T22:38",
+     "t": "2026-12-05T23:40",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante"

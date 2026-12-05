@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 05/12/2026 22:39
+Aggiornato: 05/12/2026 23:41
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 19 pubblicati, 1 saltati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 18 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 11 | 2.8 gg | dom 08:15 | 12-05 21:00 ✅ | 24 pubblicati, 4 saltati |
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 4 | 0.4 gg | dom 08:15 | 12-05 22:15 ✅ | 53 pubblicati, 14 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 15 | 1.5 gg | dom 08:15 | 12-05 22:15 ✅ | 47 pubblicati, 15 saltati |
@@ -21,7 +21,7 @@ Aggiornato: 05/12/2026 22:39
 - **Doni di Natale** turno 2026-12-05 14:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1496614409228449' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (11 video ≈ 1.1 giorni)
-- **PijamaMania** turno 2026-12-05 22:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "ANG
+- **PijamaMania** turno 2026-12-05 22:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Asu
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
