@@ -1043,3 +1043,14 @@ reel:
     cta_posizione: 0.58
     cta_secondi: 3.0
     pezzi: *id001
+  - nome: lfk06_momento_luce
+    testo: "A ogni mamma serve un momento di luce così ✝️✨"
+    posizione: 0.58
+    cta: "Commenta AMEN se la vuoi 🙏"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+      - lf_n1_mamma_telecomando 0 3.0
+      - lf_n2_croce_accesa 0 3.0
+      - m2_resurrezione 1 2.5
+      - m3_nativita 2 4.04

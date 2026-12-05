@@ -1728,3 +1728,28 @@ reel:
     cta_posizione: 0.38
     cta_secondi: 3.0
     pezzi: *id001
+
+  - nome: msv01_non_dirlo_mamma
+    testo: "Non dirlo a mamma: è il suo regalo di Natale 🤫"
+    posizione: 0.42
+    pezzi:
+      - ../ciabattepazze_massaggio/05_figlio_nasconde 0 3.0
+      - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
+      - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
+      - ../ciabattepazze_massaggio/06_mamma_caffe_ride 0 3.0
+
+  - nome: crv01_prese_per_me
+    posizione: 0.32
+    stile: tiktok
+    testi_scene:
+      - "Le avevo prese per me. Adesso le ha mia madre 😂"
+      - "Commenta CALDE se ne vuoi un paio! 🔥🎄"
+      - "Commenta CALDE se ne vuoi un paio! 🔥🎄"
+      - "Commenta CALDE se ne vuoi un paio! 🔥🎄"
+      - "Commenta CALDE se ne vuoi un paio! 🔥🎄"
+    pezzi:
+      - ../ciabattepazze_snug/s1_caffe_cade 0 3.04
+      - ../ciabattepazze_snug/s2_apre_scatola 1 3
+      - ../ciabattepazze_snug/s3_infila 0 1.8
+      - ../ciabattepazze_snug/s4_bottone 0 1.5
+      - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
