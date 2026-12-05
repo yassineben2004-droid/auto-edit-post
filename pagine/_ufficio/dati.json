@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-05T12:58",
+ "generato": "2026-12-05T13:16",
  "eventi": [
   {
    "t": "2026-12-05T11:59",
@@ -404,7 +404,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 232
+     "v": 231
     },
     {
      "l": "Allarmi",
@@ -450,7 +450,7 @@
       "Doni di Natale: 41 reel in 7 giorni",
       "Lanella: 22 reel in 7 giorni",
       "Luce di Fede: 25 reel in 7 giorni",
-      "PijamaMania: 57 reel in 7 giorni",
+      "PijamaMania: 56 reel in 7 giorni",
       "PopDisegno: 20 reel in 7 giorni"
      ],
      "link": []
@@ -1469,7 +1469,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "56 reel usciti in 7 giorni, 13 turni non andati",
+      "56 reel usciti in 7 giorni, 12 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
