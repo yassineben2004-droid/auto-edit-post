@@ -1487,3 +1487,367 @@ reel:
     - rib_02_vicina 0 3
     - rib_01_appende 0 3
     - rib_03_acceso 0 3
+
+
+  # ---- 05/12/2026: ricarica coda, 24 varianti 0 crediti (format Top 3, risposta a commento, pensano vs vendiamo, regalo con storia) ----
+  - nome: dnz01_top3
+    testo: 'Top 3 regali per chi ama il Natale:
+  
+      numero 1 👇🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi:
+    - h1_caffe 0 5.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.6
+    - s6_poltrona 0 1.6
+  - nome: dnz02_pensano
+    testo: 'Cosa pensa la gente che vendiamo 🤔
+  
+      vs cosa vendiamo davvero 🎅'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxfzLtKSwL.m4a
+    pezzi:
+    - h2_svenimento 0.6 5.0 1.1
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.8
+    - s6_poltrona 0 1.6
+  - nome: dnz03_rispondo
+    testo: 'Rispondo a chi mi ha chiesto
+  
+      dove l''ho preso 👇🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfZ_7-fJC7N.m4a
+    pezzi:
+    - s4_nonni 0 1.4
+    - s2_stende 0.2 2.8
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 2.0
+    - s6_poltrona 0 1.6
+    - s4_nonni 1.4 3.04
+  - nome: dnz04_suocera
+    testo: 'Mia suocera ha chiesto
+  
+      chi ha addobbato il divano 😂'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: De-DMbQPfLZ.m4a
+    pezzi:
+    - dn_bimbi_porta 0 3.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 1.6
+    - dn_bimbi_saltano 0 3.0
+  - nome: dnz05_coperta
+    testo: 'Pensavo fosse una coperta normale…
+  
+      poi l''ho aperta 😳🎅'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DemuZChuX50.m4a
+    pezzi:
+    - h1_caffe 0 5.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.6
+    - s6_poltrona 0 1.6
+  - nome: dnz06_mamma
+    testo: 'Quando la mamma dice
+  
+      «quest''anno niente decorazioni» 😂'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfN_bzwinf5.m4a
+    pezzi:
+    - h2_svenimento 0.6 5.0 1.1
+    - s3_sistema 0 2.0
+    - s4_nonni 0 2.6
+    - s5_divano_largo 0 1.8
+    - s6_poltrona 0 1.6
+  - nome: dnz07_nonni
+    testo: 'Il divano dei nonni
+  
+      prima e dopo 🥹🎄'
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: Dfv1Hs6umL4.m4a
+    pezzi:
+    - s4_nonni 0 1.4
+    - s2_stende 0.2 2.8
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 2.0
+    - s6_poltrona 0 1.6
+    - s4_nonni 1.4 3.04
+  - nome: dnz08_vigilia
+    testo: Salotto pronto per la Vigilia ✅🎄
+    posizione: 0.6
+    cta: Commenta NATALE se lo vuoi 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi:
+    - dn_bimbi_porta 0 3.0
+    - s2_stende 0 2.8
+    - s3_sistema 0 2.0
+    - s5_divano_largo 0 1.6
+    - dn_bimbi_saltano 0 3.0
+  - nome: emz01_freddo
+    testo: 'Il regalo per chi ha freddo
+  
+      anche a Natale 🔥☕'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_a1_spento 0 4.2
+    - em_a2_acqua 0.3 1.7
+    - em_a3_olio 0.3 1.7
+    - em_a4_accende 0.2 2.2
+    - em_a5_sera 0.3 1.9
+    - em_a6_coppia 0.3 1.9
+    - em_a7_macro 0.5 2.3
+  - nome: emz02_top3
+    testo: 'Top 3 regali cozy di Natale:
+  
+      numero 1 🔥'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_b1_spento 0 1.8
+    - em_b2_tronchi 0.3 1.7
+    - em_b3_acqua 0.3 1.7
+    - em_b4_olio 0.3 1.7
+    - em_b5_accende 0.2 2.2
+    - em_b6_sera 0.3 1.9
+    - em_b7_tazza 0.3 1.7
+    - em_b8_macro 0.5 2.1
+  - nome: emz03_camino
+    testo: 'Non è un camino vero…
+  
+      ma nessuno se n''è accorto 😂🔥'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_a1_spento 0 4.2
+    - em_a2_acqua 0.3 1.7
+    - em_a3_olio 0.3 1.7
+    - em_a4_accende 0.2 2.2
+    - em_a5_sera 0.3 1.9
+    - em_a6_coppia 0.3 1.9
+    - em_a7_macro 0.5 2.3
+  - nome: emz04_marito
+    testo: 'Mio marito pensava
+  
+      fosse un camino vero 😳🔥'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_b1_spento 0 1.8
+    - em_b2_tronchi 0.3 1.7
+    - em_b3_acqua 0.3 1.7
+    - em_b4_olio 0.3 1.7
+    - em_b5_accende 0.2 2.2
+    - em_b6_sera 0.3 1.9
+    - em_b7_tazza 0.3 1.7
+    - em_b8_macro 0.5 2.1
+  - nome: emz05_rispondo
+    testo: 'Rispondo a chi mi ha chiesto
+  
+      cos''è quel fuoco 👇🔥'
+    posizione: 0.6
+    cta: Commenta FUOCO se lo vuoi 🔥
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: embermist_natale.m4a
+    pezzi:
+    - em_a1_spento 0 4.2
+    - em_a2_acqua 0.3 1.7
+    - em_a3_olio 0.3 1.7
+    - em_a4_accende 0.2 2.2
+    - em_a5_sera 0.3 1.9
+    - em_a6_coppia 0.3 1.9
+    - em_a7_macro 0.5 2.3
+  - nome: stampz01_rispondo
+    testo: 'Rispondo a chi mi ha chiesto
+  
+      come stampo le foto 👇📸'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: stampa_voce_A.m4a
+    pezzi:
+    - stamp_01_reveal 0 2.5
+    - stamp_02_cassetto 0 2.5
+    - stamp_03_aggancia 0 2.3
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 1.9
+  - nome: stampz02_top3
+    testo: 'Top 3 regali per i nonni:
+  
+      numero 1 📸🎄'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: De-DMbQPfLZ.m4a
+    pezzi:
+    - stamp_06_hook 0 2.4
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 3.0
+    - stamp_07_pacco 0 3.0
+  - nome: stampz03_telefono
+    testo: 'Le foto di quest''anno
+  
+      non restano nel telefono 🥹'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: stampa_voce_A.m4a
+    pezzi:
+    - stamp_01_reveal 0 2.5
+    - stamp_02_cassetto 0 2.5
+    - stamp_03_aggancia 0 2.3
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 1.9
+  - nome: stampz04_vale
+    testo: 'Il regalo che costa poco
+  
+      ma vale tantissimo 🥹📸'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfN_bzwinf5.m4a
+    pezzi:
+    - stamp_06_hook 0 2.4
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 3.0
+    - stamp_07_pacco 0 3.0
+  - nome: stampz05_pianto
+    testo: 'Mia mamma ha pianto
+  
+      all''ultima foto 😭📸'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: stampa_voce_A.m4a
+    pezzi:
+    - stamp_01_reveal 0 2.5
+    - stamp_02_cassetto 0 2.5
+    - stamp_03_aggancia 0 2.3
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 1.9
+  - nome: stampz06_maestra
+    testo: 'Regalo per la maestra:
+  
+      RISOLTO ✅📸'
+    posizione: 0.6
+    cta: Commenta STAMPA per il link 🔗
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi:
+    - stamp_06_hook 0 2.4
+    - stamp_04_stampa 0 3.0
+    - stamp_05_foto 0 3.0
+    - stamp_07_pacco 0 3.0
+  - nome: ribz01_ribelle
+    testo: 'Il Babbo Natale più ribelle
+  
+      del quartiere 😂🎅'
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: De-DMbQPfLZ.m4a
+    pezzi:
+    - rib_01_appende 0 3
+    - rib_02_vicina 0 3
+    - rib_03_acceso 0 3
+  - nome: ribz02_madre
+    testo: 'Mia madre: «toglilo subito»
+  
+      Io: 🎅'
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DemuZChuX50.m4a
+    pezzi:
+    - rib_03_acceso 0 3
+    - rib_01_appende 0 3
+    - rib_02_vicina 0 3
+  - nome: ribz03_rispondo
+    testo: 'Rispondo a chi mi ha chiesto
+  
+      dove l''ho preso 👇🎅'
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfN_bzwinf5.m4a
+    pezzi:
+    - rib_02_vicina 0 3
+    - rib_03_acceso 0 3
+    - rib_01_appende 0 3
+  - nome: ribz04_vicini
+    testo: 'Le decorazioni dei vicini
+  
+      vs le mie 😂'
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: Dfv1Hs6umL4.m4a
+    pezzi:
+    - rib_01_appende 0 3
+    - rib_02_vicina 0 3
+    - rib_03_acceso 0 3
+  - nome: ribz05_deciso
+    testo: 'Babbo Natale quest''anno
+  
+      ha deciso così 😂🎅'
+    posizione: 0.6
+    cta: Commenta BABBO per il link! 🎅
+    cta_posizione: 0.6
+    cta_secondi: 3.0
+    audio: DfxwXrQpgSh.m4a
+    pezzi:
+    - rib_03_acceso 0 3
+    - rib_01_appende 0 3
+    - rib_02_vicina 0 3
