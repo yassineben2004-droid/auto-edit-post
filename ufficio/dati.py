@@ -209,10 +209,12 @@ def costruisci():
     for p in (direzione, ricerca, validaz, studio):
         p["eventi"] = [e for e in eventi if e.get("piano") == p["id"]][:10]
     direzione["eventi"] = [e for e in eventi if e["tipo"] == "errore"][:10]
+    # Finanza: i numeri veri (Stripe) li legge l'app dalla Centrale, qui solo il team
+    finanza = {**fisso("finanza", "verde", [], [], {}), "tipo": "finanza"}
     out = {"generato": adesso.strftime("%Y-%m-%dT%H:%M"), "eventi": eventi[:40],
            "piani": [{"id": f"cantiere-{i}", "tipo": "cantiere", "nome": c["nome"], "sottotitolo": c["sottotitolo"], "stato": "grigio",
                       "allarmi": [], "kpi": [], "agenti": []} for i, c in enumerate(cfg.get("in_costruzione", []))]
-                    + [direzione, ricerca, validaz, studio] + stores
+                    + [direzione, finanza, ricerca, validaz, studio] + stores
                     + [{"id": "lobby", "tipo": "lobby", "nome": "Lobby", "sottotitolo": "Approvazioni · Centrale", "stato": "verde",
                         "allarmi": [], "kpi": [], "agenti": []}]}
     return out

@@ -11,6 +11,15 @@ direzione:
     - {nome: Controllo code, compito: "Video pronti e giorni di copertura per ogni store", tipo: operaio}
     - {nome: Controllo qualità, compito: "Turni pubblicati e saltati, errori di Meta", tipo: operaio}
 
+finanza:
+  nome: Finanza
+  sottotitolo: Incassi · costi · profitto
+  agenti:
+    - {nome: Contabile, compito: "Incassi veri da Stripe, rimborsi e commissioni per ogni store", tipo: operaio}
+    - {nome: Analista costi, compito: "Stima il costo fornitore dal link e dai prezzi dei competitor (Gemini + Google)", tipo: cervello}
+    - {nome: Controllo margini, compito: "Profitto e margine per prodotto: segnala quelli in perdita", tipo: operaio}
+    - {nome: Report serale, compito: "Ogni sera alle 21:30 ti manda il riepilogo della giornata sul telefono", tipo: operaio}
+
 ricerca:
   nome: Ricerca prodotto
   sottotitolo: Nuovi prodotti da testare
