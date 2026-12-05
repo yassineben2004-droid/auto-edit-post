@@ -5,6 +5,8 @@ Competitor per pagina: scout.yaml. Report: pagine/_scout/REPORT.md (+ report.jso
 Gira da solo una volta al giorno alla prima pubblicazione dopo le 06:30; a mano: python piattaforma.py scout
 """
 import json
+import subprocess
+import sys
 from datetime import datetime, timedelta, timezone
 from statistics import median
 from zoneinfo import ZoneInfo
@@ -52,6 +54,32 @@ def classifica_profilo(utente, follower, posts, adesso, giorni=7, soglia=1.5):
     return out
 
 
+def tiktok_di(utente):
+    """Ultimi video di un profilo TikTok pubblico con yt-dlp (gratis, senza token)."""
+    r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--playlist-end", "25", "-J",
+                        f"https://www.tiktok.com/@{utente}"], capture_output=True, text=True, timeout=180)
+    if r.returncode:
+        raise RuntimeError(r.stderr.strip()[-150:] or "yt-dlp non riuscito")
+    return json.loads(r.stdout).get("entries") or []
+
+
+def classifica_tiktok(utente, video, adesso, giorni=7, soglia=1.5):
+    video = [v for v in video if v.get("view_count") is not None and v.get("timestamp")]
+    if len(video) < 4:
+        return []
+    base = max(median(v["view_count"] for v in video), 1)
+    out = []
+    for v in video:
+        quando = datetime.fromtimestamp(v["timestamp"], timezone.utc)
+        x = v["view_count"] / base
+        if adesso - quando <= timedelta(days=giorni) and x >= soglia and v["view_count"] >= 1000:
+            out.append({"profilo": utente, "follower": 0, "x": round(x, 1), "like": v.get("like_count") or 0,
+                        "commenti": v.get("comment_count") or 0, "views": v["view_count"],
+                        "link": v.get("url") or v.get("webpage_url") or "", "data": quando.strftime("%d/%m"),
+                        "caption": " ".join((v.get("title") or "").split())[:140].replace("|", "/")})
+    return out
+
+
 def scout(P, adesso=None):
     cfg = yaml.safe_load((P.BASE / "scout.yaml").read_text(encoding="utf-8"))
     g = P.cfg_generale()
@@ -60,7 +88,7 @@ def scout(P, adesso=None):
     dati = {"aggiornato": locale.strftime("%Y-%m-%d %H:%M"), "pagine": {}}
     md = [f"# Scout virale — {locale:%d/%m/%Y %H:%M}",
           "Post video degli ultimi 7 giorni che rendono molto più del solito per quel profilo "
-          "(x = quante volte la mediana; punti = like + 3 × commenti). Per farne varianti: dì a Claude «approva N»."]
+          "(x = quante volte la mediana: like + 3 × commenti su Instagram, views su TikTok). Per farne varianti: dì a Claude «approva N»."]
     # profilo da cui interrogare Meta: basta un account Instagram valido con il suo token
     lettori = []
     for nome in P.elenco_pagine():
@@ -68,12 +96,17 @@ def scout(P, adesso=None):
         tok = P.token_per(pag)
         if tok and str(pag.get("ig_user_id", "")).isdigit():
             lettori.append((Meta(tok, g["api_version"]), str(pag["ig_user_id"])))
-    if not lettori:
-        raise RuntimeError("nessun token/account disponibile per lo scout")
+    err = "nessun token Meta disponibile"
     n = 0
     for nome, utenti in (cfg.get("pagine") or {}).items():
         trovati, errori = [], []
         for u in utenti or []:
+            if u.startswith("tiktok:"):
+                try:
+                    trovati += classifica_tiktok(u[7:], tiktok_di(u[7:]), adesso)
+                except Exception as e:  # noqa: BLE001
+                    errori.append(f"{u}: {str(e)[:150]}")
+                continue
             for meta, mio in lettori[:2]:
                 try:
                     foll, posts = media_di(meta, mio, u)

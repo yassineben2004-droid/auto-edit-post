@@ -1,7 +1,8 @@
 # Competitor da controllare ogni mattina, per pagina (username Instagram senza @, profili Business/Creator pubblici).
 # Aggiungi o togli righe quando vuoi: i profili che Meta non riesce a leggere compaiono in fondo al report.
+# "tiktok:nome" = profilo TikTok (letto con yt-dlp, senza permessi Meta)
 pagine:
-  pijamamania: [rosyblink_, mycozysharkblanket, sharkblankieshop, mrcomfyshark, cozyco]
+  pijamamania: ["tiktok:mycozysharkblanket", "tiktok:sharkblankieshop", "tiktok:mrcomfyshark", "tiktok:sheldonandgeorgie", rosyblink_, mycozysharkblanket, sharkblankieshop, mrcomfyshark, cozyco]
   donidinatale: [merrylux.shop, hohoveil, printlovely, eternafee]
   ciabattepazze: [alldaylegs.co, yourelief, snugtoes, plushwalk]
   lucedifede: [holyveil]
