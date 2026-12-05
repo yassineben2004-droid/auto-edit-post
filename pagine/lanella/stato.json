@@ -262,6 +262,18 @@
       "audio_id": null,
       "audio_file": "tt_7324039866268912902_mitski.m4a",
       "ora": "2026-12-05T12:57+01:00"
+    },
+    "2026-12-05 13:30": {
+      "esito": "pubblicato",
+      "id": "lanella-00024",
+      "file": "lanella-00024.mp4",
+      "media_id": "",
+      "link": "https://www.instagram.com/reel/DgkT4qSqTXj/",
+      "audio": "inserito: DetkbnLv9bW.m4a",
+      "audio_id": null,
+      "audio_file": "DetkbnLv9bW.m4a",
+      "ora": "2026-12-05T13:31+01:00",
+      "nota": "stato ripristinato a mano (salvataggio del bot rifiutato)"
     }
   },
   "usati": [
@@ -287,7 +299,8 @@
     "lanella-00020",
     "lanella-00021",
     "lanella-00022",
-    "lanella-00023"
+    "lanella-00023",
+    "lanella-00024"
   ],
   "scartati": {},
   "errori": {},
