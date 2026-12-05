@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-05T14:43",
+ "generato": "2026-12-05T15:00",
  "eventi": [
+  {
+   "t": "2026-12-05T14:58",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 14:45 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-05T14:41",
    "tipo": "errore",
@@ -344,15 +352,6 @@
    "link": "https://www.instagram.com/reel/DgiiC9jSCxl/",
    "piano": "ciabattepazze",
    "nome_piano": "Ciabatte Pazze"
-  },
-  {
-   "t": "2026-12-04T21:10",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (bottizero-00062)",
-   "link": "https://www.facebook.com/reel/1673133394313392",
-   "piano": "bottizero",
-   "nome_piano": "BottiZero"
   }
  ],
  "piani": [
@@ -403,7 +402,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 241
+     "v": 240
     },
     {
      "l": "Allarmi",
@@ -449,13 +448,21 @@
       "Doni di Natale: 43 reel in 7 giorni",
       "Lanella: 24 reel in 7 giorni",
       "Luce di Fede: 26 reel in 7 giorni",
-      "PijamaMania: 56 reel in 7 giorni",
+      "PijamaMania: 55 reel in 7 giorni",
       "PopDisegno: 22 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-05T14:58",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 14:45 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-05T14:41",
      "tipo": "errore",
@@ -1445,6 +1452,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-05T14:58",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 14:45 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-05T14:41",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1501,13 +1514,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (pijamamania-00196)",
      "link": "https://www.instagram.com/reel/Dgfn6kOhdBY/"
-    },
-    {
-     "t": "2026-12-03T16:47",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (pijamamania-00195)",
-     "link": "https://www.instagram.com/reel/DgffCuYBMo3/"
     }
    ],
    "kpi": [
@@ -1525,7 +1531,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 56
+     "v": 55
     }
    ],
    "agenti": [
@@ -1543,7 +1549,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "56 reel usciti in 7 giorni, 13 turni non andati",
+      "55 reel usciti in 7 giorni, 14 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
