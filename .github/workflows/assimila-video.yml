@@ -1,0 +1,126 @@
+name: Assimila video
+
+# Estrae trascrizione + dati di un video (o playlist) YouTube e li salva
+# sul branch leggero "knowledge", in inbox/<id>.md, pronti per Claude.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Link YouTube (video, Short o playlist)"
+        required: true
+      tema:
+        description: "Tema (es. dropshipping, meta-ads, ai-video). Facoltativo"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: assimila-video
+  cancel-in-progress: false
+
+jobs:
+  estrai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa yt-dlp
+        run: pip install -U yt-dlp
+
+      - name: Prepara branch knowledge (leggero, separato dai video)
+        env:
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config --global user.name "assimila-bot"
+          git config --global user.email "assimila-bot@users.noreply.github.com"
+          if git ls-remote --exit-code "https://x-access-token:${TOKEN}@github.com/${REPO}.git" knowledge >/dev/null; then
+            git clone --depth 1 --branch knowledge "https://x-access-token:${TOKEN}@github.com/${REPO}.git" kb
+          else
+            mkdir kb && cd kb && git init -b knowledge
+            git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+            mkdir -p inbox && echo "# Knowledge base di Claude (trascrizioni da assimilare)" > README.md
+            git add . && git commit -m "Crea branch knowledge"
+          fi
+
+      - name: Scarica sottotitoli e dati
+        env:
+          URL: ${{ inputs.url }}
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          mkdir -p raw
+          COOKIE_ARG=""
+          if [ -n "$YT_COOKIES" ]; then printf '%s' "$YT_COOKIES" > cookies.txt; COOKIE_ARG="--cookies cookies.txt"; fi
+          yt-dlp $COOKIE_ARG --skip-download --ignore-errors \
+            --write-subs --write-auto-subs --sub-langs "it.*,en.*,it,en" --sub-format vtt \
+            --write-info-json --playlist-end 30 \
+            -o "raw/%(id)s.%(ext)s" "$URL"
+
+      - name: Converti in testo pulito
+        env:
+          TEMA: ${{ inputs.tema }}
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, re, datetime
+          tema = os.environ.get("TEMA", "")
+          os.makedirs("kb/inbox", exist_ok=True)
+          def pulisci(vtt):
+              righe, ultima = [], None
+              for r in open(vtt, encoding="utf-8", errors="ignore"):
+                  r = r.strip()
+                  if not r or "-->" in r or r.startswith(("WEBVTT", "Kind:", "Language:", "NOTE")) or r.isdigit():
+                      continue
+                  r = re.sub(r"<[^>]+>", "", r).strip()
+                  if r and r != ultima:
+                      righe.append(r); ultima = r
+              return " ".join(righe)
+          fatti = 0
+          for info in glob.glob("raw/*.info.json"):
+              d = json.load(open(info, encoding="utf-8"))
+              vid = d.get("id")
+              if not vid or d.get("_type") == "playlist":
+                  continue
+              subs = sorted(glob.glob(f"raw/{vid}.*.vtt"), key=lambda p: (0 if ".it" in p else 1, 0 if "-orig" in p else 1))
+              testo = pulisci(subs[0]) if subs else ""
+              capitoli = "\n".join(f"- {int(c['start_time'])//60}:{int(c['start_time'])%60:02d} {c['title']}" for c in (d.get("chapters") or []))
+              md = f"""---
+          id: {vid}
+          titolo: {json.dumps(d.get('title',''), ensure_ascii=False)}
+          canale: {json.dumps(d.get('channel') or d.get('uploader',''), ensure_ascii=False)}
+          url: https://www.youtube.com/watch?v={vid}
+          durata_min: {round((d.get('duration') or 0)/60,1)}
+          views: {d.get('view_count')}
+          pubblicato: {d.get('upload_date')}
+          tema: {tema}
+          estratto: {datetime.date.today().isoformat()}
+          lingua_sub: {os.path.basename(subs[0]).split('.')[1] if subs else 'nessuna'}
+          stato: da-assimilare
+          ---
+
+          ## Descrizione
+          {(d.get('description') or '').strip()[:3000]}
+
+          ## Capitoli
+          {capitoli or '-'}
+
+          ## Trascrizione
+          {testo or 'NESSUN SOTTOTITOLO DISPONIBILE'}
+          """
+              open(f"kb/inbox/{vid}.md", "w", encoding="utf-8").write(md.replace("\n          ", "\n"))
+              fatti += 1
+          print(f"Trascrizioni salvate: {fatti}")
+          if fatti == 0:
+              raise SystemExit("Nessun video estratto (YouTube potrebbe chiedere i cookie: aggiungi il secret YT_COOKIES)")
+          PY
+
+      - name: Salva sul branch knowledge
+        run: |
+          cd kb
+          git add -A
+          git commit -m "Assimila: ${{ inputs.url }}" || echo "Niente di nuovo"
+          git push origin knowledge
