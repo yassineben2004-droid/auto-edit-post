@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-06T22:37",
+ "generato": "2026-12-06T23:42",
  "eventi": [
+  {
+   "t": "2026-12-06T23:41",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-06T22:36",
    "tipo": "reel",
@@ -9,14 +17,6 @@
    "link": "https://www.instagram.com/reel/Dgn1WqUA75S/",
    "piano": "donidinatale",
    "nome_piano": "Doni di Natale"
-  },
-  {
-   "t": "2026-12-06T22:36",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-06T22:04",
@@ -507,7 +507,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-06T22:36",
+     "t": "2026-12-06T23:41",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante",
@@ -1607,7 +1607,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-06T22:36",
+     "t": "2026-12-06T23:41",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante"

@@ -563,6 +563,15 @@
     },
     "18381510511244170": {
       "esito": "ignorato"
+    },
+    "18093031334265793": {
+      "esito": "inviato",
+      "parola": "PECORA",
+      "quando": "2026-12-06T22:42+00:00",
+      "piattaforma": "ig"
+    },
+    "18120310073019169": {
+      "esito": "ignorato"
     }
   }
 }
