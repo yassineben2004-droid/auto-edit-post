@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 06/12/2026 11:10
+Aggiornato: 06/12/2026 11:38
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -11,8 +11,8 @@ Aggiornato: 06/12/2026 11:10
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | dom 15:30 | 12-05 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 8 | 0.8 gg | dom 12:00 | 12-06 10:30 ✅ | 32 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 11 | 2.8 gg | dom 12:45 | 12-06 08:15 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | dom 11:30 | 12-06 08:00 ⚠ mancato | 48 pubblicati, 21 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 22 | 2.2 gg | dom 11:30 | 12-06 10:00 ✅ | 29 pubblicati, 3 saltati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | dom 13:00 | 12-06 09:45 ⚠ mancato | 47 pubblicati, 22 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 21 | 2.1 gg | dom 13:00 | 12-06 11:30 ✅ | 30 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -21,12 +21,13 @@ Aggiornato: 06/12/2026 11:10
 - **Doni di Natale** turno 2026-12-05 14:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1496614409228449' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (8 video ≈ 0.8 giorni)
-- **PijamaMania** turno 2026-12-06 09:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AT9
+- **PijamaMania** turno 2026-12-06 11:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Axb
 - **PopDisegno** turno 2026-12-06 10:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1461848012719611' does not exist, cannot be loaded due to missing permission
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-06 11:30 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/Dgmp3tih8-T/ · FB: https://www.facebook.com/reel/2693882051058086 |
 | 2026-12-06 10:45 | Soleo | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgmkftJxoKC/ · FB: https://www.facebook.com/reel/1636414524416958 |
 | 2026-12-06 10:45 | Doni di Natale | inserito: embermist_natale.m4a | https://www.instagram.com/reel/DgmkmfkhtSA/ · FB: https://www.facebook.com/reel/40618113247834419 |
 | 2026-12-06 10:30 | Lanella | inserito: DelhYk8vORs.m4a | https://www.instagram.com/reel/DgmktbFuK9a/ |
@@ -46,4 +47,3 @@ Aggiornato: 06/12/2026 11:10
 | 2026-12-05 21:00 | Soleo | inserito: Df3BIAXMvDv.m4a | https://www.instagram.com/reel/DglGMfzq8xt/ · FB: https://www.facebook.com/reel/1529394515761688 |
 | 2026-12-05 21:00 | Luce di Fede | inserito: DfjoCIMhKuO.m4a | https://www.instagram.com/reel/DglGg7XKovX/ |
 | 2026-12-05 21:00 | Lanella | inserito: DfdTxVtAxLK.m4a | https://www.instagram.com/reel/DglGczEqq9A/ |
-| 2026-12-05 21:00 | Doni di Natale | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DglGV2yKxTn/ · FB: https://www.facebook.com/reel/1684425903412177 |

@@ -387,6 +387,19 @@
       "audio_file": "Dgb90LHhBXO.m4a",
       "ora": "2026-12-06T10:52+01:00",
       "fb_errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '1461848012719611' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
+    },
+    "2026-12-06 11:30": {
+      "esito": "pubblicato",
+      "id": "popdisegno-00024",
+      "file": "popdisegno-00024.mp4",
+      "media_id": "18038650607854883",
+      "link": "https://www.instagram.com/reel/Dgmp3tih8-T/",
+      "audio": "inserito: Dgb90LHhBXO.m4a",
+      "audio_id": null,
+      "audio_file": "Dgb90LHhBXO.m4a",
+      "ora": "2026-12-06T11:36+01:00",
+      "fb_link": "https://www.facebook.com/reel/2693882051058086",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -418,7 +431,8 @@
     "popdisegno-00020",
     "popdisegno-00021",
     "popdisegno-00022",
-    "popdisegno-00023"
+    "popdisegno-00023",
+    "popdisegno-00024"
   ],
   "scartati": {},
   "errori": {},
