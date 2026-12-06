@@ -1241,6 +1241,19 @@
       "ora": "2026-12-06T08:25+01:00",
       "fb_link": "https://www.facebook.com/reel/2244617909426798",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-06 09:45": {
+      "esito": "pubblicato",
+      "id": "donidinatale-00112",
+      "file": "donidinatale-00112.mp4",
+      "media_id": "17960404944054074",
+      "link": "https://www.instagram.com/reel/Dgmd879hHqt/",
+      "audio": "inserito: embermist_natale.m4a",
+      "audio_id": null,
+      "audio_file": "embermist_natale.m4a",
+      "ora": "2026-12-06T09:52+01:00",
+      "fb_link": "https://www.facebook.com/reel/1021721300363644",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -1334,7 +1347,8 @@
     "donidinatale-00108",
     "donidinatale-00109",
     "donidinatale-00110",
-    "donidinatale-00111"
+    "donidinatale-00111",
+    "donidinatale-00112"
   ],
   "scartati": {
     "donidinatale-00030": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
