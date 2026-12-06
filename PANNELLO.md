@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 06/12/2026 10:53
+Aggiornato: 06/12/2026 11:10
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Aggiornato: 06/12/2026 10:53
 - **Doni di Natale** turno 2026-12-05 14:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1496614409228449' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (8 video ≈ 0.8 giorni)
-- **PijamaMania** turno 2026-12-06 09:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "A-Z
+- **PijamaMania** turno 2026-12-06 09:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AT9
 - **PopDisegno** turno 2026-12-06 10:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1461848012719611' does not exist, cannot be loaded due to missing permission
 
 ## Ultimi post
