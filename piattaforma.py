@@ -520,7 +520,7 @@ def _comprimi(src, dst, audio_originale=False):
         ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-map", "0:v", "-map", "1:a", "-shortest"]
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(src),
                     *sorgente_audio,
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "3.5M", "-bufsize", "7M",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
                     "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "64k",
                     "-movflags", "+faststart", "-map_metadata", "-1", str(dst)], check=True)
 

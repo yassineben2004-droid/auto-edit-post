@@ -303,7 +303,7 @@ def monta(pagina, r, tmp):
             sys.exit(f"clip mancante: {f}")
         args += ["-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", str(f)]
         fc.append(f"[{i}:v]setpts=(PTS-STARTPTS)/{v},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
-                  f"crop={W}:{H},setsar=1,fps={FPS}[v{i}]")
+                  f"crop={W}:{H},unsharp=5:5:0.8:5:5:0.0,setsar=1,fps={FPS}[v{i}]")
     n = len(pezzi)
     fc.append("".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[base]")
 
