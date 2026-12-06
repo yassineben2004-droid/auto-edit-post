@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-06T00:05",
+ "generato": "2026-12-06T01:36",
  "eventi": [
   {
    "t": "2026-12-06T00:04",
@@ -1697,7 +1697,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "50 reel usciti in 7 giorni, 19 turni non andati",
+      "50 reel usciti in 7 giorni, 20 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
