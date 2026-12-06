@@ -1,13 +1,57 @@
 {
- "generato": "2026-12-06T11:38",
+ "generato": "2026-12-06T12:52",
  "eventi": [
   {
-   "t": "2026-12-06T11:36",
+   "t": "2026-12-06T12:51",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00033)",
+   "link": "https://www.instagram.com/reel/DgmyZMwuAOE/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-06T12:51",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lucedifede-00090)",
+   "link": "https://www.instagram.com/reel/Dgmyc11unxA/",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
+  {
+   "t": "2026-12-06T12:51",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 11:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-06T12:50",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (donidinatale-00114)",
+   "link": "https://www.instagram.com/reel/DgmySf1uW4H/",
+   "piano": "donidinatale",
+   "nome_piano": "Doni di Natale"
+  },
+  {
+   "t": "2026-12-06T12:49",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00174)",
+   "link": "https://www.instagram.com/reel/DgmyMNGOWas/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
+  },
+  {
+   "t": "2026-12-06T12:48",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 12:45 non uscito: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '208076023927945…",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
   },
   {
    "t": "2026-12-06T11:36",
@@ -305,51 +349,6 @@
    "testo": "Turno 18:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-05T19:07",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00019)",
-   "link": "https://www.instagram.com/reel/Dgk4pYrgdp8/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-05T18:35",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00087)",
-   "link": "https://www.instagram.com/reel/Dgk0-lAhWxK/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-05T18:34",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (donidinatale-00108)",
-   "link": "https://www.instagram.com/reel/Dgk03W1Ti5Y/",
-   "piano": "donidinatale",
-   "nome_piano": "Doni di Natale"
-  },
-  {
-   "t": "2026-12-05T18:33",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (bottizero-00065)",
-   "link": "https://www.facebook.com/reel/1999279434790491",
-   "piano": "bottizero",
-   "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-05T18:33",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ciabattepazze-00148)",
-   "link": "https://www.instagram.com/reel/Dgk0xD8BSDV/",
-   "piano": "ciabattepazze",
-   "nome_piano": "Soleo"
   }
  ],
  "piani": [
@@ -360,11 +359,12 @@
    "sottotitolo": "Il Boss e i 4 manager",
    "stato": "rosso",
    "allarmi": [
-    "Soleo: Coda quasi vuota: 1 video",
+    "BottiZero: Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '208076023927945…",
+    "Soleo: Coda quasi vuota: 0 video",
     "Soleo: 🪦 Verso il kill: Turno",
-    "Doni di Natale: Coda per 1.2 giorni",
+    "Doni di Natale: Coda per 1.1 giorni",
     "Doni di Natale: 🪦 Verso il kill: Natale",
-    "Lanella: Coda quasi vuota: 8 video",
+    "Lanella: Coda quasi vuota: 7 video",
     "Luce di Fede: 🪦 Verso il kill: Amen",
     "PijamaMania: Pubblicazione bloccata: permesso Meta mancante"
    ],
@@ -375,15 +375,15 @@
     },
     {
      "l": "Video pronti",
-     "v": 126
+     "v": 121
     },
     {
      "l": "Reel 7 gg",
-     "v": 266
+     "v": 269
     },
     {
      "l": "Allarmi",
-     "v": 7
+     "v": 8
     }
    ],
    "agenti": [
@@ -434,10 +434,10 @@
      "compito": "Guida i piani degli store e i cantieri: code, pubblicazione, siti",
      "stato": "rosso",
      "righe": [
-      "BottiZero: tutto ok",
-      "Soleo: Coda quasi vuota: 1 video",
-      "Doni di Natale: Coda per 1.2 giorni",
-      "Lanella: Coda quasi vuota: 8 video",
+      "BottiZero: Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '208076023927945…",
+      "Soleo: Coda quasi vuota: 0 video",
+      "Doni di Natale: Coda per 1.1 giorni",
+      "Lanella: Coda quasi vuota: 7 video",
       "Luce di Fede: 🪦 Verso il kill: Amen",
       "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: tutto ok",
@@ -476,11 +476,11 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 10 video, 2.5 giorni",
-      "Soleo: 1 video, 0.1 giorni",
-      "Doni di Natale: 12 video, 1.2 giorni",
-      "Lanella: 8 video, 0.8 giorni",
-      "Luce di Fede: 11 video, 2.8 giorni",
+      "BottiZero: 9 video, 2.2 giorni",
+      "Soleo: 0 video, 0.0 giorni",
+      "Doni di Natale: 11 video, 1.1 giorni",
+      "Lanella: 7 video, 0.7 giorni",
+      "Luce di Fede: 10 video, 2.5 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
       "PopDisegno: 21 video, 2.1 giorni"
      ],
@@ -493,9 +493,9 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 25 reel in 7 giorni",
-      "Soleo: 56 reel in 7 giorni",
-      "Doni di Natale: 50 reel in 7 giorni",
-      "Lanella: 32 reel in 7 giorni",
+      "Soleo: 57 reel in 7 giorni",
+      "Doni di Natale: 51 reel in 7 giorni",
+      "Lanella: 33 reel in 7 giorni",
       "Luce di Fede: 26 reel in 7 giorni",
       "PijamaMania: 47 reel in 7 giorni",
       "PopDisegno: 30 reel in 7 giorni"
@@ -505,12 +505,20 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-06T11:36",
+     "t": "2026-12-06T12:51",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
+    },
+    {
+     "t": "2026-12-06T12:48",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '208076023927945…",
+     "piano": "bottizero",
+     "nome_piano": "BottiZero"
     },
     {
      "t": "2026-12-06T11:09",
@@ -573,14 +581,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 16:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-05T16:22",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 14:45 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -896,7 +896,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 126
+     "v": 121
     },
     {
      "l": "Crediti usati",
@@ -944,9 +944,17 @@
    "tipo": "store",
    "nome": "BottiZero",
    "sottotitolo": "senza sito",
-   "stato": "verde",
-   "allarmi": [],
+   "stato": "rosso",
+   "allarmi": [
+    "Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '208076023927945…"
+   ],
    "eventi": [
+    {
+     "t": "2026-12-06T12:48",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '208076023927945…"
+    },
     {
      "t": "2026-12-06T08:23",
      "tipo": "reel",
@@ -1007,11 +1015,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 10
+     "v": 9
     },
     {
      "l": "Giorni",
-     "v": 2.5
+     "v": 2.2
     },
     {
      "l": "Oggi",
@@ -1028,17 +1036,18 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "10 video pronti, 2.5 giorni di copertura",
-      "Prossimo: bzn03_fuochi_fuori"
+      "9 video pronti, 2.2 giorni di copertura",
+      "Prossimo: bzx25_feste_paese_fuochi"
      ]
     },
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "25 reel usciti in 7 giorni, 3 turni non andati",
-      "4 turni al giorno"
+      "25 reel usciti in 7 giorni, 2 turni non andati",
+      "4 turni al giorno",
+      "Ultimo errore: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '208076023927945…"
      ],
      "link": [
       {
@@ -1073,10 +1082,17 @@
    "sottotitolo": "soleostore.eu",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 1 video",
+    "Coda quasi vuota: 0 video",
     "🪦 Verso il kill: Turno"
    ],
    "eventi": [
+    {
+     "t": "2026-12-06T12:49",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00174)",
+     "link": "https://www.instagram.com/reel/DgmyMNGOWas/"
+    },
     {
      "t": "2026-12-06T10:49",
      "tipo": "reel",
@@ -1125,31 +1141,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ciabattepazze-00171)",
      "link": "https://www.instagram.com/reel/DgktB62Bmrw/"
-    },
-    {
-     "t": "2026-12-05T15:49",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ciabattepazze-00147)",
-     "link": "https://www.instagram.com/reel/DgkiCU3NDYW/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 1
+     "v": 0
     },
     {
      "l": "Giorni",
-     "v": 0.1
+     "v": 0.0
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 56
+     "v": 57
     }
    ],
    "agenti": [
@@ -1158,8 +1167,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "1 video pronti, 0.1 giorni di copertura",
-      "Prossimo: crv01_prese_per_me"
+      "0 video pronti, 0.0 giorni di copertura"
      ]
     },
     {
@@ -1167,13 +1175,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "56 reel usciti in 7 giorni, 12 turni non andati",
+      "57 reel usciti in 7 giorni, 11 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-06 10:45",
-       "u": "https://www.instagram.com/reel/DgmkftJxoKC/"
+       "t": "Ultimo reel · 12-06 12:45",
+       "u": "https://www.instagram.com/reel/DgmyMNGOWas/"
       }
      ]
     },
@@ -1206,10 +1214,17 @@
    "sottotitolo": "donidinatale.it",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.2 giorni",
+    "Coda per 1.1 giorni",
     "🪦 Verso il kill: Natale"
    ],
    "eventi": [
+    {
+     "t": "2026-12-06T12:50",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (donidinatale-00114)",
+     "link": "https://www.instagram.com/reel/DgmySf1uW4H/"
+    },
     {
      "t": "2026-12-06T10:50",
      "tipo": "reel",
@@ -1258,31 +1273,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (donidinatale-00107)",
      "link": "https://www.instagram.com/reel/DgktJPYgiX3/"
-    },
-    {
-     "t": "2026-12-05T15:50",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (donidinatale-00106)",
-     "link": "https://www.instagram.com/reel/DgkiIzcNMGX/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 12
+     "v": 11
     },
     {
      "l": "Giorni",
-     "v": 1.2
+     "v": 1.1
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 50
+     "v": 51
     }
    ],
    "agenti": [
@@ -1291,8 +1299,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 video pronti, 1.2 giorni di copertura",
-      "Prossimo: emz05_rispondo"
+      "11 video pronti, 1.1 giorni di copertura",
+      "Prossimo: stampz01_rispondo"
      ]
     },
     {
@@ -1300,13 +1308,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "50 reel usciti in 7 giorni, 14 turni non andati",
+      "51 reel usciti in 7 giorni, 13 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-06 10:45",
-       "u": "https://www.instagram.com/reel/DgmkmfkhtSA/"
+       "t": "Ultimo reel · 12-06 12:45",
+       "u": "https://www.instagram.com/reel/DgmySf1uW4H/"
       }
      ]
     },
@@ -1339,9 +1347,16 @@
    "sottotitolo": "lanella.art",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 8 video"
+    "Coda quasi vuota: 7 video"
    ],
    "eventi": [
+    {
+     "t": "2026-12-06T12:51",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00033)",
+     "link": "https://www.instagram.com/reel/DgmyZMwuAOE/"
+    },
     {
      "t": "2026-12-06T10:51",
      "tipo": "reel",
@@ -1390,31 +1405,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00026)",
      "link": "https://www.instagram.com/reel/DgkoAMkMNdM/"
-    },
-    {
-     "t": "2026-12-05T15:51",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00025)",
-     "link": "https://www.instagram.com/reel/DgkiPvOtPJ2/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 8
+     "v": 7
     },
     {
      "l": "Giorni",
-     "v": 0.8
+     "v": 0.7
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 33
     }
    ],
    "agenti": [
@@ -1423,8 +1431,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "8 video pronti, 0.8 giorni di copertura",
-      "Prossimo: ln33_nonna_v2"
+      "7 video pronti, 0.7 giorni di copertura",
+      "Prossimo: ln34_unboxing"
      ]
     },
     {
@@ -1432,13 +1440,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 2 turni non andati",
+      "33 reel usciti in 7 giorni, 2 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-06 10:30",
-       "u": "https://www.instagram.com/reel/DgmktbFuK9a/"
+       "t": "Ultimo reel · 12-06 12:00",
+       "u": "https://www.instagram.com/reel/DgmyZMwuAOE/"
       }
      ]
     },
@@ -1471,6 +1479,13 @@
     "🪦 Verso il kill: Amen"
    ],
    "eventi": [
+    {
+     "t": "2026-12-06T12:51",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lucedifede-00090)",
+     "link": "https://www.instagram.com/reel/Dgmyc11unxA/"
+    },
     {
      "t": "2026-12-06T08:26",
      "tipo": "reel",
@@ -1519,27 +1534,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00083)",
      "link": "https://www.instagram.com/reel/DgiRjYaiJ54/"
-    },
-    {
-     "t": "2026-12-04T12:56",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lucedifede-00082)",
-     "link": "https://www.instagram.com/reel/DghpakwB_fO/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 11
+     "v": 10
     },
     {
      "l": "Giorni",
-     "v": 2.8
+     "v": 2.5
     },
     {
      "l": "Oggi",
-     "v": "1/4"
+     "v": "2/4"
     },
     {
      "l": "7 giorni",
@@ -1552,8 +1560,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "11 video pronti, 2.8 giorni di copertura",
-      "Prossimo: lfx09_spegne_luce_succede"
+      "10 video pronti, 2.5 giorni di copertura",
+      "Prossimo: lfx13_regalo_cresima_resta"
      ]
     },
     {
@@ -1566,8 +1574,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-06 08:15",
-       "u": "https://www.instagram.com/reel/DgmUDzmtVJI/"
+       "t": "Ultimo reel · 12-06 12:45",
+       "u": "https://www.instagram.com/reel/Dgmyc11unxA/"
       }
      ]
     },
@@ -1601,7 +1609,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-06T11:36",
+     "t": "2026-12-06T12:51",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante"
