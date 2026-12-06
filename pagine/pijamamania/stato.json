@@ -3127,6 +3127,10 @@
     "2026-12-06 18:00": {
       "esito": "mancato",
       "motivo": "più turni arretrati: pubblicato solo il più recente"
+    },
+    "2026-12-06 19:30": {
+      "esito": "mancato",
+      "motivo": "più turni arretrati: pubblicato solo il più recente"
     }
   },
   "usati": [
@@ -3905,6 +3909,14 @@
         "quando": "2026-12-06T19:37+01:00",
         "video": "pijamamania-00200",
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A3Qg1lnJox1O8u164rlcXZs\"}",
+        "temporaneo": true
+      }
+    ],
+    "2026-12-06 21:00": [
+      {
+        "quando": "2026-12-06T21:09+01:00",
+        "video": "pijamamania-00200",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AttRC2-9JKQKgatu-8jsCgR\"}",
         "temporaneo": true
       }
     ]
