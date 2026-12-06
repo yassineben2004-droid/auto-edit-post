@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 06/12/2026 17:43
+Aggiornato: 06/12/2026 18:06
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,9 +9,9 @@ Aggiornato: 06/12/2026 17:43
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 18:30 | 12-06 17:15 ⚠ coda_vuota | 57 pubblicati, 13 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 8 | 0.8 gg | dom 18:30 | 12-06 17:15 ✅ | 54 pubblicati, 13 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | dom 22:30 | 12-06 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 4 | 0.4 gg | dom 18:00 | 12-06 16:30 ✅ | 36 pubblicati, 2 saltati |
+| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 3 | 0.3 gg | dom 19:30 | 12-06 18:00 ✅ | 37 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 10 | 2.5 gg | dom 18:30 | 12-06 12:45 ✅ | 26 pubblicati, 2 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | dom 18:00 | 12-06 14:45 ⚠ mancato | 44 pubblicati, 25 saltati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | dom 19:30 | 12-06 16:30 ⚠ mancato | 43 pubblicati, 26 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 17 | 1.7 gg | dom 19:00 | 12-06 17:30 ✅ | 34 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
@@ -19,14 +19,15 @@ Aggiornato: 06/12/2026 17:43
 - **Soleo**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Doni di Natale**: coda quasi finita (8 video ≈ 0.8 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Lanella**: coda quasi finita (4 video ≈ 0.4 giorni)
-- **PijamaMania** turno 2026-12-06 16:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Al3
+- **Lanella**: coda quasi finita (3 video ≈ 0.3 giorni)
+- **PijamaMania** turno 2026-12-06 18:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AOS
 - **PopDisegno**: coda quasi finita (17 video ≈ 1.7 giorni)
 - **PopDisegno** turno 2026-12-06 10:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1461848012719611' does not exist, cannot be loaded due to missing permission
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-06 18:00 | Lanella | inserito: tt_7268720844577262894_comfyshark.m4a | https://www.instagram.com/reel/DgnWQSQgz9H/ |
 | 2026-12-06 17:30 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/DgnTqlCzFHz/ · FB: https://www.facebook.com/reel/2033279514015215 |
 | 2026-12-06 17:15 | Doni di Natale | inserito: stampa_voce_A.m4a | https://www.instagram.com/reel/DgnTjgyz72p/ · FB: https://www.facebook.com/reel/1822653505682938 |
 | 2026-12-06 16:30 | Lanella | inserito: DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgnMXjZh8Vd/ |
@@ -46,4 +47,3 @@ Aggiornato: 06/12/2026 17:43
 | 2026-12-06 10:45 | Soleo | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DgmkftJxoKC/ · FB: https://www.facebook.com/reel/1636414524416958 |
 | 2026-12-06 10:45 | Doni di Natale | inserito: embermist_natale.m4a | https://www.instagram.com/reel/DgmkmfkhtSA/ · FB: https://www.facebook.com/reel/40618113247834419 |
 | 2026-12-06 10:30 | Lanella | inserito: DelhYk8vORs.m4a | https://www.instagram.com/reel/DgmktbFuK9a/ |
-| 2026-12-06 10:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DgmkwrUBZcR/ |
