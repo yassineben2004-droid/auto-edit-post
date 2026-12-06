@@ -937,6 +937,19 @@
       "piattaforma": "facebook",
       "stato_fb": "pubblicato",
       "ora": "2026-12-06T08:23+01:00"
+    },
+    "2026-12-06 12:45": {
+      "esito": "pubblicato",
+      "id": "bottizero-00069",
+      "file": "bottizero-00069.mp4",
+      "media_id": "1889507585620060",
+      "link": "https://www.facebook.com/reel/1889507585620060",
+      "audio": "inserito: Dfv1Hs6umL4.m4a",
+      "audio_id": null,
+      "audio_file": "Dfv1Hs6umL4.m4a",
+      "piattaforma": "facebook",
+      "stato_fb": "pubblicato",
+      "ora": "2026-12-06T13:07+01:00"
     }
   },
   "usati": [
@@ -1005,21 +1018,13 @@
     "bottizero-00064",
     "bottizero-00065",
     "bottizero-00066",
-    "bottizero-00067"
+    "bottizero-00067",
+    "bottizero-00069"
   ],
   "scartati": {
     "bottizero-00029": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '1108952475288470' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException",
     "bottizero-00068": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '2080760239279454' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
   },
-  "errori": {
-    "2026-12-06 12:45": [
-      {
-        "quando": "2026-12-06T12:48+01:00",
-        "video": "bottizero-00068",
-        "errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '2080760239279454' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException\", \"code\": 100, \"error_subcode\": 33, \"fbtrace_id\": \"A70zkLMFFvWFNIvpwG5QipI\"}",
-        "temporaneo": false
-      }
-    ]
-  },
+  "errori": {},
   "audio_usati": []
 }
