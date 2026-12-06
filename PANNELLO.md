@@ -1,15 +1,15 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 06/12/2026 01:36
+Aggiornato: 06/12/2026 07:46
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 18 pubblicati, 1 saltati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 17 pubblicati, 1 saltati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 11 | 2.8 gg | dom 08:15 | 12-05 21:00 ✅ | 24 pubblicati, 4 saltati |
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 4 | 0.4 gg | dom 08:15 | 12-05 22:15 ✅ | 53 pubblicati, 14 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 15 | 1.5 gg | dom 08:15 | 12-05 22:15 ✅ | 47 pubblicati, 15 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | dom 15:30 | 12-05 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 11 | 1.1 gg | dom 07:30 | 12-05 21:00 ✅ | 29 pubblicati, 2 saltati |
+| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 10 | 1.0 gg | dom 09:00 | 12-06 07:30 ✅ | 30 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 12 | 3.0 gg | dom 08:15 | 12-05 21:00 ✅ | 26 pubblicati, 2 saltati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | dom 08:00 | 12-05 22:30 ⚠ mancato | 50 pubblicati, 20 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 24 | 2.4 gg | dom 08:30 | 12-05 22:00 ✅ | 27 pubblicati, 3 saltati |
@@ -20,11 +20,12 @@ Aggiornato: 06/12/2026 01:36
 - **Doni di Natale**: coda quasi finita (15 video ≈ 1.5 giorni)
 - **Doni di Natale** turno 2026-12-05 14:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1496614409228449' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Lanella**: coda quasi finita (11 video ≈ 1.1 giorni)
+- **Lanella**: coda quasi finita (10 video ≈ 1.0 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-06 07:30 | Lanella | inserito: DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DgmOOLSsUou/ |
 | 2026-12-05 22:15 | Soleo | inserito: DemuZChuX50.m4a | https://www.instagram.com/reel/DglO-5DN96B/ · FB: https://www.facebook.com/reel/1834777787811151 |
 | 2026-12-05 22:15 | Doni di Natale | inserito: embermist_natale.m4a | https://www.instagram.com/reel/DglPFnstb9f/ · FB: https://www.facebook.com/reel/2067628953894423 |
 | 2026-12-05 22:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DglM_7wTANe/ · FB: https://www.facebook.com/reel/1071573662621439 |
@@ -44,4 +45,3 @@ Aggiornato: 06/12/2026 01:36
 | 2026-12-05 17:30 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/DgkvKeyT9fl/ · FB: https://www.facebook.com/reel/4087848514842221 |
 | 2026-12-05 17:15 | Soleo | inserito: DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DgktB62Bmrw/ · FB: https://www.facebook.com/reel/1731392285262809 |
 | 2026-12-05 17:15 | Doni di Natale | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/DgktJPYgiX3/ · FB: https://www.facebook.com/reel/1155648230407732 |
-| 2026-12-05 16:30 | Lanella | inserito: DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DgkoAMkMNdM/ |
