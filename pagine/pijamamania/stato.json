@@ -3744,6 +3744,12 @@
         "video": "pijamamania-00200",
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AnFEC8SNs6OUWw-bInWKmIt\"}",
         "temporaneo": true
+      },
+      {
+        "quando": "2026-12-06T08:26+01:00",
+        "video": "pijamamania-00200",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AoG3U8cRiPxQBr087RaE-RL\"}",
+        "temporaneo": true
       }
     ]
   },
