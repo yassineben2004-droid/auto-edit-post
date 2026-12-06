@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-06T13:09",
+ "generato": "2026-12-06T13:27",
  "eventi": [
+  {
+   "t": "2026-12-06T13:26",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 13:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-06T13:07",
    "tipo": "reel",
@@ -9,14 +17,6 @@
    "link": "https://www.facebook.com/reel/1889507585620060",
    "piano": "bottizero",
    "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-06T13:07",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 13:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-06T13:07",
@@ -505,7 +505,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-06T13:07",
+     "t": "2026-12-06T13:26",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante",
@@ -1600,7 +1600,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-06T13:07",
+     "t": "2026-12-06T13:26",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante"
