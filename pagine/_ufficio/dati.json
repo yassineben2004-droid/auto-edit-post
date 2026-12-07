@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-07T21:07",
+ "generato": "2026-12-07T21:36",
  "eventi": [
+  {
+   "t": "2026-12-07T21:36",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 15: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-07T21:34",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-07T21:05",
    "tipo": "reel",
@@ -9,14 +26,6 @@
    "link": "https://www.instagram.com/reel/DgqPvNZzL58/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-07T21:05",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-07T21:05",
@@ -78,15 +87,6 @@
    "testo": "Turno 18:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-07T18:08",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 14: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-07T18:05",
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-07T21:05",
+     "t": "2026-12-07T21:34",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -727,9 +727,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -789,12 +789,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-07T18:08",
+     "t": "2026-12-07T21:36",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 14: 75 video letti, 0 caldi",
+     "testo": "Radar giro 15: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1604,7 +1604,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-07T21:05",
+     "t": "2026-12-07T21:34",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
