@@ -1,4 +1,4 @@
-# Radar prodotti — giro 13, 07/12 13:57 UTC
+# Radar prodotti — giro 14, 07/12 17:08 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -8,3 +8,7 @@
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #viralc | 569 | -1% | nicchia |
+| #couplegoalsc | 569 | -1% | nicchia |
+| #trendingv | 569 | -1% | nicchia |
+| #cozysharkfyp | 569 | -1% | nicchia |

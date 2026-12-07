@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-07T13:57+00:00",
- "giro": 13,
+ "aggiornato": "2026-12-07T17:08+00:00",
+ "giro": 14,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
@@ -8,9 +8,9 @@
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -18,6 +18,35 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 569,
+   "ieri": 572,
+   "crescita": -1,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 569,
+   "ieri": 572,
+   "crescita": -1,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 569,
+   "ieri": 572,
+   "crescita": -1,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 569,
+   "ieri": 572,
+   "crescita": -1,
+   "tipo": "nicchia"
+  }
+ ],
  "soglia": 70
 }
