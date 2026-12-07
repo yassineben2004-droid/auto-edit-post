@@ -1002,6 +1002,19 @@
       "piattaforma": "facebook",
       "stato_fb": "pubblicato",
       "ora": "2026-12-07T12:51+01:00"
+    },
+    "2026-12-07 18:30": {
+      "esito": "pubblicato",
+      "id": "bottizero-00074",
+      "file": "bottizero-00074.mp4",
+      "media_id": "1703909821122900",
+      "link": "https://www.facebook.com/reel/1703909821122900",
+      "audio": "inserito: Dfs2ZdTMnGw.m4a",
+      "audio_id": null,
+      "audio_file": "Dfs2ZdTMnGw.m4a",
+      "piattaforma": "facebook",
+      "stato_fb": "pubblicato",
+      "ora": "2026-12-07T19:06+01:00"
     }
   },
   "usati": [
@@ -1075,7 +1088,8 @@
     "bottizero-00070",
     "bottizero-00071",
     "bottizero-00072",
-    "bottizero-00073"
+    "bottizero-00073",
+    "bottizero-00074"
   ],
   "scartati": {
     "bottizero-00029": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '1108952475288470' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException",
