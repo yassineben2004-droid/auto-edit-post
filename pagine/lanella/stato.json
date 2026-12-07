@@ -465,6 +465,9 @@
     },
     "2026-12-07 15:00": {
       "esito": "coda_vuota"
+    },
+    "2026-12-07 16:30": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
@@ -622,6 +625,12 @@
       "esito": "inviato",
       "parola": "PECORA",
       "quando": "2026-12-07T13:57+00:00",
+      "piattaforma": "ig"
+    },
+    "18113267105243421": {
+      "esito": "inviato",
+      "parola": "PECORA",
+      "quando": "2026-12-07T15:37+00:00",
       "piattaforma": "ig"
     }
   }
