@@ -1,13 +1,13 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 07/12/2026 22:07
+Aggiornato: 07/12/2026 22:29
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 6 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 2 | 0.5 gg | mar 08:15 | 12-07 21:00 ✅ | 28 pubblicati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 22:15 | 12-07 21:00 ⚠ coda_vuota | 51 pubblicati, 19 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 22:15 | 12-07 21:00 ⚠ coda_vuota | 58 pubblicati, 12 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | mar 08:15 | 12-07 22:15 ⚠ coda_vuota | 51 pubblicati, 19 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | mar 08:15 | 12-07 22:15 ⚠ coda_vuota | 58 pubblicati, 12 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 22:30 | 12-07 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 0 | 0.0 gg | mar 07:30 | 12-07 21:00 ⚠ coda_vuota | 40 pubblicati, 11 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 4 | 1.0 gg | mar 08:15 | 12-07 21:00 ✅ | 28 pubblicati |
@@ -22,7 +22,7 @@ Aggiornato: 07/12/2026 22:07
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (4 video ≈ 1.0 giorni)
-- **PijamaMania** turno 2026-12-07 21:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Azj
+- **PijamaMania** turno 2026-12-07 21:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "ABz
 - **PopDisegno**: coda quasi finita (4 video ≈ 0.4 giorni)
 - **PopDisegno** turno 2026-12-07 11:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '2047863872851367' does not exist, cannot be loaded due to missing permission
 
