@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 07/12/2026 00:05
+Aggiornato: 07/12/2026 01:40
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Aggiornato: 07/12/2026 00:05
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 15:30 | 12-06 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 1 | 0.1 gg | lun 07:30 | 12-06 21:00 ✅ | 39 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 8 | 2.0 gg | lun 08:15 | 12-06 21:00 ✅ | 28 pubblicati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | lun 08:00 | 12-06 21:00 ⚠ mancato | 40 pubblicati, 29 saltati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | lun 08:00 | 12-06 22:30 ⚠ mancato | 40 pubblicati, 30 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 14 | 1.4 gg | lun 08:30 | 12-06 22:00 ✅ | 37 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
@@ -22,7 +22,6 @@ Aggiornato: 07/12/2026 00:05
 - **Doni di Natale** turno 2026-12-06 21:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1872620680593218' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (1 video ≈ 0.1 giorni)
-- **PijamaMania** turno 2026-12-06 22:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AaW
 - **PopDisegno**: coda quasi finita (14 video ≈ 1.4 giorni)
 - **PopDisegno** turno 2026-12-06 10:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1461848012719611' does not exist, cannot be loaded due to missing permission
 - **PopDisegno** turno 2026-12-06 22:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1671311484531433' does not exist, cannot be loaded due to missing permission

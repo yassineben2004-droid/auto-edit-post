@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-07T00:05",
+ "generato": "2026-12-07T01:40",
  "eventi": [
+  {
+   "t": "2026-12-07T01:40",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 10: 65 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-07T00:04",
    "tipo": "errore",
@@ -34,15 +43,6 @@
    "testo": "Turno 21:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-06T21:11",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 9: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-06T21:09",
@@ -699,7 +699,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 75
+     "v": 65
     },
     {
      "l": "Caldi",
@@ -707,7 +707,7 @@
     },
     {
      "l": "Trend",
-     "v": 4
+     "v": 0
     },
     {
      "l": "Errori",
@@ -731,9 +731,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 15 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -753,10 +753,7 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · +33% · nicchia",
-      "#couplegoalsc · +33% · nicchia",
-      "#trendingv · +33% · nicchia",
-      "#cozysharkfyp · +33% · nicchia"
+      "Servono almeno 2 giorni di dati per vedere la crescita"
      ],
      "link": []
     },
@@ -793,12 +790,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-06T21:11",
+     "t": "2026-12-07T01:40",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 9: 75 video letti, 0 caldi",
+     "testo": "Radar giro 10: 65 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1700,7 +1697,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "40 reel usciti in 7 giorni, 29 turni non andati",
+      "40 reel usciti in 7 giorni, 30 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
