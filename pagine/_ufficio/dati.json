@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-07T18:08",
+ "generato": "2026-12-07T18:27",
  "eventi": [
+  {
+   "t": "2026-12-07T18:26",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-07T18:08",
    "tipo": "analisi",
@@ -9,14 +17,6 @@
    "nome_piano": "Ricerca prodotto",
    "testo": "Radar giro 14: 75 video letti, 0 caldi",
    "link": null
-  },
-  {
-   "t": "2026-12-07T18:05",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-07T18:05",
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-07T18:05",
+     "t": "2026-12-07T18:26",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante",
@@ -1604,7 +1604,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-07T18:05",
+     "t": "2026-12-07T18:26",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante"

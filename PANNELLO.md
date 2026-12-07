@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 07/12/2026 18:08
+Aggiornato: 07/12/2026 18:27
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 9 pubblicati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 8 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 4 | 1.0 gg | lun 18:30 | 12-07 12:45 ✅ | 28 pubblicati |
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 18:30 | 12-07 17:15 ⚠ coda_vuota | 53 pubblicati, 17 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 18:30 | 12-07 17:15 ⚠ coda_vuota | 60 pubblicati, 10 saltati |
@@ -23,7 +23,7 @@ Aggiornato: 07/12/2026 18:08
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (6 video ≈ 1.5 giorni)
-- **PijamaMania** turno 2026-12-07 18:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Apj
+- **PijamaMania** turno 2026-12-07 18:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Ayr
 - **PopDisegno**: coda quasi finita (7 video ≈ 0.7 giorni)
 - **PopDisegno** turno 2026-12-06 22:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1671311484531433' does not exist, cannot be loaded due to missing permission
 - **PopDisegno** turno 2026-12-07 11:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '2047863872851367' does not exist, cannot be loaded due to missing permission
