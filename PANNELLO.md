@@ -1,29 +1,29 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 07/12/2026 11:37
+Aggiornato: 07/12/2026 12:55
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 11 pubblicati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 5 | 1.2 gg | lun 12:45 | 12-07 08:15 ✅ | 28 pubblicati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 12:45 | 12-07 10:45 ⚠ coda_vuota | 55 pubblicati, 15 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 2 | 0.2 gg | lun 12:45 | 12-07 10:45 ✅ | 59 pubblicati, 11 saltati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 10 pubblicati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 4 | 1.0 gg | lun 18:30 | 12-07 12:45 ✅ | 28 pubblicati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 14:00 | 12-07 12:45 ⚠ coda_vuota | 54 pubblicati, 16 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 1 | 0.1 gg | lun 14:00 | 12-07 12:45 ✅ | 59 pubblicati, 11 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 15:30 | 12-06 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 0 | 0.0 gg | lun 12:00 | 12-07 10:30 ⚠ coda_vuota | 40 pubblicati, 4 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 7 | 1.8 gg | lun 12:45 | 12-07 08:15 ✅ | 28 pubblicati |
+| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 0 | 0.0 gg | lun 13:30 | 12-07 12:00 ⚠ coda_vuota | 40 pubblicati, 5 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 6 | 1.5 gg | lun 18:30 | 12-07 12:45 ✅ | 28 pubblicati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | lun 13:00 | 12-07 09:45 ⚠ mancato | 37 pubblicati, 32 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 11 | 1.1 gg | lun 13:00 | 12-07 11:30 ✅ | 40 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
-- **BottiZero**: coda quasi finita (5 video ≈ 1.2 giorni)
+- **BottiZero**: coda quasi finita (4 video ≈ 1.0 giorni)
 - **Soleo**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Doni di Natale**: coda quasi finita (2 video ≈ 0.2 giorni)
+- **Doni di Natale**: coda quasi finita (1 video ≈ 0.1 giorni)
 - **Doni di Natale** turno 2026-12-06 21:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1872620680593218' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Luce di Fede**: coda quasi finita (7 video ≈ 1.8 giorni)
-- **PijamaMania** turno 2026-12-07 11:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AtD
+- **Luce di Fede**: coda quasi finita (6 video ≈ 1.5 giorni)
+- **PijamaMania** turno 2026-12-07 11:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AbK
 - **PopDisegno**: coda quasi finita (11 video ≈ 1.1 giorni)
 - **PopDisegno** turno 2026-12-06 22:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1671311484531433' does not exist, cannot be loaded due to missing permission
 - **PopDisegno** turno 2026-12-07 11:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '2047863872851367' does not exist, cannot be loaded due to missing permission
@@ -31,6 +31,9 @@ Aggiornato: 07/12/2026 11:37
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-07 12:45 | Luce di Fede | inserito: Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DgpXcNlhfyC/ |
+| 2026-12-07 12:45 | Doni di Natale | inserito: Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DgpXVLpOiA4/ · FB: https://www.facebook.com/reel/4563161863943611 |
+| 2026-12-07 12:45 | BottiZero | inserito: DfeoQ4DAUuf.m4a | https://www.facebook.com/reel/2062658857746736 |
 | 2026-12-07 11:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DgpOpvDBSZs/ |
 | 2026-12-07 10:45 | Doni di Natale | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/DgpJOGQOvO8/ · FB: https://www.facebook.com/reel/1864471638085558 |
 | 2026-12-07 10:00 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DgpJW81uzm4/ · FB: https://www.facebook.com/reel/1141138848762980 |
@@ -48,6 +51,3 @@ Aggiornato: 07/12/2026 11:37
 | 2026-12-06 21:00 | BottiZero | inserito: DfVk91wsXyg.m4a | https://www.facebook.com/reel/938521459346528 |
 | 2026-12-06 20:30 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/Dgnrb6ltJhh/ · FB: https://www.facebook.com/reel/1012608624700870 |
 | 2026-12-06 19:30 | Lanella | inserito: Det5jkoxU4q.m4a | https://www.instagram.com/reel/Dgng3BDx9gd/ |
-| 2026-12-06 19:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DgndW8zt7Jb/ · FB: https://www.facebook.com/reel/1525833603940789 |
-| 2026-12-06 18:30 | Luce di Fede | inserito: De2eB4GxCRg.m4a | https://www.instagram.com/reel/DgndTLttY0a/ |
-| 2026-12-06 18:30 | Doni di Natale | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/DgndK1GNbur/ · FB: https://www.facebook.com/reel/4220328041433963 |
