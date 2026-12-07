@@ -450,6 +450,9 @@
       "audio_id": null,
       "audio_file": "DfxwXrQpgSh.m4a",
       "ora": "2026-12-07T08:04+01:00"
+    },
+    "2026-12-07 09:00": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
@@ -595,6 +598,12 @@
       "esito": "inviato",
       "parola": "PECORA",
       "quando": "2026-12-07T07:28+00:00",
+      "piattaforma": "ig"
+    },
+    "18075305873786481": {
+      "esito": "inviato",
+      "parola": "PECORA",
+      "quando": "2026-12-07T08:53+00:00",
       "piattaforma": "ig"
     }
   }
