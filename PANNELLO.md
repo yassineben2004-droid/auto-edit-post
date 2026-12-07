@@ -1,17 +1,17 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 07/12/2026 01:40
+Aggiornato: 07/12/2026 08:11
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 12 pubblicati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 11 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 6 | 1.5 gg | lun 08:15 | 12-06 21:00 ✅ | 28 pubblicati |
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 08:15 | 12-06 22:15 ⚠ coda_vuota | 57 pubblicati, 13 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 5 | 0.5 gg | lun 08:15 | 12-06 22:15 ✅ | 57 pubblicati, 11 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 15:30 | 12-06 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 1 | 0.1 gg | lun 07:30 | 12-06 21:00 ✅ | 39 pubblicati, 2 saltati |
+| Lanella | ✅ attiva · IG | 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00 | 10 | 0 | 0.0 gg | lun 09:00 | 12-07 07:30 ✅ | 40 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 8 | 2.0 gg | lun 08:15 | 12-06 21:00 ✅ | 28 pubblicati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | lun 08:00 | 12-06 22:30 ⚠ mancato | 40 pubblicati, 30 saltati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | lun 09:45 | 12-06 22:30 ⚠ mancato | 39 pubblicati, 30 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 14 | 1.4 gg | lun 08:30 | 12-06 22:00 ✅ | 37 pubblicati, 3 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
@@ -21,7 +21,8 @@ Aggiornato: 07/12/2026 01:40
 - **Doni di Natale**: coda quasi finita (5 video ≈ 0.5 giorni)
 - **Doni di Natale** turno 2026-12-06 21:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1872620680593218' does not exist, cannot be loaded due to missing permission
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Lanella**: coda quasi finita (1 video ≈ 0.1 giorni)
+- **Lanella**: coda quasi finita (0 video ≈ 0.0 giorni)
+- **PijamaMania** turno 2026-12-07 08:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Ac7
 - **PopDisegno**: coda quasi finita (14 video ≈ 1.4 giorni)
 - **PopDisegno** turno 2026-12-06 10:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1461848012719611' does not exist, cannot be loaded due to missing permission
 - **PopDisegno** turno 2026-12-06 22:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1671311484531433' does not exist, cannot be loaded due to missing permission
@@ -29,6 +30,7 @@ Aggiornato: 07/12/2026 01:40
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-07 07:30 | Lanella | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgo2YUuJmqN/ |
 | 2026-12-06 22:15 | Doni di Natale | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgn1WqUA75S/ · FB: https://www.facebook.com/reel/1634381944604321 |
 | 2026-12-06 22:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DgnxtNUSyzj/ |
 | 2026-12-06 21:00 | Luce di Fede | inserito: DfdTxVtAxLK.m4a | https://www.instagram.com/reel/DgnrYFahc9Z/ |
@@ -48,4 +50,3 @@ Aggiornato: 07/12/2026 01:40
 | 2026-12-06 16:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DgnIh6YNJx_/ · FB: https://www.facebook.com/reel/1506804321332710 |
 | 2026-12-06 15:30 | Doni di Natale | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgnFMhbhQF7/ · FB: https://www.facebook.com/reel/2043405886335463 |
 | 2026-12-06 15:00 | Lanella | inserito: Dfs2ZdTMnGw.m4a | https://www.instagram.com/reel/DgnFThKh5dQ/ |
-| 2026-12-06 14:30 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DgnAemZzhvK/ · FB: https://www.facebook.com/reel/1658035836020255 |

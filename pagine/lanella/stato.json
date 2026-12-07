@@ -439,6 +439,17 @@
       "audio_id": null,
       "audio_file": "DfN_bzwinf5.m4a",
       "ora": "2026-12-06T21:08+01:00"
+    },
+    "2026-12-07 07:30": {
+      "esito": "pubblicato",
+      "id": "lanella-00040",
+      "file": "lanella-00040.mp4",
+      "media_id": "18168281080501197",
+      "link": "https://www.instagram.com/reel/Dgo2YUuJmqN/",
+      "audio": "inserito: DfxwXrQpgSh.m4a",
+      "audio_id": null,
+      "audio_file": "DfxwXrQpgSh.m4a",
+      "ora": "2026-12-07T08:04+01:00"
     }
   },
   "usati": [
@@ -480,7 +491,8 @@
     "lanella-00036",
     "lanella-00037",
     "lanella-00038",
-    "lanella-00039"
+    "lanella-00039",
+    "lanella-00040"
   ],
   "scartati": {},
   "errori": {},
