@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-07T07:06",
+ "aggiornato": "2026-12-08T07:05",
  "prodotti": [
   {
    "pagina": "ciabattepazze",
    "nome_pagina": "Soleo",
    "prodotto": "PIEDI",
    "sito": "soleostore.eu",
-   "reel": 20,
+   "reel": 18,
    "metrica": "like",
    "mediana": 4,
    "outlier": 0,
@@ -22,8 +22,8 @@
      "valore": 13
     },
     {
-     "reel": "ms19_mamma_non_deve_vedere.mp4",
-     "link": "https://www.instagram.com/reel/DgE0onvAFi1/",
+     "reel": "ms20_natale_vinco_io.mp4",
+     "link": "https://www.instagram.com/reel/DgHZTohjbXc/",
      "valore": 12
     }
    ],
@@ -75,46 +75,7 @@
     "itx"
    ],
    "verdetto": "kill",
-   "giorni_test": 5,
-   "mancano_al_kill": 0
-  },
-  {
-   "pagina": "donidinatale",
-   "nome_pagina": "Doni di Natale",
-   "prodotto": "STAMPA",
-   "sito": "donidinatale.it",
-   "reel": 19,
-   "metrica": "like",
-   "mediana": 0,
-   "outlier": 0,
-   "migliori": [
-    {
-     "reel": "stampx02_ai_nonni_prima.mp4",
-     "link": "https://www.instagram.com/reel/DgXWJqCMYlG/",
-     "valore": 1
-    },
-    {
-     "reel": "stamp01b_non_guardare.mp4",
-     "link": "https://www.instagram.com/reel/DgFUPili-NA/",
-     "valore": 0
-    },
-    {
-     "reel": "stamp01c_piangere.mp4",
-     "link": "https://www.instagram.com/reel/DgIf0RqTrts/",
-     "valore": 0
-    }
-   ],
-   "cta": 1,
-   "cta_7g": 0,
-   "views_7g": 0,
-   "views_max": 0,
-   "prefissi": [
-    "stamp",
-    "stampx",
-    "stampz"
-   ],
-   "verdetto": "kill",
-   "giorni_test": 13,
+   "giorni_test": 6,
    "mancano_al_kill": 0
   },
   {
@@ -122,7 +83,7 @@
    "nome_pagina": "Doni di Natale",
    "prodotto": "NATALE",
    "sito": "donidinatale.it",
-   "reel": 42,
+   "reel": 41,
    "metrica": "like",
    "mediana": 0,
    "outlier": 0,
@@ -143,7 +104,7 @@
      "valore": 4
     }
    ],
-   "cta": 3,
+   "cta": 4,
    "cta_7g": 1,
    "views_7g": 0,
    "views_max": 0,
@@ -152,6 +113,45 @@
     "dnk",
     "dnx",
     "dnz"
+   ],
+   "verdetto": "kill",
+   "giorni_test": 13,
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "donidinatale",
+   "nome_pagina": "Doni di Natale",
+   "prodotto": "STAMPA",
+   "sito": "donidinatale.it",
+   "reel": 18,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "stampx02_ai_nonni_prima.mp4",
+     "link": "https://www.instagram.com/reel/DgXWJqCMYlG/",
+     "valore": 1
+    },
+    {
+     "reel": "stamp01c_piangere.mp4",
+     "link": "https://www.instagram.com/reel/DgIf0RqTrts/",
+     "valore": 0
+    },
+    {
+     "reel": "stamp01d_pov.mp4",
+     "link": "https://www.instagram.com/reel/DgIzA7NI4Ru/",
+     "valore": 0
+    }
+   ],
+   "cta": 1,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "stamp",
+    "stampx",
+    "stampz"
    ],
    "verdetto": "kill",
    "giorni_test": 13,
@@ -197,11 +197,49 @@
    "mancano_al_kill": 0
   },
   {
+   "pagina": "popdisegno",
+   "nome_pagina": "PopDisegno",
+   "prodotto": "DISEGNA",
+   "sito": "popdisegno.art",
+   "reel": 47,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "pdn02_nonna.mp4",
+     "link": "https://www.instagram.com/reel/DgipQQLTWHb/",
+     "valore": 2
+    },
+    {
+     "reel": "pd03_super_pres.mp4",
+     "link": "https://www.instagram.com/reel/Dgfixisq5kE/",
+     "valore": 1
+    },
+    {
+     "reel": "pdn01_nonna.mp4",
+     "link": "https://www.instagram.com/reel/DghLmWrs60o/",
+     "valore": 1
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "pd",
+    "pdn"
+   ],
+   "verdetto": "kill",
+   "giorni_test": 4,
+   "mancano_al_kill": 0
+  },
+  {
    "pagina": "ciabattepazze",
    "nome_pagina": "Soleo",
    "prodotto": "CALDE",
    "sito": "soleostore.eu",
-   "reel": 32,
+   "reel": 30,
    "metrica": "like",
    "mediana": 1,
    "outlier": 0,
@@ -219,11 +257,11 @@
     {
      "reel": "crk01_lui_nasconde.mp4",
      "link": "https://www.instagram.com/reel/DgXWC12v4yU/",
-     "valore": 11
+     "valore": 12
     }
    ],
-   "cta": 11,
-   "cta_7g": 2,
+   "cta": 10,
+   "cta_7g": 1,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
@@ -241,7 +279,7 @@
    "nome_pagina": "Soleo",
    "prodotto": "CIABATTE",
    "sito": "soleostore.eu",
-   "reel": 14,
+   "reel": 12,
    "metrica": "like",
    "mediana": 2,
    "outlier": 0,
@@ -272,14 +310,14 @@
    ],
    "verdetto": "continua",
    "giorni_test": 13,
-   "mancano_al_kill": 1
+   "mancano_al_kill": 3
   },
   {
    "pagina": "donidinatale",
    "nome_pagina": "Doni di Natale",
    "prodotto": "FUOCO",
    "sito": "donidinatale.it",
-   "reel": 14,
+   "reel": 12,
    "metrica": "like",
    "mediana": 0,
    "outlier": 0,
@@ -290,13 +328,13 @@
      "valore": 3
     },
     {
-     "reel": "em02_negozio_acceso.mp4",
-     "link": "https://www.instagram.com/reel/DgGM9QOhykT/",
+     "reel": "em04_babbo_acceso.mp4",
+     "link": "https://www.instagram.com/reel/DgH49zDx9Xy/",
      "valore": 1
     },
     {
-     "reel": "em04_babbo_acceso.mp4",
-     "link": "https://www.instagram.com/reel/DgH49zDx9Xy/",
+     "reel": "emx04_chi_ama_natale.mp4",
+     "link": "https://www.instagram.com/reel/DgjvzT6Je0k/",
      "valore": 1
     }
    ],
@@ -311,18 +349,23 @@
    ],
    "verdetto": "continua",
    "giorni_test": 13,
-   "mancano_al_kill": 1
+   "mancano_al_kill": 3
   },
   {
    "pagina": "donidinatale",
    "nome_pagina": "Doni di Natale",
    "prodotto": "BABBO",
    "sito": "donidinatale.it",
-   "reel": 5,
+   "reel": 10,
    "metrica": "like",
    "mediana": 0,
    "outlier": 0,
    "migliori": [
+    {
+     "reel": "ribz05_deciso.mp4",
+     "link": "https://www.instagram.com/reel/DgplSetNOmN/",
+     "valore": 1
+    },
     {
      "reel": "ribx01_vicino.mp4",
      "link": "https://www.instagram.com/reel/DgcAnsngp4-/",
@@ -332,23 +375,19 @@
      "reel": "ribx02_scelte_io.mp4",
      "link": "https://www.instagram.com/reel/DgcR28eTUvM/",
      "valore": 0
-    },
-    {
-     "reel": "ribx03_collega.mp4",
-     "link": "https://www.instagram.com/reel/DgcfpW7u2gM/",
-     "valore": 0
     }
    ],
-   "cta": 0,
-   "cta_7g": 0,
+   "cta": 1,
+   "cta_7g": 1,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
-    "ribx"
+    "ribx",
+    "ribz"
    ],
    "verdetto": "continua",
-   "giorni_test": 4,
-   "mancano_al_kill": 10
+   "giorni_test": 5,
+   "mancano_al_kill": 5
   },
   {
    "pagina": "insegnia",
@@ -374,7 +413,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 15,
+   "giorni_test": 16,
    "mancano_al_kill": 14
   },
   {
@@ -384,7 +423,7 @@
    "sito": "lanella.art",
    "reel": 38,
    "metrica": "like",
-   "mediana": 1,
+   "mediana": 2,
    "outlier": 0,
    "migliori": [
     {
@@ -393,63 +432,25 @@
      "valore": 22
     },
     {
+     "reel": "ln32_dolore_v2.mp4",
+     "link": "https://www.instagram.com/reel/DgmktbFuK9a/",
+     "valore": 21
+    },
+    {
      "reel": "ln30_negozio_v2.mp4",
      "link": "https://www.instagram.com/reel/DgmOOLSsUou/",
      "valore": 19
-    },
-    {
-     "reel": "ln32_dolore_v2.mp4",
-     "link": "https://www.instagram.com/reel/DgmktbFuK9a/",
-     "valore": 17
     }
    ],
-   "cta": 14,
-   "cta_7g": 14,
+   "cta": 19,
+   "cta_7g": 19,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
     "ln"
    ],
    "verdetto": "continua",
-   "giorni_test": 3,
-   "mancano_al_kill": 0
-  },
-  {
-   "pagina": "popdisegno",
-   "nome_pagina": "PopDisegno",
-   "prodotto": "DISEGNA",
-   "sito": "popdisegno.art",
-   "reel": 37,
-   "metrica": "like",
-   "mediana": 0,
-   "outlier": 0,
-   "migliori": [
-    {
-     "reel": "pdn02_nonna.mp4",
-     "link": "https://www.instagram.com/reel/DgipQQLTWHb/",
-     "valore": 2
-    },
-    {
-     "reel": "pd03_super_pres.mp4",
-     "link": "https://www.instagram.com/reel/Dgfixisq5kE/",
-     "valore": 1
-    },
-    {
-     "reel": "pdn01_nonna.mp4",
-     "link": "https://www.instagram.com/reel/DghLmWrs60o/",
-     "valore": 1
-    }
-   ],
-   "cta": 0,
-   "cta_7g": 0,
-   "views_7g": 0,
-   "views_max": 0,
-   "prefissi": [
-    "pd",
-    "pdn"
-   ],
-   "verdetto": "continua",
-   "giorni_test": 3,
+   "giorni_test": 4,
    "mancano_al_kill": 0
   },
   {
@@ -475,7 +476,7 @@
    "nome_pagina": "PijamaMania",
    "prodotto": "GIRLY",
    "sito": "pijamamania.it",
-   "reel": 40,
+   "reel": 33,
    "metrica": "—",
    "mediana": 0,
    "outlier": 0,
@@ -493,7 +494,7 @@
    "nome_pagina": "PijamaMania",
    "prodotto": "SQUALO",
    "sito": "pijamamania.it",
-   "reel": 47,
+   "reel": 44,
    "metrica": "—",
    "mediana": 0,
    "outlier": 0,

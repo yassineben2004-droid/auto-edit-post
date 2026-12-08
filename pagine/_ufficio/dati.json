@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-08T07:26",
+ "generato": "2026-12-08T08:10",
  "eventi": [
+  {
+   "t": "2026-12-08T08:03",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-08T07:26",
    "tipo": "analisi",
@@ -17,6 +25,14 @@
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
    "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
+  },
+  {
+   "t": "2026-12-08T07:05",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 22 prodotti: 6 verso il kill, 0 store, 0 scala"
   },
   {
    "t": "2026-12-08T06:26",
@@ -270,14 +286,6 @@
    "nome_piano": "Luce di Fede"
   },
   {
-   "t": "2026-12-07T08:27",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
    "t": "2026-12-07T08:26",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -303,14 +311,6 @@
    "link": "https://www.instagram.com/reel/Dgo2YUuJmqN/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-07T07:06",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 22 prodotti: 5 verso il kill, 0 store, 0 scala"
   },
   {
    "t": "2026-12-06T22:36",
@@ -362,8 +362,8 @@
     "Soleo: 🪦 Verso il kill: Piedi",
     "Soleo: 🪦 Verso il kill: Turno",
     "Doni di Natale: Coda quasi vuota: 0 video",
-    "Doni di Natale: 🪦 Verso il kill: Stampa",
     "Doni di Natale: 🪦 Verso il kill: Natale",
+    "Doni di Natale: 🪦 Verso il kill: Stampa",
     "Lanella: Coda quasi vuota: 0 video"
    ],
    "kpi": [
@@ -377,11 +377,11 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 282
+     "v": 281
     },
     {
      "l": "Allarmi",
-     "v": 11
+     "v": 13
     }
    ],
    "agenti": [
@@ -437,7 +437,7 @@
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: Coda quasi vuota: 0 video",
       "Luce di Fede: Coda per 1.0 giorni",
-      "PijamaMania: tutto ok",
+      "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 4 video",
       "Brand e sito: tutto ok",
       "Customer care: tutto ok"
@@ -495,13 +495,21 @@
       "Doni di Natale: 58 reel in 7 giorni",
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 28 reel in 7 giorni",
-      "PijamaMania: 30 reel in 7 giorni",
+      "PijamaMania: 29 reel in 7 giorni",
       "PopDisegno: 47 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-08T08:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-08T06:26",
      "tipo": "errore",
@@ -571,14 +579,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-07T11:06",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 09:45 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -828,7 +828,7 @@
     },
     {
      "l": "Kill",
-     "v": 5
+     "v": 6
     },
     {
      "l": "Store",
@@ -846,18 +846,18 @@
      "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
      "stato": "giallo",
      "righe": [
-      "🪦 Soleo · Piedi · 20 reel",
+      "🪦 Soleo · Piedi · 18 reel",
       "🪦 Soleo · Turno · 20 reel",
-      "🪦 Doni di Natale · Stampa · 19 reel",
-      "🪦 Doni di Natale · Natale · 42 reel",
+      "🪦 Doni di Natale · Natale · 41 reel",
+      "🪦 Doni di Natale · Stampa · 18 reel",
       "🪦 Luce di Fede · Amen · 54 reel",
-      "🧪 Soleo · Calde · 32 reel",
-      "🧪 Soleo · Ciabatte · 14 reel",
-      "🧪 Doni di Natale · Fuoco · 14 reel",
-      "🧪 Doni di Natale · Babbo · 5 reel",
+      "🪦 PopDisegno · Disegna · 47 reel",
+      "🧪 Soleo · Calde · 30 reel",
+      "🧪 Soleo · Ciabatte · 12 reel",
+      "🧪 Doni di Natale · Fuoco · 12 reel",
+      "🧪 Doni di Natale · Babbo · 10 reel",
       "🧪 Insegnia · 12_ · 1 reel",
-      "🧪 Lanella · Pecora · 38 reel",
-      "🧪 PopDisegno · Disegna · 37 reel"
+      "🧪 Lanella · Pecora · 38 reel"
      ],
      "link": []
     },
@@ -867,7 +867,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-07 07:06",
+      "Aggiornate 2026-12-08 07:05",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -875,12 +875,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-07T07:06",
+     "t": "2026-12-08T07:05",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
      "nome_piano": "Validazione",
-     "testo": "Valutati 22 prodotti: 5 verso il kill, 0 store, 0 scala"
+     "testo": "Valutati 22 prodotti: 6 verso il kill, 0 store, 0 scala"
     }
    ]
   },
@@ -1182,10 +1182,10 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Piedi: Kill · 20 reel, 0 outlier, 0 commenti-parola",
+      "Piedi: Kill · 18 reel, 0 outlier, 0 commenti-parola",
       "Turno: Kill · 20 reel, 0 outlier, 0 commenti-parola",
-      "Calde: In test · 32 reel, 0 outlier, 11 commenti-parola",
-      "Ciabatte: In test · 14 reel, 0 outlier, 0 commenti-parola"
+      "Calde: In test · 30 reel, 0 outlier, 10 commenti-parola",
+      "Ciabatte: In test · 12 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {
@@ -1207,8 +1207,8 @@
    "stato": "rosso",
    "allarmi": [
     "Coda quasi vuota: 0 video",
-    "🪦 Verso il kill: Stampa",
-    "🪦 Verso il kill: Natale"
+    "🪦 Verso il kill: Natale",
+    "🪦 Verso il kill: Stampa"
    ],
    "eventi": [
     {
@@ -1315,10 +1315,10 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Stampa: Kill · 19 reel, 0 outlier, 1 commenti-parola",
-      "Natale: Kill · 42 reel, 0 outlier, 3 commenti-parola",
-      "Fuoco: In test · 14 reel, 0 outlier, 0 commenti-parola",
-      "Babbo: In test · 5 reel, 0 outlier, 0 commenti-parola"
+      "Natale: Kill · 41 reel, 0 outlier, 4 commenti-parola",
+      "Stampa: Kill · 18 reel, 0 outlier, 1 commenti-parola",
+      "Fuoco: In test · 12 reel, 0 outlier, 0 commenti-parola",
+      "Babbo: In test · 10 reel, 0 outlier, 1 commenti-parola"
      ]
     },
     {
@@ -1431,7 +1431,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 11 turni non andati",
+      "40 reel usciti in 7 giorni, 12 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1446,7 +1446,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Pecora: In test · 38 reel, 0 outlier, 14 commenti-parola"
+      "Pecora: In test · 38 reel, 0 outlier, 19 commenti-parola"
      ]
     },
     {
@@ -1595,9 +1595,17 @@
    "tipo": "store",
    "nome": "PijamaMania",
    "sottotitolo": "pijamamania.it",
-   "stato": "verde",
-   "allarmi": [],
+   "stato": "rosso",
+   "allarmi": [
+    "Pubblicazione bloccata: permesso Meta mancante"
+   ],
    "eventi": [
+    {
+     "t": "2026-12-08T08:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:00 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-08T00:22",
      "tipo": "errore",
@@ -1651,12 +1659,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 09:45 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-07T08:27",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1674,7 +1676,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 30
+     "v": 29
     }
    ],
    "agenti": [
@@ -1690,10 +1692,11 @@
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "30 reel usciti in 7 giorni, 40 turni non andati",
+      "29 reel usciti in 7 giorni, 40 turni non andati",
       "10 turni al giorno",
+      "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
      ],
      "link": [
@@ -1708,8 +1711,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Girly: Senza numeri · 40 reel, 0 outlier, 0 commenti-parola",
-      "Squalo: Senza numeri · 47 reel, 0 outlier, 0 commenti-parola",
+      "Girly: Senza numeri · 33 reel, 0 outlier, 0 commenti-parola",
+      "Squalo: Senza numeri · 44 reel, 0 outlier, 0 commenti-parola",
       "Rana: Senza numeri · 13 reel, 0 outlier, 0 commenti-parola",
       "Drago: Senza numeri · 2 reel, 0 outlier, 0 commenti-parola",
       "Tartaruga: Senza numeri · 3 reel, 0 outlier, 0 commenti-parola",
@@ -1737,7 +1740,8 @@
    "sottotitolo": "popdisegno.art",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 4 video"
+    "Coda quasi vuota: 4 video",
+    "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
     {
@@ -1843,9 +1847,9 @@
     {
      "nome": "Validazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "giallo",
      "righe": [
-      "Disegna: In test · 37 reel, 0 outlier, 0 commenti-parola"
+      "Disegna: Kill · 47 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {
