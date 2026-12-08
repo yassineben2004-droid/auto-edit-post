@@ -508,3 +508,296 @@ reel:
       - u1b_signora_maglia 0 1.35
       - c7_hero_cucina 0 2.6
 
+
+# ========================================================================
+# BATCH 08/12/2026 — ricarica coda (ln41-ln64). Hook nuovi, stesse clip grezze
+# validate (c*/u*/h*/b*). Testo a 0.58, CTA "Commenta PECORA", niente frasi su
+# tempi di ordine/consegna. Montaggio su runner Mac (emoji iOS).
+# ========================================================================
+  - nome: ln41_regalo_sorella
+    testo: "Ho trovato il regalo di Natale perfetto per mia sorella 🎁🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c1_pov_lui_entra_regalo 0 2.4
+      - c2_apre_scatola 0.3 2.1
+      - c3_alza_pecora 0.5 2.3
+      - c4_tavolo_verde 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln42_ancora_non_ce_lhai
+    testo: "Fai l'uncinetto e ancora non ce l'hai? 👀🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - c3_alza_pecora 0.3 2.3
+      - u3a_mani_lilla 0 1.9
+      - u2b_veranda 0 1.8
+      - c5_divano_senape 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln43_odio_gomitolo_rotola
+    testo: "Lei: “odio quando il gomitolo rotola via” 😤\nIo:"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h4_gomitolo_scappa 0 2.0
+      - c3_alza_pecora 0.5 2.3
+      - c4_tavolo_verde 0.5 2.1
+      - u3a_mani_lilla 0 1.9
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln44_non_perdo_il_filo
+    testo: "Il motivo per cui non perdo più il filo mentre lavoro 🧶✨"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - u3a_mani_lilla 0 2.0
+      - u1d_tazza_filo 0 1.5
+      - c4_tavolo_verde 0.5 2.1
+      - u2a_maglia_verde 0 1.8
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln45_sai_gia_cosa_regalarle
+    testo: "Dille che lo sai già cosa regalarle 🎄🥹"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c1_pov_lui_entra_regalo 0 2.4
+      - c2_apre_scatola 0.3 2.1
+      - c3_alza_pecora 0.5 2.3
+      - u2c_ragazza_felpa 0 1.8
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln46_nonna_non_si_stacca
+    testo: "Mia nonna non si stacca più da questa pecorella 🥹🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - h5_nonna_regalo 0 2.2
+      - c3_alza_pecora 0.5 2.3
+      - u1b_signora_maglia 0 1.35
+      - u3c_libreria 0 1.5
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln47_regalo_spopola
+    testo: "Il regalo di Natale che sta spopolando tra chi fa l'uncinetto 🎄🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - b2_campagna_rosa 0 1.8
+      - c3_alza_pecora 0.5 2.3
+      - u2b_veranda 0 1.8
+      - u4b_veranda 0 1.8
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln48_nessuno_meme
+    testo: "Nessuno:\nChi fa l'uncinetto davanti a questa pecora: 😍🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - c3_alza_pecora 0.3 2.3
+      - u3b_riccia_divano 0 1.4
+      - u2c_ragazza_felpa 0 1.8
+      - u3e_pigiama 0 1.45
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln49_metti_qui_non_rotola
+    testo: "Metti il gomitolo qui e non rotola più 🐑🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c4_tavolo_verde 0.3 2.2
+      - c3_alza_pecora 0.5 2.3
+      - u3a_mani_lilla 0 1.9
+      - c5_divano_senape 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln50_pov_scartato_regalo
+    testo: "POV: hai scartato il regalo e c'è LEI 🎁🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - u1a_unboxing_kraft 0 1.9
+      - c2_apre_scatola 0.3 2.1
+      - c3_alza_pecora 0.5 2.3
+      - c6_berretto_rosso 0.3 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln51_se_ami_uncinetto_segno
+    testo: "Se ami l'uncinetto questo è un segno 🪧🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c3_alza_pecora 0.3 2.3
+      - u3a_mani_lilla 0 1.9
+      - u2a_maglia_verde 0 1.8
+      - c4_tavolo_verde 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln52_ti_serviva_da_sempre
+    testo: "Quando capisci che ti serviva da sempre 😮🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - h3_telo_reveal 0 2.0
+      - c3_alza_pecora 0.5 2.3
+      - c5_divano_senape 0.5 2.1
+      - u3d_pecora_tavolo 0 0.95
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln53_tre_motivi
+    testo: "Tre motivi per metterla sotto l'albero 🎄"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c3_alza_pecora 0.3 2.3
+      - c4_tavolo_verde 0.5 2.1
+      - u1e_coperta_blu 0 1.7
+      - u3c_libreria 0 1.5
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln54_reazione_mamma
+    testo: "La reazione di mia mamma vale tutto 🥹🎁"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - c1_pov_lui_entra_regalo 0 2.4
+      - c2_apre_scatola 0.3 2.1
+      - c3_alza_pecora 0.5 2.3
+      - u1b_signora_maglia 0 1.35
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln55_senza_impazzire
+    testo: "Da oggi lavori a maglia senza impazzire 🧶😌"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - u3a_mani_lilla 0 2.0
+      - u1d_tazza_filo 0 1.5
+      - c4_tavolo_verde 0.5 2.1
+      - u2b_veranda 0 1.8
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln56_pensiero_chi_crea
+    testo: "Il pensiero di Natale per chi crea a mano 🎁🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - u1a_unboxing_kraft 0 1.9
+      - c3_alza_pecora 0.5 2.3
+      - u2a_maglia_verde 0 1.8
+      - u4b_veranda 0 1.8
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln57_coccola_serate
+    testo: "Una coccola in più per le tue serate uncinetto ☕🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - u1c_camino 0 1.45
+      - u2e_gatto_camino 0 1.38
+      - u3e_pigiama 0 1.45
+      - c5_divano_senape 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln58_lo_capisce_al_volo
+    testo: "Chi fa l'uncinetto lo capisce al volo 🧶👀"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - c3_alza_pecora 0.3 2.3
+      - u3a_mani_lilla 0 1.9
+      - u3b_riccia_divano 0 1.4
+      - c4_tavolo_verde 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln59_non_pensavi_di_volere
+    testo: "Il regalo che non pensavi di volere 🎁🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - c2_apre_scatola 0 2.1
+      - c3_alza_pecora 0.5 2.3
+      - c6_berretto_rosso 0.3 2.1
+      - c5_divano_senape 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln60_postazione_completa
+    testo: "La mia postazione uncinetto è finalmente completa 🧶✨"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - u3c_libreria 0 1.5
+      - u3a_mani_lilla 0 1.9
+      - u1d_tazza_filo 0 1.5
+      - c4_tavolo_verde 0.5 2.1
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln61_tagga_amica
+    testo: "Tagga un'amica che fa l'uncinetto 🫶🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - h2b_prendono_scatole 0 2.3
+      - c3_alza_pecora 0.5 2.3
+      - u2c_ragazza_felpa 0 1.8
+      - u3b_riccia_divano 0 1.4
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln62_hai_pensato_a_lei
+    testo: "Natale si avvicina: hai già pensato a lei? 🎄🥹"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - b1_milano_azzurro 0 1.8
+      - c1_pov_lui_entra_regalo 0 2.2
+      - c3_alza_pecora 0.5 2.3
+      - u2c_ragazza_felpa 0 1.8
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln63_gatto_scopre
+    testo: "Quando il gatto scopre la nuova pecorella 😼🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    pezzi:
+      - u2e_gatto_camino 0 1.4
+      - c3_alza_pecora 0.5 2.3
+      - u3d_pecora_tavolo 0 0.95
+      - u1c_camino 0 1.45
+      - c7_hero_cucina 0 2.6
+
+  - nome: ln64_dettaglio_ogni_angolo
+    testo: "Il dettaglio che rende speciale ogni angolo crochet 🧶🏡"
+    posizione: 0.58
+    cta: "Commenta PECORA per averla 😍"
+    cta_posizione: 0.58
+    pezzi:
+      - u3c_libreria 0 1.5
+      - u2b_veranda 0 1.8
+      - u1c_camino 0 1.45
+      - u3d_pecora_tavolo 0 0.95
+      - c7_hero_cucina 0 2.6

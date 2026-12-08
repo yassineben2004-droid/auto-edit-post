@@ -6,9 +6,9 @@ token_env: TOKEN_META_STORE       # portafoglio Business del profilo personale
 anche_nel_feed: true
 elimina_dopo: true
 
-# ORARI FISSI (ora italiana): 10 al giorno, ogni 1h30 (dal 03/12/2026 sera: da 20 a 10, richiesta di Yasso)
+# ORARI FISSI (ora italiana): 4 al giorno, agli orari peak (dall'08/12/2026: da 10 a 4, richiesta di Yasso)
 orari:
-  ogni_giorno: ["07:30", "09:00", "10:30", "12:00", "13:30", "15:00", "16:30", "18:00", "19:30", "21:00"]
+  ogni_giorno: ["09:00", "13:30", "18:00", "21:00"]
 
 caption_cta: "Commenta PECORA per ricevere il link 🐑"
 
