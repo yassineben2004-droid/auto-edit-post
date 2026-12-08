@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 08/12/2026 10:50
+Aggiornato: 08/12/2026 11:10
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Aggiornato: 08/12/2026 10:50
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (3 video ≈ 0.8 giorni)
-- **PijamaMania** turno 2026-12-08 09:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AAl
+- **PijamaMania** turno 2026-12-08 09:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AF7
 - **PopDisegno**: coda quasi finita (2 video ≈ 0.2 giorni)
 - **PopDisegno** turno 2026-12-07 11:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '2047863872851367' does not exist, cannot be loaded due to missing permission
 
