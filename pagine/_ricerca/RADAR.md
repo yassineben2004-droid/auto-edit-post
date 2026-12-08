@@ -1,4 +1,4 @@
-# Radar prodotti — giro 18, 08/12 13:52 UTC
+# Radar prodotti — giro 19, 08/12 17:25 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
