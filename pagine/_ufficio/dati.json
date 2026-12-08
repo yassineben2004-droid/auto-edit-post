@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-08T21:16",
+ "generato": "2026-12-08T22:06",
  "eventi": [
+  {
+   "t": "2026-12-08T22:06",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 20: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-08T22:05",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-08T21:15",
    "tipo": "reel",
@@ -18,14 +35,6 @@
    "link": "https://www.instagram.com/reel/Dgs1skECQSM/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-08T21:15",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-08T20:53",
@@ -51,15 +60,6 @@
    "testo": "Turno 18:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-08T18:25",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 19: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-08T16:36",
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-08T21:15",
+     "t": "2026-12-08T22:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -703,7 +703,7 @@
     },
     {
      "l": "Trend",
-     "v": 0
+     "v": 4
     },
     {
      "l": "Errori",
@@ -727,9 +727,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -749,7 +749,10 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "Servono almeno 2 giorni di dati per vedere la crescita"
+      "#viralc · +0% · nicchia",
+      "#couplegoalsc · +0% · nicchia",
+      "#trendingv · +0% · nicchia",
+      "#cozysharkfyp · +0% · nicchia"
      ],
      "link": []
     },
@@ -786,12 +789,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-08T18:25",
+     "t": "2026-12-08T22:06",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 19: 75 video letti, 0 caldi",
+     "testo": "Radar giro 20: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1598,7 +1601,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-08T21:15",
+     "t": "2026-12-08T22:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
@@ -1830,7 +1833,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "51 reel usciti in 7 giorni, 8 turni non andati",
+      "51 reel usciti in 7 giorni, 9 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
