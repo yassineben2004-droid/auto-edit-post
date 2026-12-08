@@ -1054,6 +1054,9 @@
       "piattaforma": "facebook",
       "stato_fb": "pubblicato",
       "ora": "2026-12-08T12:48+01:00"
+    },
+    "2026-12-08 18:30": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
