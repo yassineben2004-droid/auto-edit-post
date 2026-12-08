@@ -1753,3 +1753,29 @@ reel:
       - ../ciabattepazze_snug/s3_infila 0 1.8
       - ../ciabattepazze_snug/s4_bottone 0 1.5
       - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
+
+  - nome: cr_calde_01_piedi_ghiaccio
+    testo: "I miei piedi a dicembre in casa sono due cubetti di ghiaccio 🥶"
+    posizione: 0.42
+    cta: "Ora non le tolgo più 🔥🦶"
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+      - ../ciabattepazze_calde/c6_pavimento_gelato 0 3.0
+      - ../ciabattepazze_calde/c2_apre_scatola 0 2.2
+      - ../ciabattepazze_calde/c7_pulsante_infila 0 1.8
+      - ../ciabattepazze_calde/c4_pulsante_rosso 0 1.5
+      - ../ciabattepazze_calde/c5_divano_gatto 0 3.0
+
+  - nome: cr_calde_02_regalo_mamma
+    testo: "Le ho regalate a mia madre scettica 🎁"
+    posizione: 0.42
+    cta: "Ora le mette pure a letto 😂🔥"
+    cta_posizione: 0.42
+    cta_secondi: 3.0
+    pezzi:
+      - ../ciabattepazze_calde/c10_regalo_scettica 0 3.0
+      - ../ciabattepazze_calde/c11_regalo_sorpresa 0 2.5
+      - ../ciabattepazze_calde/c7_pulsante_infila 0 1.8
+      - ../ciabattepazze_calde/c8_accende_parquet 0 1.5
+      - ../ciabattepazze_calde/c9_divano_tisana 0 3.0
