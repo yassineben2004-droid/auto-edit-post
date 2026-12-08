@@ -1,49 +1,49 @@
 {
- "aggiornato": "2026-12-07 08:06",
+ "aggiornato": "2026-12-08 07:25",
  "pagine": {
   "pijamamania": {
    "trovati": [],
    "errori": [
-    "@rosyblink_: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Af40shDacJ3kw",
-    "@mycozysharkblanket: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A0gkgyAzKX8xZ",
-    "@sharkblankieshop: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ALU0-r3PEcp8_",
-    "@mrcomfyshark: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Agpe_oDEfolHj",
-    "@cozyco: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A1XERFQtOlwvn"
+    "@rosyblink_: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A9M8Q3ScO-nfb",
+    "@mycozysharkblanket: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Afud_3GAqgeZQ",
+    "@sharkblankieshop: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AMrmA0KF14III",
+    "@mrcomfyshark: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ArdchY91aI-Fr",
+    "@cozyco: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A_N-s4jWQz9zQ"
    ],
    "profili": 9
   },
   "donidinatale": {
    "trovati": [],
    "errori": [
-    "@merrylux.shop: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AXfrIB4VGkhx7",
-    "@hohoveil: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ASBVOHXuqoMap",
-    "@printlovely: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Ab0iDEB_cZH7t",
-    "@eternafee: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A4ThUxqkJxRIH"
+    "@merrylux.shop: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ATKb4KM2MSPp4",
+    "@hohoveil: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AHRI0u0eQpjLe",
+    "@printlovely: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ASeCHy68symoV",
+    "@eternafee: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Aa6s4VcbsDw0J"
    ],
    "profili": 4
   },
   "ciabattepazze": {
    "trovati": [],
    "errori": [
-    "@alldaylegs.co: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AD4IvbE_Yv2Z1",
-    "@yourelief: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AufzHuesZP-_N",
-    "@snugtoes: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AgdDq1HIwvUDO",
-    "@plushwalk: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AnE0zpFG3zhuF"
+    "@alldaylegs.co: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AV0ihOLmqVn5A",
+    "@yourelief: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AH9zSyDZcR-Zm",
+    "@snugtoes: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A38hIdlHMeKZq",
+    "@plushwalk: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AI2ckgvqRk-5Y"
    ],
    "profili": 4
   },
   "lucedifede": {
    "trovati": [],
    "errori": [
-    "@holyveil: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Ar-JlNsPeHyiC"
+    "@holyveil: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"APyv_tmw9pXrv"
    ],
    "profili": 1
   },
   "popdisegno": {
    "trovati": [],
    "errori": [
-    "@puffdraw: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AWMoVOir2O9sG",
-    "@flipora: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AVcbN7MHiTO9i"
+    "@puffdraw: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ArnjiSBUx8Xbq",
+    "@flipora: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A8EbciI4-g-1A"
    ],
    "profili": 2
   }

@@ -1,6 +1,31 @@
 {
- "generato": "2026-12-08T00:23",
+ "generato": "2026-12-08T07:26",
  "eventi": [
+  {
+   "t": "2026-12-08T07:26",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 16: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-08T07:25",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
+  },
+  {
+   "t": "2026-12-08T06:26",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
+  },
   {
    "t": "2026-12-08T00:22",
    "tipo": "errore",
@@ -25,15 +50,6 @@
    "link": "https://www.instagram.com/reel/DgqWlOoCZit/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-07T21:36",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 15: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-07T21:05",
@@ -280,14 +296,6 @@
    "nome_piano": "BottiZero"
   },
   {
-   "t": "2026-12-07T08:06",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
-  },
-  {
    "t": "2026-12-07T08:04",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -303,14 +311,6 @@
    "piano": "validazione",
    "nome_piano": "Validazione",
    "testo": "Valutati 22 prodotti: 5 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-07T07:06",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-06T22:36",
@@ -381,7 +381,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 12
+     "v": 11
     }
    ],
    "agenti": [
@@ -437,7 +437,7 @@
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: Coda quasi vuota: 0 video",
       "Luce di Fede: Coda per 1.0 giorni",
-      "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
+      "PijamaMania: tutto ok",
       "PopDisegno: Coda quasi vuota: 4 video",
       "Brand e sito: tutto ok",
       "Customer care: tutto ok"
@@ -502,6 +502,14 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-08T06:26",
+     "tipo": "errore",
+     "agente": "Agente Ad Library",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Ad Library: permesso Meta mancante"
+    },
     {
      "t": "2026-12-08T00:22",
      "tipo": "errore",
@@ -571,14 +579,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 09:45 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-07T08:27",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -703,7 +703,7 @@
     },
     {
      "l": "Trend",
-     "v": 4
+     "v": 0
     },
     {
      "l": "Errori",
@@ -727,9 +727,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -749,10 +749,7 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · -1% · nicchia",
-      "#couplegoalsc · -1% · nicchia",
-      "#trendingv · -1% · nicchia",
-      "#cozysharkfyp · -1% · nicchia"
+      "Servono almeno 2 giorni di dati per vedere la crescita"
      ],
      "link": []
     },
@@ -772,7 +769,7 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-07 08:06"
+      "Niente sopra la media · aggiornato 2026-12-08 07:25"
      ],
      "link": []
     },
@@ -789,16 +786,16 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-07T21:36",
+     "t": "2026-12-08T07:26",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 15: 75 video letti, 0 caldi",
+     "testo": "Radar giro 16: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-07T08:06",
+     "t": "2026-12-08T07:25",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
@@ -806,7 +803,7 @@
      "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
     },
     {
-     "t": "2026-12-07T07:06",
+     "t": "2026-12-08T06:26",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -1598,10 +1595,8 @@
    "tipo": "store",
    "nome": "PijamaMania",
    "sottotitolo": "pijamamania.it",
-   "stato": "rosso",
-   "allarmi": [
-    "Pubblicazione bloccata: permesso Meta mancante"
-   ],
+   "stato": "verde",
+   "allarmi": [],
    "eventi": [
     {
      "t": "2026-12-08T00:22",
@@ -1695,11 +1690,10 @@
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "rosso",
+     "stato": "verde",
      "righe": [
-      "30 reel usciti in 7 giorni, 39 turni non andati",
+      "30 reel usciti in 7 giorni, 40 turni non andati",
       "10 turni al giorno",
-      "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
      ],
      "link": [
