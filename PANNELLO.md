@@ -1,10 +1,10 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 08/12/2026 20:28
+Aggiornato: 08/12/2026 20:55
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
-| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 1 pubblicati |
+| AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | mar 21:00 | 12-08 18:30 ⚠ coda_vuota | 27 pubblicati, 1 saltati |
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | mar 21:00 | 12-08 18:30 ⚠ coda_vuota | 46 pubblicati, 24 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | mar 21:00 | 12-08 18:30 ⚠ coda_vuota | 55 pubblicati, 15 saltati |
@@ -12,7 +12,7 @@ Aggiornato: 08/12/2026 20:28
 | Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 24 | 6.0 gg | mar 21:00 | 12-08 18:00 ⚠ coda_vuota | 40 pubblicati, 19 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 1 | 0.2 gg | mar 21:00 | 12-08 18:30 ✅ | 28 pubblicati |
 | PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | mar 21:00 | 12-08 18:00 ⚠ mancato | 22 pubblicati, 47 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | mar 20:30 | 12-08 19:00 ⚠ coda_vuota | 51 pubblicati, 7 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | mar 22:00 | 12-08 20:30 ⚠ coda_vuota | 51 pubblicati, 8 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -21,7 +21,7 @@ Aggiornato: 08/12/2026 20:28
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (1 video ≈ 0.2 giorni)
-- **PijamaMania** turno 2026-12-08 19:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Alc
+- **PijamaMania** turno 2026-12-08 19:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Awv
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post
