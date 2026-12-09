@@ -1,8 +1,8 @@
 {
- "generato": "2026-12-09T15:38",
+ "generato": "2026-12-09T16:07",
  "eventi": [
   {
-   "t": "2026-12-09T15:37",
+   "t": "2026-12-09T16:05",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 14:45 non uscito: permesso Meta mancante",
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-09T15:37",
+     "t": "2026-12-09T16:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 14:45 non uscito: permesso Meta mancante",
@@ -1599,7 +1599,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-09T15:37",
+     "t": "2026-12-09T16:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 14:45 non uscito: permesso Meta mancante"
@@ -1831,7 +1831,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "51 reel usciti in 7 giorni, 14 turni non andati",
+      "51 reel usciti in 7 giorni, 15 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
