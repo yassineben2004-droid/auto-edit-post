@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 09/12/2026 18:08
+Aggiornato: 09/12/2026 18:24
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Aggiornato: 09/12/2026 18:08
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **PijamaMania** turno 2026-12-09 18:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AfC
+- **PijamaMania** turno 2026-12-09 18:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "A9w
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post
