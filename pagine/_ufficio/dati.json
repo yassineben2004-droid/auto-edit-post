@@ -1,6 +1,22 @@
 {
- "generato": "2026-12-09T05:41",
+ "generato": "2026-12-09T07:14",
  "eventi": [
+  {
+   "t": "2026-12-09T07:14",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
+  },
+  {
+   "t": "2026-12-09T06:14",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
+  },
   {
    "t": "2026-12-09T05:41",
    "tipo": "analisi",
@@ -190,28 +206,12 @@
    "nome_piano": "BottiZero"
   },
   {
-   "t": "2026-12-08T07:25",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
-  },
-  {
    "t": "2026-12-08T07:05",
    "tipo": "analisi",
    "agente": "Agente validazione",
    "piano": "validazione",
    "nome_piano": "Validazione",
    "testo": "Valutati 22 prodotti: 6 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-08T06:26",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-07T22:05",
@@ -381,7 +381,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 12
+     "v": 11
     }
    ],
    "agenti": [
@@ -437,7 +437,7 @@
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: tutto ok",
       "Luce di Fede: Coda quasi vuota: 0 video",
-      "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
+      "PijamaMania: tutto ok",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Brand e sito: tutto ok",
       "Customer care: tutto ok"
@@ -502,6 +502,14 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-09T06:14",
+     "tipo": "errore",
+     "agente": "Agente Ad Library",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Ad Library: permesso Meta mancante"
+    },
     {
      "t": "2026-12-09T00:04",
      "tipo": "errore",
@@ -571,14 +579,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 09:45 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-08T08:25",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -769,7 +769,7 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-08 07:25"
+      "Niente sopra la media · aggiornato 2026-12-09 07:14"
      ],
      "link": []
     },
@@ -786,16 +786,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-09T05:41",
-     "tipo": "analisi",
-     "agente": "Radar",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 21: 75 video letti, 0 caldi",
-     "link": null
-    },
-    {
-     "t": "2026-12-08T07:25",
+     "t": "2026-12-09T07:14",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
@@ -803,12 +794,21 @@
      "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
     },
     {
-     "t": "2026-12-08T06:26",
+     "t": "2026-12-09T06:14",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
+    },
+    {
+     "t": "2026-12-09T05:41",
+     "tipo": "analisi",
+     "agente": "Radar",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Radar giro 21: 75 video letti, 0 caldi",
+     "link": null
     }
    ]
   },
@@ -1592,10 +1592,8 @@
    "tipo": "store",
    "nome": "PijamaMania",
    "sottotitolo": "pijamamania.it",
-   "stato": "rosso",
-   "allarmi": [
-    "Pubblicazione bloccata: permesso Meta mancante"
-   ],
+   "stato": "verde",
+   "allarmi": [],
    "eventi": [
     {
      "t": "2026-12-09T00:04",
@@ -1689,11 +1687,10 @@
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "rosso",
+     "stato": "verde",
      "righe": [
       "20 reel usciti in 7 giorni, 50 turni non andati",
       "10 turni al giorno",
-      "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
      ],
      "link": [
