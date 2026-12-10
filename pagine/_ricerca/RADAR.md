@@ -1,37 +1,37 @@
-# Radar prodotti — giro 31, 10/12 20:08 UTC
-120 video letti, 45 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 32, 10/12 23:28 UTC
+118 video letti, 42 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 87 | 261,200 | 64,877 | Apify TikTok | 🌳 Una casa del árbol gigante para tu mundo de Minecraft, sin mods. La  | https://www.tiktok.com/@dondarolo/video/7717634160310914325 |
-| 70 | 719,000 | 157,451 | Apify TikTok | Qué emoción cambiar de casa porque… prácticamente también cambiamos vi | https://www.tiktok.com/@janaquiles/video/7717677556899646743 |
-| 69 | 533,400 | 96,364 | Apify TikTok | SCHERZO AL MIO CANE MIRTILLO: PORTO A CASA UN NUOVO CANE! | https://www.tiktok.com/@riccardodose/video/7717654061000052007 |
-| 68 | 212,400 | 2,867 | Apify TikTok | This little faucet gadget changed my Whole sink #FaucetGadget #Kitchen | https://www.tiktok.com/@unamoonvine/video/7715321266986700045 |
-| 68 | 1,400,000 | 4,765 | Apify TikTok | Amazon gadget #viral #gadget #home #amazon #Tools | https://www.tiktok.com/@beyondclips000/video/7705386798419152160 |
-| 65 | 525,300 | 53,052 | Apify TikTok | Increíble 😭 | https://www.tiktok.com/@zorelislares95/video/7717540304181595405 |
-| 63 | 1,000,000 | 10,969 | Apify TikTok | One of those kitchen gadgets you didn't know you needed! 😍 This electr | https://www.tiktok.com/@kivasofficial/video/7714644056592125214 |
-| 56 | 79,700 | 66,088 | Apify TikTok | #newsfede #fedesumo❣️ #napoli #secondigliano | https://www.tiktok.com/@fede_sumo/video/7717750575848361249 |
-| 55 | 740,500 | 1,473 | Apify TikTok | POV: entras a una casa que parece sacada de Pinterest… y de repente qu | https://www.tiktok.com/@mafer.maturana/video/7694475625238662418 |
-| 51 | 1,900,000 | 725 | Apify TikTok | #fyy #videoviral #viraliza #casa #pobreza | https://www.tiktok.com/@casasimplis_h/video/7555259588812098828 |
-| 50 | 537,300 | 621 | Apify TikTok | You found a compact gadget you didn’t know you needed 😍🔥 Perfect for e | https://www.tiktok.com/@sanvero.store/video/7673613036229315871 |
-| 50 | 5,661 | 5,661 | Apify TikTok |  | https://www.tiktok.com/@bigtima75/video/7717756606896803105 |
-| 49 | 2,870 | 2,870 | Apify TikTok | Llene todo el piso de mi casa de Fomi y cera!! 😱 / Hice un árbol de Na | https://www.tiktok.com/@cynnthia_fernandez/video/7717604095875419399 |
-| 48 | 70,700 | 1,067 | Apify TikTok | #navidad | https://www.tiktok.com/@camilo_eusse/video/7715623103551884564 |
-| 48 | 1,900,000 | 495 | Apify TikTok | 🏠😍✨ #casa #casadesitio #house #confort #cozy #vibes #viral_video #fyp | https://www.tiktok.com/@monicachh/video/7463092251644660998 |
+| 86 | 1,400,000 | 54,579 | Apify TikTok | Aight pretty boy😭✌️ #jokes #funn #foryoupage #gymtok #viral | https://www.tiktok.com/@js2trappy/video/7717117996786814241 |
+| 72 | 343,400 | 35,028 | Apify TikTok | Dialed in #gym #gymtok #fyp #foryou | https://www.tiktok.com/@barbellbrunette/video/7717594623048191250 |
+| 71 | 404,700 | 7,844 | Apify TikTok | bringing back aesthetics #gymedit #physique #gymtok #aesthetic #target | https://www.tiktok.com/@rugrataaron/video/7716221381431659807 |
+| 65 | 36,900 | 1,450 | Apify TikTok | 4 shifts, so much to learn, and still pinching myself that this is my  | https://www.tiktok.com/@ky_whitnee/video/7717124877534154015 |
+| 65 | 2,900,000 | 8,612 | Apify TikTok | In order to have a testimony you have to have a TEST! And this season  | https://www.tiktok.com/@_nursebaemel/video/7703282229480344863 |
+| 64 | 137,600 | 40,738 | Apify TikTok | Women in healthcare put themselves THROUGH IT #nurselife #nurse #healt | https://www.tiktok.com/@biggybailey/video/7717756670780149006 |
+| 63 | 1,300,000 | 5,702 | Apify TikTok | Clarity x Outside x David laid #davidlaid #Gymtok #motivation | https://www.tiktok.com/@davidledit/video/7708631852948393224 |
+| 60 | 519,900 | 3,749 | Apify TikTok | Nurse pay transparency 🦃✨ work a 16 hr shift with me 🥂#holidaypay #nur | https://www.tiktok.com/@sakeafterhours/video/7712701449846689054 |
+| 58 | 231,100 | 2,490 | Apify TikTok | @thetrentwins X @joyymeek (DM FOR SONG PROMO) \TAG YOUR GYMBRO\#fyp #g | https://www.tiktok.com/@xoltren/video/7714492649406827799 |
+| 54 | 553,000 | 1,122 | Apify TikTok | Why not you? #gymedit #physique #gymtok #aesthetic #targetaudience | https://www.tiktok.com/@rugrataaron/video/7695054877273148685 |
+| 52 | 199,500 | 864 | Apify TikTok | #nursesoftiktok #nurselife #nursingschool | https://www.tiktok.com/@thebeachnurse/video/7708490043794427167 |
+| 52 | 505,900 | 852 | Apify TikTok | 12 shifts = 13 hours =$12,000 💰 | https://www.tiktok.com/@taisha.rn/video/7689492037913152799 |
+| 52 | 1,000,000 | 776 | Apify TikTok | The gym creates bonds stronger than blood 💪🏽 @The Tren Twins #gymtok # | https://www.tiktok.com/@infamousgymtok/video/7647348391193758998 |
+| 52 | 790,200 | 830 | Apify TikTok | Blast #gymtok #gym #trentwins #motivation #fyp | https://www.tiktok.com/@shrxdz9/video/7668461897770896670 |
+| 51 | 560,000 | 704 | Apify TikTok | And if you think this is an exaggeration or BS - let me know. Bc it ai | https://www.tiktok.com/@travelnursegracie/video/7677827734449442062 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #fyp | 21,064 | 9697% | nicchia |
-| #viral | 14,027 | 5869% | nicchia |
-| #trending | 6,281 | 2573% | nicchia |
+| #viral | 68,653 | 29114% | broad |
+| #fyp | 60,057 | 27833% | broad |
+| #trending | 6,328 | 2593% | nicchia |
+| #viralc | 563 | -20% | nicchia |
+| #couplegoalsc | 563 | -20% | nicchia |
+| #trendingv | 563 | -20% | nicchia |
+| #cozysharkfyp | 563 | -20% | nicchia |
 | #intercambiadas | 157,451 | nuovo | broad |
+| #amazonfinds | 140,996 | nuovo | broad |
+| #gymtok | 116,985 | nuovo | broad |
 | #catsofinstagram | 111,511 | nuovo | broad |
-| #secondigliano | 66,088 | nuovo | broad |
-| #napoli | 66,088 | nuovo | broad |
-| #newsfede | 66,088 | nuovo | broad |
-| #fedesumo | 66,088 | nuovo | broad |
-| #kitchengadgets | 64,799 | nuovo | broad |
-| #christmas | 56,015 | nuovo | broad |
-| #christmasgift | 54,720 | nuovo | broad |
+| #kitchengadgets | 106,518 | nuovo | broad |

@@ -1,13 +1,22 @@
 {
- "generato": "2026-12-11T00:07",
+ "generato": "2026-12-11T00:29",
  "eventi": [
   {
-   "t": "2026-12-11T00:06",
+   "t": "2026-12-11T00:28",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 22:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-11T00:28",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 32: 118 video letti, 3 caldi — il top: Aight pretty boy😭✌️ #jokes #funn #foryou",
+   "link": "https://www.tiktok.com/@js2trappy/video/7717117996786814241"
   },
   {
    "t": "2026-12-10T22:05",
@@ -25,15 +34,6 @@
    "link": "https://www.instagram.com/reel/Dgx-cWJBjWz/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-10T21:08",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 31: 120 video letti, 2 caldi — il top: 🌳 Una casa del árbol gigante para tu mun",
-   "link": "https://www.tiktok.com/@dondarolo/video/7717634160310914325"
   },
   {
    "t": "2026-12-10T19:37",
@@ -141,14 +141,6 @@
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
    "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
-   "t": "2026-12-10T00:09",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-09T21:08",
@@ -347,6 +339,15 @@
    "link": "https://www.instagram.com/reel/Dgp7KPfC7JY/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-07T14:54",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (donidinatale-00125)",
+   "link": "https://www.instagram.com/reel/DgplSetNOmN/",
+   "piano": "donidinatale",
+   "nome_piano": "Doni di Natale"
   }
  ],
  "piani": [
@@ -503,7 +504,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-11T00:06",
+     "t": "2026-12-11T00:28",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante",
@@ -695,11 +696,11 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 120
+     "v": 118
     },
     {
      "l": "Caldi",
-     "v": 2
+     "v": 3
     },
     {
      "l": "Trend",
@@ -721,24 +722,24 @@
      ],
      "link": [
       {
-       "t": "87 pt · 261,200",
-       "u": "https://www.tiktok.com/@dondarolo/video/7717634160310914325"
+       "t": "86 pt · 1,400,000",
+       "u": "https://www.tiktok.com/@js2trappy/video/7717117996786814241"
       },
       {
-       "t": "70 pt · 719,000",
-       "u": "https://www.tiktok.com/@janaquiles/video/7717677556899646743"
+       "t": "72 pt · 343,400",
+       "u": "https://www.tiktok.com/@barbellbrunette/video/7717594623048191250"
       },
       {
-       "t": "69 pt · 533,400",
-       "u": "https://www.tiktok.com/@riccardodose/video/7717654061000052007"
+       "t": "71 pt · 404,700",
+       "u": "https://www.tiktok.com/@rugrataaron/video/7716221381431659807"
       },
       {
-       "t": "68 pt · 212,400",
-       "u": "https://www.tiktok.com/@unamoonvine/video/7715321266986700045"
+       "t": "65 pt · 36,900",
+       "u": "https://www.tiktok.com/@ky_whitnee/video/7717124877534154015"
       },
       {
-       "t": "68 pt · 1,400,000",
-       "u": "https://www.tiktok.com/@beyondclips000/video/7705386798419152160"
+       "t": "65 pt · 2,900,000",
+       "u": "https://www.tiktok.com/@_nursebaemel/video/7703282229480344863"
       }
      ]
     },
@@ -748,9 +749,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -760,8 +761,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #gadgetutili, #casa: 30",
-      "Instagram #tiktokmademebuyit: 15"
+      "TikTok #nurselife, #gymtok: 30",
+      "Instagram #amazonfinds: 13"
      ],
      "link": []
     },
@@ -771,12 +772,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#fyp · +9697% · nicchia",
-      "#viral · +5869% · nicchia",
-      "#trending · +2573% · nicchia",
-      "#intercambiadas · nuovo · broad",
-      "#catsofinstagram · nuovo · broad",
-      "#secondigliano · nuovo · broad"
+      "#viral · +29114% · broad",
+      "#fyp · +27833% · broad",
+      "#trending · +2593% · nicchia",
+      "#viralc · -20% · nicchia",
+      "#couplegoalsc · -20% · nicchia",
+      "#trendingv · -20% · nicchia"
      ],
      "link": []
     },
@@ -813,13 +814,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T21:08",
+     "t": "2026-12-11T00:28",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 31: 120 video letti, 2 caldi — il top: 🌳 Una casa del árbol gigante para tu mun",
-     "link": "https://www.tiktok.com/@dondarolo/video/7717634160310914325"
+     "testo": "Radar giro 32: 118 video letti, 3 caldi — il top: Aight pretty boy😭✌️ #jokes #funn #foryou",
+     "link": "https://www.tiktok.com/@js2trappy/video/7717117996786814241"
     },
     {
      "t": "2026-12-10T17:27",
@@ -1633,7 +1634,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-11T00:06",
+     "t": "2026-12-11T00:28",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante"
@@ -1685,12 +1686,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-10T00:09",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:30 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
