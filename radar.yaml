@@ -2,40 +2,44 @@
 # Ogni giro lavora "per_giro" hashtag diversi (rotazione): in un giorno copre tutta la lista.
 
 hashtag_tiktok:
-  # broad: dove escono i prodotti virali
+  # SOLO hashtag dove si mostrano PRODOTTI (niente #casa, #fyp, nicchie lifestyle: portano video a caso)
   - tiktokmademebuyit
   - amazonfinds
   - founditonamazon
+  - amazonmusthaves
   - viralproducts
+  - tiktokshopfinds
+  - musthaveproducts
   - gadgets
-  - homefinds
+  - coolgadgets
+  - homegadgets
   - kitchengadgets
+  - cleaninggadgets
   - giftideas
+  - christmasgiftideas
   # italiano
   - amazonitalia
-  - regaloperfetto
+  - prodottiamazon
   - ideeregalo
   - cosechenonsapevidiavere
-  - gadgetutili
-  - casa
-  # nicchie con pubblico appassionato (metodo Mani + TTPAnt)
-  - catsoftiktok
-  - doglover
-  - crochet
-  - lashextensions
-  - nurselife
-  - gymtok
-  - momlife
-  - carinterior
-  - campervan
-  - christmasgifts
+  # nicchie appassionate, ma sempre lato prodotto (metodo Mani + TTPAnt)
+  - catproducts
+  - dogproducts
+  - petgadgets
+  - crochettools
+  - lashtools
+  - nursegadgets
+  - gymgadgets
+  - babyproducts
+  - cargadgets
+  - campinggadgets
 
 # profili TikTok in più da tenere d'occhio (oltre ai competitor di scout.yaml). Solo username, senza @.
 profili_tiktok: []
 
 # Apify (facoltativo): serve il secret APIFY_TOKEN su GitHub. Piano gratis = 5 $ al mese.
 # Tetto prudente di risultati al mese per restare nel gratis (TikTok gratuito + Instagram a pagamento per risultato).
-hashtag_instagram: [tiktokmademebuyit, amazonfinds, gadget, ideeregalo, catsofinstagram]
+hashtag_instagram: [tiktokmademebuyit, amazonfinds, founditonamazon, musthaveproducts, gadgets]
 apify_per_giro: 15
 apify_risultati_mese: 1500
 

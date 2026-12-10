@@ -30,6 +30,21 @@ SEGNALI_NEGOZIO = re.compile(r"(tiktokmademebuyit|amazonfinds|founditonamazon|li
                              r"must ?have|gadget|viral product|prodotto virale|regalo|gift|ordinato|appena arrivat|unboxing)", re.I)
 
 
+# il video deve mostrare un PRODOTTO: senza almeno un segnale di prodotto non può diventare "caldo"
+SEGNALI_PRODOTTO = re.compile(r"(tiktokmademebuyit|made me buy|amazon|founditon|tiktokshop|tiktok shop|gadget|must ?have|need (this|it)|"
+                              r"you need|didn.?t know you needed|non sapevi|link in bio|linkinbio|link nel|product|prodott|review|recension|"
+                              r"unboxing|haul|changed my|game ?changer|where to buy|dove l.?ho pres|dove l.?hai pres|dove si compra|comprat|ordinat|"
+                              r"acquist|gift idea|idea regalo|ideeregalo|regalo perfetto|shop now|in offerta|sconto|discount|finds)", re.I)
+# contenuti che NON sono prodotti anche se virali
+NON_PRODOTTO = re.compile(r"(minecraft|roblox|fortnite|gameplay|scherzo|prank|house ?tour|room ?tour|casa de|recipe|ricetta|matrimonio|wedding|"
+                          r"funny|meme|dance|ballo|lip ?sync|outfit of|ootd|vlog|storytime)", re.I)
+
+
+def e_prodotto(testo):
+    t = testo or ""
+    return bool(SEGNALI_PRODOTTO.search(t)) and not NON_PRODOTTO.search(t)
+
+
 def _ytdlp(url, n=30):
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--playlist-end", str(n), "-J", url],
                        capture_output=True, text=True, timeout=120)
@@ -103,7 +118,10 @@ def punteggio(v, adesso):
     p_x = min(20, (x - 1) * 4) if x and x > 1 else 0
     p_neg = 10 if SEGNALI_NEGOZIO.search(v["testo"]) else 0
     p_fre = 10 if ore <= 72 else 6 if ore <= 168 else 0
-    return round(p_vel + p_eng + p_x + p_neg + p_fre), round(vel)
+    tot = p_vel + p_eng + p_x + p_neg + p_fre
+    if not e_prodotto(v.get("testo")):
+        tot = min(tot, 40)   # virale ma senza prodotto: non arriva mai alla soglia "caldo"
+    return round(tot), round(vel)
 
 
 def radar(P, invia=True, adesso=None):
