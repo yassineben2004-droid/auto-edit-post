@@ -83,6 +83,35 @@ def scrivi_coda(nome, righe):
         w.writerows(righe)
 
 
+def togli_montato(r, st_pagina=None):
+    """Dopo la pubblicazione toglie dal repo anche il reel montato da cui è nato (clip_montate/…),
+    così il repo non torna a pesare GB. Non lo tocca se è ancora in coda (non pubblicato) in un'altra pagina.
+    La cancellazione viene messa in stage con git: lo "Salva stato" del workflow la salva insieme allo stato."""
+    orig = str(r.get("origine") or "").strip()
+    if not orig.startswith("clip_montate/"):
+        return
+    f = BASE / orig
+    for d in PAGINE.iterdir():
+        if not d.is_dir() or d.name.startswith("_") or not (d / "coda" / "coda.csv").exists():
+            continue
+        usati = set()
+        try:
+            usati = set(json.loads((d / "stato.json").read_text(encoding="utf-8")).get("usati", []))
+        except Exception:  # noqa: BLE001
+            pass
+        if st_pagina is not None and (d / "stato.json").exists() and r["id"].startswith(d.name + "-"):
+            usati |= set(st_pagina.get("usati", []))
+        for x in leggi_coda(d.name):
+            if x.get("origine") == orig and x.get("id") not in usati and x.get("id") != r.get("id"):
+                return   # ancora da pubblicare altrove: lo teniamo
+    try:
+        subprocess.run(["git", "rm", "-q", "--ignore-unmatch", "--cached", "--", orig], cwd=BASE, check=False, capture_output=True)
+        f.unlink(missing_ok=True)
+        print(f"   🧹 tolto dal repo il montato già pubblicato: {orig}")
+    except Exception as e:  # noqa: BLE001
+        print(f"   (non riesco a togliere {orig}: {e})")
+
+
 def leggi_stato(nome):
     p = PAGINE / nome / "stato.json"
     if p.exists():
@@ -299,6 +328,7 @@ def esegui(prova=False, adesso=None):
                 st["errori"].pop(k, None)
                 if pag.get("elimina_dopo", True):
                     (PAGINE / nome / "coda" / r["file"]).unlink(missing_ok=True)
+                    togli_montato(r, st)
             except Exception as e:  # noqa: BLE001 — qualsiasi errore va registrato, non deve fermare le altre pagine
                 temp = getattr(e, "temporaneo", False) or e.__class__.__module__.startswith("requests")
                 # permessi/token/limiti di Meta NON sono colpa del video: non lo scarto (prima bruciava la coda)
@@ -382,6 +412,7 @@ def subito(nome, prova=False):
         print(f"   ✅ pubblicato: {ris['link'] or ris['media_id']}")
         if pag.get("elimina_dopo", True):
             (PAGINE / nome / "coda" / r["file"]).unlink(missing_ok=True)
+            togli_montato(r, st)
         return 0
     except Exception as e:  # noqa: BLE001
         print(f"   ❌ {e}")
