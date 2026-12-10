@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-10T21:09",
+ "generato": "2026-12-10T22:06",
  "eventi": [
+  {
+   "t": "2026-12-10T22:05",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-10T21:08",
    "tipo": "reel",
@@ -9,14 +17,6 @@
    "link": "https://www.instagram.com/reel/Dgx-cWJBjWz/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-10T21:08",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-10T21:08",
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 185
+     "v": 184
     },
     {
      "l": "Allarmi",
@@ -496,14 +496,14 @@
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 20 reel in 7 giorni",
       "PijamaMania: 1 reel in 7 giorni",
-      "PopDisegno: 45 reel in 7 giorni"
+      "PopDisegno: 44 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
     {
-     "t": "2026-12-10T21:08",
+     "t": "2026-12-10T22:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -1633,7 +1633,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T21:08",
+     "t": "2026-12-10T22:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
@@ -1848,7 +1848,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 45
+     "v": 44
     }
    ],
    "agenti": [
@@ -1865,7 +1865,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "45 reel usciti in 7 giorni, 25 turni non andati",
+      "44 reel usciti in 7 giorni, 26 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
