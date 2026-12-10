@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-10T18:18",
+ "generato": "2026-12-10T19:07",
  "eventi": [
+  {
+   "t": "2026-12-10T19:05",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-10T18:17",
    "tipo": "reel",
@@ -9,14 +17,6 @@
    "link": "https://www.instagram.com/reel/Dgxq4wTR1lD/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-10T18:17",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-10T17:27",
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 200
+     "v": 193
     },
     {
      "l": "Allarmi",
@@ -490,20 +490,20 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 20 reel in 7 giorni",
-      "Soleo: 27 reel in 7 giorni",
-      "Doni di Natale: 38 reel in 7 giorni",
-      "Lanella: 42 reel in 7 giorni",
-      "Luce di Fede: 22 reel in 7 giorni",
+      "BottiZero: 19 reel in 7 giorni",
+      "Soleo: 26 reel in 7 giorni",
+      "Doni di Natale: 37 reel in 7 giorni",
+      "Lanella: 41 reel in 7 giorni",
+      "Luce di Fede: 21 reel in 7 giorni",
       "PijamaMania: 3 reel in 7 giorni",
-      "PopDisegno: 48 reel in 7 giorni"
+      "PopDisegno: 46 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
     {
-     "t": "2026-12-10T18:17",
+     "t": "2026-12-10T19:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante",
@@ -930,6 +930,14 @@
    ],
    "agenti": [
     {
+     "nome": "Cacciatore di hook",
+     "tipo": "cervello",
+     "compito": "Ogni mattina nuovi hook e concept: video caldi del radar, reel dei competitor e social cercati dal vivo. 3 hook + 1 concept per 2 store a rotazione, più 5 concept virali di qualsiasi nicchia",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
      "nome": "Motore reel v2",
      "tipo": "operaio",
      "compito": "Clip vere a tempo di musica, testo animato, 0 crediti",
@@ -1046,7 +1054,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 20
+     "v": 19
     }
    ],
    "agenti": [
@@ -1063,7 +1071,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 reel usciti in 7 giorni, 8 turni non andati",
+      "19 reel usciti in 7 giorni, 9 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1176,7 +1184,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 27
+     "v": 26
     }
    ],
    "agenti": [
@@ -1193,7 +1201,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "27 reel usciti in 7 giorni, 43 turni non andati",
+      "26 reel usciti in 7 giorni, 44 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1309,7 +1317,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 38
+     "v": 37
     }
    ],
    "agenti": [
@@ -1326,7 +1334,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "38 reel usciti in 7 giorni, 32 turni non andati",
+      "37 reel usciti in 7 giorni, 33 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1438,7 +1446,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 42
+     "v": 41
     }
    ],
    "agenti": [
@@ -1456,7 +1464,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "42 reel usciti in 7 giorni, 17 turni non andati",
+      "41 reel usciti in 7 giorni, 17 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1568,7 +1576,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 22
+     "v": 21
     }
    ],
    "agenti": [
@@ -1585,7 +1593,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "22 reel usciti in 7 giorni, 6 turni non andati",
+      "21 reel usciti in 7 giorni, 7 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1625,7 +1633,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T18:17",
+     "t": "2026-12-10T19:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante"
@@ -1840,7 +1848,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 48
+     "v": 46
     }
    ],
    "agenti": [
@@ -1857,7 +1865,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "48 reel usciti in 7 giorni, 23 turni non andati",
+      "46 reel usciti in 7 giorni, 24 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
