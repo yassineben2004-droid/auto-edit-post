@@ -1,12 +1,12 @@
-# Classifica — 09/12/2026 07:09
+# Classifica — 10/12/2026 07:10
 
-## BottiZero — 38 reel online da almeno 48h (su 44)
+## BottiZero — 42 reel online da almeno 48h (su 44)
 Misura: punti interazione (views non disponibili). Media pagina: 0.0
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| BOTTI | 38 | 0.0 | 0.0 |
+| BOTTI | 42 | 0.0 | 0.0 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
@@ -16,10 +16,10 @@ Misura: punti interazione (views non disponibili). Media pagina: 0.0
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 12:45 | 10 | 0.0 | 0.0 |
-| 08:15 | 10 | 0.0 | 0.0 |
-| 21:00 | 9 | 0.0 | 0.0 |
-| 18:30 | 9 | 0.0 | 0.0 |
+| 12:45 | 11 | 0.0 | 0.0 |
+| 08:15 | 11 | 0.0 | 0.0 |
+| 21:00 | 10 | 0.0 | 0.0 |
+| 18:30 | 10 | 0.0 | 0.0 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
@@ -35,23 +35,23 @@ Misura: punti interazione (views non disponibili). Media pagina: 0.0
 | bz41_lista_capodanno.mp4 | 0 | Dfn9wfYR-6A.m4a | https://www.facebook.com/reel/1845924169887313 |
 | bz42_manda.mp4 | 0 | DfxwXrQpgSh.m4a | https://www.facebook.com/reel/2575215396291274 |
 
-## Soleo — 74 reel online da almeno 48h (su 74)
-Misura: punti interazione (views non disponibili). Media pagina: 4.1
+## Soleo — 68 reel online da almeno 48h (su 68)
+Misura: punti interazione (views non disponibili). Media pagina: 3.0
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| PIEDI | 16 | 3.0 | 6.4 |
-| CIABATTE | 10 | 1.5 | 2.8 |
-| CALDE | 28 | 1.0 | 5.9 |
+| PIEDI | 14 | 2.5 | 6.1 |
+| CALDE | 26 | 1.0 | 4.0 |
+| CIABATTE | 8 | 1.0 | 1.5 |
 | TURNO | 20 | 0.0 | 0.3 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| De-DMbQPfLZ.m4a | 15 | 3.0 | 8.4 |
-| DemuZChuX50.m4a | 15 | 3.0 | 6.7 |
+| DemuZChuX50.m4a | 12 | 2.0 | 6.2 |
 | DfxwXrQpgSh.m4a | 3 | 2.0 | 3.3 |
+| De-DMbQPfLZ.m4a | 13 | 1.0 | 5.0 |
 | Df3BIAXMvDv.m4a | 5 | 0.0 | 0.4 |
 | DfVk91wsXyg.m4a | 3 | 0.0 | 0.0 |
 | Df1rf6GtDi_.m4a | 3 | 0.0 | 0.0 |
@@ -59,12 +59,12 @@ Misura: punti interazione (views non disponibili). Media pagina: 4.1
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 15:30 | 9 | 3.0 | 7.1 |
-| 10:45 | 10 | 1.5 | 9.7 |
-| 12:45 | 10 | 1.0 | 4.3 |
-| 08:15 | 10 | 1.0 | 2.8 |
-| 18:30 | 9 | 1.0 | 2.8 |
-| 21:00 | 8 | 1.0 | 2.6 |
+| 15:30 | 8 | 5.0 | 7.6 |
+| 10:45 | 9 | 1.0 | 5.0 |
+| 12:45 | 9 | 1.0 | 3.9 |
+| 18:30 | 8 | 1.0 | 2.0 |
+| 21:00 | 7 | 1.0 | 1.9 |
+| 08:15 | 9 | 1.0 | 1.6 |
 | 14:00 | 4 | 0.5 | 0.5 |
 | 09:45 | 5 | 0.0 | 3.2 |
 | 17:15 | 4 | 0.0 | 0.5 |
@@ -73,54 +73,54 @@ Misura: punti interazione (views non disponibili). Media pagina: 4.1
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
-| cr29_madre_le_ha_rubate.mp4 | 52 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgKQFABhAuA/ |
 | ms25_mamma_sempre_piedi.mp4 | 26 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgM19oBBbEW/ |
 | crx03_pavimento_gelato_alle.mp4 | 23 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgaNx62Tr9D/ |
 | crk01_lui_nasconde.mp4 | 20 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgXWC12v4yU/ |
 | cr37_scettica.mp4 | 17 | tt_7366328334118096133_barsong.m4a | https://www.instagram.com/reel/DgNVlz9tHxj/ |
-| ms23_nascosto_armadio.mp4 | 14 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgJ-0BMzCo3/ |
 | msv01_non_dirlo_mamma.mp4 | 13 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgmkftJxoKC/ |
 | msx08_cosa_regalare_mamma.mp4 | 11 | DemuZChuX50.m4a | https://www.instagram.com/reel/Dgj5mjjB5j5/ |
 | msx02_vostra_madre_prima.mp4 | 10 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgXouJDueN4/ |
 | crv01_prese_per_me.mp4 | 10 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgmyMNGOWas/ |
+| crx10_chi_ha_casa.mp4 | 9 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgaiNgZuqdc/ |
+| ms26_nascosto.mp4 | 8 | DfN_bzwinf5.m4a | https://www.instagram.com/reel/DgN7YJjpOz8/ |
 
-## Doni di Natale — 72 reel online da almeno 48h (su 77)
+## Doni di Natale — 73 reel online da almeno 48h (su 73)
 Misura: punti interazione (views non disponibili). Media pagina: 1.2
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| NATALE | 40 | 0.0 | 1.6 |
-| STAMPA | 16 | 0.0 | 0.8 |
+| NATALE | 37 | 0.0 | 1.8 |
+| BABBO | 10 | 0.0 | 1.1 |
+| STAMPA | 15 | 0.0 | 0.5 |
 | FUOCO | 11 | 0.0 | 0.5 |
-| BABBO | 5 | 0.0 | 0.0 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| DfN_bzwinf5.m4a | 6 | 0.5 | 1.0 |
-| DemuZChuX50.m4a | 6 | 0.0 | 3.2 |
+| DemuZChuX50.m4a | 6 | 1.0 | 3.5 |
+| DfxfzLtKSwL.m4a | 6 | 0.5 | 1.7 |
 | Dfv1Hs6umL4.m4a | 4 | 0.0 | 2.8 |
-| DfxfzLtKSwL.m4a | 7 | 0.0 | 1.4 |
-| DfxwXrQpgSh.m4a | 10 | 0.0 | 1.4 |
-| stampa_voce_A.m4a | 9 | 0.0 | 1.1 |
+| De-DMbQPfLZ.m4a | 6 | 0.0 | 1.5 |
+| DfxwXrQpgSh.m4a | 11 | 0.0 | 1.4 |
+| DfN_bzwinf5.m4a | 7 | 0.0 | 0.9 |
 | DfZ_7-fJC7N.m4a | 8 | 0.0 | 0.6 |
+| stampa_voce_A.m4a | 8 | 0.0 | 0.5 |
 | embermist_natale.m4a | 11 | 0.0 | 0.5 |
-| De-DMbQPfLZ.m4a | 5 | 0.0 | 0.2 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 09:45 | 4 | 0.5 | 1.0 |
-| 18:30 | 11 | 0.0 | 3.3 |
+| 09:45 | 5 | 1.0 | 1.2 |
+| 18:30 | 10 | 0.0 | 3.0 |
 | 12:45 | 11 | 0.0 | 1.8 |
+| 08:15 | 11 | 0.0 | 1.2 |
 | 17:15 | 5 | 0.0 | 1.0 |
-| 10:45 | 5 | 0.0 | 1.0 |
-| 21:00 | 10 | 0.0 | 0.5 |
-| 08:15 | 11 | 0.0 | 0.5 |
+| 10:45 | 6 | 0.0 | 0.8 |
+| 21:00 | 9 | 0.0 | 0.6 |
 | 15:30 | 5 | 0.0 | 0.4 |
 | 22:15 | 5 | 0.0 | 0.2 |
-| 14:00 | 5 | 0.0 | 0.0 |
+| 14:00 | 6 | 0.0 | 0.2 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
@@ -128,21 +128,21 @@ Misura: punti interazione (views non disponibili). Media pagina: 1.2
 | dn27_caffevel_risolto.mp4 | 15 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgSMPZvzjC2/ |
 | dn21_poltpri_decoraz.mp4 | 11 | Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DgQPZeAu702/ |
 | dnx06_divano_piu_natalizio.mp4 | 10 | DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgfsba6Nd4c/ |
+| ribz01_ribelle.mp4 | 8 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/Dgo414wqB3C/ |
 | dn28_sviene_reazione.mp4 | 7 | DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgSzwd7OfF0/ |
-| stamp01e_esiste.mp4 | 6 | stampa_voce_A.m4a | https://www.instagram.com/reel/DgLE65sT_-d/ |
 | dn15_nonnipri_30sec.mp4 | 4 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgPnltnzKiL/ |
 | stampx09_1_10_quanto.mp4 | 4 | stampa_voce_A.m4a | https://www.instagram.com/reel/Dge3nnsoQmf/ |
 | dnz06_mamma.mp4 | 4 | DfN_bzwinf5.m4a | https://www.instagram.com/reel/DgktJPYgiX3/ |
 | dnk02_magia_bimbi.mp4 | 3 | DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DgZbloCzgVL/ |
 | emz03_camino.mp4 | 3 | embermist_natale.m4a | https://www.instagram.com/reel/Dgmd879hHqt/ |
 
-## Lanella — 37 reel online da almeno 48h (su 39)
-Misura: punti interazione (views non disponibili). Media pagina: 10.5
+## Lanella — 38 reel online da almeno 48h (su 43)
+Misura: punti interazione (views non disponibili). Media pagina: 10.3
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| PECORA | 37 | 2.0 | 10.5 |
+| PECORA | 38 | 2.0 | 10.3 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
@@ -157,8 +157,9 @@ Misura: punti interazione (views non disponibili). Media pagina: 10.5
 | 12:00 | 3 | 6.0 | 4.3 |
 | 15:00 | 4 | 2.5 | 5.2 |
 | 09:00 | 3 | 2.0 | 1.3 |
+| 07:30 | 3 | 1.0 | 16.0 |
 | 16:30 | 4 | 1.0 | 3.2 |
-| 18:00 | 4 | 0.5 | 1.0 |
+| 18:00 | 4 | 0.5 | 1.2 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
@@ -174,27 +175,26 @@ Misura: punti interazione (views non disponibili). Media pagina: 10.5
 | ln35_cosa_regalarle_v2.mp4 | 16 | Dfs2ZdTMnGw.m4a | https://www.instagram.com/reel/DgnFThKh5dQ/ |
 | ln36_ogni_stanza.mp4 | 11 | DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgnMXjZh8Vd/ |
 
-## Luce di Fede — 46 reel online da almeno 48h (su 54)
-Misura: punti interazione (views non disponibili). Media pagina: 17.8
+## Luce di Fede — 46 reel online da almeno 48h (su 50)
+Misura: punti interazione (views non disponibili). Media pagina: 16.7
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| AMEN | 46 | 9.0 | 17.8 |
+| AMEN | 46 | 8.0 | 16.7 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
 | Df29cLNtRov.m4a | 3 | 70.0 | 49.3 |
-| DfN_bzwinf5.m4a | 3 | 2.0 | 2.0 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 12:45 | 12 | 10.0 | 18.8 |
-| 18:30 | 11 | 8.0 | 17.0 |
-| 08:15 | 12 | 7.0 | 16.7 |
-| 21:00 | 11 | 4.0 | 18.6 |
+| 12:45 | 12 | 9.5 | 17.4 |
+| 08:15 | 12 | 7.0 | 16.9 |
+| 18:30 | 11 | 7.0 | 14.6 |
+| 21:00 | 11 | 4.0 | 17.8 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
@@ -208,84 +208,82 @@ Misura: punti interazione (views non disponibili). Media pagina: 17.8
 | lfx18_tagga_chi_riceverla.mp4 | 42 | Dezk9XiP4Nf.m4a | https://www.instagram.com/reel/Dgk0-lAhWxK/ |
 | lfx11_dalla_nativita_resurrezione.mp4 | 39 | DfjoCIMhKuO.m4a | https://www.instagram.com/reel/DglGg7XKovX/ |
 | lfx16_montarla_stato_disastro.mp4 | 35 | DelhYk8vORs.m4a | https://www.instagram.com/reel/DghpakwB_fO/ |
-| lf39_trucioli_salotto.mp4 | 30 | DfblOSux_I5.m4a | https://www.instagram.com/reel/DgLFB6hzwW_/ |
+| lfx17_mamma_ha_spento.mp4 | 28 | De9-6_5vUNU.m4a | https://www.instagram.com/reel/Dgcfv1ZOd5J/ |
 
-## PijamaMania — 90 reel online da almeno 48h (su 90)
+## PijamaMania — 80 reel online da almeno 48h (su 80)
 Misura: punti interazione (views non disponibili). Media pagina: 0.0
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| SQUALO | 41 | 0.0 | 0.0 |
-| GIRLY | 26 | 0.0 | 0.0 |
-| RANA | 13 | 0.0 | 0.0 |
+| SQUALO | 36 | 0.0 | 0.0 |
+| GIRLY | 23 | 0.0 | 0.0 |
+| RANA | 11 | 0.0 | 0.0 |
 | TARTARUGA | 3 | 0.0 | 0.0 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| VIRALE_squalo_3M6.mp3 | 23 | 0.0 | 0.0 |
-| Df1AKcmND2p.m4a | 7 | 0.0 | 0.0 |
-| DeHqy9oRpiE.m4a | 3 | 0.0 | 0.0 |
-| De2eB4GxCRg.m4a | 3 | 0.0 | 0.0 |
+| VIRALE_squalo_3M6.mp3 | 20 | 0.0 | 0.0 |
+| Df1AKcmND2p.m4a | 4 | 0.0 | 0.0 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 22:30 | 9 | 0.0 | 0.0 |
-| 21:00 | 9 | 0.0 | 0.0 |
-| 19:30 | 9 | 0.0 | 0.0 |
-| 18:00 | 9 | 0.0 | 0.0 |
-| 16:30 | 9 | 0.0 | 0.0 |
-| 14:45 | 9 | 0.0 | 0.0 |
-| 13:00 | 9 | 0.0 | 0.0 |
-| 11:30 | 9 | 0.0 | 0.0 |
-| 09:45 | 9 | 0.0 | 0.0 |
-| 08:00 | 9 | 0.0 | 0.0 |
+| 22:30 | 8 | 0.0 | 0.0 |
+| 21:00 | 8 | 0.0 | 0.0 |
+| 19:30 | 8 | 0.0 | 0.0 |
+| 18:00 | 8 | 0.0 | 0.0 |
+| 16:30 | 8 | 0.0 | 0.0 |
+| 14:45 | 8 | 0.0 | 0.0 |
+| 13:00 | 8 | 0.0 | 0.0 |
+| 11:30 | 8 | 0.0 | 0.0 |
+| 09:45 | 8 | 0.0 | 0.0 |
+| 08:00 | 8 | 0.0 | 0.0 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
-| sq04b_pensavo.mp4 | 0 | VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgJ9JVxSUY5/ |
-| bg11e_party.mp4 | 0 | Df1AKcmND2p.m4a | https://www.instagram.com/reel/DgKJdVES3j3/ |
-| sq06b_regalo_perfetto.mp4 | 0 | VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgKVMO0Ncp7/ |
-| bg11f_davvero.mp4 | 0 | Df1AKcmND2p.m4a | https://www.instagram.com/reel/DgKfYHryLcS/ |
-| bg11g_impazzire.mp4 | 0 | Df1AKcmND2p.m4a | https://www.instagram.com/reel/DgKruIOKISx/ |
-| sqh01_tagga_competitor.mp4 | 0 | VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgK4FChQ7tG/ |
-| rana02_321.mp4 | 0 | DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DgLBzWjKANa/ |
-| sqh03_5minuti.mp4 | 0 | De2eB4GxCRg.m4a | https://www.instagram.com/reel/DgLMIhqyD74/ |
-| rana04_mamma.mp4 | 0 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgLWw5gzXRI/ |
-| sqh05_come_finito.mp4 | 0 | DfblOSux_I5.m4a | https://www.instagram.com/reel/DgLg1nwOwTH/ |
+| rana06_come_finito.mp4 | 0 | Dfc14MBxfoy.m4a | https://www.instagram.com/reel/DgMiG-mTcNc/ |
+| sqh07_comodo.mp4 | 0 | DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DgMuRYBCUWy/ |
+| rana08_voto.mp4 | 0 | De2HYYvqdNK.m4a | https://www.instagram.com/reel/DgM6J-gh0F7/ |
+| sqh09_non_comprate.mp4 | 0 | Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DgNEgJHpj_i/ |
+| rana10_lui_10sec.mp4 | 0 | DfdTxVtAxLK.m4a | https://www.instagram.com/reel/DgNQfk8Bpv7/ |
+| rana01_tagga_competitor.mp4 | 0 | DfVk91wsXyg.m4a | https://www.instagram.com/reel/DgNdIqEhB5R/ |
+| sqh02_321.mp4 | 0 | VIRALE_squalo_3M6.mp3 | https://www.instagram.com/reel/DgNmxdkBnYz/ |
+| rana03_brutto.mp4 | 0 | De2eB4GxCRg.m4a | https://www.instagram.com/reel/DgNxA7ut9bS/ |
+| sqh04_pov_regalo.mp4 | 0 | Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/DgN7oysJ5Ux/ |
+| rana05_pov_party.mp4 | 0 | DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DgOFy_MpSj3/ |
 
-## PopDisegno — 37 reel online da almeno 48h (su 51)
+## PopDisegno — 47 reel online da almeno 48h (su 51)
 Misura: punti interazione (views non disponibili). Media pagina: 0.2
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| DISEGNA | 37 | 0.0 | 0.2 |
+| DISEGNA | 47 | 0.0 | 0.2 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| DgcwugmxyJM.m4a | 10 | 0.0 | 0.2 |
-| DgVc1TWpjHc.m4a | 5 | 0.0 | 0.2 |
-| Dgb90LHhBXO.m4a | 17 | 0.0 | 0.1 |
+| DgVc1TWpjHc.m4a | 9 | 0.0 | 0.2 |
+| DgcwugmxyJM.m4a | 12 | 0.0 | 0.2 |
+| Dgb90LHhBXO.m4a | 21 | 0.0 | 0.1 |
 | DgdDYgmoUIU.m4a | 3 | 0.0 | 0.0 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 22:00 | 4 | 0.0 | 0.5 |
-| 14:30 | 3 | 0.0 | 0.3 |
-| 13:00 | 3 | 0.0 | 0.3 |
-| 08:30 | 3 | 0.0 | 0.3 |
-| 19:00 | 4 | 0.0 | 0.2 |
-| 20:30 | 4 | 0.0 | 0.0 |
-| 17:30 | 3 | 0.0 | 0.0 |
-| 16:00 | 3 | 0.0 | 0.0 |
-| 11:30 | 3 | 0.0 | 0.0 |
-| 10:00 | 3 | 0.0 | 0.0 |
+| 08:30 | 4 | 0.5 | 0.5 |
+| 22:00 | 5 | 0.0 | 0.4 |
+| 17:30 | 4 | 0.0 | 0.2 |
+| 14:30 | 4 | 0.0 | 0.2 |
+| 13:00 | 4 | 0.0 | 0.2 |
+| 19:00 | 5 | 0.0 | 0.2 |
+| 20:30 | 5 | 0.0 | 0.0 |
+| 16:00 | 4 | 0.0 | 0.0 |
+| 11:30 | 4 | 0.0 | 0.0 |
+| 10:00 | 4 | 0.0 | 0.0 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
@@ -296,7 +294,7 @@ Misura: punti interazione (views non disponibili). Media pagina: 0.2
 | pdn03_faccia.mp4 | 1 | Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DghrIvhilU2/ |
 | pd12_caffe_pres.mp4 | 1 | DgcwugmxyJM.m4a | https://www.instagram.com/reel/Dgh1UCqscQq/ |
 | pd20_diretto_pres.mp4 | 1 | DgcwugmxyJM.m4a | https://www.instagram.com/reel/DgiVhtvvK4W/ |
+| pd13_caffe_mix.mp4 | 1 | Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DgpCxR-TCk9/ |
+| pd27_diretto_veloce.mp4 | 1 | DgVc1TWpjHc.m4a | https://www.instagram.com/reel/Dgp7KPfC7JY/ |
 | pd39_unic_pres.mp4 | 0 | DgVc1TWpjHc.m4a | https://www.instagram.com/reel/Dgfc5XQstY3/ |
 | pd19_diretto_pres.mp4 | 0 | DgdDYgmoUIU.m4a | https://www.instagram.com/reel/Dgfn-xPv7TR/ |
-| pd25_diretto_veloce.mp4 | 0 | DgdDYgmoUIU.m4a | https://www.instagram.com/reel/DgfslR2h_JC/ |
-| pd17_caffe_veloce.mp4 | 0 | Dgb90LHhBXO.m4a | https://www.instagram.com/reel/Dgf0FIVzm4E/ |
