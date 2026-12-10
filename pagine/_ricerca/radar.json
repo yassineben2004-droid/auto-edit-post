@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-10T10:38+00:00",
- "giro": 28,
+ "aggiornato": "2026-12-10T13:57+00:00",
+ "giro": 29,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
@@ -8,9 +8,9 @@
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
+   "@mrcomfyshark: 25 video",
    "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
