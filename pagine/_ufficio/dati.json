@@ -1,8 +1,8 @@
 {
- "generato": "2026-12-10T13:07",
+ "generato": "2026-12-10T13:24",
  "eventi": [
   {
-   "t": "2026-12-10T13:06",
+   "t": "2026-12-10T13:23",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 13:00 non uscito: permesso Meta mancante",
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T13:06",
+     "t": "2026-12-10T13:23",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante",
@@ -1598,7 +1598,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T13:06",
+     "t": "2026-12-10T13:23",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante"
