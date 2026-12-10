@@ -1,8 +1,8 @@
 {
- "generato": "2026-12-10T10:11",
+ "generato": "2026-12-10T10:51",
  "eventi": [
   {
-   "t": "2026-12-10T10:09",
+   "t": "2026-12-10T10:50",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 09:45 non uscito: permesso Meta mancante",
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 224
+     "v": 222
     },
     {
      "l": "Allarmi",
@@ -491,8 +491,8 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 21 reel in 7 giorni",
-      "Soleo: 32 reel in 7 giorni",
-      "Doni di Natale: 43 reel in 7 giorni",
+      "Soleo: 31 reel in 7 giorni",
+      "Doni di Natale: 42 reel in 7 giorni",
       "Lanella: 46 reel in 7 giorni",
       "Luce di Fede: 23 reel in 7 giorni",
       "PijamaMania: 8 reel in 7 giorni",
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T10:09",
+     "t": "2026-12-10T10:50",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 09:45 non uscito: permesso Meta mancante",
@@ -1149,7 +1149,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 31
     }
    ],
    "agenti": [
@@ -1166,7 +1166,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 38 turni non andati",
+      "31 reel usciti in 7 giorni, 39 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1282,7 +1282,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 43
+     "v": 42
     }
    ],
    "agenti": [
@@ -1299,7 +1299,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "43 reel usciti in 7 giorni, 27 turni non andati",
+      "42 reel usciti in 7 giorni, 28 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1598,7 +1598,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T10:09",
+     "t": "2026-12-10T10:50",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 09:45 non uscito: permesso Meta mancante"
