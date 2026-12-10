@@ -55,6 +55,7 @@ studio:
   nome: Studio creativo
   sottotitolo: Reel e contenuti
   agenti:
+    - {nome: Cacciatore di hook, compito: "Ogni mattina nuovi hook e concept: video caldi del radar, reel dei competitor e social cercati dal vivo. 3 hook + 1 concept per 2 store a rotazione, più 5 concept virali di qualsiasi nicchia", tipo: cervello}
     - {nome: Motore reel v2, compito: "Clip vere a tempo di musica, testo animato, 0 crediti", tipo: operaio}
     - {nome: Reel in codice, compito: "Mascotte 3D animate, 0 crediti", tipo: operaio}
     - {nome: Montaggio varianti, compito: "5-6 varianti per clip: testi e audio diversi", tipo: operaio}
