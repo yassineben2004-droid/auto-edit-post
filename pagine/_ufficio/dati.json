@@ -1,6 +1,48 @@
 {
- "generato": "2026-12-10T16:07",
+ "generato": "2026-12-10T18:18",
  "eventi": [
+  {
+   "t": "2026-12-10T18:17",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00048)",
+   "link": "https://www.instagram.com/reel/Dgxq4wTR1lD/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-10T18:17",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-10T17:27",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
+  },
+  {
+   "t": "2026-12-10T16:49",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 22 prodotti: 6 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-10T16:49",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 30: 112 video letti, 5 caldi — il top: Cute girly gift idea 🩰🎄 #giftidea #chris",
+   "link": "https://www.tiktok.com/@sara.xts/video/7710268992555896067"
+  },
   {
    "t": "2026-12-10T16:06",
    "tipo": "errore",
@@ -8,15 +50,6 @@
    "testo": "Turno 14:45 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-10T14:57",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 29: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-10T14:56",
@@ -67,22 +100,6 @@
    "testo": "Turno 08:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-10T08:05",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
-  },
-  {
-   "t": "2026-12-10T07:06",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 22 prodotti: 6 verso il kill, 0 store, 0 scala"
   },
   {
    "t": "2026-12-10T07:06",
@@ -141,14 +158,6 @@
    "link": "https://www.instagram.com/reel/DgvE4TIownR/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-09T16:37",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 16:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-09T14:54",
@@ -338,15 +347,6 @@
    "link": "https://www.instagram.com/reel/Dgp7KPfC7JY/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-07T14:54",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (donidinatale-00125)",
-   "link": "https://www.instagram.com/reel/DgplSetNOmN/",
-   "piano": "donidinatale",
-   "nome_piano": "Doni di Natale"
   }
  ],
  "piani": [
@@ -373,11 +373,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 80
+     "v": 79
     },
     {
      "l": "Reel 7 gg",
-     "v": 209
+     "v": 200
     },
     {
      "l": "Allarmi",
@@ -477,7 +477,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 17 video, 4.2 giorni",
+      "Lanella: 16 video, 4.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
       "PopDisegno: 0 video, 0.0 giorni"
@@ -491,17 +491,25 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 20 reel in 7 giorni",
-      "Soleo: 28 reel in 7 giorni",
-      "Doni di Natale: 39 reel in 7 giorni",
-      "Lanella: 44 reel in 7 giorni",
+      "Soleo: 27 reel in 7 giorni",
+      "Doni di Natale: 38 reel in 7 giorni",
+      "Lanella: 42 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PijamaMania: 5 reel in 7 giorni",
-      "PopDisegno: 51 reel in 7 giorni"
+      "PijamaMania: 3 reel in 7 giorni",
+      "PopDisegno: 48 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-10T18:17",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-10T16:06",
      "tipo": "errore",
@@ -571,14 +579,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 19:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-09T19:10",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -695,15 +695,15 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 75
+     "v": 112
     },
     {
      "l": "Caldi",
-     "v": 0
+     "v": 5
     },
     {
      "l": "Trend",
-     "v": 0
+     "v": 20
     },
     {
      "l": "Errori",
@@ -717,9 +717,30 @@
      "compito": "Ogni 3 ore scorre gli hashtag dei prodotti virali e delle nicchie",
      "stato": "rosso",
      "righe": [
-      "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
+      "Primo giro entro 3 ore"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "82 pt · 5,600,000",
+       "u": "https://www.tiktok.com/@sara.xts/video/7710268992555896067"
+      },
+      {
+       "t": "78 pt · 399,700",
+       "u": "https://www.tiktok.com/@anjmejia_/video/7716004509075459335"
+      },
+      {
+       "t": "73 pt · 3,600,000",
+       "u": "https://www.tiktok.com/@ryans.amazing.finds/video/7687635388743077150"
+      },
+      {
+       "t": "72 pt · 978,200",
+       "u": "https://www.tiktok.com/@julianaschuyler/video/7711915566927219982"
+      },
+      {
+       "t": "71 pt · 352,500",
+       "u": "https://www.tiktok.com/@nick.digiovanni/video/7717101356779113741"
+      }
+     ]
     },
     {
      "nome": "Radar TikTok profili",
@@ -727,9 +748,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -739,7 +760,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
+      "TikTok #kitchengadgets, #giftideas: 30",
+      "Instagram #catsofinstagram: 7"
      ],
      "link": []
     },
@@ -749,7 +771,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "Servono almeno 2 giorni di dati per vedere la crescita"
+      "#fyp · +2545% · nicchia",
+      "#catsofinstagram · nuovo · broad",
+      "#kitchengadgets · nuovo · broad",
+      "#christmasgift · nuovo · broad",
+      "#christmas · nuovo · broad",
+      "#giftideas · nuovo · nicchia"
      ],
      "link": []
     },
@@ -769,7 +796,7 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-10 08:05"
+      "Niente sopra la media · aggiornato 2026-12-10 17:27"
      ],
      "link": []
     },
@@ -786,21 +813,21 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T14:57",
-     "tipo": "analisi",
-     "agente": "Radar",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 29: 75 video letti, 0 caldi",
-     "link": null
-    },
-    {
-     "t": "2026-12-10T08:05",
+     "t": "2026-12-10T17:27",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
+    },
+    {
+     "t": "2026-12-10T16:49",
+     "tipo": "analisi",
+     "agente": "Radar",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Radar giro 30: 112 video letti, 5 caldi — il top: Cute girly gift idea 🩰🎄 #giftidea #chris",
+     "link": "https://www.tiktok.com/@sara.xts/video/7710268992555896067"
     },
     {
      "t": "2026-12-10T07:06",
@@ -846,18 +873,18 @@
      "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
      "stato": "giallo",
      "righe": [
-      "🪦 Soleo · Calde · 26 reel",
+      "🪦 Soleo · Calde · 23 reel",
       "🪦 Soleo · Turno · 20 reel",
-      "🪦 Doni di Natale · Natale · 37 reel",
+      "🪦 Doni di Natale · Natale · 35 reel",
       "🪦 Doni di Natale · Stampa · 15 reel",
-      "🪦 Luce di Fede · Amen · 50 reel",
+      "🪦 Luce di Fede · Amen · 48 reel",
       "🪦 PopDisegno · Disegna · 51 reel",
-      "🧪 Soleo · Piedi · 14 reel",
+      "🧪 Soleo · Piedi · 13 reel",
       "🧪 Soleo · Ciabatte · 8 reel",
       "🧪 Doni di Natale · Babbo · 10 reel",
       "🧪 Doni di Natale · Fuoco · 11 reel",
       "🧪 Insegnia · 12_ · 1 reel",
-      "🧪 Lanella · Pecora · 43 reel"
+      "🧪 Lanella · Pecora · 45 reel"
      ],
      "link": []
     },
@@ -867,7 +894,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-10 07:06",
+      "Aggiornate 2026-12-10 16:49",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -875,7 +902,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-10T07:06",
+     "t": "2026-12-10T16:49",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
@@ -894,7 +921,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 80
+     "v": 79
     },
     {
      "l": "Crediti usati",
@@ -1149,7 +1176,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 28
+     "v": 27
     }
    ],
    "agenti": [
@@ -1166,7 +1193,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "28 reel usciti in 7 giorni, 42 turni non andati",
+      "27 reel usciti in 7 giorni, 43 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1181,9 +1208,9 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Calde: Kill · 26 reel, 0 outlier, 4 commenti-parola",
+      "Calde: Kill · 23 reel, 0 outlier, 2 commenti-parola",
       "Turno: Kill · 20 reel, 0 outlier, 0 commenti-parola",
-      "Piedi: In test · 14 reel, 0 outlier, 0 commenti-parola",
+      "Piedi: In test · 13 reel, 0 outlier, 0 commenti-parola",
       "Ciabatte: In test · 8 reel, 0 outlier, 0 commenti-parola"
      ]
     },
@@ -1282,7 +1309,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 39
+     "v": 38
     }
    ],
    "agenti": [
@@ -1299,7 +1326,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "39 reel usciti in 7 giorni, 31 turni non andati",
+      "38 reel usciti in 7 giorni, 32 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1314,7 +1341,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Natale: Kill · 37 reel, 0 outlier, 4 commenti-parola",
+      "Natale: Kill · 35 reel, 0 outlier, 4 commenti-parola",
       "Stampa: Kill · 15 reel, 0 outlier, 0 commenti-parola",
       "Babbo: In test · 10 reel, 0 outlier, 1 commenti-parola",
       "Fuoco: In test · 11 reel, 0 outlier, 0 commenti-parola"
@@ -1339,6 +1366,13 @@
    "stato": "verde",
    "allarmi": [],
    "eventi": [
+    {
+     "t": "2026-12-10T18:17",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00048)",
+     "link": "https://www.instagram.com/reel/Dgxq4wTR1lD/"
+    },
     {
      "t": "2026-12-10T14:56",
      "tipo": "reel",
@@ -1387,31 +1421,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00041)",
      "link": "https://www.instagram.com/reel/Dgs1o_fiBH4/"
-    },
-    {
-     "t": "2026-12-07T08:04",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00040)",
-     "link": "https://www.instagram.com/reel/Dgo2YUuJmqN/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 17
+     "v": 16
     },
     {
      "l": "Giorni",
-     "v": 4.2
+     "v": 4.0
     },
     {
      "l": "Oggi",
-     "v": "2/4"
+     "v": "3/4"
     },
     {
      "l": "7 giorni",
-     "v": 44
+     "v": 42
     }
    ],
    "agenti": [
@@ -1420,8 +1447,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 video pronti, 4.2 giorni di copertura",
-      "Prossimo: ln49_metti_qui_non_rotola"
+      "16 video pronti, 4.0 giorni di copertura",
+      "Prossimo: ln43_odio_gomitolo_rotola"
      ]
     },
     {
@@ -1429,13 +1456,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "44 reel usciti in 7 giorni, 17 turni non andati",
+      "42 reel usciti in 7 giorni, 17 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-10 13:30",
-       "u": "https://www.instagram.com/reel/DgxT6LPKwdK/"
+       "t": "Ultimo reel · 12-10 18:00",
+       "u": "https://www.instagram.com/reel/Dgxq4wTR1lD/"
       }
      ]
     },
@@ -1444,7 +1471,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Pecora: In test · 43 reel, 0 outlier, 20 commenti-parola"
+      "Pecora: In test · 45 reel, 0 outlier, 20 commenti-parola"
      ]
     },
     {
@@ -1573,7 +1600,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Amen: Kill · 50 reel, 0 outlier, 6 commenti-parola"
+      "Amen: Kill · 48 reel, 0 outlier, 6 commenti-parola"
      ]
     },
     {
@@ -1597,6 +1624,12 @@
     "Pubblicazione bloccata: permesso Meta mancante"
    ],
    "eventi": [
+    {
+     "t": "2026-12-10T18:17",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-10T16:06",
      "tipo": "errore",
@@ -1650,12 +1683,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-09T16:37",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 16:30 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1673,7 +1700,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 5
+     "v": 3
     }
    ],
    "agenti": [
@@ -1691,7 +1718,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "5 reel usciti in 7 giorni, 64 turni non andati",
+      "3 reel usciti in 7 giorni, 66 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
@@ -1708,8 +1735,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Rana: Senza numeri · 11 reel, 0 outlier, 0 commenti-parola",
-      "Squalo: Senza numeri · 36 reel, 0 outlier, 0 commenti-parola",
+      "Squalo: Senza numeri · 34 reel, 0 outlier, 0 commenti-parola",
+      "Rana: Senza numeri · 7 reel, 0 outlier, 0 commenti-parola",
       "Girly: Senza numeri · 23 reel, 0 outlier, 0 commenti-parola",
       "Drago: Senza numeri · 2 reel, 0 outlier, 0 commenti-parola",
       "Tartaruga: Senza numeri · 3 reel, 0 outlier, 0 commenti-parola",
@@ -1813,7 +1840,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 51
+     "v": 48
     }
    ],
    "agenti": [
@@ -1830,7 +1857,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "51 reel usciti in 7 giorni, 23 turni non andati",
+      "48 reel usciti in 7 giorni, 23 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
