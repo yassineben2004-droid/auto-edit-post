@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-10T22:06",
+ "generato": "2026-12-10T22:37",
  "eventi": [
+  {
+   "t": "2026-12-10T22:36",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-10T22:05",
    "tipo": "errore",
@@ -139,14 +147,6 @@
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-09T22:27",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
   },
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 184
+     "v": 181
     },
     {
      "l": "Allarmi",
@@ -491,17 +491,25 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 18 reel in 7 giorni",
-      "Soleo: 25 reel in 7 giorni",
-      "Doni di Natale: 36 reel in 7 giorni",
+      "Soleo: 24 reel in 7 giorni",
+      "Doni di Natale: 35 reel in 7 giorni",
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 20 reel in 7 giorni",
-      "PijamaMania: 1 reel in 7 giorni",
+      "PijamaMania: 0 reel in 7 giorni",
       "PopDisegno: 44 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-10T22:36",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 22:30 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-10T22:05",
      "tipo": "errore",
@@ -573,14 +581,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-10T00:09",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
     }
    ]
   },
@@ -1184,7 +1184,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 25
+     "v": 24
     }
    ],
    "agenti": [
@@ -1201,7 +1201,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "25 reel usciti in 7 giorni, 45 turni non andati",
+      "24 reel usciti in 7 giorni, 46 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1317,7 +1317,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 36
+     "v": 35
     }
    ],
    "agenti": [
@@ -1334,7 +1334,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "36 reel usciti in 7 giorni, 34 turni non andati",
+      "35 reel usciti in 7 giorni, 35 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1633,6 +1633,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-10T22:36",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 22:30 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-10T22:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1685,12 +1691,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-09T22:27",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 21:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1708,7 +1708,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 1
+     "v": 0
     }
    ],
    "agenti": [
@@ -1726,17 +1726,12 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "1 reel usciti in 7 giorni, 68 turni non andati",
+      "0 reel usciti in 7 giorni, 69 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
      ],
-     "link": [
-      {
-       "t": "Ultimo reel · 12-03 22:30",
-       "u": "https://www.instagram.com/reel/DggHNFNMYjZ/"
-      }
-     ]
+     "link": []
     },
     {
      "nome": "Validazione",
