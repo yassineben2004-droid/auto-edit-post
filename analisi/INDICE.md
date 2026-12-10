@@ -36,3 +36,4 @@
 - [DgiDW5_BtGu](DgiDW5_BtGu/report.md) — autore: Omar | Building with AI  ·  data: 20261204 · views: -  ·  like: 174  ·  commenti: 335
 - [DgfYFitShio](DgfYFitShio/report.md) — autore: gabrisp  ·  data: 20261203 · views: -  ·  like: 3.090  ·  commenti: 3.860
 - [DeIOVbSpFY8](DeIOVbSpFY8/report.md) — autore: Luis Machado  ·  data: 20261005 · views: -  ·  like: 21.641  ·  commenti: 2.771
+- [Dgv3ug_TRE_](Dgv3ug_TRE_/report.md) — autore: James Cutajar  ·  data: 20261210 · views: -  ·  like: 59  ·  commenti: 7
