@@ -769,22 +769,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      # turni normali: scarica SOLO codice e pagine (niente clip_montate/clip_originali = ~8 GB in meno, parte in 1-2 minuti)
       - uses: actions/checkout@v4
-        if: ${{ !startsWith(github.event.inputs.comando, 'aggiungi') && !startsWith(github.event.inputs.comando, 'metti-audio') }}
         with:
           ref: main   # SEMPRE l'ultima versione: un run in coda deve vedere lo stato salvato dal run precedente
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !/clip_montate/
-            !/clip_originali/
-      # aggiungi / metti-audio servono i reel montati: scarico completo
-      - uses: actions/checkout@v4
-        if: ${{ startsWith(github.event.inputs.comando, 'aggiungi') || startsWith(github.event.inputs.comando, 'metti-audio') }}
-        with:
-          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
