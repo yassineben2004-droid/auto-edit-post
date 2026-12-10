@@ -1,37 +1,37 @@
-# Radar prodotti — giro 30, 10/12 15:49 UTC
-112 video letti, 37 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 31, 10/12 20:08 UTC
+120 video letti, 45 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 82 | 5,600,000 | 29,412 | Apify TikTok | Cute girly gift idea 🩰🎄 #giftidea #christmasgift #girly #christmas | https://www.tiktok.com/@sara.xts/video/7710268992555896067 |
-| 78 | 399,700 | 7,363 | Apify TikTok | 5 practical gifts ✨ #gift #tech #christmas #charger #iphone | https://www.tiktok.com/@anjmejia_/video/7716004509075459335 |
-| 73 | 3,600,000 | 5,765 | Apify TikTok | Find these in my by-oh under "Kitchen Finds" #gadgets #kitchengadgets | https://www.tiktok.com/@ryans.amazing.finds/video/7687635388743077150 |
-| 72 | 978,200 | 6,356 | Apify TikTok | this one’s for all my regular-degular girls 🫶🏼💗 you can find everythin | https://www.tiktok.com/@julianaschuyler/video/7711915566927219982 |
-| 71 | 352,500 | 22,229 | Apify TikTok | More $1 Kitchen Gadgets | https://www.tiktok.com/@nick.digiovanni/video/7717101356779113741 |
-| 66 | 4,500,000 | 16,518 | Apify TikTok | Making homemade burger patties is so satisfying! 🍔 A handy kitchen too | https://www.tiktok.com/@homecaredaily/video/7706189963158686989 |
-| 65 | 663,700 | 3,505 | Apify TikTok | more Chritmas gift ideas ♥️♥️ #giftguides #christmaslist #50giftideas  | https://www.tiktok.com/@evaingrilliii/video/7710315915123903774 |
-| 64 | 541,100 | 3,035 | Apify TikTok | Niche Gift Guide under $50! https://shopmy.us/collections/6417943 @Nic | https://www.tiktok.com/@_ninaconnally/video/7710822935216409869 |
-| 63 | 11,900,000 | 24,334 | Apify TikTok | The Christmas gift your family will actually want and use every day. # | https://www.tiktok.com/@gavrcyai/video/7695035642748669215 |
-| 63 | 517,100 | 1,933 | Apify TikTok | #vegetablecutter#fypシ゚viral #smallbussinessowner #kitchengadgets #fyp | https://www.tiktok.com/@balogunrashidat89/video/7706613744503147783 |
-| 63 | 825,200 | 6,353 | Apify TikTok | @KitchenAid please send me your attachment, I'm begging you😭😭😭 This ha | https://www.tiktok.com/@2reesdailycrumb/video/7712962533082123541 |
-| 60 | 1,200,000 | 603 | Apify TikTok | These are Top 10 Amazon Kitchen Gadgets, You might need. you can find  | https://www.tiktok.com/@smartsfinds_hub/video/7600191566921338142 |
-| 59 | 6,400,000 | 15,739 | Apify TikTok | Make kitchen work faster and easier with this 16-in-1 Vegetable Choppe | https://www.tiktok.com/@oragzaistore/video/7699551074012941576 |
-| 59 | 56,547,336 | 102,024 | Apify Instagram | Car has no thought #catsofinstagram | https://www.instagram.com/p/Dd8MXjmRXry/ |
-| 58 | 2,100,000 | 5,896 | Apify TikTok | This 5-in-1 prep & store system is so good. I love that you can combin | https://www.tiktok.com/@anya.bumag/video/7702170135863282996 |
+| 87 | 261,200 | 64,877 | Apify TikTok | 🌳 Una casa del árbol gigante para tu mundo de Minecraft, sin mods. La  | https://www.tiktok.com/@dondarolo/video/7717634160310914325 |
+| 70 | 719,000 | 157,451 | Apify TikTok | Qué emoción cambiar de casa porque… prácticamente también cambiamos vi | https://www.tiktok.com/@janaquiles/video/7717677556899646743 |
+| 69 | 533,400 | 96,364 | Apify TikTok | SCHERZO AL MIO CANE MIRTILLO: PORTO A CASA UN NUOVO CANE! | https://www.tiktok.com/@riccardodose/video/7717654061000052007 |
+| 68 | 212,400 | 2,867 | Apify TikTok | This little faucet gadget changed my Whole sink #FaucetGadget #Kitchen | https://www.tiktok.com/@unamoonvine/video/7715321266986700045 |
+| 68 | 1,400,000 | 4,765 | Apify TikTok | Amazon gadget #viral #gadget #home #amazon #Tools | https://www.tiktok.com/@beyondclips000/video/7705386798419152160 |
+| 65 | 525,300 | 53,052 | Apify TikTok | Increíble 😭 | https://www.tiktok.com/@zorelislares95/video/7717540304181595405 |
+| 63 | 1,000,000 | 10,969 | Apify TikTok | One of those kitchen gadgets you didn't know you needed! 😍 This electr | https://www.tiktok.com/@kivasofficial/video/7714644056592125214 |
+| 56 | 79,700 | 66,088 | Apify TikTok | #newsfede #fedesumo❣️ #napoli #secondigliano | https://www.tiktok.com/@fede_sumo/video/7717750575848361249 |
+| 55 | 740,500 | 1,473 | Apify TikTok | POV: entras a una casa que parece sacada de Pinterest… y de repente qu | https://www.tiktok.com/@mafer.maturana/video/7694475625238662418 |
+| 51 | 1,900,000 | 725 | Apify TikTok | #fyy #videoviral #viraliza #casa #pobreza | https://www.tiktok.com/@casasimplis_h/video/7555259588812098828 |
+| 50 | 537,300 | 621 | Apify TikTok | You found a compact gadget you didn’t know you needed 😍🔥 Perfect for e | https://www.tiktok.com/@sanvero.store/video/7673613036229315871 |
+| 50 | 5,661 | 5,661 | Apify TikTok |  | https://www.tiktok.com/@bigtima75/video/7717756606896803105 |
+| 49 | 2,870 | 2,870 | Apify TikTok | Llene todo el piso de mi casa de Fomi y cera!! 😱 / Hice un árbol de Na | https://www.tiktok.com/@cynnthia_fernandez/video/7717604095875419399 |
+| 48 | 70,700 | 1,067 | Apify TikTok | #navidad | https://www.tiktok.com/@camilo_eusse/video/7715623103551884564 |
+| 48 | 1,900,000 | 495 | Apify TikTok | 🏠😍✨ #casa #casadesitio #house #confort #cozy #vibes #viral_video #fyp | https://www.tiktok.com/@monicachh/video/7463092251644660998 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #fyp | 5,687 | 2545% | nicchia |
+| #fyp | 21,064 | 9697% | nicchia |
+| #viral | 14,027 | 5869% | nicchia |
+| #trending | 6,281 | 2573% | nicchia |
+| #intercambiadas | 157,451 | nuovo | broad |
 | #catsofinstagram | 111,511 | nuovo | broad |
+| #secondigliano | 66,088 | nuovo | broad |
+| #napoli | 66,088 | nuovo | broad |
+| #newsfede | 66,088 | nuovo | broad |
+| #fedesumo | 66,088 | nuovo | broad |
 | #kitchengadgets | 64,799 | nuovo | broad |
+| #christmas | 56,015 | nuovo | broad |
 | #christmasgift | 54,720 | nuovo | broad |
-| #christmas | 50,318 | nuovo | broad |
-| #giftideas | 30,690 | nuovo | nicchia |
-| #girly | 29,412 | nuovo | nicchia |
-| #giftidea | 29,412 | nuovo | nicchia |
-| #tiktokfinds | 24,334 | nuovo | nicchia |
-| #giftforfamily | 24,334 | nuovo | nicchia |
-| #homegadgets | 24,334 | nuovo | nicchia |
-| #kitchenessentials | 20,001 | nuovo | nicchia |
