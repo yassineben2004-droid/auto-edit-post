@@ -131,6 +131,7 @@ def analizza(url):
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         video, info = scarica(url, tmp)
+        (dest / "clip.mp4").write_bytes(video.read_bytes())  # tieni il video per consegna (gitignored, va solo nell'artifact)
         dur = durata(video)
         cuts = tagli(video)
         inizi = [0.0] + cuts
