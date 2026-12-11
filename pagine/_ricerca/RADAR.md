@@ -1,37 +1,37 @@
-# Radar prodotti — giro 37, 11/12 17:04 UTC
-113 video letti, 38 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 38, 11/12 20:06 UTC
+120 video letti, 42 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 65 | 1,200,000 | 6,157 | Apify TikTok | I thought this was the most unnecessary dog purchase... until she trie | https://www.tiktok.com/@honeythetoy.poodle/video/7710451457530563854 |
-| 64 | 1,200,000 | 8,962 | Apify TikTok | 🐾 Looking for a Christmas gift your dog will actually go crazy for? Th | https://www.tiktok.com/@jkkkkll8556/video/7713180240591326494 |
-| 63 | 5,000,000 | 19,894 | Apify TikTok | 🚨 BLACK FRIDAY DEAL FOR MY CROCHET & KNITTING GIRLIES!! 🚨🧶💕 If you’re  | https://www.tiktok.com/@kamryntay19/video/7707085695050927391 |
-| 56 | 221,100 | 1,647 | Apify TikTok | Aunque llueva todo el día, mi perro sale gracias a este impermeable. V | https://www.tiktok.com/@shenyun011/video/7713164477012675853 |
-| 55 | 5,600,000 | 10,626 | Apify TikTok | 🛒 Get yours here 👉 https://pawlumepets.com/products/pet-grooming-brush | https://www.tiktok.com/@pawlumepets/video/7693468216676404512 |
-| 53 | 801,200 | 4,316 | Apify TikTok | Light up crochet hook #featuredshopcreatorchallenge #tiktokshopblackfr | https://www.tiktok.com/@tiffanyann111/video/7710877392776088845 |
-| 51 | 335,700 | 330 | Apify TikTok | I literally use it every time I crochet 🧶 🪝 #tiktok #tiktokshop #croch | https://www.tiktok.com/@20kdot/video/7664681035359096094 |
-| 47 | 285,325 | 7,625 | Apify Instagram | What?? I had NO CLUE that I could have been making all these insane sa | https://www.instagram.com/p/DgsnPqouAai/ |
-| 45 | 10,611,127 | 32,603 | Apify Instagram | ✨ Small details that make your home feel extra special! 🏡 😍 Practical, | https://www.instagram.com/p/DfTS-qEo654/ |
-| 43 | 195,600 | 560 | Apify TikTok | Brush, press, repeat, and look at that bin of fur 👀 My calico loves it | https://www.tiktok.com/@pawgearbusiness/video/7702912845561728276 |
-| 40 | 62,900 | 477 | Apify TikTok | 🐿️ Keep your pup busy indoors — tap our bio link to order! 🐾 Turn your | https://www.tiktok.com/@pluxosstr/video/7713268039130582280 |
-| 40 | 22,300 | 1,297 | Apify TikTok | Looking for a Christmas gift your dog will go crazy for? This interact | https://www.tiktok.com/@ggyyttt24/video/7717654195532238111 |
-| 40 | 113,900 | 524 | Apify TikTok | POV: you plug this Interactive Dog Projector Toy，the light moves on it | https://www.tiktok.com/@presentshouses/video/7709411657491025166 |
-| 40 | 2,500,000 | 153,908 | Apify TikTok | Every dog 🐶 mom 👩 needs to see this😝😝😝😜😜😜😝😝😝🤣🤣🤣🐾🐶🐈‍⬛🧸……. #funnydog #fu | https://www.tiktok.com/@funny_cat922/video/7717682519218359566 |
-| 40 | 889,400 | 4,142 | Apify TikTok | 🐶🌈✨ Give your furry best friend a magical new look with this amazing L | https://www.tiktok.com/@queond_812/video/7709530198655421714 |
+| 74 | 2,400,000 | 13,760 | Apify TikTok | 😩 Getting blinded by LED headlights every night?! 🚗💡 This simple car g | https://www.tiktok.com/@road_relief.us/video/7711434586089164062 |
+| 73 | 3,700,000 | 21,196 | Apify TikTok | 🚨 WHY are headlights getting SO BRIGHT?! 😭💡 If you hate driving at nig | https://www.tiktok.com/@road_relief.us/video/7711428207651605791 |
+| 72 | 31,100,000 | 4,738 | Apify TikTok | Don't let a flat tire ruin your day! 🛞🚗 @autosky_ #amazonfinds #amazon | https://www.tiktok.com/@simplysalfinds/video/7239504681792392494 |
+| 62 | 33,900,000 | 25,736 | Apify TikTok | This gets super annoying 🫩🤬 #SummerVibes #carplay #carplayadapter #wir | https://www.tiktok.com/@stealsdude/video/7645788465069673741 |
+| 57 | 4,000,000 | 4,121 | Apify TikTok | 🔗In Bio! Electric Car Jack 🚗♥️ #amazonfinds #caressential #cargadgets  | https://www.tiktok.com/@elnazhamai/video/7667626260863995149 |
+| 52 | 2,600,000 | 1,232 | Apify TikTok | No more icy mornings 🧊🚗 This anti-frost car device saves me EVERY wint | https://www.tiktok.com/@aj.qadir/video/7592188197669522710 |
+| 51 | 173,300 | 682 | Apify TikTok | Pocket alcohol gas stove is easy to store, no space occupied for backp | https://www.tiktok.com/@rory7674/video/7707575112916045070 |
+| 50 | 2,300,000 | 748 | Apify TikTok | Off the grid hack that you should know#LifeHack #portableshower #campi | https://www.tiktok.com/@easyhomelove/video/7522109626402327839 |
+| 50 | 885,199 | 3,617 | Apify Instagram | Comment HOME for links 🔗 My zero-regret Amazon home finds. #amazonhome | https://www.instagram.com/p/DfvPUssT7rl/ |
+| 49 | 224,900 | 770 | Apify TikTok | Comment "FROST" if you want one ❄️ No more waiting 15 minutes for the  | https://www.tiktok.com/@frosthalt.usa/video/7705846037616889119 |
+| 46 | 2,600,000 | 512 | Apify TikTok | My toyota feels like a brand new BMW #tiktokshop #ttshop #carhacks #ca | https://www.tiktok.com/@mycoolpicks/video/7364434944354946350 |
+| 45 | 1,400,000 | 654 | Apify TikTok | This is a game changer. #tiktokmademebuyit #cargadgets #redbull | https://www.tiktok.com/@thermacupstore/video/7590150289890495756 |
+| 43 | 2,000,000 | 343 | Apify TikTok | We all start somewhere. 🥹 #cargadgets #caraccessories #gapbuddy #seatg | https://www.tiktok.com/@gapbuddyofficial/video/7302345536256904478 |
+| 43 | 79,000 | 329 | Apify TikTok | Winter & hurricane emergency prep. Works off-grid, independent of city | https://www.tiktok.com/@xieyughqvps/video/7708215617991626014 |
+| 43 | 429,600 | 385 | Apify TikTok | This Camping Bed Is a Game Changer for UK Outdoor Trips #CampingBed #U | https://www.tiktok.com/@rubcho30/video/7658701317942070550 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #funnydog | 153,911 | 3078120% | broad |
-| #tiktokshop | 845 | 5533% | nicchia |
-| #amazonmusthaves | 49,413 | 5219% | nicchia |
-| #musthave | 3,281 | 2147% | nicchia |
+| #funnydog | 153,912 | 3078140% | broad |
+| #tiktokshop | 2,490 | 16500% | nicchia |
+| #amazonmusthaves | 55,030 | 5824% | broad |
+| #musthave | 7,559 | 5077% | nicchia |
 | #homehacks | 50,347 | 1656% | broad |
-| #amazon | 196,189 | 997% | broad |
-| #amazonhome | 62,189 | 955% | broad |
+| #caraccessories | 36,359 | 1441% | nicchia |
+| #amazonhome | 71,794 | 1118% | broad |
+| #amazon | 200,467 | 1021% | broad |
 | #kitchen | 28,085 | 376% | nicchia |
-| #gadgets | 33,127 | 358% | nicchia |
+| #gadgets | 33,825 | 368% | nicchia |
 | #homehack | 548 | 335% | nicchia |
 | #kitchengadget | 11,716 | 309% | nicchia |
-| #5minuteplus | 3,061 | 264% | nicchia |
