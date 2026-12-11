@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T00:29",
+ "generato": "2026-12-11T01:32",
  "eventi": [
   {
    "t": "2026-12-11T00:28",
@@ -433,6 +433,7 @@
      "compito": "Guida i piani degli store e i cantieri: code, pubblicazione, siti",
      "stato": "rosso",
      "righe": [
+      "Brand e sito: tutto ok",
       "BottiZero: Coda quasi vuota: 0 video",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
@@ -440,11 +441,11 @@
       "Luce di Fede: Coda quasi vuota: 0 video",
       "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
-      "Brand e sito: tutto ok",
       "Customer care: tutto ok"
      ],
      "link": [],
      "gestisce": [
+      "brand",
       "bottizero",
       "ciabattepazze",
       "donidinatale",
@@ -452,8 +453,7 @@
       "lucedifede",
       "pijamamania",
       "popdisegno",
-      "cantiere-0",
-      "cantiere-1"
+      "cantiere-0"
      ]
     },
     {
@@ -588,22 +588,47 @@
   {
    "id": "cantiere-0",
    "tipo": "cantiere",
-   "nome": "Brand e sito",
-   "sottotitolo": "Nome, logo, store generato dal fascicolo",
-   "stato": "grigio",
-   "allarmi": [],
-   "kpi": [],
-   "agenti": []
-  },
-  {
-   "id": "cantiere-1",
-   "tipo": "cantiere",
    "nome": "Customer care",
    "sottotitolo": "Bozze di risposta ai clienti, rimborsi, chargeback",
    "stato": "grigio",
    "allarmi": [],
    "kpi": [],
    "agenti": []
+  },
+  {
+   "id": "brand",
+   "tipo": "brand",
+   "nome": "Brand e sito",
+   "sottotitolo": "Da un prodotto a uno store online",
+   "stato": "verde",
+   "allarmi": [],
+   "kpi": [],
+   "agenti": [
+    {
+     "nome": "Ricercatore brand",
+     "tipo": "cervello",
+     "compito": "Scheda prodotto col metodo, competitor e prezzi, 3 nomi con dominio libero verificato, testi del sito",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
+     "nome": "Costruttore store",
+     "tipo": "operaio",
+     "compito": "Genera lo store dal motore (come MicioDojo e Ricciolina), lo mette su GitHub e su Vercel e lo registra nella Centrale",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    },
+    {
+     "nome": "Gestore domini",
+     "tipo": "operaio",
+     "compito": "Controlla prezzi e disponibilità dei domini; compra solo col tuo ok e li collega allo store",
+     "stato": "verde",
+     "righe": [],
+     "link": []
+    }
+   ]
   },
   {
    "id": "finanza",
