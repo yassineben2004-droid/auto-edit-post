@@ -18,7 +18,7 @@ orari:
 
 # PRODOTTI SOSPESI: i video dei reel montati che iniziano con questi prefissi restano in coda ma NON escono.
 # 22/11/2026: proiettore ologrammi (pr) sospeso in attesa della risposta del fornitore → per riattivarlo togli "pr".
-sospesi: ["pr"]
+sospesi: ["pr", "stampx", "stampz", "dn", "dnk", "dnx", "dnz"]
 
 caption_cta:                      # caption = CTA diretta, per prodotto (prefisso nome clip)
   altro: "Link in Bio o Commenta NATALE per ricevere l'offerta 🎄"

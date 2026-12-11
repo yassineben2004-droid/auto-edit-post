@@ -1,12 +1,10 @@
-# Statistiche reel — 10/12/2026 16:49 (ultimi 14 giorni)
+# Statistiche reel — 11/12/2026 07:03 (ultimi 14 giorni)
 
 
-## BottiZero — 42 reel (parola CTA: quella di ogni caption)
+## BottiZero — 40 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| bz34_nonna_coccole.mp4 | 11-26 18:30 |  | 0 | 0 | 0 |  | DetkbnLv9bW.m4a |
-| bz40_palco.mp4 | 11-26 21:00 |  | 0 | 0 | 0 |  | tt_7366328334118096133_b |
 | bz35_tagga_padrone.mp4 | 11-27 08:15 |  | 0 | 0 | 0 |  | DfxwXrQpgSh.m4a |
 | bz37_bassotti_anno_scorso.mp4 | 11-27 12:45 |  | 0 | 0 | 0 |  | tt_fuochi_19M.m4a |
 | bz38_temporale_divano.mp4 | 11-27 18:30 |  | 0 | 0 | 0 |  | tt_7324039866268912902_m |
@@ -48,12 +46,10 @@
 | bzn02_giudica.mp4 | 12-08 08:15 |  | 0 | 0 | 0 |  | DfxfzLtKSwL.m4a |
 | bzx28_temporale_nascondeva_bagno.m | 12-08 12:45 |  | 0 | 0 | 0 |  | DfblaVNxHsY.m4a |
 
-## Soleo — 64 reel (parola CTA: quella di ogni caption)
+## Soleo — 62 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| cr33_papa_non_toglie.mp4 | 11-26 18:30 |  | 1 | 0 | 0 |  | DemuZChuX50.m4a |
-| ms26_nascosto.mp4 | 11-26 21:00 |  | 8 | 0 | 0 |  | DfN_bzwinf5.m4a |
 | cr34_tasto_magico.mp4 | 11-27 08:15 |  | 0 | 0 | 0 |  | DfVk91wsXyg.m4a |
 | cr38_cambiato_idea.mp4 | 11-27 10:45 |  | 2 | 0 | 0 |  | Dfs2ZdTMnGw.m4a |
 | cr35_regalo_nonna.mp4 | 11-27 12:45 |  | 0 | 0 | 0 |  | Dfv1Hs6umL4.m4a |
@@ -115,14 +111,12 @@
 | cpx04_mia_reputazione_famiglia.mp4 | 12-06 08:15 |  | 0 | 0 | 0 |  | De-DMbQPfLZ.m4a |
 | cpx05_sembrano_vere_troppo.mp4 | 12-06 09:45 |  | 5 | 0 | 0 |  | De9mXGYxfUc.m4a |
 | msv01_non_dirlo_mamma.mp4 | 12-06 10:45 |  | 13 | 0 | 0 |  | DemuZChuX50.m4a |
-| crv01_prese_per_me.mp4 | 12-06 12:45 |  | 8 | 1 | 0 |  | De-DMbQPfLZ.m4a |
+| crv01_prese_per_me.mp4 | 12-06 12:45 |  | 8 | 2 | 0 |  | De-DMbQPfLZ.m4a |
 
-## Doni di Natale — 71 reel (parola CTA: quella di ogni caption)
+## Doni di Natale — 69 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| dn13_caffevel_impazzira.mp4 | 11-26 18:30 |  | 0 | 0 | 0 |  | DfxwXrQpgSh.m4a |
-| dn17_sviene_nonna.mp4 | 11-26 21:00 |  | 2 | 0 | 0 |  | DfZ_7-fJC7N.m4a |
 | dn12_caffe_risolto.mp4 | 11-27 08:15 |  | 1 | 0 | 0 |  | De-DMbQPfLZ.m4a |
 | dn15_nonnipri_30sec.mp4 | 11-27 12:45 |  | 4 | 0 | 0 |  | DemuZChuX50.m4a |
 | dn21_poltpri_decoraz.mp4 | 11-27 18:30 |  | 3 | 2 | 1 |  | Dfv1Hs6umL4.m4a |
@@ -193,7 +187,7 @@
 | ribz04_vicini.mp4 | 12-07 12:45 |  | 0 | 0 | 0 |  | Dfv1Hs6umL4.m4a |
 | ribz05_deciso.mp4 | 12-07 14:00 |  | 1 | 0 | 0 |  | DfxwXrQpgSh.m4a |
 
-## Lanella — 45 reel (parola CTA: quella di ogni caption)
+## Lanella — 47 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
@@ -215,19 +209,19 @@
 | ln16_piu_carino.mp4 | 12-04 16:30 |  | 0 | 0 | 0 |  | DfoYCD4hnZI.m4a |
 | ln17_senza_grovigli.mp4 | 12-04 18:00 |  | 0 | 0 | 0 |  | Dezk9XiP4Nf.m4a |
 | ln18_corsa_regali.mp4 | 12-04 19:30 |  | 16 | 10 | 0 |  | DeuSp1UAWbb.m4a |
-| ln19_regalo_mamma.mp4 | 12-04 21:00 |  | 2 | 2 | 0 |  | De9mXGYxfUc.m4a |
+| ln19_regalo_mamma.mp4 | 12-04 21:00 |  | 3 | 2 | 0 |  | De9mXGYxfUc.m4a |
 | ln21_regalo_piu_bello.mp4 | 12-05 09:00 |  | 0 | 1 | 0 |  | Dfv1Hs6umL4.m4a |
-| ln22_amiche_la_vogliono.mp4 | 12-05 10:30 |  | 24 | 8 | 4 |  | DeWAYKMIsHe.m4a |
-| ln23_non_sono_unica.mp4 | 12-05 12:00 |  | 7 | 0 | 0 |  | tt_7324039866268912902_m |
+| ln22_amiche_la_vogliono.mp4 | 12-05 10:30 |  | 25 | 8 | 4 |  | DeWAYKMIsHe.m4a |
+| ln23_non_sono_unica.mp4 | 12-05 12:00 |  | 8 | 0 | 0 |  | tt_7324039866268912902_m |
 | ln25_ogni_gomitolo_casa.mp4 | 12-05 15:00 |  | 0 | 0 | 0 |  | De9-6_5vUNU.m4a |
 | ln26_quale_colore.mp4 | 12-05 16:30 |  | 0 | 0 | 0 |  | DfXJfGTRPnC.m4a |
 | ln27_nonna_pacco.mp4 | 12-05 18:00 |  | 0 | 0 | 0 |  | De4UoomsP0B.m4a |
 | ln28_trend_natale.mp4 | 12-05 19:30 |  | 10 | 8 | 3 |  | Dfc14MBxfoy.m4a |
 | ln29_regalo_non_esiste_v2.mp4 | 12-05 21:00 |  | 8 | 0 | 0 |  | DfdTxVtAxLK.m4a |
-| ln30_negozio_v2.mp4 | 12-06 07:30 |  | 19 | 10 | 2 |  | DeHqy9oRpiE.m4a |
+| ln30_negozio_v2.mp4 | 12-06 07:30 |  | 20 | 10 | 2 |  | DeHqy9oRpiE.m4a |
 | ln31_telo_v2.mp4 | 12-06 09:00 |  | 2 | 0 | 0 |  | tt_7366328334118096133_b |
-| ln32_dolore_v2.mp4 | 12-06 10:30 |  | 21 | 0 | 0 |  | DelhYk8vORs.m4a |
-| ln33_nonna_v2.mp4 | 12-06 12:00 |  | 6 | 0 | 0 |  | DfblaVNxHsY.m4a |
+| ln32_dolore_v2.mp4 | 12-06 10:30 |  | 22 | 0 | 0 |  | DelhYk8vORs.m4a |
+| ln33_nonna_v2.mp4 | 12-06 12:00 |  | 7 | 0 | 0 |  | DfblaVNxHsY.m4a |
 | ln34_unboxing.mp4 | 12-06 13:30 |  | 10 | 6 | 3 |  | DeQ30juIto-.m4a |
 | ln35_cosa_regalarle_v2.mp4 | 12-06 15:00 |  | 6 | 3 | 1 |  | Dfs2ZdTMnGw.m4a |
 | ln36_ogni_stanza.mp4 | 12-06 16:30 |  | 3 | 4 | 0 |  | DfxfzLtKSwL.m4a |
@@ -241,14 +235,14 @@
 | ln64_dettaglio_ogni_angolo.mp4 | 12-09 18:00 |  | 0 | 0 | 0 |  | - |
 | ln45_sai_gia_cosa_regalarle.mp4 | 12-09 21:00 |  | 0 | 0 | 0 |  | - |
 | ln58_lo_capisce_al_volo.mp4 | 12-10 09:00 |  | 0 | 0 | 0 |  | - |
-| ln53_tre_motivi.mp4 | 12-10 13:30 |  | 0 | 0 | 0 |  | - |
+| ln53_tre_motivi.mp4 | 12-10 13:30 |  | 1 | 0 | 0 |  | - |
+| ln49_metti_qui_non_rotola.mp4 | 12-10 18:00 |  | 2 | 0 | 0 |  | - |
+| ln43_odio_gomitolo_rotola.mp4 | 12-10 21:00 |  | 0 | 0 | 0 |  | - |
 
-## Luce di Fede — 48 reel (parola CTA: quella di ogni caption)
+## Luce di Fede — 46 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| lf52_regalo_perfetto.mp4 | 11-26 18:30 |  | 3 | 0 | 0 |  | DfVk91wsXyg.m4a |
-| lf53_regalato_nonna.mp4 | 11-26 21:00 |  | 3 | 0 | 0 |  | DfN_bzwinf5.m4a |
 | lf54_vigilia.mp4 | 11-27 08:15 |  | 14 | 0 | 0 |  | De-DMbQPfLZ.m4a |
 | lf58_nonna_rosario.mp4 | 11-27 12:45 |  | 9 | 0 | 0 |  | DeHqy9oRpiE.m4a |
 | lf56_scaletta_mamma.mp4 | 11-27 18:30 |  | 2 | 0 | 0 |  | Dfc14MBxfoy.m4a |
@@ -281,29 +275,25 @@
 | lfk01_cosa_farebbe.mp4 | 12-04 21:00 |  | 43 | 4 | 0 |  | DfcePltxWpz.m4a |
 | lfx12_regalo_dimentica.mp4 | 12-05 08:15 |  | 13 | 0 | 0 |  | DetkbnLv9bW.m4a |
 | lfk03_reazione.mp4 | 12-05 12:45 |  | 9 | 0 | 0 |  | DeZxXLPiEUV.m4a |
-| lfx18_tagga_chi_riceverla.mp4 | 12-05 18:30 |  | 24 | 5 | 2 |  | Dezk9XiP4Nf.m4a |
+| lfx18_tagga_chi_riceverla.mp4 | 12-05 18:30 |  | 25 | 5 | 2 |  | Dezk9XiP4Nf.m4a |
 | lfx11_dalla_nativita_resurrezione. | 12-05 21:00 |  | 39 | 0 | 0 |  | DfjoCIMhKuO.m4a |
-| lfx04_cosa_farebbe_tua.mp4 | 12-06 08:15 |  | 6 | 0 | 0 |  | DfblaVNxHsY.m4a |
+| lfx04_cosa_farebbe_tua.mp4 | 12-06 08:15 |  | 7 | 0 | 0 |  | DfblaVNxHsY.m4a |
 | lfx09_spegne_luce_succede.mp4 | 12-06 12:45 |  | 77 | 0 | 0 |  | Df29cLNtRov.m4a |
 | lfx13_regalo_cresima_resta.mp4 | 12-06 18:30 |  | 3 | 0 | 0 |  | De2eB4GxCRg.m4a |
-| lfx14_nonna_serviva_niente.mp4 | 12-06 21:00 |  | 0 | 0 | 0 |  | DfdTxVtAxLK.m4a |
+| lfx14_nonna_serviva_niente.mp4 | 12-06 21:00 |  | 1 | 0 | 0 |  | DfdTxVtAxLK.m4a |
 | lfx19_presepe_quest_anno.mp4 | 12-07 08:15 |  | 4 | 0 | 0 |  | De-DMbQPfLZ.m4a |
 | lfx08_mia_nonna_ha.mp4 | 12-07 12:45 |  | 1 | 0 | 0 |  | Dfv1Hs6umL4.m4a |
 | lfx27_6_scene_bibliche.mp4 | 12-07 18:30 |  | 4 | 0 | 0 |  | Dfs2ZdTMnGw.m4a |
 | lfx10_lei_valeva_anche.mp4 | 12-07 21:00 |  | 13 | 0 | 0 |  | DfXJfGTRPnC.m4a |
-| lfx29_sera_natale_solo.mp4 | 12-08 08:15 |  | 9 | 0 | 0 |  | Dezk9XiP4Nf.m4a |
+| lfx29_sera_natale_solo.mp4 | 12-08 08:15 |  | 10 | 0 | 0 |  | Dezk9XiP4Nf.m4a |
 | lfx06_quando_ho_detto.mp4 | 12-08 12:45 |  | 2 | 0 | 0 |  | DfxwXrQpgSh.m4a |
-| lfk05_regalo.mp4 | 12-08 18:30 |  | 11 | 0 | 0 |  | DfVk91wsXyg.m4a |
-| lfk06_momento_luce.mp4 | 12-08 21:00 |  | 9 | 0 | 0 |  | De9mXGYxfUc.m4a |
+| lfk05_regalo.mp4 | 12-08 18:30 |  | 12 | 0 | 0 |  | DfVk91wsXyg.m4a |
+| lfk06_momento_luce.mp4 | 12-08 21:00 |  | 10 | 0 | 0 |  | De9mXGYxfUc.m4a |
 
-## PijamaMania — 74 reel (parola CTA: quella di ogni caption)
+## PijamaMania — 70 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| sqh02_321.mp4 | 11-26 18:00 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| rana03_brutto.mp4 | 11-26 19:30 |  |  |  |  |  | De2eB4GxCRg.m4a |
-| sqh04_pov_regalo.mp4 | 11-26 21:00 |  |  |  |  |  | Dfn9wfYR-6A.m4a |
-| rana05_pov_party.mp4 | 11-26 22:30 |  |  |  |  |  | DeWAYKMIsHe.m4a |
 | sqh06_manda.mp4 | 11-27 08:00 |  |  |  |  |  | Det5jkoxU4q.m4a |
 | rana07_regalo_amico.mp4 | 11-27 09:45 |  |  |  |  |  | DfN_bzwinf5.m4a |
 | sqh08_voto.mp4 | 11-27 11:30 |  |  |  |  |  | De4UoomsP0B.m4a |
@@ -432,9 +422,9 @@
 | pd07_super_veloce.mp4 | 12-08 13:00 |  | 0 | 0 | 0 |  | DgVc1TWpjHc.m4a |
 
 ## Errori Meta (primi)
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AFTljQ
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A2pIJx
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A-CRLO
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A5wgIx
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AQSiUN
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AK_8Rq
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "Au2Icq
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "ALz_lp
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A6u8-e
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AjsD2C
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A9OHTl
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "Azdvn-

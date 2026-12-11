@@ -1,37 +1,37 @@
-# Radar prodotti — giro 33, 11/12 02:54 UTC
-120 video letti, 44 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 34, 11/12 07:09 UTC
+119 video letti, 42 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 65 | 272,200 | 1,643 | Apify TikTok | baby items I’d rebuy immediately from Target! these baby essentials ar | https://www.tiktok.com/@ataycarlson/video/7711561758552460557 |
-| 61 | 324,200 | 6,292 | Apify TikTok | Baby gifts I’d buy again if I didn’t already own them 👶🏼✨🎁 These are s | https://www.tiktok.com/@jessicamomlifee/video/7716277245542665486 |
-| 53 | 474,300 | 1,971 | Apify TikTok | THIS is your sign that your baby wants to sit and bathe! #TikTokShopFi | https://www.tiktok.com/@lessrojass/video/7708081936677358879 |
-| 53 | 3,800,000 | 3,333 | Apify TikTok | If you shower at the gym, you need this... 🧴🏋️‍♂️ This 4-in-1 smart di | https://www.tiktok.com/@thesafetap/video/7656821966283836692 |
-| 53 | 5,800,000 | 3,445 | Apify TikTok | I could do this all day. Love these. The NUOBELL Adjustable Dumbbells  | https://www.tiktok.com/@garagegymguy/video/7621274060923637006 |
-| 51 | 749,100 | 1,372 | Apify TikTok | Finding baby products that make feeding a little easier 🤎 I’ve been tr | https://www.tiktok.com/@alanicherie/video/7692211340118625566 |
-| 51 | 2,100,000 | 569 | Apify TikTok | Dont miss out on this one #gym #gymproblems #gymtok #fitnessmotivation | https://www.tiktok.com/@fitlex.de/video/7474910515882429718 |
-| 47 | 544,400 | 561 | Apify TikTok | Having a newborn can be a handful but this really helped us a lot! #ba | https://www.tiktok.com/@ronputyouon/video/7667344196633660685 |
-| 47 | 565,500 | 543 | Apify TikTok | POV you can finally push yourself again🔥🔥 #linkinbio #traintillfailure | https://www.tiktok.com/@peakstrength.official/video/7662936235668819230 |
-| 46 | 118,828,579 | 16,841 | Apify Instagram | It’s so precious! (From Amazon, can be found at link in bio) #amazonfi | https://www.instagram.com/p/CoSVuB9jLoE/ |
-| 43 | 1,100,000 | 906 | Apify TikTok | On of my favorite back machines #liftingstraps #gymcommunity #gymequip | https://www.tiktok.com/@whitmanswraps/video/7652151575061826823 |
-| 42 | 190,300 | 646 | Apify TikTok | 💪🎄 Christmas gifts for FITNESS LOVERS they'll actually USE! 🔥 Shopping | https://www.tiktok.com/@thewishlistdaily/video/7705457505429687583 |
-| 40 | 529,600 | 857 | Apify TikTok | newborn essentials 👶🏼🍼 these baby essentials deserve a spot on your ba | https://www.tiktok.com/@ataycarlson/video/7688191916755733773 |
-| 40 | 774,400 | 1,368 | Apify TikTok | Check out this Thyseed baby bottle @Thyseed USA #thyseed #thyseedbabyb | https://www.tiktok.com/@ariel.nursemidwife/video/7691082691126496543 |
-| 40 | 67,900 | 782 | Apify TikTok | baby essentials I would immediately buy again! these baby products are | https://www.tiktok.com/@ataycarlson/video/7714921931081927950 |
+| 84 | 30,400,000 | 40,805 | Apify TikTok | This kitchen tool is a game changer! 👩🏼‍🍳 #amazonfinds #amazon | https://www.tiktok.com/@mrs.nikialexa/video/7680933683120835862 |
+| 82 | 661,300 | 81,048 | Apify TikTok | This is a kitchen must-have! #amazon #amazonfinds | https://www.tiktok.com/@karissa.brighton/video/7717757342019816734 |
+| 78 | 52,800,000 | 26,713 | Apify TikTok | Which is your favorite?! 🤩 #foryoupage #amazonmusthaves #amazonfavorit | https://www.tiktok.com/@neelafinds/video/7601312663150267661 |
+| 75 | 51,600,000 | 8,275 | Apify TikTok | Run to Amazon !! Link in bio #amazonfinds #amazon #amazonhome #amazonm | https://www.tiktok.com/@jessicaaaawadis/video/7267322183486164267 |
+| 68 | 1,600,000 | 5,279 | Apify TikTok | Shop my Amazon Storefront — link in bio. Amazon zero regret kitchen fi | https://www.tiktok.com/@claudiaa.home/video/7705095454899408142 |
+| 62 | 1,500,000 | 1,232 | Apify TikTok | Num 04 is my FAV 😁 🔥 #amazon #amazonfinds #amazonmusthaves #founditona | https://www.tiktok.com/@thesamfindz/video/7652007601432956178 |
+| 62 | 11,100,000 | 5,673 | Apify TikTok | 🔗In Bio! Invisible Wireless Charger 🖤📱 #amazonhome #amazonfind2026 #am | https://www.tiktok.com/@elnazhamai/video/7602699837569633549 |
+| 61 | 1,900,000 | 1,797 | Apify TikTok | Link in bio 🔗 No more struggling with lids that won't snap on 🍓✨ #amaz | https://www.tiktok.com/@stephaniarahme/video/7662060563224071442 |
+| 59 | 1,700,000 | 3,136 | Apify TikTok | Bathroom essentials 🫶 Linked in bio on my Amazon storefront! #bathroom | https://www.tiktok.com/@sincerelyvalory/video/7692477921222544653 |
+| 58 | 207,000 | 2,545 | Apify TikTok | Amazon Fitted Basics that look so similar to viral Gar ge tops 💛 #basi | https://www.tiktok.com/@styledbyjlam/video/7715207189299760414 |
+| 56 | 1,800,000 | 1,136 | Apify TikTok | Stop using broken clips ✋ It’s time to upgrade your kitchen game with  | https://www.tiktok.com/@dreambunny22/video/7628036818079976735 |
+| 53 | 1,300,000 | 1,141 | Apify TikTok | 🔗 in bio. The best Amazon finds for laundry day❣️. #amazonfinds #amazo | https://www.tiktok.com/@upgradeyour.home/video/7656872647426395406 |
+| 49 | 60,100 | 295 | Apify TikTok | Black Friday sales on Amazon starts today so I wanted to share my favo | https://www.tiktok.com/@jess.typess/video/7709901390763576607 |
+| 48 | 685,900 | 3,403 | Apify TikTok | This is a kitchen must-have! #amazon #amazonfinds | https://www.tiktok.com/@karissa.brighton/video/7709991268704668959 |
+| 47 | 27,500 | 255 | Apify TikTok | 20 VIRAL & UNIQUE AMAZON FINDS You’ll Actually Want! 🔥 From genius hou | https://www.tiktok.com/@emmasfindsco/video/7714125368885579021 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #amazonmusthaves | 35,011 | 3669% | nicchia |
+| #amazon | 178,506 | 898% | broad |
+| #amazonhome | 38,420 | 552% | nicchia |
 | #musthave | 569 | 290% | nicchia |
-| #amazonhome | 19,261 | 227% | nicchia |
-| #amazon | 13,162 | -26% | nicchia |
+| #amazonfinds2026 | 1,830 | 97% | nicchia |
+| #amazonfinds | 181,834 | 29% | broad |
+| #kitchenfinds | 5,279 | -19% | nicchia |
+| #home | 2,900 | -39% | nicchia |
 | #gymmotivation | 569 | -50% | nicchia |
+| #foryoupage | 26,713 | -51% | nicchia |
+| #kitchen | 2,712 | -54% | nicchia |
 | #tiktokshopfinds | 1,971 | -61% | nicchia |
-| #gym | 11,022 | -72% | nicchia |
-| #amazonfinds | 30,003 | -79% | nicchia |
-| #tiktokmademebuyit | 2,031 | -93% | nicchia |
-| #gymtok | 629 | -99% | nicchia |
-| #fitness | 7,911 | nuovo | nicchia |
-| #viralreels | 7,342 | nuovo | nicchia |
-| #gymlife | 7,342 | nuovo | nicchia |

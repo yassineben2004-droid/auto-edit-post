@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 11/12/2026 05:13
+Aggiornato: 11/12/2026 08:10
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,9 +9,9 @@ Aggiornato: 11/12/2026 05:13
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | ven 08:15 | 12-10 22:15 ⚠ coda_vuota | 24 pubblicati, 46 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | ven 08:15 | 12-10 22:15 ⚠ coda_vuota | 35 pubblicati, 35 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | ven 15:30 | 12-10 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 15 | 3.8 gg | ven 09:00 | 12-10 21:00 ✅ | 40 pubblicati, 17 saltati |
+| Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 15 | 3.8 gg | ven 09:00 | 12-10 21:00 ✅ | 39 pubblicati, 17 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 08:15 | 12-10 21:00 ⚠ coda_vuota | 20 pubblicati, 8 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | ven 08:00 | 12-10 22:30 ⚠ mancato | 0 pubblicati, 70 saltati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | ven 09:45 | 12-10 22:30 ⚠ mancato | 0 pubblicati, 69 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | ven 08:30 | 12-10 22:00 ⚠ coda_vuota | 44 pubblicati, 26 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
@@ -21,6 +21,7 @@ Aggiornato: 11/12/2026 05:13
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
+- **PijamaMania** turno 2026-12-11 08:00: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Ajx
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post

@@ -56,3 +56,5 @@ risposte:
   attivo: true
   sito: "soleostore.eu"
   parole_extra: [TURNO]
+
+sospesi: ["itk", "itx", "cr", "crk", "crv", "crx"]   # KILL approvato dall'Ufficio
