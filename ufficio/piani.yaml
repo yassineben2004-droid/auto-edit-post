@@ -10,7 +10,7 @@ direzione:
     - {nome: Boss, compito: "Briefing alle 08:20 e alle 21:30, assegna i lavori gratis ai piani, richiama chi è fermo", tipo: boss}
     - {nome: Manager Prodotti, compito: "Guida Ricerca prodotto e Validazione: cosa testare, cosa uccidere", tipo: manager, gestisce: [ricerca, validazione]}
     - {nome: Manager Marketing, compito: "Guida lo Studio creativo e l'Ads manager: reel, varianti, pagine e campagne", tipo: manager, gestisce: [studio, ads]}
-    - {nome: Manager Store, compito: "Guida i piani degli store e i cantieri: code, pubblicazione, siti", tipo: manager, gestisce: [store, cantiere]}
+    - {nome: Manager Store, compito: "Guida i piani degli store e i cantieri: code, pubblicazione, siti", tipo: manager, gestisce: [store, cantiere, brand]}
     - {nome: Manager Finanza, compito: "Guida la Finanza: incassi, costi, margini", tipo: manager, gestisce: [finanza]}
     - {nome: Controllo code, compito: "Video pronti e giorni di copertura per ogni store", tipo: operaio}
     - {nome: Controllo qualità, compito: "Turni pubblicati e saltati, errori di Meta", tipo: operaio}
@@ -23,6 +23,14 @@ finanza:
     - {nome: Analista costi, compito: "Stima il costo fornitore dal link e dai prezzi dei competitor (Gemini + Google)", tipo: cervello}
     - {nome: Controllo margini, compito: "Profitto e margine per prodotto: segnala quelli in perdita", tipo: operaio}
     - {nome: Report serale, compito: "Ogni sera alle 21:30 ti manda il riepilogo della giornata sul telefono", tipo: operaio}
+
+brand:
+  nome: Brand e sito
+  sottotitolo: Da un prodotto a uno store online
+  agenti:
+    - {nome: Ricercatore brand, compito: "Scheda prodotto col metodo, competitor e prezzi, 3 nomi con dominio libero verificato, testi del sito", tipo: cervello}
+    - {nome: Costruttore store, compito: "Genera lo store dal motore (come MicioDojo e Ricciolina), lo mette su GitHub e su Vercel e lo registra nella Centrale", tipo: operaio}
+    - {nome: Gestore domini, compito: "Controlla prezzi e disponibilità dei domini; compra solo col tuo ok e li collega allo store", tipo: operaio}
 
 ads:
   nome: Ads manager
@@ -62,7 +70,6 @@ studio:
     - {nome: Higgsfield, compito: "Immagini e video AI, solo dopo il tuo ok sui crediti", tipo: cervello}
 
 in_costruzione:
-  - {nome: Brand e sito, sottotitolo: "Nome, logo, store generato dal fascicolo"}
   - {nome: Customer care, sottotitolo: "Bozze di risposta ai clienti, rimborsi, chargeback"}
 
 escludi: [insegnia]
