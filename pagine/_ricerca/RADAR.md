@@ -1,37 +1,37 @@
-# Radar prodotti — giro 32, 10/12 23:28 UTC
-118 video letti, 42 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 33, 11/12 02:54 UTC
+120 video letti, 44 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 86 | 1,400,000 | 54,579 | Apify TikTok | Aight pretty boy😭✌️ #jokes #funn #foryoupage #gymtok #viral | https://www.tiktok.com/@js2trappy/video/7717117996786814241 |
-| 72 | 343,400 | 35,028 | Apify TikTok | Dialed in #gym #gymtok #fyp #foryou | https://www.tiktok.com/@barbellbrunette/video/7717594623048191250 |
-| 71 | 404,700 | 7,844 | Apify TikTok | bringing back aesthetics #gymedit #physique #gymtok #aesthetic #target | https://www.tiktok.com/@rugrataaron/video/7716221381431659807 |
-| 65 | 36,900 | 1,450 | Apify TikTok | 4 shifts, so much to learn, and still pinching myself that this is my  | https://www.tiktok.com/@ky_whitnee/video/7717124877534154015 |
-| 65 | 2,900,000 | 8,612 | Apify TikTok | In order to have a testimony you have to have a TEST! And this season  | https://www.tiktok.com/@_nursebaemel/video/7703282229480344863 |
-| 64 | 137,600 | 40,738 | Apify TikTok | Women in healthcare put themselves THROUGH IT #nurselife #nurse #healt | https://www.tiktok.com/@biggybailey/video/7717756670780149006 |
-| 63 | 1,300,000 | 5,702 | Apify TikTok | Clarity x Outside x David laid #davidlaid #Gymtok #motivation | https://www.tiktok.com/@davidledit/video/7708631852948393224 |
-| 60 | 519,900 | 3,749 | Apify TikTok | Nurse pay transparency 🦃✨ work a 16 hr shift with me 🥂#holidaypay #nur | https://www.tiktok.com/@sakeafterhours/video/7712701449846689054 |
-| 58 | 231,100 | 2,490 | Apify TikTok | @thetrentwins X @joyymeek (DM FOR SONG PROMO) \TAG YOUR GYMBRO\#fyp #g | https://www.tiktok.com/@xoltren/video/7714492649406827799 |
-| 54 | 553,000 | 1,122 | Apify TikTok | Why not you? #gymedit #physique #gymtok #aesthetic #targetaudience | https://www.tiktok.com/@rugrataaron/video/7695054877273148685 |
-| 52 | 199,500 | 864 | Apify TikTok | #nursesoftiktok #nurselife #nursingschool | https://www.tiktok.com/@thebeachnurse/video/7708490043794427167 |
-| 52 | 505,900 | 852 | Apify TikTok | 12 shifts = 13 hours =$12,000 💰 | https://www.tiktok.com/@taisha.rn/video/7689492037913152799 |
-| 52 | 1,000,000 | 776 | Apify TikTok | The gym creates bonds stronger than blood 💪🏽 @The Tren Twins #gymtok # | https://www.tiktok.com/@infamousgymtok/video/7647348391193758998 |
-| 52 | 790,200 | 830 | Apify TikTok | Blast #gymtok #gym #trentwins #motivation #fyp | https://www.tiktok.com/@shrxdz9/video/7668461897770896670 |
-| 51 | 560,000 | 704 | Apify TikTok | And if you think this is an exaggeration or BS - let me know. Bc it ai | https://www.tiktok.com/@travelnursegracie/video/7677827734449442062 |
+| 65 | 272,200 | 1,643 | Apify TikTok | baby items I’d rebuy immediately from Target! these baby essentials ar | https://www.tiktok.com/@ataycarlson/video/7711561758552460557 |
+| 61 | 324,200 | 6,292 | Apify TikTok | Baby gifts I’d buy again if I didn’t already own them 👶🏼✨🎁 These are s | https://www.tiktok.com/@jessicamomlifee/video/7716277245542665486 |
+| 53 | 474,300 | 1,971 | Apify TikTok | THIS is your sign that your baby wants to sit and bathe! #TikTokShopFi | https://www.tiktok.com/@lessrojass/video/7708081936677358879 |
+| 53 | 3,800,000 | 3,333 | Apify TikTok | If you shower at the gym, you need this... 🧴🏋️‍♂️ This 4-in-1 smart di | https://www.tiktok.com/@thesafetap/video/7656821966283836692 |
+| 53 | 5,800,000 | 3,445 | Apify TikTok | I could do this all day. Love these. The NUOBELL Adjustable Dumbbells  | https://www.tiktok.com/@garagegymguy/video/7621274060923637006 |
+| 51 | 749,100 | 1,372 | Apify TikTok | Finding baby products that make feeding a little easier 🤎 I’ve been tr | https://www.tiktok.com/@alanicherie/video/7692211340118625566 |
+| 51 | 2,100,000 | 569 | Apify TikTok | Dont miss out on this one #gym #gymproblems #gymtok #fitnessmotivation | https://www.tiktok.com/@fitlex.de/video/7474910515882429718 |
+| 47 | 544,400 | 561 | Apify TikTok | Having a newborn can be a handful but this really helped us a lot! #ba | https://www.tiktok.com/@ronputyouon/video/7667344196633660685 |
+| 47 | 565,500 | 543 | Apify TikTok | POV you can finally push yourself again🔥🔥 #linkinbio #traintillfailure | https://www.tiktok.com/@peakstrength.official/video/7662936235668819230 |
+| 46 | 118,828,579 | 16,841 | Apify Instagram | It’s so precious! (From Amazon, can be found at link in bio) #amazonfi | https://www.instagram.com/p/CoSVuB9jLoE/ |
+| 43 | 1,100,000 | 906 | Apify TikTok | On of my favorite back machines #liftingstraps #gymcommunity #gymequip | https://www.tiktok.com/@whitmanswraps/video/7652151575061826823 |
+| 42 | 190,300 | 646 | Apify TikTok | 💪🎄 Christmas gifts for FITNESS LOVERS they'll actually USE! 🔥 Shopping | https://www.tiktok.com/@thewishlistdaily/video/7705457505429687583 |
+| 40 | 529,600 | 857 | Apify TikTok | newborn essentials 👶🏼🍼 these baby essentials deserve a spot on your ba | https://www.tiktok.com/@ataycarlson/video/7688191916755733773 |
+| 40 | 774,400 | 1,368 | Apify TikTok | Check out this Thyseed baby bottle @Thyseed USA #thyseed #thyseedbabyb | https://www.tiktok.com/@ariel.nursemidwife/video/7691082691126496543 |
+| 40 | 67,900 | 782 | Apify TikTok | baby essentials I would immediately buy again! these baby products are | https://www.tiktok.com/@ataycarlson/video/7714921931081927950 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #viral | 68,653 | 29114% | broad |
-| #fyp | 60,057 | 27833% | broad |
-| #trending | 6,328 | 2593% | nicchia |
-| #viralc | 563 | -20% | nicchia |
-| #couplegoalsc | 563 | -20% | nicchia |
-| #trendingv | 563 | -20% | nicchia |
-| #cozysharkfyp | 563 | -20% | nicchia |
-| #intercambiadas | 157,451 | nuovo | broad |
-| #amazonfinds | 140,996 | nuovo | broad |
-| #gymtok | 116,985 | nuovo | broad |
-| #catsofinstagram | 111,511 | nuovo | broad |
-| #kitchengadgets | 106,518 | nuovo | broad |
+| #musthave | 569 | 290% | nicchia |
+| #amazonhome | 19,261 | 227% | nicchia |
+| #amazon | 13,162 | -26% | nicchia |
+| #gymmotivation | 569 | -50% | nicchia |
+| #tiktokshopfinds | 1,971 | -61% | nicchia |
+| #gym | 11,022 | -72% | nicchia |
+| #amazonfinds | 30,003 | -79% | nicchia |
+| #tiktokmademebuyit | 2,031 | -93% | nicchia |
+| #gymtok | 629 | -99% | nicchia |
+| #fitness | 7,911 | nuovo | nicchia |
+| #viralreels | 7,342 | nuovo | nicchia |
+| #gymlife | 7,342 | nuovo | nicchia |

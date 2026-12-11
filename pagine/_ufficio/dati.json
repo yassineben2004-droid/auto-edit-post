@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-11T01:32",
+ "generato": "2026-12-11T03:55",
  "eventi": [
+  {
+   "t": "2026-12-11T03:54",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 33: 120 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-11T00:28",
    "tipo": "errore",
@@ -8,15 +17,6 @@
    "testo": "Turno 22:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-11T00:28",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 32: 118 video letti, 3 caldi — il top: Aight pretty boy😭✌️ #jokes #funn #foryou",
-   "link": "https://www.tiktok.com/@js2trappy/video/7717117996786814241"
   },
   {
    "t": "2026-12-10T22:05",
@@ -721,11 +721,11 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 118
+     "v": 120
     },
     {
      "l": "Caldi",
-     "v": 3
+     "v": 0
     },
     {
      "l": "Trend",
@@ -747,24 +747,24 @@
      ],
      "link": [
       {
-       "t": "86 pt · 1,400,000",
-       "u": "https://www.tiktok.com/@js2trappy/video/7717117996786814241"
+       "t": "65 pt · 272,200",
+       "u": "https://www.tiktok.com/@ataycarlson/video/7711561758552460557"
       },
       {
-       "t": "72 pt · 343,400",
-       "u": "https://www.tiktok.com/@barbellbrunette/video/7717594623048191250"
+       "t": "61 pt · 324,200",
+       "u": "https://www.tiktok.com/@jessicamomlifee/video/7716277245542665486"
       },
       {
-       "t": "71 pt · 404,700",
-       "u": "https://www.tiktok.com/@rugrataaron/video/7716221381431659807"
+       "t": "53 pt · 474,300",
+       "u": "https://www.tiktok.com/@lessrojass/video/7708081936677358879"
       },
       {
-       "t": "65 pt · 36,900",
-       "u": "https://www.tiktok.com/@ky_whitnee/video/7717124877534154015"
+       "t": "53 pt · 3,800,000",
+       "u": "https://www.tiktok.com/@thesafetap/video/7656821966283836692"
       },
       {
-       "t": "65 pt · 2,900,000",
-       "u": "https://www.tiktok.com/@_nursebaemel/video/7703282229480344863"
+       "t": "53 pt · 5,800,000",
+       "u": "https://www.tiktok.com/@garagegymguy/video/7621274060923637006"
       }
      ]
     },
@@ -774,9 +774,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video"
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -786,8 +786,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #nurselife, #gymtok: 30",
-      "Instagram #amazonfinds: 13"
+      "TikTok #gymgadgets, #babyproducts: 30",
+      "Instagram #founditonamazon: 15"
      ],
      "link": []
     },
@@ -797,12 +797,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viral · +29114% · broad",
-      "#fyp · +27833% · broad",
-      "#trending · +2593% · nicchia",
-      "#viralc · -20% · nicchia",
-      "#couplegoalsc · -20% · nicchia",
-      "#trendingv · -20% · nicchia"
+      "#musthave · +290% · nicchia",
+      "#amazonhome · +227% · nicchia",
+      "#amazon · -26% · nicchia",
+      "#gymmotivation · -50% · nicchia",
+      "#tiktokshopfinds · -61% · nicchia",
+      "#gym · -72% · nicchia"
      ],
      "link": []
     },
@@ -839,13 +839,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-11T00:28",
+     "t": "2026-12-11T03:54",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 32: 118 video letti, 3 caldi — il top: Aight pretty boy😭✌️ #jokes #funn #foryou",
-     "link": "https://www.tiktok.com/@js2trappy/video/7717117996786814241"
+     "testo": "Radar giro 33: 120 video letti, 0 caldi",
+     "link": null
     },
     {
      "t": "2026-12-10T17:27",
@@ -1746,7 +1746,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "0 reel usciti in 7 giorni, 69 turni non andati",
+      "0 reel usciti in 7 giorni, 70 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
