@@ -1,7 +1,7 @@
 # Reel Df4Hc2Jx6Zz
 - link: https://www.instagram.com/reel/Df4Hc2Jx6Zz/
 - autore: Airchioma  ·  data: 20261118
-- views: -  ·  like: 6.153  ·  commenti: 280
+- views: -  ·  like: 6.154  ·  commenti: 280
 - durata: 18.6s  ·  scene: 9  ·  durata media scena: 2.1s
 - audio: -
 - drop audio (salto di volume più forte): 12.5s (+1.4 LU)

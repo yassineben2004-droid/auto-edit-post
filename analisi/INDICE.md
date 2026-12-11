@@ -38,3 +38,13 @@
 - [DeIOVbSpFY8](DeIOVbSpFY8/report.md) — autore: Luis Machado  ·  data: 20261005 · views: -  ·  like: 21.641  ·  commenti: 2.771
 - [Dgv3ug_TRE_](Dgv3ug_TRE_/report.md) — autore: James Cutajar  ·  data: 20261210 · views: -  ·  like: 59  ·  commenti: 7
 - [Df4Hc2Jx6Zz](Df4Hc2Jx6Zz/report.md) — autore: Airchioma  ·  data: 20261118 · views: -  ·  like: 6.153  ·  commenti: 280
+- [DfiR3S_PWbU](DfiR3S_PWbU/report.md) — autore: Luvia  ·  data: 20261109 · views: -  ·  like: 21.337  ·  commenti: 810
+- [Dfk4LDfzSDr](Dfk4LDfzSDr/report.md) — autore: Luvia  ·  data: 20261110 · views: -  ·  like: 18.853  ·  commenti: 338
+- [Dfm9PhcoZmS](Dfm9PhcoZmS/report.md) — autore: calm_paww  ·  data: 20261111 · views: -  ·  like: 17.178  ·  commenti: 1.355
+- [Dfsgh1CIpAO](Dfsgh1CIpAO/report.md) — autore: calm_paww  ·  data: 20261113 · views: -  ·  like: 125  ·  commenti: 17
+- [DfsqxFko-Mw](DfsqxFko-Mw/report.md) — autore: Freely  ·  data: 20261113 · views: -  ·  like: 8.955  ·  commenti: 724
+- [Df5yhlst2Lx](Df5yhlst2Lx/report.md) — autore: Salón en Casa  ·  data: 20261119 · views: -  ·  like: 6.206  ·  commenti: 66
+- [DfpjVkfN_lK](DfpjVkfN_lK/report.md) — autore: Salón en Casa  ·  data: 20261112 · views: -  ·  like: 8.923  ·  commenti: 717
+- [DfqXdhSoITe](DfqXdhSoITe/report.md) — autore: calm_paww  ·  data: 20261113 · views: -  ·  like: 4.303  ·  commenti: 335
+- [DgQggw2scrh](DgQggw2scrh/report.md) — autore: NubeDry  ·  data: 20261127 · views: -  ·  like: 9.064  ·  commenti: 741
+- [DfqCaM8zuHv](DfqCaM8zuHv/report.md) — autore: Luvia  ·  data: 20261112 · views: -  ·  like: 16.812  ·  commenti: 834
