@@ -2492,6 +2492,19 @@
     },
     "2026-12-11 14:00": {
       "esito": "coda_vuota"
+    },
+    "2026-12-11 15:30": {
+      "esito": "pubblicato",
+      "id": "ciabattepazze-00175",
+      "file": "ciabattepazze-00175.mp4",
+      "media_id": "18662140069005205",
+      "link": "https://www.instagram.com/reel/Dgz82vhzloy/",
+      "audio": "inserito: Dfsgh1CIpAO.m4a",
+      "audio_id": null,
+      "audio_file": "Dfsgh1CIpAO.m4a",
+      "ora": "2026-12-11T15:32+01:00",
+      "fb_link": "https://www.facebook.com/reel/2080581942647441",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -2666,7 +2679,8 @@
     "ciabattepazze-00150",
     "ciabattepazze-00151",
     "ciabattepazze-00173",
-    "ciabattepazze-00174"
+    "ciabattepazze-00174",
+    "ciabattepazze-00175"
   ],
   "scartati": {
     "ciabattepazze-00011": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
