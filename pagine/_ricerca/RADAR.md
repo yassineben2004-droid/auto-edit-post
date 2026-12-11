@@ -1,37 +1,37 @@
-# Radar prodotti — giro 38, 11/12 20:06 UTC
-120 video letti, 42 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 39, 11/12 23:47 UTC
+120 video letti, 37 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 74 | 2,400,000 | 13,760 | Apify TikTok | 😩 Getting blinded by LED headlights every night?! 🚗💡 This simple car g | https://www.tiktok.com/@road_relief.us/video/7711434586089164062 |
-| 73 | 3,700,000 | 21,196 | Apify TikTok | 🚨 WHY are headlights getting SO BRIGHT?! 😭💡 If you hate driving at nig | https://www.tiktok.com/@road_relief.us/video/7711428207651605791 |
-| 72 | 31,100,000 | 4,738 | Apify TikTok | Don't let a flat tire ruin your day! 🛞🚗 @autosky_ #amazonfinds #amazon | https://www.tiktok.com/@simplysalfinds/video/7239504681792392494 |
-| 62 | 33,900,000 | 25,736 | Apify TikTok | This gets super annoying 🫩🤬 #SummerVibes #carplay #carplayadapter #wir | https://www.tiktok.com/@stealsdude/video/7645788465069673741 |
-| 57 | 4,000,000 | 4,121 | Apify TikTok | 🔗In Bio! Electric Car Jack 🚗♥️ #amazonfinds #caressential #cargadgets  | https://www.tiktok.com/@elnazhamai/video/7667626260863995149 |
-| 52 | 2,600,000 | 1,232 | Apify TikTok | No more icy mornings 🧊🚗 This anti-frost car device saves me EVERY wint | https://www.tiktok.com/@aj.qadir/video/7592188197669522710 |
-| 51 | 173,300 | 682 | Apify TikTok | Pocket alcohol gas stove is easy to store, no space occupied for backp | https://www.tiktok.com/@rory7674/video/7707575112916045070 |
-| 50 | 2,300,000 | 748 | Apify TikTok | Off the grid hack that you should know#LifeHack #portableshower #campi | https://www.tiktok.com/@easyhomelove/video/7522109626402327839 |
-| 50 | 885,199 | 3,617 | Apify Instagram | Comment HOME for links 🔗 My zero-regret Amazon home finds. #amazonhome | https://www.instagram.com/p/DfvPUssT7rl/ |
-| 49 | 224,900 | 770 | Apify TikTok | Comment "FROST" if you want one ❄️ No more waiting 15 minutes for the  | https://www.tiktok.com/@frosthalt.usa/video/7705846037616889119 |
-| 46 | 2,600,000 | 512 | Apify TikTok | My toyota feels like a brand new BMW #tiktokshop #ttshop #carhacks #ca | https://www.tiktok.com/@mycoolpicks/video/7364434944354946350 |
-| 45 | 1,400,000 | 654 | Apify TikTok | This is a game changer. #tiktokmademebuyit #cargadgets #redbull | https://www.tiktok.com/@thermacupstore/video/7590150289890495756 |
-| 43 | 2,000,000 | 343 | Apify TikTok | We all start somewhere. 🥹 #cargadgets #caraccessories #gapbuddy #seatg | https://www.tiktok.com/@gapbuddyofficial/video/7302345536256904478 |
-| 43 | 79,000 | 329 | Apify TikTok | Winter & hurricane emergency prep. Works off-grid, independent of city | https://www.tiktok.com/@xieyughqvps/video/7708215617991626014 |
-| 43 | 429,600 | 385 | Apify TikTok | This Camping Bed Is a Game Changer for UK Outdoor Trips #CampingBed #U | https://www.tiktok.com/@rubcho30/video/7658701317942070550 |
+| 64 | 4,100,000 | 17,441 | Apify TikTok | Website Link in Bio / Top Trending Gadgets You Must See 🤯 / Best Smart | https://www.tiktok.com/@asr_store_/video/7708671374251805974 |
+| 61 | 56,800,000 | 7,721 | Apify TikTok | Best kitchen gadget #food #fypシ #tiktokmademebuyit #kitchen #kitchenga | https://www.tiktok.com/@kitchenconqueror/video/7170801533565766958 |
+| 60 | 1,800,000 | 10,393 | Apify TikTok | A workout set should not cost you triple digits!!!😭 This baddie is on  | https://www.tiktok.com/@kaishopstiktok/video/7711547443816484110 |
+| 59 | 1,300,000 | 6,242 | Apify TikTok | “Imagine these beautiful lights decorating your windows, bedroom, or C | https://www.tiktok.com/@cozyprimefinds/video/7709345305988173077 |
+| 59 | 512,600 | 8,262 | Apify TikTok | #spotlightfinds #menswear #tracksuit #streetwear #tiktokshopholidayhau | https://www.tiktok.com/@slatersdeals/video/7716187263939546381 |
+| 57 | 418,000 | 886 | Apify TikTok | 🛍️ Want these products? Find them at Findique — link in bio! 💕 These 2 | https://www.tiktok.com/@findique.co/video/7695155182732184846 |
+| 55 | 3,100,000 | 1,634 | Apify TikTok | #tiktokmademebuylt #gadget #fyp | https://www.tiktok.com/@simplify.bm/video/7607040354361134358 |
+| 54 | 2,600,000 | 1,546 | Apify TikTok | put it back @TikTok @TikTok Shop 🇺🇸 #tiktok #tiktokshop #help #helpple | https://www.tiktok.com/@definitelydontfollowme/video/7621720590424050958 |
+| 53 | 451,700 | 2,837 | Apify TikTok | this is a meannn heel😩! #tiktokshopblackfriday #fyp #heels #outfitinsp | https://www.tiktok.com/@b.duhhh/video/7712173833960164621 |
+| 47 | 1,300,000 | 885 | Apify TikTok | I didn’t expect this to work… but it did 😳 #tiktokshop #buyitnow #addt | https://www.tiktok.com/@tinacooper9243/video/7635932210998136077 |
+| 45 | 1,600,000 | 854 | Apify TikTok | #bodyadhesive #bondie #bodyglue #forthegirls #tiktokshopcreatorpicks | https://www.tiktok.com/@ourfavoritefindz/video/7608724882586717454 |
+| 42 | 46,600 | 146 | Apify TikTok | Find VIRAL products! dropshipping #ai #ecommerce #tiktokmademebuyit #s | https://www.tiktok.com/@shannondrops/video/7704491001729092878 |
+| 40 | 32,800 | 153 | Apify TikTok | 20 VIRAL AMAZON FINDS That Are Actually Useful! SHOP ALL 20 FINDS thro | https://www.tiktok.com/@emmasfindsco/video/7709322743140879647 |
+| 40 | 53 | 4 | Apify TikTok | #TikTokShop #TikTokShopFinds #TikTokMadeMeBuyIt #TikTokShopDeals #Must | https://www.tiktok.com/@mg.management_/video/7717884922844712206 |
+| 37 | 60,000 | 42 | Apify TikTok | Amazon Gadgets You’ll Wish You Saw Earlier These Amazon Viral finds ar | https://www.tiktok.com/@viral_hub03/video/7637850441723677982 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #funnydog | 153,912 | 3078140% | broad |
-| #tiktokshop | 2,490 | 16500% | nicchia |
-| #amazonmusthaves | 55,030 | 5824% | broad |
+| #funnydog | 153,913 | 3078160% | broad |
+| #tiktokshop | 5,749 | 38227% | nicchia |
+| #amazonmusthaves | 59,432 | 6297% | broad |
+| #tiktok | 8,118 | 5460% | nicchia |
 | #musthave | 7,559 | 5077% | nicchia |
-| #homehacks | 50,347 | 1656% | broad |
+| #homehacks | 51,233 | 1687% | broad |
 | #caraccessories | 36,359 | 1441% | nicchia |
 | #amazonhome | 71,794 | 1118% | broad |
-| #amazon | 200,467 | 1021% | broad |
-| #kitchen | 28,085 | 376% | nicchia |
-| #gadgets | 33,825 | 368% | nicchia |
+| #amazon | 206,709 | 1056% | broad |
+| #kitchen | 35,806 | 507% | nicchia |
+| #gadgets | 34,446 | 376% | nicchia |
 | #homehack | 548 | 335% | nicchia |
-| #kitchengadget | 11,716 | 309% | nicchia |
