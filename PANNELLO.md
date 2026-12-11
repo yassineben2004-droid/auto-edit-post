@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 11/12/2026 03:55
+Aggiornato: 11/12/2026 05:13
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
