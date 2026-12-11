@@ -1,6 +1,32 @@
 {
- "generato": "2026-12-11T13:08",
+ "generato": "2026-12-11T14:58",
  "eventi": [
+  {
+   "t": "2026-12-11T14:57",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 36: 118 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-11T14:56",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00051)",
+   "link": "https://www.instagram.com/reel/Dgz4sJ7AbPT/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-11T14:56",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 14:45 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-11T13:07",
    "tipo": "errore",
@@ -16,15 +42,6 @@
    "testo": "Turno 11:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-11T11:35",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 35: 120 video letti, 3 caldi — il top: One twist. Four plug types. Pretty cleve",
-   "link": "https://www.tiktok.com/@leomtech/video/7715862382739754271"
   },
   {
    "t": "2026-12-11T11:02",
@@ -143,14 +160,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-10T13:23",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 13:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
    "t": "2026-12-10T09:52",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -174,15 +183,6 @@
    "agente": "Pubblicazione",
    "testo": "Reel pubblicato (lanella-00044)",
    "link": "https://www.instagram.com/reel/DgvE4TIownR/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-09T14:54",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00043)",
-   "link": "https://www.instagram.com/reel/Dguu5skSvoG/",
    "piano": "lanella",
    "nome_piano": "Lanella"
   },
@@ -373,11 +373,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 77
+     "v": 76
     },
     {
      "l": "Reel 7 gg",
-     "v": 162
+     "v": 159
     },
     {
      "l": "Allarmi",
@@ -477,7 +477,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 14 video, 3.5 giorni",
+      "Lanella: 13 video, 3.2 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
       "PopDisegno: 0 video, 0.0 giorni"
@@ -491,17 +491,25 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 16 reel in 7 giorni",
-      "Soleo: 20 reel in 7 giorni",
-      "Doni di Natale: 31 reel in 7 giorni",
+      "Soleo: 19 reel in 7 giorni",
+      "Doni di Natale: 30 reel in 7 giorni",
       "Lanella: 37 reel in 7 giorni",
       "Luce di Fede: 18 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 40 reel in 7 giorni"
+      "PopDisegno: 39 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-11T14:56",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 14:45 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-11T13:07",
      "tipo": "errore",
@@ -571,14 +579,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-10T16:06",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 14:45 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -720,11 +720,11 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 120
+     "v": 118
     },
     {
      "l": "Caldi",
-     "v": 3
+     "v": 0
     },
     {
      "l": "Trend",
@@ -746,24 +746,24 @@
      ],
      "link": [
       {
-       "t": "91 pt · 3,100,000",
-       "u": "https://www.tiktok.com/@leomtech/video/7715862382739754271"
+       "t": "51 pt · 134,200",
+       "u": "https://www.tiktok.com/@amazon.finds557/video/7708326830641597718"
       },
       {
-       "t": "80 pt · 419,200",
-       "u": "https://www.tiktok.com/@joyhome_life/video/7716271340877139231"
+       "t": "51 pt · 122,000",
+       "u": "https://www.tiktok.com/@trendingproductspicks/video/7713328800464997653"
       },
       {
-       "t": "73 pt · 272,400",
-       "u": "https://www.tiktok.com/@pressurepopshop/video/7716925437649177877"
+       "t": "46 pt · 157,000",
+       "u": "https://www.tiktok.com/@zosia5513/video/7713880947699043614"
       },
       {
-       "t": "68 pt · 10,700,000",
-       "u": "https://www.tiktok.com/@elnazhamai/video/7670966128629288205"
+       "t": "46 pt · 104,726,963",
+       "u": "https://www.instagram.com/p/C1sRPpbyLPd/"
       },
       {
-       "t": "66 pt · 219,800",
-       "u": "https://www.tiktok.com/@justicebuys/video/7717410235282935053"
+       "t": "36 pt · 35,000",
+       "u": "https://www.tiktok.com/@trovarella/video/7714628778810527015"
       }
      ]
     },
@@ -773,9 +773,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -785,8 +785,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #coolgadgets, #homegadgets: 30",
-      "Instagram #gadgets: 15"
+      "TikTok #amazonitalia, #prodottiamazon: 30",
+      "Instagram #tiktokmademebuyit: 15"
      ],
      "link": []
     },
@@ -796,12 +796,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#amazonmusthaves · +4611% · nicchia",
-      "#amazon · +971% · broad",
+      "#amazonmusthaves · +4723% · nicchia",
+      "#musthave · +2147% · nicchia",
+      "#amazon · +997% · broad",
       "#amazonhome · +858% · broad",
-      "#homehacks · +419% · nicchia",
-      "#kitchen · +376% · nicchia",
-      "#gadgets · +357% · nicchia"
+      "#homehacks · +519% · nicchia",
+      "#kitchen · +376% · nicchia"
      ],
      "link": []
     },
@@ -838,13 +838,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-11T11:35",
+     "t": "2026-12-11T14:57",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 35: 120 video letti, 3 caldi — il top: One twist. Four plug types. Pretty cleve",
-     "link": "https://www.tiktok.com/@leomtech/video/7715862382739754271"
+     "testo": "Radar giro 36: 118 video letti, 0 caldi",
+     "link": null
     },
     {
      "t": "2026-12-11T08:03",
@@ -946,7 +946,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 77
+     "v": 76
     },
     {
      "l": "Crediti usati",
@@ -1209,7 +1209,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 20
+     "v": 19
     }
    ],
    "agenti": [
@@ -1226,7 +1226,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 reel usciti in 7 giorni, 50 turni non andati",
+      "19 reel usciti in 7 giorni, 51 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1342,7 +1342,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 31
+     "v": 30
     }
    ],
    "agenti": [
@@ -1359,7 +1359,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "31 reel usciti in 7 giorni, 39 turni non andati",
+      "30 reel usciti in 7 giorni, 40 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1399,6 +1399,13 @@
    "stato": "verde",
    "allarmi": [],
    "eventi": [
+    {
+     "t": "2026-12-11T14:56",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00051)",
+     "link": "https://www.instagram.com/reel/Dgz4sJ7AbPT/"
+    },
     {
      "t": "2026-12-11T09:54",
      "tipo": "reel",
@@ -1447,27 +1454,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00044)",
      "link": "https://www.instagram.com/reel/DgvE4TIownR/"
-    },
-    {
-     "t": "2026-12-09T14:54",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00043)",
-     "link": "https://www.instagram.com/reel/Dguu5skSvoG/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 14
+     "v": 13
     },
     {
      "l": "Giorni",
-     "v": 3.5
+     "v": 3.2
     },
     {
      "l": "Oggi",
-     "v": "1/4"
+     "v": "2/4"
     },
     {
      "l": "7 giorni",
@@ -1480,8 +1480,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 video pronti, 3.5 giorni di copertura",
-      "Prossimo: ln51_se_ami_uncinetto_segno"
+      "13 video pronti, 3.2 giorni di copertura",
+      "Prossimo: ln54_reazione_mamma"
      ]
     },
     {
@@ -1494,8 +1494,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-11 09:00",
-       "u": "https://www.instagram.com/reel/DgzWHwSAbZ3/"
+       "t": "Ultimo reel · 12-11 13:30",
+       "u": "https://www.instagram.com/reel/Dgz4sJ7AbPT/"
       }
      ]
     },
@@ -1658,6 +1658,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-11T14:56",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 14:45 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-11T13:07",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1710,12 +1716,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 14:45 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-10T13:23",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 13:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1868,7 +1868,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 40
+     "v": 39
     }
    ],
    "agenti": [
@@ -1885,7 +1885,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 30 turni non andati",
+      "39 reel usciti in 7 giorni, 31 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
