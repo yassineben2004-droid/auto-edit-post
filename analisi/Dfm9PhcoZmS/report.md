@@ -1,7 +1,7 @@
 # Reel Dfm9PhcoZmS
 - link: https://www.instagram.com/reel/Dfm9PhcoZmS/
 - autore: calm_paww  ·  data: 20261111
-- views: -  ·  like: 17.178  ·  commenti: 1.355
+- views: -  ·  like: 17.184  ·  commenti: 1.355
 - durata: 11.3s  ·  scene: 7  ·  durata media scena: 1.6s
 - audio: -
 - drop audio (salto di volume più forte): 6.9s (+3.8 LU)

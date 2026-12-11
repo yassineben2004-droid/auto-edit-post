@@ -1,7 +1,7 @@
 # Reel DfiR3S_PWbU
 - link: https://www.instagram.com/reel/DfiR3S_PWbU/
 - autore: Luvia  ·  data: 20261109
-- views: -  ·  like: 21.337  ·  commenti: 810
+- views: -  ·  like: 21.336  ·  commenti: 810
 - durata: 12.2s  ·  scene: 6  ·  durata media scena: 2.0s
 - audio: -
 - drop audio (salto di volume più forte): 6.9s (+4.4 LU)

@@ -1,7 +1,7 @@
 # Reel DgQggw2scrh
 - link: https://www.instagram.com/reel/DgQggw2scrh/
 - autore: NubeDry  ·  data: 20261127
-- views: -  ·  like: 9.064  ·  commenti: 741
+- views: -  ·  like: 9.069  ·  commenti: 742
 - durata: 14.4s  ·  scene: 8  ·  durata media scena: 1.8s
 - audio: -
 - drop audio (salto di volume più forte): 6.9s (+4.3 LU)

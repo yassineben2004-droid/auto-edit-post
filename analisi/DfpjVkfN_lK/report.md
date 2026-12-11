@@ -1,7 +1,7 @@
 # Reel DfpjVkfN_lK
 - link: https://www.instagram.com/reel/DfpjVkfN_lK/
 - autore: Salón en Casa  ·  data: 20261112
-- views: -  ·  like: 8.923  ·  commenti: 717
+- views: -  ·  like: 8.928  ·  commenti: 717
 - durata: 12.1s  ·  scene: 6  ·  durata media scena: 2.0s
 - audio: -
 - drop audio (salto di volume più forte): 1.9s (+4.7 LU)
