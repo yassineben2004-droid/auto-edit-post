@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-11T11:35",
+ "generato": "2026-12-11T12:47",
  "eventi": [
+  {
+   "t": "2026-12-11T12:47",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 11:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-11T11:35",
    "tipo": "analisi",
@@ -9,14 +17,6 @@
    "nome_piano": "Ricerca prodotto",
    "testo": "Radar giro 35: 120 video letti, 3 caldi — il top: One twist. Four plug types. Pretty cleve",
    "link": "https://www.tiktok.com/@leomtech/video/7715862382739754271"
-  },
-  {
-   "t": "2026-12-11T11:34",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 11:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-11T11:02",
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 168
+     "v": 163
     },
     {
      "l": "Allarmi",
@@ -490,11 +490,11 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 17 reel in 7 giorni",
-      "Soleo: 21 reel in 7 giorni",
-      "Doni di Natale: 32 reel in 7 giorni",
-      "Lanella: 38 reel in 7 giorni",
-      "Luce di Fede: 19 reel in 7 giorni",
+      "BottiZero: 16 reel in 7 giorni",
+      "Soleo: 20 reel in 7 giorni",
+      "Doni di Natale: 31 reel in 7 giorni",
+      "Lanella: 37 reel in 7 giorni",
+      "Luce di Fede: 18 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
       "PopDisegno: 41 reel in 7 giorni"
      ],
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-11T11:34",
+     "t": "2026-12-11T12:47",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante",
@@ -1079,7 +1079,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 17
+     "v": 16
     }
    ],
    "agenti": [
@@ -1096,7 +1096,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 11 turni non andati",
+      "16 reel usciti in 7 giorni, 12 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1209,7 +1209,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 21
+     "v": 20
     }
    ],
    "agenti": [
@@ -1226,7 +1226,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "21 reel usciti in 7 giorni, 49 turni non andati",
+      "20 reel usciti in 7 giorni, 50 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1342,7 +1342,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 31
     }
    ],
    "agenti": [
@@ -1359,7 +1359,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 38 turni non andati",
+      "31 reel usciti in 7 giorni, 39 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1471,7 +1471,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 38
+     "v": 37
     }
    ],
    "agenti": [
@@ -1489,7 +1489,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "38 reel usciti in 7 giorni, 17 turni non andati",
+      "37 reel usciti in 7 giorni, 17 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1601,7 +1601,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 19
+     "v": 18
     }
    ],
    "agenti": [
@@ -1618,7 +1618,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "19 reel usciti in 7 giorni, 9 turni non andati",
+      "18 reel usciti in 7 giorni, 10 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1658,7 +1658,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-11T11:34",
+     "t": "2026-12-11T12:47",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante"
