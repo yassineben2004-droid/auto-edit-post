@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-11T11:03",
+ "generato": "2026-12-11T11:35",
  "eventi": [
+  {
+   "t": "2026-12-11T11:35",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 35: 120 video letti, 3 caldi — il top: One twist. Four plug types. Pretty cleve",
+   "link": "https://www.tiktok.com/@leomtech/video/7715862382739754271"
+  },
+  {
+   "t": "2026-12-11T11:34",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 11:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-11T11:02",
    "tipo": "errore",
@@ -25,15 +42,6 @@
    "testo": "Turno 08:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-11T08:09",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 34: 119 video letti, 4 caldi — il top: This kitchen tool is a game changer! 👩🏼‍",
-   "link": "https://www.tiktok.com/@mrs.nikialexa/video/7680933683120835862"
   },
   {
    "t": "2026-12-11T08:03",
@@ -139,14 +147,6 @@
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 11:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-10T11:08",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 09:45 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
   },
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 169
+     "v": 168
     },
     {
      "l": "Allarmi",
@@ -496,12 +496,20 @@
       "Lanella: 38 reel in 7 giorni",
       "Luce di Fede: 19 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 42 reel in 7 giorni"
+      "PopDisegno: 41 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-11T11:34",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 11:30 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-11T11:02",
      "tipo": "errore",
@@ -571,14 +579,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-10T12:49",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 11:30 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -720,11 +720,11 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 119
+     "v": 120
     },
     {
      "l": "Caldi",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Trend",
@@ -746,24 +746,24 @@
      ],
      "link": [
       {
-       "t": "84 pt · 30,400,000",
-       "u": "https://www.tiktok.com/@mrs.nikialexa/video/7680933683120835862"
+       "t": "91 pt · 3,100,000",
+       "u": "https://www.tiktok.com/@leomtech/video/7715862382739754271"
       },
       {
-       "t": "82 pt · 661,300",
-       "u": "https://www.tiktok.com/@karissa.brighton/video/7717757342019816734"
+       "t": "80 pt · 419,200",
+       "u": "https://www.tiktok.com/@joyhome_life/video/7716271340877139231"
       },
       {
-       "t": "78 pt · 52,800,000",
-       "u": "https://www.tiktok.com/@neelafinds/video/7601312663150267661"
+       "t": "73 pt · 272,400",
+       "u": "https://www.tiktok.com/@pressurepopshop/video/7716925437649177877"
       },
       {
-       "t": "75 pt · 51,600,000",
-       "u": "https://www.tiktok.com/@jessicaaaawadis/video/7267322183486164267"
+       "t": "68 pt · 10,700,000",
+       "u": "https://www.tiktok.com/@elnazhamai/video/7670966128629288205"
       },
       {
-       "t": "68 pt · 1,600,000",
-       "u": "https://www.tiktok.com/@claudiaa.home/video/7705095454899408142"
+       "t": "66 pt · 219,800",
+       "u": "https://www.tiktok.com/@justicebuys/video/7717410235282935053"
       }
      ]
     },
@@ -773,9 +773,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -785,8 +785,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #founditonamazon, #amazonmusthaves: 30",
-      "Instagram #musthaveproducts: 15"
+      "TikTok #coolgadgets, #homegadgets: 30",
+      "Instagram #gadgets: 15"
      ],
      "link": []
     },
@@ -796,12 +796,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#amazonmusthaves · +3669% · nicchia",
-      "#amazon · +898% · broad",
-      "#amazonhome · +552% · nicchia",
-      "#musthave · +290% · nicchia",
-      "#amazonfinds2026 · +97% · nicchia",
-      "#amazonfinds · +29% · broad"
+      "#amazonmusthaves · +4611% · nicchia",
+      "#amazon · +971% · broad",
+      "#amazonhome · +858% · broad",
+      "#homehacks · +419% · nicchia",
+      "#kitchen · +376% · nicchia",
+      "#gadgets · +357% · nicchia"
      ],
      "link": []
     },
@@ -838,13 +838,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-11T08:09",
+     "t": "2026-12-11T11:35",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 34: 119 video letti, 4 caldi — il top: This kitchen tool is a game changer! 👩🏼‍",
-     "link": "https://www.tiktok.com/@mrs.nikialexa/video/7680933683120835862"
+     "testo": "Radar giro 35: 120 video letti, 3 caldi — il top: One twist. Four plug types. Pretty cleve",
+     "link": "https://www.tiktok.com/@leomtech/video/7715862382739754271"
     },
     {
      "t": "2026-12-11T08:03",
@@ -1658,6 +1658,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-11T11:34",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 11:30 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-11T11:02",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1710,12 +1716,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-10T11:08",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 09:45 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1868,7 +1868,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 42
+     "v": 41
     }
    ],
    "agenti": [
@@ -1885,7 +1885,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "42 reel usciti in 7 giorni, 28 turni non andati",
+      "41 reel usciti in 7 giorni, 29 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
