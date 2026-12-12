@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-12T08:08",
+ "generato": "2026-12-12T08:14",
  "eventi": [
+  {
+   "t": "2026-12-12T08:13",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-12T08:08",
    "tipo": "analisi",
@@ -17,14 +25,6 @@
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
    "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
-  },
-  {
-   "t": "2026-12-12T08:02",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-12T07:03",
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T08:02",
+     "t": "2026-12-12T08:13",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:00 non uscito: permesso Meta mancante",
@@ -1658,7 +1658,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T08:02",
+     "t": "2026-12-12T08:13",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:00 non uscito: permesso Meta mancante"
