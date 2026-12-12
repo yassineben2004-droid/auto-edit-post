@@ -1,13 +1,13 @@
 {
- "generato": "2026-12-12T00:48",
+ "generato": "2026-12-12T03:52",
  "eventi": [
   {
-   "t": "2026-12-12T00:47",
+   "t": "2026-12-12T03:51",
    "tipo": "analisi",
    "agente": "Radar",
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 39: 120 video letti, 0 caldi",
+   "testo": "Radar giro 40: 115 video letti, 0 caldi",
    "link": null
   },
   {
@@ -720,7 +720,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 120
+     "v": 115
     },
     {
      "l": "Caldi",
@@ -746,24 +746,24 @@
      ],
      "link": [
       {
-       "t": "64 pt · 4,100,000",
-       "u": "https://www.tiktok.com/@asr_store_/video/7708671374251805974"
+       "t": "68 pt · 4,900,000",
+       "u": "https://www.tiktok.com/@cleanqueenzcleaning/video/7663942545503735062"
       },
       {
-       "t": "61 pt · 56,800,000",
-       "u": "https://www.tiktok.com/@kitchenconqueror/video/7170801533565766958"
+       "t": "66 pt · 3,500,000",
+       "u": "https://www.tiktok.com/@yshgf8/video/7710934613866056973"
       },
       {
-       "t": "60 pt · 1,800,000",
-       "u": "https://www.tiktok.com/@kaishopstiktok/video/7711547443816484110"
+       "t": "65 pt · 728,100",
+       "u": "https://www.tiktok.com/@momonautopilot/video/7716466707560205601"
       },
       {
-       "t": "59 pt · 1,300,000",
-       "u": "https://www.tiktok.com/@cozyprimefinds/video/7709345305988173077"
+       "t": "64 pt · 5,700,000",
+       "u": "https://www.tiktok.com/@fendo977/video/7675686037334592782"
       },
       {
-       "t": "59 pt · 512,600",
-       "u": "https://www.tiktok.com/@slatersdeals/video/7716187263939546381"
+       "t": "59 pt · 754,700",
+       "u": "https://www.tiktok.com/@reactionbost1/video/7702779607006629142"
       }
      ]
     },
@@ -773,9 +773,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -785,8 +785,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #viralproducts, #tiktokshopfinds: 30",
-      "Instagram #musthaveproducts: 15"
+      "TikTok #kitchengadgets, #cleaninggadgets: 30",
+      "Instagram #gadgets: 10"
      ],
      "link": []
     },
@@ -796,12 +796,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#funnydog · +3078160% · broad",
-      "#tiktokshop · +38227% · nicchia",
-      "#amazonmusthaves · +6297% · broad",
-      "#tiktok · +5460% · nicchia",
-      "#musthave · +5077% · nicchia",
-      "#homehacks · +1687% · broad"
+      "#cleaninggadgets · +1720% · nicchia",
+      "#powerbank · +1409% · nicchia",
+      "#cleaninghacks · +890% · nicchia",
+      "#tiktokshopfinds · +688% · nicchia",
+      "#tiktokshop · +225% · nicchia",
+      "#cleandishes · +0% · nicchia"
      ],
      "link": []
     },
@@ -838,12 +838,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T00:47",
+     "t": "2026-12-12T03:51",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 39: 120 video letti, 0 caldi",
+     "testo": "Radar giro 40: 115 video letti, 0 caldi",
      "link": null
     },
     {
