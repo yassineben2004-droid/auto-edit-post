@@ -1,37 +1,37 @@
-# Radar prodotti — giro 41, 12/12 07:08 UTC
-120 video letti, 35 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 42, 12/12 07:48 UTC
+120 video letti, 37 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 64 | 6,800,000 | 5,930 | Apify TikTok | The best gift ideas & ✨🤍custom ribbons, gift wrapping, home organizati | https://www.tiktok.com/@studioribbonco/video/7656845781176945934 |
-| 55 | 122,500 | 2,702 | Apify TikTok | #ideeregalo cose che mi farei regalare se non le avessi già! 🎁🤌🏻🤓 vole | https://www.tiktok.com/@giacomellialessia/video/7716936697929485607 |
-| 53 | 146,400 | 852 | Apify TikTok | PARTE 3 delle idee regalo di natale 🎄💝 (2026) #regali #giftideas #idee | https://www.tiktok.com/@itssralii/video/7711720487432326433 |
-| 49 | 56,200 | 842 | Apify TikTok | #CoseCheNonSapeviDiVolere #ProdottiGeniali #TikTokItaliaShop #OfferteN | https://www.tiktok.com/@zarelia92/video/7716145854222028065 |
-| 46 | 39,400 | 519 | Apify TikTok | #CoseCheNonSapeviDiVolere #ProdottiGeniali #TikTokItaliaShop #OfferteN | https://www.tiktok.com/@zarelia92/video/7715662883358592289 |
-| 40 | 463,700 | 3,075 | Apify TikTok | Una guía de regalos muy completa para esta Navidad. | https://www.tiktok.com/@emilianomedgil/video/7712661114466700566 |
-| 40 | 1,200,000 | 4,958 | Apify TikTok | Quieres de regalo el nuevo Challenger Hellcat STR a control remoto?🏎️  | https://www.tiktok.com/@garagecluboficial/video/7708451161011178773 |
-| 40 | 358,100 | 8,746 | Apify TikTok | #regalos para esta #navidad que toda chica desea tener 🎁💗✨ amigas comp | https://www.tiktok.com/@valen_reyesss/video/7717092027665501460 |
-| 40 | 45,500 | 889 | Apify TikTok | 8 ideas de regalos navideños para las girls (que emoción que ya es nav | https://www.tiktok.com/@jaquiedelgadilloo/video/7716726525399190790 |
-| 40 | 75,700 | 1,980 | Apify TikTok | Idea de regalo de navidad, regalos de broma, intercambio de regalos de | https://www.tiktok.com/@ladamitamilenial/video/7717186726644419860 |
-| 40 | 429,400 | 4,639 | Apify TikTok | 4 idee per i tuoi pacchi regalo 🎁 | https://www.tiktok.com/@sara_home_organizer/video/7715128954138430753 |
-| 40 | 44,100 | 1,026 | Apify TikTok | Ideas de regalos estás navidad para “EL QUE SE LO MERECE” déjenme sabe | https://www.tiktok.com/@iamgenesisx/video/7717020687927414038 |
-| 40 | 11,000 | 232 | Apify TikTok | 🎁 The Gift Every Soccer Fan Will Love! ⚽ Tired of giving the same bori | https://www.tiktok.com/@pedowitzmahowich/video/7716864644152970509 |
-| 40 | 46,700 | 770 | Apify TikTok | Tengo mil cosas más. #wishlist #ideasderegalo #navidad2026 #navidad #w | https://www.tiktok.com/@kimros.a/video/7716376599276358932 |
-| 39 | 37,300 | 445 | Apify TikTok | #CoseCheNonSapeviDiVolere #ProdottiGeniali #TikTokItaliaShop #OfferteN | https://www.tiktok.com/@zarelia92/video/7715337999097154849 |
+| 62 | 858,500 | 3,258 | Apify TikTok | 🩺❤️ Comment Cape if you need this! 🔗 You can also find it through the  | https://www.tiktok.com/@thefairytalewrap.us/video/7707425231375322399 |
+| 54 | 638,600 | 4,825 | Apify TikTok | DIY Lash Clusters with Tools #lashes #lashartist #TikTokShopBlackFrida | https://www.tiktok.com/@amberr_shop/video/7713469163548708127 |
+| 53 | 602,000 | 3,503 | Apify TikTok | DIY Lash Clusters with Tools🎀 #lashes #ashartist #TikTokShopBlackFrida | https://www.tiktok.com/@louisrgey/video/7711731544364190989 |
+| 51 | 454,500 | 206 | Apify TikTok | Ideaal voor op stage @💉VERPLEEGKUNDE_GIDS💊 *gekregen #verpleegkundegid | https://www.tiktok.com/@noukie21/video/7585571562305162529 |
+| 50 | 42,411,659 | 46,162 | Apify Instagram | 🔗COMMENT “NEED” to receive a DM. Amazon Burger Patty Maker🍔. This make | https://www.instagram.com/p/DbtMpkdRKWi/ |
+| 48 | 1,600,000 | 1,086 | Apify TikTok | Top one nursing clinical essential. Erasable, reusable badge note for  | https://www.tiktok.com/@badgenote.com/video/7635768285975432462 |
+| 47 | 142,700 | 518 | Apify TikTok | 🩺❤️ If you need this, search nursesnuggle.com or comment Cape for the  | https://www.tiktok.com/@thefairytalewrap.us/video/7706830085642308894 |
+| 42 | 87,359,981 | 17,620 | Apify Instagram | Best drying rack I’ve ever used 😍 ✨LINK IN BIO✨ #amazon #amazonfinds # | https://www.instagram.com/p/C7iF-qktt-O/ |
+| 42 | 75,226,130 | 13,157 | Apify Instagram | Amazon favorites 🤩 This mushroom cloud lamp is a humidifier and comes  | https://www.instagram.com/p/C0uGkIILWHh/ |
+| 41 | 20,250,216 | 5,184 | Apify Instagram | This nail file toy is a great alternative if ur dog hates the nail cli | https://www.instagram.com/p/DEqPURnyi7m/ |
+| 40 | 111,600 | 839 | Apify TikTok | As a beginner lash tech I’m so excited☺️ #fyp #lashtech #beginnerlasht | https://www.tiktok.com/@findsbyjuwci/video/7713447429730831629 |
+| 40 | 249,000 | 106 | Apify TikTok | My lash light add ons + my cart setup >> #lashsetup #lashtechlife #las | https://www.tiktok.com/@luxlashrx/video/7574890827709779231 |
+| 40 | 294,100 | 282 | Apify TikTok | #fyp #nurse | https://www.tiktok.com/@intnblqs3/video/7663416791590243591 |
+| 40 | 1,400,000 | 1,093 | Apify TikTok | Multiple failed venipunctures cause severe hematoma and patient trauma | https://www.tiktok.com/@amsmedicalandsurgical1/video/7648277779414273287 |
+| 40 | 1,800,000 | 2,137 | Apify TikTok | Phiebotomy Practice Kit and Portable IV Practice Kit-you can purchase  | https://www.tiktok.com/@pokepractice/video/7675559475004181790 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #musthaves | 17,620 | 293567% | nicchia |
 | #prodottigeniali | 2,762 | 27520% | nicchia |
 | #cleaninggadgets | 17,674 | 1720% | nicchia |
 | #powerbank | 3,048 | 1409% | nicchia |
+| #amazonhomefinds | 48,116 | 1064% | nicchia |
 | #cleaninghacks | 9,611 | 890% | nicchia |
+| #cleanhome | 18,590 | 788% | nicchia |
+| #gadget | 13,463 | 717% | nicchia |
 | #tiktokshopfinds | 16,704 | 688% | nicchia |
 | #homegoods | 6,483 | 587% | nicchia |
-| #tiktokshop | 18,665 | 225% | nicchia |
-| #amazonbestseller | 2,961 | 114% | nicchia |
-| #cleandishes | 3,892 | 0% | nicchia |
-| #dispenser | 3,892 | 0% | nicchia |
-| #dishsoap | 3,892 | 0% | nicchia |
-| #iphone | 1,135 | 0% | nicchia |
+| #usa | 35,454 | 330% | nicchia |
+| #doglover | 5,184 | 300% | nicchia |
