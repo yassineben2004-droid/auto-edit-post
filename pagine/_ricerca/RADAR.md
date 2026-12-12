@@ -1,37 +1,37 @@
-# Radar prodotti — giro 42, 12/12 07:48 UTC
-120 video letti, 37 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 43, 12/12 11:47 UTC
+119 video letti, 29 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 62 | 858,500 | 3,258 | Apify TikTok | 🩺❤️ Comment Cape if you need this! 🔗 You can also find it through the  | https://www.tiktok.com/@thefairytalewrap.us/video/7707425231375322399 |
-| 54 | 638,600 | 4,825 | Apify TikTok | DIY Lash Clusters with Tools #lashes #lashartist #TikTokShopBlackFrida | https://www.tiktok.com/@amberr_shop/video/7713469163548708127 |
-| 53 | 602,000 | 3,503 | Apify TikTok | DIY Lash Clusters with Tools🎀 #lashes #ashartist #TikTokShopBlackFrida | https://www.tiktok.com/@louisrgey/video/7711731544364190989 |
-| 51 | 454,500 | 206 | Apify TikTok | Ideaal voor op stage @💉VERPLEEGKUNDE_GIDS💊 *gekregen #verpleegkundegid | https://www.tiktok.com/@noukie21/video/7585571562305162529 |
-| 50 | 42,411,659 | 46,162 | Apify Instagram | 🔗COMMENT “NEED” to receive a DM. Amazon Burger Patty Maker🍔. This make | https://www.instagram.com/p/DbtMpkdRKWi/ |
-| 48 | 1,600,000 | 1,086 | Apify TikTok | Top one nursing clinical essential. Erasable, reusable badge note for  | https://www.tiktok.com/@badgenote.com/video/7635768285975432462 |
-| 47 | 142,700 | 518 | Apify TikTok | 🩺❤️ If you need this, search nursesnuggle.com or comment Cape for the  | https://www.tiktok.com/@thefairytalewrap.us/video/7706830085642308894 |
-| 42 | 87,359,981 | 17,620 | Apify Instagram | Best drying rack I’ve ever used 😍 ✨LINK IN BIO✨ #amazon #amazonfinds # | https://www.instagram.com/p/C7iF-qktt-O/ |
-| 42 | 75,226,130 | 13,157 | Apify Instagram | Amazon favorites 🤩 This mushroom cloud lamp is a humidifier and comes  | https://www.instagram.com/p/C0uGkIILWHh/ |
-| 41 | 20,250,216 | 5,184 | Apify Instagram | This nail file toy is a great alternative if ur dog hates the nail cli | https://www.instagram.com/p/DEqPURnyi7m/ |
-| 40 | 111,600 | 839 | Apify TikTok | As a beginner lash tech I’m so excited☺️ #fyp #lashtech #beginnerlasht | https://www.tiktok.com/@findsbyjuwci/video/7713447429730831629 |
-| 40 | 249,000 | 106 | Apify TikTok | My lash light add ons + my cart setup >> #lashsetup #lashtechlife #las | https://www.tiktok.com/@luxlashrx/video/7574890827709779231 |
-| 40 | 294,100 | 282 | Apify TikTok | #fyp #nurse | https://www.tiktok.com/@intnblqs3/video/7663416791590243591 |
-| 40 | 1,400,000 | 1,093 | Apify TikTok | Multiple failed venipunctures cause severe hematoma and patient trauma | https://www.tiktok.com/@amsmedicalandsurgical1/video/7648277779414273287 |
-| 40 | 1,800,000 | 2,137 | Apify TikTok | Phiebotomy Practice Kit and Portable IV Practice Kit-you can purchase  | https://www.tiktok.com/@pokepractice/video/7675559475004181790 |
+| 80 | 867,100 | 25,017 | Apify TikTok | Want it? Get it through the link in my TikTok account profile 👆✨ #tikt | https://www.tiktok.com/@snappypick/video/7717210259344952607 |
+| 78 | 4,300,000 | 13,435 | Apify TikTok | 🛍️ Want it? Get it through the link in my bio 👆✨ #tiktokshop #musthave | https://www.tiktok.com/@snappypick/video/7704642505480129822 |
+| 75 | 96,300,000 | 12,014 | Apify TikTok | Reply to @stegosaurusjen Maybe the kids need this brush 👀 #kitty #some | https://www.tiktok.com/@pet..supplies/video/7112871757157092650 |
+| 58 | 3,600,000 | 445 | Apify TikTok | #dollartree #craftorganization #tiktokmademebuyit #paintorganization # | https://www.tiktok.com/@cute.by.ke/video/7106886660419259690 |
+| 57 | 2,700,000 | 333 | Apify TikTok | Solo picnic for self care 💕find everything on my amazon storefront. #a | https://www.tiktok.com/@nolaviva_/video/7105157032998751531 |
+| 56 | 2,300,000 | 286 | Apify TikTok | I also went to 3 stores and finally found it in riteaid #skincare #ski | https://www.tiktok.com/@kayygeeee_/video/7111338808586685742 |
+| 50 | 223,100 | 3,078 | Apify TikTok | 4th one is Amazing!! #usefulfinds #amazonfinds #amazonmusthave #useful | https://www.tiktok.com/@gadtechiee/video/7715996542431268109 |
+| 47 | 253,900 | 598 | Apify TikTok | 20 AMAZON FINDS THAT DESERVE THE ATTENTION! 🛒✨ 🛍️ SHOP ALL 20 FINDS: C | https://www.tiktok.com/@emmasfindsco/video/7699267002514279693 |
+| 45 | 8,900,000 | 1,110 | Apify TikTok | I own a cat and sweep everyday. TikTok finally convinced me to buy a I | https://www.tiktok.com/@pet..supplies/video/7112425111482879278 |
+| 43 | 765,900 | 95 | Apify TikTok | #CheetosReaperReactions #tanningpool #tiktokmademebuyit | https://www.tiktok.com/@nld1184/video/7110651976521731371 |
+| 41 | 15,100 | 406 | Apify TikTok | 20 Amazon products you won’t regret ordering today 🔥🤯✨#amazonfinds #am | https://www.tiktok.com/@amazonkart3/video/7717293640002882846 |
+| 41 | 3,257 | 152 | Apify TikTok | 20 GENIUS AMAZON FINDS 🤯🔥 From mind-blowing inventions to clever every | https://www.tiktok.com/@emmasfindsco/video/7717815250845748493 |
+| 40 | 865,000 | 107 | Apify TikTok | Ive always hated trying to reach the front of my windsheild! #tiktokma | https://www.tiktok.com/@corporatedetailer/video/7108395694251330862 |
+| 40 | 0 | 0 | Apify Instagram | Comment “Need” for the links! 22 Amazon Products you won’t regret buyi | https://www.instagram.com/p/Dg1to6JxN-b/ |
+| 39 | 59,100 | 1,262 | Apify TikTok | I would re-buy every single one of these over & over again!! 🤍 (🔗 unde | https://www.tiktok.com/@emilytaylorfashion/video/7716955464843398413 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #musthaves | 17,620 | 293567% | nicchia |
+| #musthaves | 56,072 | 934433% | broad |
+| #bestamazonfinds | 1,262 | 31450% | nicchia |
 | #prodottigeniali | 2,762 | 27520% | nicchia |
 | #cleaninggadgets | 17,674 | 1720% | nicchia |
+| #usefulfinds | 3,305 | 1444% | nicchia |
 | #powerbank | 3,048 | 1409% | nicchia |
-| #amazonhomefinds | 48,116 | 1064% | nicchia |
+| #amazonhomefinds | 48,689 | 1077% | nicchia |
+| #tiktokshop | 57,117 | 894% | broad |
 | #cleaninghacks | 9,611 | 890% | nicchia |
 | #cleanhome | 18,590 | 788% | nicchia |
 | #gadget | 13,463 | 717% | nicchia |
 | #tiktokshopfinds | 16,704 | 688% | nicchia |
-| #homegoods | 6,483 | 587% | nicchia |
-| #usa | 35,454 | 330% | nicchia |
-| #doglover | 5,184 | 300% | nicchia |

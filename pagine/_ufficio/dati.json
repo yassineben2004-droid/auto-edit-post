@@ -1,13 +1,22 @@
 {
- "generato": "2026-12-12T11:35",
+ "generato": "2026-12-12T12:49",
  "eventi": [
   {
-   "t": "2026-12-12T11:34",
+   "t": "2026-12-12T12:47",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 11:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-12T12:47",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 43: 119 video letti, 3 caldi — il top: Want it? Get it through the link in my T",
+   "link": "https://www.tiktok.com/@snappypick/video/7717210259344952607"
   },
   {
    "t": "2026-12-12T11:02",
@@ -25,15 +34,6 @@
    "link": "https://www.instagram.com/reel/Dg165CgOIQL/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-12T08:48",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 42: 120 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-12T08:13",
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 125
+     "v": 120
     },
     {
      "l": "Allarmi",
@@ -490,11 +490,11 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 13 reel in 7 giorni",
-      "Soleo: 12 reel in 7 giorni",
-      "Doni di Natale: 22 reel in 7 giorni",
-      "Lanella: 32 reel in 7 giorni",
-      "Luce di Fede: 15 reel in 7 giorni",
+      "BottiZero: 12 reel in 7 giorni",
+      "Soleo: 11 reel in 7 giorni",
+      "Doni di Natale: 21 reel in 7 giorni",
+      "Lanella: 31 reel in 7 giorni",
+      "Luce di Fede: 14 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
       "PopDisegno: 31 reel in 7 giorni"
      ],
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T11:34",
+     "t": "2026-12-12T12:47",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante",
@@ -720,11 +720,11 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 120
+     "v": 119
     },
     {
      "l": "Caldi",
-     "v": 0
+     "v": 3
     },
     {
      "l": "Trend",
@@ -746,24 +746,24 @@
      ],
      "link": [
       {
-       "t": "62 pt · 858,500",
-       "u": "https://www.tiktok.com/@thefairytalewrap.us/video/7707425231375322399"
+       "t": "80 pt · 867,100",
+       "u": "https://www.tiktok.com/@snappypick/video/7717210259344952607"
       },
       {
-       "t": "54 pt · 638,600",
-       "u": "https://www.tiktok.com/@amberr_shop/video/7713469163548708127"
+       "t": "78 pt · 4,300,000",
+       "u": "https://www.tiktok.com/@snappypick/video/7704642505480129822"
       },
       {
-       "t": "53 pt · 602,000",
-       "u": "https://www.tiktok.com/@louisrgey/video/7711731544364190989"
+       "t": "75 pt · 96,300,000",
+       "u": "https://www.tiktok.com/@pet..supplies/video/7112871757157092650"
       },
       {
-       "t": "51 pt · 454,500",
-       "u": "https://www.tiktok.com/@noukie21/video/7585571562305162529"
+       "t": "58 pt · 3,600,000",
+       "u": "https://www.tiktok.com/@cute.by.ke/video/7106886660419259690"
       },
       {
-       "t": "50 pt · 42,411,659",
-       "u": "https://www.instagram.com/p/DbtMpkdRKWi/"
+       "t": "57 pt · 2,700,000",
+       "u": "https://www.tiktok.com/@nolaviva_/video/7105157032998751531"
       }
      ]
     },
@@ -773,9 +773,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -785,8 +785,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #lashtools, #nursegadgets: 30",
-      "Instagram #amazonfinds: 15"
+      "TikTok #tiktokmademebuyit, #amazonfinds: 30",
+      "Instagram #founditonamazon: 14"
      ],
      "link": []
     },
@@ -796,12 +796,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#musthaves · +293567% · nicchia",
+      "#musthaves · +934433% · broad",
+      "#bestamazonfinds · +31450% · nicchia",
       "#prodottigeniali · +27520% · nicchia",
       "#cleaninggadgets · +1720% · nicchia",
-      "#powerbank · +1409% · nicchia",
-      "#amazonhomefinds · +1064% · nicchia",
-      "#cleaninghacks · +890% · nicchia"
+      "#usefulfinds · +1444% · nicchia",
+      "#powerbank · +1409% · nicchia"
      ],
      "link": []
     },
@@ -838,13 +838,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T08:48",
+     "t": "2026-12-12T12:47",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 42: 120 video letti, 0 caldi",
-     "link": null
+     "testo": "Radar giro 43: 119 video letti, 3 caldi — il top: Want it? Get it through the link in my T",
+     "link": "https://www.tiktok.com/@snappypick/video/7717210259344952607"
     },
     {
      "t": "2026-12-12T08:03",
@@ -1079,7 +1079,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 13
+     "v": 12
     }
    ],
    "agenti": [
@@ -1096,7 +1096,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "13 reel usciti in 7 giorni, 15 turni non andati",
+      "12 reel usciti in 7 giorni, 16 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1209,7 +1209,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 12
+     "v": 11
     }
    ],
    "agenti": [
@@ -1226,7 +1226,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 reel usciti in 7 giorni, 58 turni non andati",
+      "11 reel usciti in 7 giorni, 59 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1342,7 +1342,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 22
+     "v": 21
     }
    ],
    "agenti": [
@@ -1359,7 +1359,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "22 reel usciti in 7 giorni, 48 turni non andati",
+      "21 reel usciti in 7 giorni, 49 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1471,7 +1471,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 31
     }
    ],
    "agenti": [
@@ -1489,7 +1489,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 17 turni non andati",
+      "31 reel usciti in 7 giorni, 17 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1601,7 +1601,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 15
+     "v": 14
     }
    ],
    "agenti": [
@@ -1618,7 +1618,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "15 reel usciti in 7 giorni, 13 turni non andati",
+      "14 reel usciti in 7 giorni, 14 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1658,7 +1658,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T11:34",
+     "t": "2026-12-12T12:47",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante"
