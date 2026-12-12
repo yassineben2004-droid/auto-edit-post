@@ -1582,6 +1582,9 @@
     },
     "2026-12-12 18:30": {
       "esito": "coda_vuota"
+    },
+    "2026-12-12 21:00": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
@@ -1725,6 +1728,9 @@
       "parola": "NATALE",
       "quando": "2026-12-07T13:56+00:00",
       "piattaforma": "ig"
+    },
+    "18015878622041490": {
+      "esito": "ignorato"
     }
   }
 }
