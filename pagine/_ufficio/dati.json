@@ -1,8 +1,17 @@
 {
- "generato": "2026-12-12T15:33",
+ "generato": "2026-12-12T16:06",
  "eventi": [
   {
-   "t": "2026-12-12T15:32",
+   "t": "2026-12-12T16:04",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 44: 119 video letti, 3 caldi — il top: Some Useful Finds!! #amazonfinds #amazon",
+   "link": "https://www.tiktok.com/@gadtechiee/video/7717855964904443167"
+  },
+  {
+   "t": "2026-12-12T16:02",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 14:45 non uscito: permesso Meta mancante",
@@ -33,15 +42,6 @@
    "testo": "Turno 11:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-12T12:47",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 43: 119 video letti, 3 caldi — il top: Want it? Get it through the link in my T",
-   "link": "https://www.tiktok.com/@snappypick/video/7717210259344952607"
   },
   {
    "t": "2026-12-12T11:02",
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 113
+     "v": 112
     },
     {
      "l": "Allarmi",
@@ -496,14 +496,14 @@
       "Lanella: 30 reel in 7 giorni",
       "Luce di Fede: 14 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 29 reel in 7 giorni"
+      "PopDisegno: 28 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
     {
-     "t": "2026-12-12T15:32",
+     "t": "2026-12-12T16:02",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 14:45 non uscito: permesso Meta mancante",
@@ -746,24 +746,24 @@
      ],
      "link": [
       {
-       "t": "80 pt · 867,100",
-       "u": "https://www.tiktok.com/@snappypick/video/7717210259344952607"
+       "t": "75 pt · 287,400",
+       "u": "https://www.tiktok.com/@gadtechiee/video/7717855964904443167"
       },
       {
-       "t": "78 pt · 4,300,000",
-       "u": "https://www.tiktok.com/@snappypick/video/7704642505480129822"
+       "t": "72 pt · 6,300,000",
+       "u": "https://www.tiktok.com/@layzguyprocessing/video/7673302468435954945"
       },
       {
-       "t": "75 pt · 96,300,000",
-       "u": "https://www.tiktok.com/@pet..supplies/video/7112871757157092650"
+       "t": "71 pt · 43,400,000",
+       "u": "https://www.tiktok.com/@teresalauracaruso/video/6897636451849112838"
       },
       {
-       "t": "58 pt · 3,600,000",
-       "u": "https://www.tiktok.com/@cute.by.ke/video/7106886660419259690"
+       "t": "68 pt · 4,400,000",
+       "u": "https://www.tiktok.com/@haaghfjl3w1/video/7708734091608345870"
       },
       {
-       "t": "57 pt · 2,700,000",
-       "u": "https://www.tiktok.com/@nolaviva_/video/7105157032998751531"
+       "t": "64 pt · 2,400,000",
+       "u": "https://www.tiktok.com/@snappypick/video/7693267378322427167"
       }
      ]
     },
@@ -773,9 +773,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -785,8 +785,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #tiktokmademebuyit, #amazonfinds: 30",
-      "Instagram #founditonamazon: 14"
+      "TikTok #musthaveproducts, #gadgets: 30",
+      "Instagram #musthaveproducts: 14"
      ],
      "link": []
     },
@@ -796,12 +796,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#musthaves · +934433% · broad",
-      "#bestamazonfinds · +31450% · nicchia",
+      "#musthaves · +1463500% · broad",
+      "#bestamazonfinds · +62400% · nicchia",
       "#prodottigeniali · +27520% · nicchia",
+      "#usefulfinds · +2860% · nicchia",
       "#cleaninggadgets · +1720% · nicchia",
-      "#usefulfinds · +1444% · nicchia",
-      "#powerbank · +1409% · nicchia"
+      "#charger · +1553% · nicchia"
      ],
      "link": []
     },
@@ -838,13 +838,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T12:47",
+     "t": "2026-12-12T16:04",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 43: 119 video letti, 3 caldi — il top: Want it? Get it through the link in my T",
-     "link": "https://www.tiktok.com/@snappypick/video/7717210259344952607"
+     "testo": "Radar giro 44: 119 video letti, 3 caldi — il top: Some Useful Finds!! #amazonfinds #amazon",
+     "link": "https://www.tiktok.com/@gadtechiee/video/7717855964904443167"
     },
     {
      "t": "2026-12-12T08:03",
@@ -1658,7 +1658,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T15:32",
+     "t": "2026-12-12T16:02",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 14:45 non uscito: permesso Meta mancante"
@@ -1868,7 +1868,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 29
+     "v": 28
     }
    ],
    "agenti": [
@@ -1885,7 +1885,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "29 reel usciti in 7 giorni, 41 turni non andati",
+      "28 reel usciti in 7 giorni, 42 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
