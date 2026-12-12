@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-12T22:43",
+ "generato": "2026-12-12T23:31",
  "eventi": [
+  {
+   "t": "2026-12-12T23:30",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-12T22:42",
    "tipo": "analisi",
@@ -9,14 +17,6 @@
    "nome_piano": "Ricerca prodotto",
    "testo": "Radar giro 46: 120 video letti, 1 caldi — il top: Comment “GIFT” if you need this!!🤣🐶 #gif",
    "link": "https://www.tiktok.com/@user1566753826597/video/7718032764074855710"
-  },
-  {
-   "t": "2026-12-12T22:41",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-12T22:02",
@@ -503,7 +503,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T22:41",
+     "t": "2026-12-12T23:30",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante",
@@ -1639,7 +1639,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T22:41",
+     "t": "2026-12-12T23:30",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante"
