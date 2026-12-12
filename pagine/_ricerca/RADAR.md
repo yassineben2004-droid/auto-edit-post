@@ -1,37 +1,37 @@
-# Radar prodotti — giro 40, 12/12 02:51 UTC
-115 video letti, 36 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 41, 12/12 07:08 UTC
+120 video letti, 35 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 68 | 4,900,000 | 4,748 | Apify TikTok | 5 Cleaning gadgets I CAN’T live WITHOUT 💞 #cleaning #cleantok #cleanin | https://www.tiktok.com/@cleanqueenzcleaning/video/7663942545503735062 |
-| 66 | 3,500,000 | 18,665 | Apify TikTok | Little kitchen tool that makes everyday meal prep feel way less like a | https://www.tiktok.com/@yshgf8/video/7710934613866056973 |
-| 65 | 728,100 | 16,704 | Apify TikTok | Make grill cleaning easier with this handy electric cleaning gadget! 🔥 | https://www.tiktok.com/@momonautopilot/video/7716466707560205601 |
-| 64 | 5,700,000 | 6,794 | Apify TikTok | Watching this thing slice is way too satisfying 🥕⚡ Just feed it in and | https://www.tiktok.com/@fendo977/video/7675686037334592782 |
-| 59 | 754,700 | 2,127 | Apify TikTok | The Future of Roti Making Is Here! 🤯🔥 Fresh Rotis Automatically Coming | https://www.tiktok.com/@reactionbost1/video/7702779607006629142 |
-| 57 | 709,100 | 4,885 | Apify TikTok | 🚗✨ Pov: cleaning your keyboard, PC setup, and car dashboard in under 6 | https://www.tiktok.com/@rhondab21/video/7712841791111744782 |
-| 56 | 1,200,000 | 7,043 | Apify TikTok | ✨ Make Cleaning Easier! 🧽 Say goodbye to tough dirt and stains. 😍 🛒 Or | https://www.tiktok.com/@haniasbloomco/video/7711721489627647284 |
-| 50 | 875 | 11 | Apify TikTok | ☕🔥 SAY GOODBYE TO STIRRING BY HAND! Meet your new favorite mug! 😍 Our  | https://www.tiktok.com/@programers26/video/7715576353801719053 |
-| 48 | 947,400 | 7,277 | Apify TikTok | 4pcs Reusable Non-Stick Gas Stove Burner Covers, Easy Clean, Washable, | https://www.tiktok.com/@lg4aol5/video/7713491067244432662 |
-| 46 | 581,300 | 927 | Apify TikTok | Amazon kitchen finds I have ZERO regrets about 😍 🔗🔗 in My STOREFRONT.  | https://www.tiktok.com/@upgradeyour.home/video/7688037584009792798 |
-| 44 | 849 | 13 | Apify TikTok | A perfect gift for this holiday season!🎄#kitchengadgets #christmas #te | https://www.tiktok.com/@snap._fresh/video/7716134368959368461 |
-| 43 | 22,900 | 2,800 | Apify TikTok | One of those kitchen gadgets you didn't know you needed! 😍 This KIVAS  | https://www.tiktok.com/@kivasofficial/video/7718061365834812702 |
-| 42 | 358 | 17 | Apify TikTok | Part 1/2 / 100+ Crazy Black Friday Cleaning Gadgets You’ll Wish You Ha | https://www.tiktok.com/@user4417608180116/video/7717675944399490326 |
-| 41 | 103 | 3 | Apify TikTok | 2 in 1 electric blender#martkitchen #FaucetSprayer #TapExtender #Kitch | https://www.tiktok.com/@martkitchen6/video/7717182367370202382 |
-| 41 | 49,000 | 487 | Apify TikTok | Vakuumierer für längere Frische in der Küche 🥩 #Küchenhelfer #KüchenGa | https://www.tiktok.com/@edaloeqc7ch/video/7714676962991607062 |
+| 64 | 6,800,000 | 5,930 | Apify TikTok | The best gift ideas & ✨🤍custom ribbons, gift wrapping, home organizati | https://www.tiktok.com/@studioribbonco/video/7656845781176945934 |
+| 55 | 122,500 | 2,702 | Apify TikTok | #ideeregalo cose che mi farei regalare se non le avessi già! 🎁🤌🏻🤓 vole | https://www.tiktok.com/@giacomellialessia/video/7716936697929485607 |
+| 53 | 146,400 | 852 | Apify TikTok | PARTE 3 delle idee regalo di natale 🎄💝 (2026) #regali #giftideas #idee | https://www.tiktok.com/@itssralii/video/7711720487432326433 |
+| 49 | 56,200 | 842 | Apify TikTok | #CoseCheNonSapeviDiVolere #ProdottiGeniali #TikTokItaliaShop #OfferteN | https://www.tiktok.com/@zarelia92/video/7716145854222028065 |
+| 46 | 39,400 | 519 | Apify TikTok | #CoseCheNonSapeviDiVolere #ProdottiGeniali #TikTokItaliaShop #OfferteN | https://www.tiktok.com/@zarelia92/video/7715662883358592289 |
+| 40 | 463,700 | 3,075 | Apify TikTok | Una guía de regalos muy completa para esta Navidad. | https://www.tiktok.com/@emilianomedgil/video/7712661114466700566 |
+| 40 | 1,200,000 | 4,958 | Apify TikTok | Quieres de regalo el nuevo Challenger Hellcat STR a control remoto?🏎️  | https://www.tiktok.com/@garagecluboficial/video/7708451161011178773 |
+| 40 | 358,100 | 8,746 | Apify TikTok | #regalos para esta #navidad que toda chica desea tener 🎁💗✨ amigas comp | https://www.tiktok.com/@valen_reyesss/video/7717092027665501460 |
+| 40 | 45,500 | 889 | Apify TikTok | 8 ideas de regalos navideños para las girls (que emoción que ya es nav | https://www.tiktok.com/@jaquiedelgadilloo/video/7716726525399190790 |
+| 40 | 75,700 | 1,980 | Apify TikTok | Idea de regalo de navidad, regalos de broma, intercambio de regalos de | https://www.tiktok.com/@ladamitamilenial/video/7717186726644419860 |
+| 40 | 429,400 | 4,639 | Apify TikTok | 4 idee per i tuoi pacchi regalo 🎁 | https://www.tiktok.com/@sara_home_organizer/video/7715128954138430753 |
+| 40 | 44,100 | 1,026 | Apify TikTok | Ideas de regalos estás navidad para “EL QUE SE LO MERECE” déjenme sabe | https://www.tiktok.com/@iamgenesisx/video/7717020687927414038 |
+| 40 | 11,000 | 232 | Apify TikTok | 🎁 The Gift Every Soccer Fan Will Love! ⚽ Tired of giving the same bori | https://www.tiktok.com/@pedowitzmahowich/video/7716864644152970509 |
+| 40 | 46,700 | 770 | Apify TikTok | Tengo mil cosas más. #wishlist #ideasderegalo #navidad2026 #navidad #w | https://www.tiktok.com/@kimros.a/video/7716376599276358932 |
+| 39 | 37,300 | 445 | Apify TikTok | #CoseCheNonSapeviDiVolere #ProdottiGeniali #TikTokItaliaShop #OfferteN | https://www.tiktok.com/@zarelia92/video/7715337999097154849 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #prodottigeniali | 2,762 | 27520% | nicchia |
 | #cleaninggadgets | 17,674 | 1720% | nicchia |
 | #powerbank | 3,048 | 1409% | nicchia |
 | #cleaninghacks | 9,611 | 890% | nicchia |
 | #tiktokshopfinds | 16,704 | 688% | nicchia |
+| #homegoods | 6,483 | 587% | nicchia |
 | #tiktokshop | 18,665 | 225% | nicchia |
+| #amazonbestseller | 2,961 | 114% | nicchia |
 | #cleandishes | 3,892 | 0% | nicchia |
 | #dispenser | 3,892 | 0% | nicchia |
 | #dishsoap | 3,892 | 0% | nicchia |
 | #iphone | 1,135 | 0% | nicchia |
-| #creatorsearch | 970 | 0% | nicchia |
-| #cleanhome | 970 | -54% | nicchia |
-| #kitchenessentials | 19,592 | -80% | nicchia |
