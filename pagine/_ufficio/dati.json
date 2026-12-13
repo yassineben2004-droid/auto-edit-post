@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-13T16:04",
+ "generato": "2026-12-13T18:03",
  "eventi": [
+  {
+   "t": "2026-12-13T18:02",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00059)",
+   "link": "https://www.instagram.com/reel/Dg5XngYwsOM/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-13T18:02",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-13T16:04",
    "tipo": "analisi",
@@ -134,14 +151,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-12T16:34",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 16:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
    "t": "2026-12-12T14:54",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -185,15 +194,6 @@
    "link": "https://www.instagram.com/reel/Dgz82vhzloy/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2026-12-11T14:56",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00051)",
-   "link": "https://www.instagram.com/reel/Dgz4sJ7AbPT/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
   },
   {
    "t": "2026-12-08T21:15",
@@ -364,7 +364,7 @@
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Doni di Natale: 🪦 Verso il kill: Stampa",
     "Doni di Natale: 🪦 Verso il kill: Natale",
-    "Lanella: Coda per 1.5 giorni"
+    "Lanella: Coda per 1.2 giorni"
    ],
    "kpi": [
     {
@@ -373,11 +373,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 69
+     "v": 68
     },
     {
      "l": "Reel 7 gg",
-     "v": 69
+     "v": 66
     },
     {
      "l": "Allarmi",
@@ -436,7 +436,7 @@
       "BottiZero: Coda quasi vuota: 0 video",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
-      "Lanella: Coda per 1.5 giorni",
+      "Lanella: Coda per 1.2 giorni",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
@@ -477,7 +477,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 6 video, 1.5 giorni",
+      "Lanella: 5 video, 1.2 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
       "PopDisegno: 0 video, 0.0 giorni"
@@ -492,16 +492,24 @@
      "righe": [
       "BottiZero: 8 reel in 7 giorni",
       "Soleo: 1 reel in 7 giorni",
-      "Doni di Natale: 9 reel in 7 giorni",
-      "Lanella: 23 reel in 7 giorni",
+      "Doni di Natale: 8 reel in 7 giorni",
+      "Lanella: 22 reel in 7 giorni",
       "Luce di Fede: 10 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 18 reel in 7 giorni"
+      "PopDisegno: 17 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-13T18:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-13T16:03",
      "tipo": "errore",
@@ -571,14 +579,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 19:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-12T19:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -946,7 +946,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 69
+     "v": 68
     },
     {
      "l": "Crediti usati",
@@ -1293,7 +1293,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 9
+     "v": 8
     }
    ],
    "agenti": [
@@ -1310,7 +1310,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "9 reel usciti in 7 giorni, 61 turni non andati",
+      "8 reel usciti in 7 giorni, 62 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1349,9 +1349,16 @@
    "sottotitolo": "lanella.art",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.5 giorni"
+    "Coda per 1.2 giorni"
    ],
    "eventi": [
+    {
+     "t": "2026-12-13T18:02",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00059)",
+     "link": "https://www.instagram.com/reel/Dg5XngYwsOM/"
+    },
     {
      "t": "2026-12-13T10:47",
      "tipo": "reel",
@@ -1400,31 +1407,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00052)",
      "link": "https://www.instagram.com/reel/Dg0OD7XhvqT/"
-    },
-    {
-     "t": "2026-12-11T14:56",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00051)",
-     "link": "https://www.instagram.com/reel/Dgz4sJ7AbPT/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 6
+     "v": 5
     },
     {
      "l": "Giorni",
-     "v": 1.5
+     "v": 1.2
     },
     {
      "l": "Oggi",
-     "v": "1/4"
+     "v": "2/4"
     },
     {
      "l": "7 giorni",
-     "v": 23
+     "v": 22
     }
    ],
    "agenti": [
@@ -1433,8 +1433,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "6 video pronti, 1.5 giorni di copertura",
-      "Prossimo: ln55_senza_impazzire"
+      "5 video pronti, 1.2 giorni di copertura",
+      "Prossimo: ln47_regalo_spopola"
      ]
     },
     {
@@ -1442,13 +1442,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "23 reel usciti in 7 giorni, 18 turni non andati",
+      "22 reel usciti in 7 giorni, 18 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-13 09:00",
-       "u": "https://www.instagram.com/reel/Dg4l14VTYBz/"
+       "t": "Ultimo reel · 12-13 18:00",
+       "u": "https://www.instagram.com/reel/Dg5XngYwsOM/"
       }
      ]
     },
@@ -1611,6 +1611,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-13T18:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-13T16:03",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1663,12 +1669,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-12T16:34",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 16:30 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1821,7 +1821,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 18
+     "v": 17
     }
    ],
    "agenti": [
@@ -1838,7 +1838,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "18 reel usciti in 7 giorni, 52 turni non andati",
+      "17 reel usciti in 7 giorni, 53 turni non andati",
       "10 turni al giorno"
      ],
      "link": [

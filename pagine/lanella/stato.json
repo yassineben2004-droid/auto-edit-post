@@ -703,6 +703,17 @@
     "2026-12-13 13:30": {
       "esito": "mancato",
       "motivo": "nessuna esecuzione in tempo"
+    },
+    "2026-12-13 18:00": {
+      "esito": "pubblicato",
+      "id": "lanella-00059",
+      "file": "lanella-00059.mp4",
+      "media_id": "18253823287310118",
+      "link": "https://www.instagram.com/reel/Dg5XngYwsOM/",
+      "audio": "-",
+      "audio_id": null,
+      "audio_file": "",
+      "ora": "2026-12-13T18:02+01:00"
     }
   },
   "usati": [
@@ -763,7 +774,8 @@
     "lanella-00055",
     "lanella-00056",
     "lanella-00057",
-    "lanella-00058"
+    "lanella-00058",
+    "lanella-00059"
   ],
   "scartati": {},
   "errori": {},
