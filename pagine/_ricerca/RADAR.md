@@ -1,37 +1,37 @@
-# Radar prodotti — giro 49, 13/12 11:47 UTC
-117 video letti, 25 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 50, 13/12 15:04 UTC
+120 video letti, 31 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 64 | 504,500 | 6,593 | Apify TikTok | The doorbell that lets you see before you answer 👀 #SmartLiving #HomeG | https://www.tiktok.com/@chico_cute1223/video/7716109832767556878 |
-| 60 | 1,800,000 | 12,040 | Apify TikTok | #chinesehomegadgets #asmrvedioes #organization #homeworkout #fypp | https://www.tiktok.com/@asmrrestock81/video/7713160803670707478 |
-| 59 | 705,200 | 5,617 | Apify TikTok | 24 Cool Gifts & Gadgets for Science Lovers!-3 | https://www.tiktok.com/@vtkuyen/video/7714198925086969118 |
-| 59 | 4,500,000 | 7,283 | Apify TikTok | No more slamming doors 🚪💨 Slide it under, and your door stays exactly  | https://www.tiktok.com/@home.gadgets17/video/7689057449575337238 |
-| 53 | 149,200 | 998 | Apify TikTok | #chinesehomegadgets #asmrvedioes #organization #homeworkout #fypp | https://www.tiktok.com/@asmrrestock81/video/7713161359181171990 |
-| 52 | 227,400 | 1,108 | Apify TikTok | Grab yours today through the link in our bio! ❤️ #gadgets #coolgadgets | https://www.tiktok.com/@pressurepopshop/video/7710630316389551366 |
-| 45 | 4,405,966 | 19,954 | Apify Instagram | WRITE: AMAZON for top no regret home finds from Amazon ✨#asmrvideo #am | https://www.instagram.com/p/Df7ZcDjKWsK/ |
-| 44 | 982 | 16 | Apify TikTok | This little projector changes the whole indoor cycling experience! 🔥 J | https://www.tiktok.com/@mihahouhou/video/7716849807586872584 |
-| 37 | 69,885,760 | 41,406 | Apify Instagram | Comment “link” for the product ❤️ Foldable desktop mop for Kitchen 🌿 @ | https://www.instagram.com/p/DWYvQKqk8Bb/ |
-| 36 | 0 | 0 | Apify Instagram | Save time in the kitchen with this heavy-duty stainless steel vegetabl | https://www.instagram.com/p/Dgm4VIXi-f8/ |
-| 33 | 40,400 | 598 | Apify TikTok | Bad man won’t dare come into your room😏#coolgadgets #coolstuff #gadget | https://www.tiktok.com/@airlandolists/video/7716558508509990157 |
-| 33 | 85,000 | 517 | Apify TikTok | all my favorite Amazon home gadgets | https://www.tiktok.com/@bentaylor_nyc/video/7712495475730976030 |
-| 32 | 16,592,850 | 19,189 | Apify Instagram | Because moms don’t always have time to pull out the ironing board. 😂 T | https://www.instagram.com/p/DcG01GlRsvx/ |
-| 30 | 6,113 | 169 | Apify TikTok | Smart Home Gadgets Make your Life Easier... Home Appliances Smart Tech | https://www.tiktok.com/@wareviews/video/7717703330092403976 |
-| 30 | 0 | 0 | Apify Instagram | @cosmaline this is your sign!! Promocode:noure15 for 15% off🤩. #produc | https://www.instagram.com/p/DZxN4eDtj3Q/ |
+| 67 | 1,600,000 | 12,504 | Apify TikTok | 🔗 Comment “SINK” or check the link in my bio to get yours ✨ This littl | https://www.tiktok.com/@anisfavoritefinds/video/7714146909799140621 |
+| 66 | 38,500 | 633 | Apify TikTok | LIBRO 📚 DISPONIBILE SU AMAZON 🛒 LINK IN BIO 👇 E POI C’È IL KARMA 🌟 #ka | https://www.tiktok.com/@liav.sharm/video/7716862687111646503 |
+| 54 | 28,700 | 1,834 | Apify TikTok | #italia #amazon #corriere #dtc2 #pisa | https://www.tiktok.com/@fraxnxx31/video/7718411349583351073 |
+| 53 | 72,011,883 | 167,340 | Apify Instagram | Caution- Never put your hand in the water when switch is on ❌ I think  | https://www.instagram.com/p/DewrBEpNlmt/ |
+| 52 | 271 | 10 | Apify TikTok | POV: You finally found something that actually makes life easier 👀🔥 🛒  | https://www.tiktok.com/@purrplaypets/video/7718008980932447518 |
+| 51 | 972,600 | 3,174 | Apify TikTok | "Whisk Wiper" Amazon Product, "Link in Bio 🔗 #amazonkitchenfinds #kitc | https://www.tiktok.com/@dailymusthaves46/video/7705790452665978142 |
+| 41 | 390,500 | 357 | Apify TikTok | Amazon kitchen find. 🔗 in. B I O #amazonfinds #amazonkitchen #amazonfa | https://www.tiktok.com/@simplywithjulia/video/7660732289881525534 |
+| 40 | 558,100 | 3,289 | Apify TikTok | #zorilo #kitchenhacks | https://www.tiktok.com/@xbus2603063309/video/7712295157395148063 |
+| 40 | 32,800 | 223 | Apify TikTok |  | https://www.tiktok.com/@maressa_mark/video/7713324552935181586 |
+| 40 | 2,116 | 490 | Apify TikTok | 📖 Watch Me Rise di Sofia Augliera solo su Amazon. Posso affrontare qua | https://www.tiktok.com/@sofia_augliera/video/7718718041466359073 |
+| 39 | 17,700 | 767 | Apify TikTok | Best Amazon Finds of November⭐️⭐️⭐️ LINK IN BIO FOR ALL PRODUCTS OR CO | https://www.tiktok.com/@cool.stuff.buys/video/7718183538826267934 |
+| 38 | 1,103 | 420 | Apify TikTok | Glass skin routine con @medicube Italia tutti i prodotti sono su Amazo | https://www.tiktok.com/@alessiacorsale3/video/7718756450427866407 |
+| 36 | 4,940 | 300 | Apify TikTok | Supapa lui Ighina #cutremur #pamant #energie #2027 #sofia | https://www.tiktok.com/@fonsmater/video/7718387485511912737 |
+| 35 | 222,100 | 310 | Apify TikTok | link della tastiera: https://www.amazon.it/dp/B0GX65V25J?th=1 finalmen | https://www.tiktok.com/@kristalalessii/video/7683437392006499616 |
+| 32 | 1,970 | 414 | Apify TikTok | ADV / 6 idee regalo Amazon geniali 🎁✨ Link nella bio 🔗 #amazon #amazon | https://www.tiktok.com/@trovarella/video/7718707714657914134 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #amazonproducts | 947,432 | 210909% | broad |
+| #amazonproducts | 947,796 | 210990% | broad |
 | #kitchen | 998,316 | 12286% | broad |
-| #homegadgets | 21,520 | 4265% | nicchia |
-| #kitchenmusthaves | 26,570 | 2766% | nicchia |
+| #homegadgets | 22,287 | 4421% | nicchia |
+| #kitchenmusthaves | 29,744 | 3109% | nicchia |
 | #founditonamazon | 951,915 | 2412% | broad |
-| #amazonmusthaves | 1,000,983 | 1177% | broad |
+| #amazonmusthaves | 1,014,491 | 1194% | broad |
 | #amazonbestseller | 21,326 | 620% | nicchia |
+| #cleaningtips | 12,504 | 455% | nicchia |
 | #smarthome | 7,189 | 393% | nicchia |
 | #amazonfinds2026 | 1,939 | 280% | nicchia |
+| #amazonkitchenfinds | 3,174 | 242% | nicchia |
 | #5minuteplus | 2,818 | 178% | nicchia |
-| #amazon | 337,954 | 74% | broad |
-| #amazonfavorites | 28,989 | 63% | nicchia |
