@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-13T22:01",
+ "generato": "2026-12-13T22:07",
  "eventi": [
+  {
+   "t": "2026-12-13T22:06",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-13T22:01",
    "tipo": "analisi",
@@ -18,14 +26,6 @@
    "link": "https://www.instagram.com/reel/Dg5yzOnM8Ve/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-13T22:00",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-13T19:02",
@@ -122,14 +122,6 @@
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-12T22:02",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
   },
@@ -348,6 +340,15 @@
    "link": "https://www.instagram.com/reel/Dgp7KPfC7JY/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-07T14:54",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (donidinatale-00125)",
+   "link": "https://www.instagram.com/reel/DgplSetNOmN/",
+   "piano": "donidinatale",
+   "nome_piano": "Doni di Natale"
   }
  ],
  "piani": [
@@ -504,7 +505,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-13T22:00",
+     "t": "2026-12-13T22:06",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -572,14 +573,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-12T22:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 21:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -1584,7 +1577,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-13T22:00",
+     "t": "2026-12-13T22:06",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
@@ -1630,12 +1623,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-12T22:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 21:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1805,7 +1792,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 reel usciti in 7 giorni, 55 turni non andati",
+      "14 reel usciti in 7 giorni, 56 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
