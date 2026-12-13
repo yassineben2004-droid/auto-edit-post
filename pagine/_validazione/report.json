@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T07:03",
+ "aggiornato": "2026-12-13T07:03",
  "prodotti": [
   {
    "pagina": "ciabattepazze",
@@ -37,7 +37,7 @@
     "crx"
    ],
    "verdetto": "kill",
-   "giorni_test": 11,
+   "giorni_test": 12,
    "mancano_al_kill": 0
   },
   {
@@ -75,47 +75,7 @@
     "itx"
    ],
    "verdetto": "kill",
-   "giorni_test": 10,
-   "mancano_al_kill": 0
-  },
-  {
-   "pagina": "donidinatale",
-   "nome_pagina": "Doni di Natale",
-   "prodotto": "NATALE",
-   "sito": "donidinatale.it",
-   "reel": 29,
-   "metrica": "like",
-   "mediana": 0,
-   "outlier": 0,
-   "migliori": [
-    {
-     "reel": "dn28_sviene_reazione.mp4",
-     "link": "https://www.instagram.com/reel/DgSzwd7OfF0/",
-     "valore": 5
-    },
-    {
-     "reel": "dnz06_mamma.mp4",
-     "link": "https://www.instagram.com/reel/DgktJPYgiX3/",
-     "valore": 4
-    },
-    {
-     "reel": "dnk02_magia_bimbi.mp4",
-     "link": "https://www.instagram.com/reel/DgZbloCzgVL/",
-     "valore": 3
-    }
-   ],
-   "cta": 3,
-   "cta_7g": 0,
-   "views_7g": 0,
-   "views_max": 0,
-   "prefissi": [
-    "dn",
-    "dnk",
-    "dnx",
-    "dnz"
-   ],
-   "verdetto": "kill",
-   "giorni_test": 13,
+   "giorni_test": 11,
    "mancano_al_kill": 0
   },
   {
@@ -153,7 +113,46 @@
     "stampz"
    ],
    "verdetto": "kill",
-   "giorni_test": 11,
+   "giorni_test": 12,
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "donidinatale",
+   "nome_pagina": "Doni di Natale",
+   "prodotto": "NATALE",
+   "sito": "donidinatale.it",
+   "reel": 26,
+   "metrica": "like",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "dnz06_mamma.mp4",
+     "link": "https://www.instagram.com/reel/DgktJPYgiX3/",
+     "valore": 4
+    },
+    {
+     "reel": "dnk02_magia_bimbi.mp4",
+     "link": "https://www.instagram.com/reel/DgZbloCzgVL/",
+     "valore": 3
+    },
+    {
+     "reel": "dnk05_reazione.mp4",
+     "link": "https://www.instagram.com/reel/DgX9k1iKUmM/",
+     "valore": 2
+    }
+   ],
+   "cta": 1,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [
+    "dnk",
+    "dnx",
+    "dnz"
+   ],
+   "verdetto": "kill",
+   "giorni_test": 12,
    "mancano_al_kill": 0
   },
   {
@@ -161,7 +160,7 @@
    "nome_pagina": "Luce di Fede",
    "prodotto": "AMEN",
    "sito": "lucedifede.it",
-   "reel": 42,
+   "reel": 38,
    "metrica": "like",
    "mediana": 10,
    "outlier": 0,
@@ -182,8 +181,8 @@
      "valore": 64
     }
    ],
-   "cta": 6,
-   "cta_7g": 2,
+   "cta": 5,
+   "cta_7g": 0,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
@@ -230,7 +229,7 @@
     "pdn"
    ],
    "verdetto": "kill",
-   "giorni_test": 8,
+   "giorni_test": 9,
    "mancano_al_kill": 0
   },
   {
@@ -268,7 +267,7 @@
     "msx"
    ],
    "verdetto": "continua",
-   "giorni_test": 11,
+   "giorni_test": 12,
    "mancano_al_kill": 4
   },
   {
@@ -284,7 +283,7 @@
     {
      "reel": "cpx05_sembrano_vere_troppo.mp4",
      "link": "https://www.instagram.com/reel/Dgmd2aaBrXS/",
-     "valore": 5
+     "valore": 6
     },
     {
      "reel": "cpx02_zio_39_anni.mp4",
@@ -306,7 +305,7 @@
     "cpx"
    ],
    "verdetto": "continua",
-   "giorni_test": 9,
+   "giorni_test": 10,
    "mancano_al_kill": 6
   },
   {
@@ -344,7 +343,7 @@
     "ribz"
    ],
    "verdetto": "continua",
-   "giorni_test": 9,
+   "giorni_test": 10,
    "mancano_al_kill": 5
   },
   {
@@ -382,7 +381,7 @@
     "emz"
    ],
    "verdetto": "continua",
-   "giorni_test": 8,
+   "giorni_test": 9,
    "mancano_al_kill": 4
   },
   {
@@ -409,7 +408,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 20,
+   "giorni_test": 21,
    "mancano_al_kill": 14
   },
   {
@@ -417,7 +416,7 @@
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 51,
+   "reel": 55,
    "metrica": "like",
    "mediana": 1,
    "outlier": 0,
@@ -439,14 +438,14 @@
     }
    ],
    "cta": 20,
-   "cta_7g": 15,
+   "cta_7g": 8,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
     "ln"
    ],
    "verdetto": "continua",
-   "giorni_test": 8,
+   "giorni_test": 9,
    "mancano_al_kill": 0
   },
   {
@@ -472,7 +471,7 @@
    "nome_pagina": "PijamaMania",
    "prodotto": "SQUALO",
    "sito": "pijamamania.it",
-   "reel": 27,
+   "reel": 22,
    "metrica": "—",
    "mediana": 0,
    "outlier": 0,
@@ -490,7 +489,7 @@
    "nome_pagina": "PijamaMania",
    "prodotto": "GIRLY",
    "sito": "pijamamania.it",
-   "reel": 20,
+   "reel": 15,
    "metrica": "—",
    "mediana": 0,
    "outlier": 0,
