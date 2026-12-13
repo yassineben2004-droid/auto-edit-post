@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-13T12:48",
+ "generato": "2026-12-13T13:02",
  "eventi": [
+  {
+   "t": "2026-12-13T13:02",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 13:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-13T12:47",
    "tipo": "analisi",
@@ -141,14 +149,6 @@
    "link": "https://www.instagram.com/reel/Dg2dO05ieHk/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-12T13:08",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 13:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-12T09:54",
@@ -377,7 +377,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 76
+     "v": 75
     },
     {
      "l": "Allarmi",
@@ -496,12 +496,20 @@
       "Lanella: 25 reel in 7 giorni",
       "Luce di Fede: 10 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 21 reel in 7 giorni"
+      "PopDisegno: 20 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-13T13:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 13:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-13T12:46",
      "tipo": "errore",
@@ -571,14 +579,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 16:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-12T16:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 14:45 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -1611,6 +1611,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-13T13:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 13:00 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-13T12:46",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1663,12 +1669,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 14:45 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-12T13:08",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 13:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1821,7 +1821,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 21
+     "v": 20
     }
    ],
    "agenti": [
@@ -1838,7 +1838,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "21 reel usciti in 7 giorni, 49 turni non andati",
+      "20 reel usciti in 7 giorni, 50 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
