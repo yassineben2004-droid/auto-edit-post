@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-13T00:26",
+ "generato": "2026-12-13T02:35",
  "eventi": [
+  {
+   "t": "2026-12-13T02:34",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 47: 116 video letti, 1 caldi — il top: If your little one is struggling with te",
+   "link": "https://www.tiktok.com/@calmora864/video/7716389373498969375"
+  },
   {
    "t": "2026-12-13T00:25",
    "tipo": "errore",
@@ -8,15 +17,6 @@
    "testo": "Turno 22:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-12T22:42",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 46: 120 video letti, 1 caldi — il top: Comment “GIFT” if you need this!!🤣🐶 #gif",
-   "link": "https://www.tiktok.com/@user1566753826597/video/7718032764074855710"
   },
   {
    "t": "2026-12-12T22:02",
@@ -720,7 +720,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 120
+     "v": 116
     },
     {
      "l": "Caldi",
@@ -746,24 +746,24 @@
      ],
      "link": [
       {
-       "t": "72 pt · 201,400",
-       "u": "https://www.tiktok.com/@user1566753826597/video/7718032764074855710"
+       "t": "71 pt · 104,800",
+       "u": "https://www.tiktok.com/@calmora864/video/7716389373498969375"
       },
       {
-       "t": "69 pt · 574,300",
-       "u": "https://www.tiktok.com/@pawsmore.co/video/7713477003730488589"
+       "t": "65 pt · 3,730,909",
+       "u": "https://www.instagram.com/p/Dgx5IFqt88Z/"
       },
       {
-       "t": "69 pt · 768,300",
-       "u": "https://www.tiktok.com/@atv_mechdi/video/7716902175729044739"
+       "t": "60 pt · 1,300,000",
+       "u": "https://www.tiktok.com/@jessicamomlifee/video/7580945644601249038"
       },
       {
-       "t": "66 pt · 644,100",
-       "u": "https://www.tiktok.com/@smokycat25/video/7700309738050899222"
+       "t": "51 pt · 5,100,000",
+       "u": "https://www.tiktok.com/@jltrendyfinds2.0/video/7499573556955811074"
       },
       {
-       "t": "62 pt · 1,200,000",
-       "u": "https://www.tiktok.com/@lunothescott/video/7645070171370966302"
+       "t": "50 pt · 190,400",
+       "u": "https://www.tiktok.com/@crileal3/video/7714272075644407054"
       }
      ]
     },
@@ -773,9 +773,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -785,8 +785,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #catproducts, #dogproducts: 30",
-      "Instagram #tiktokmademebuyit: 15"
+      "TikTok #gymgadgets, #babyproducts: 30",
+      "Instagram #amazonfinds: 11"
      ],
      "link": []
     },
@@ -796,12 +796,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#musthaves · +1463500% · broad",
-      "#bestamazonfinds · +62400% · nicchia",
-      "#prodottigeniali · +27520% · nicchia",
-      "#christmasgifts · +14072% · nicchia",
-      "#catmom · +5959% · nicchia",
-      "#charger · +5024% · nicchia"
+      "#newtech · +0% · nicchia",
+      "#coolfinds · +0% · nicchia",
+      "#monitor · +0% · nicchia",
+      "#wfh · +0% · nicchia",
+      "#gifttags · -4% · broad",
+      "#labelmaker · -4% · broad"
      ],
      "link": []
     },
@@ -838,13 +838,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-12T22:42",
+     "t": "2026-12-13T02:34",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 46: 120 video letti, 1 caldi — il top: Comment “GIFT” if you need this!!🤣🐶 #gif",
-     "link": "https://www.tiktok.com/@user1566753826597/video/7718032764074855710"
+     "testo": "Radar giro 47: 116 video letti, 1 caldi — il top: If your little one is struggling with te",
+     "link": "https://www.tiktok.com/@calmora864/video/7716389373498969375"
     },
     {
      "t": "2026-12-12T08:03",
@@ -1732,7 +1732,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "0 reel usciti in 7 giorni, 69 turni non andati",
+      "0 reel usciti in 7 giorni, 70 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
