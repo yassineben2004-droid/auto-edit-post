@@ -699,6 +699,10 @@
       "audio_id": null,
       "audio_file": "",
       "ora": "2026-12-13T10:47+01:00"
+    },
+    "2026-12-13 13:30": {
+      "esito": "mancato",
+      "motivo": "nessuna esecuzione in tempo"
     }
   },
   "usati": [
