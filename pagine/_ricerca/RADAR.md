@@ -1,24 +1,24 @@
-# Radar prodotti — giro 50, 13/12 15:04 UTC
-120 video letti, 31 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 51, 13/12 21:01 UTC
+120 video letti, 21 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 67 | 1,600,000 | 12,504 | Apify TikTok | 🔗 Comment “SINK” or check the link in my bio to get yours ✨ This littl | https://www.tiktok.com/@anisfavoritefinds/video/7714146909799140621 |
-| 66 | 38,500 | 633 | Apify TikTok | LIBRO 📚 DISPONIBILE SU AMAZON 🛒 LINK IN BIO 👇 E POI C’È IL KARMA 🌟 #ka | https://www.tiktok.com/@liav.sharm/video/7716862687111646503 |
-| 54 | 28,700 | 1,834 | Apify TikTok | #italia #amazon #corriere #dtc2 #pisa | https://www.tiktok.com/@fraxnxx31/video/7718411349583351073 |
-| 53 | 72,011,883 | 167,340 | Apify Instagram | Caution- Never put your hand in the water when switch is on ❌ I think  | https://www.instagram.com/p/DewrBEpNlmt/ |
-| 52 | 271 | 10 | Apify TikTok | POV: You finally found something that actually makes life easier 👀🔥 🛒  | https://www.tiktok.com/@purrplaypets/video/7718008980932447518 |
-| 51 | 972,600 | 3,174 | Apify TikTok | "Whisk Wiper" Amazon Product, "Link in Bio 🔗 #amazonkitchenfinds #kitc | https://www.tiktok.com/@dailymusthaves46/video/7705790452665978142 |
-| 41 | 390,500 | 357 | Apify TikTok | Amazon kitchen find. 🔗 in. B I O #amazonfinds #amazonkitchen #amazonfa | https://www.tiktok.com/@simplywithjulia/video/7660732289881525534 |
-| 40 | 558,100 | 3,289 | Apify TikTok | #zorilo #kitchenhacks | https://www.tiktok.com/@xbus2603063309/video/7712295157395148063 |
-| 40 | 32,800 | 223 | Apify TikTok |  | https://www.tiktok.com/@maressa_mark/video/7713324552935181586 |
-| 40 | 2,116 | 490 | Apify TikTok | 📖 Watch Me Rise di Sofia Augliera solo su Amazon. Posso affrontare qua | https://www.tiktok.com/@sofia_augliera/video/7718718041466359073 |
-| 39 | 17,700 | 767 | Apify TikTok | Best Amazon Finds of November⭐️⭐️⭐️ LINK IN BIO FOR ALL PRODUCTS OR CO | https://www.tiktok.com/@cool.stuff.buys/video/7718183538826267934 |
-| 38 | 1,103 | 420 | Apify TikTok | Glass skin routine con @medicube Italia tutti i prodotti sono su Amazo | https://www.tiktok.com/@alessiacorsale3/video/7718756450427866407 |
-| 36 | 4,940 | 300 | Apify TikTok | Supapa lui Ighina #cutremur #pamant #energie #2027 #sofia | https://www.tiktok.com/@fonsmater/video/7718387485511912737 |
-| 35 | 222,100 | 310 | Apify TikTok | link della tastiera: https://www.amazon.it/dp/B0GX65V25J?th=1 finalmen | https://www.tiktok.com/@kristalalessii/video/7683437392006499616 |
-| 32 | 1,970 | 414 | Apify TikTok | ADV / 6 idee regalo Amazon geniali 🎁✨ Link nella bio 🔗 #amazon #amazon | https://www.tiktok.com/@trovarella/video/7718707714657914134 |
+| 63 | 10,400,000 | 6,501 | Apify TikTok | best puppy gadgets 🐶🐾 #dog #puppy #puppytiktok #dogowner #explorepage | https://www.tiktok.com/@the_hayeks/video/7627961929604140301 |
+| 57 | 1,000,000 | 424 | Apify TikTok | 10 Things I Got to Spoil My PETS 👌 #amazonfinds #pets #pet #dogsofttik | https://www.tiktok.com/@thesamfindz/video/7575234019479112968 |
+| 55 | 3,400,000 | 5,013 | Apify TikTok | #dealsforyoudays #petbathbrush #spotlightfinds #tiktokshop #petaccesso | https://www.tiktok.com/@kong1239888/video/7685759496655736078 |
+| 46 | 9,150 | 205 | Apify TikTok | "Wait... a squirrel projector for your dog?! This collar turns playtim | https://www.tiktok.com/@richard.allen6601/video/7717547997822831902 |
+| 44 | 1,688 | 8 | Apify TikTok | 🐶💦 One Bottle, Three Essentials! 🐾 Keep your furry friend happy on eve | https://www.tiktok.com/@getcastnova/video/7709911979837738262 |
+| 42 | 39,100 | 228 | Apify TikTok | #dogmom #doglover #dogsoftiktok #dogtoys #tiktokshopblackfriday | https://www.tiktok.com/@duskshore1/video/7712322249772010782 |
+| 41 | 338,300 | 102 | Apify TikTok | Amazon Dog Essentials Finds ✨ This video is being shared for promotion | https://www.tiktok.com/@bk_owner/video/7504356158983900438 |
+| 40 | 56,400 | 731 | Apify TikTok | #crochetersoftiktok #crochetgift #yarnspinning #crochettools #crochetg | https://www.tiktok.com/@zgyarnstudio34/video/7716328809523334431 |
+| 40 | 265,600 | 792 | Apify TikTok | Super smart crochet hook😍🧶🤌🏼👀#crochet #crochetersoftiktok #viral #fyp  | https://www.tiktok.com/@everythingcrochetstore/video/7704423053979176205 |
+| 40 | 644,900 | 289 | Apify TikTok | 1. Electric Yarn Spinner 🎁 2. Yarn Holder 🧶 3. Valari Pillow 💤 4. Furl | https://www.tiktok.com/@kristinpolk/video/7584199151940816158 |
+| 40 | 341,100 | 2,043 | Apify TikTok | He was always cold, even inside the house 🥺🐶 #italiangreyhound #iggyli | https://www.tiktok.com/@purrnook5/video/7712525516242177311 |
+| 40 | 3,083 | 34 | Apify TikTok | 🐱 WAIT… THERE ARE FISH ON THE FLOOR?! 🐟 Watch your cat go wild chasing | https://www.tiktok.com/@chrngcc/video/7715743798797683999 |
+| 40 | 4,600,000 | 22,512 | Apify TikTok | Get yours with the link in my bio! Dog moms, does your pup stop at the | https://www.tiktok.com/@rain.pup2/video/7710818311180684574 |
+| 35 | 21,600 | 134 | Apify TikTok | 🐑🧶 YOUR YARN DESERVES A CUTER HOME!Tired of yarn rolling around your c | https://www.tiktok.com/@325cz321/video/7712763069461466381 |
+| 30 | 0 | 0 | Apify Instagram | Comment “Baby” if you’d like the link!! #tiktokmademebuyit #giftideas  | https://www.instagram.com/p/DghHdk9RynX/ |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
@@ -33,5 +33,5 @@
 | #cleaningtips | 12,504 | 455% | nicchia |
 | #smarthome | 7,189 | 393% | nicchia |
 | #amazonfinds2026 | 1,939 | 280% | nicchia |
+| #spotlightfinds | 5,013 | 251% | nicchia |
 | #amazonkitchenfinds | 3,174 | 242% | nicchia |
-| #5minuteplus | 2,818 | 178% | nicchia |
