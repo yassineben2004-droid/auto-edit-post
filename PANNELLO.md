@@ -1,18 +1,18 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 13/12/2026 11:03
+Aggiornato: 13/12/2026 12:48
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 12:45 | 12-13 08:15 ⚠ mancato | 9 pubblicati, 19 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 12:45 | 12-13 10:45 ⚠ coda_vuota | 2 pubblicati, 68 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 12:45 | 12-13 10:45 ⚠ coda_vuota | 12 pubblicati, 58 saltati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 18:30 | 12-13 12:45 ⚠ coda_vuota | 8 pubblicati, 20 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 14:00 | 12-13 12:45 ⚠ coda_vuota | 1 pubblicati, 69 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 14:00 | 12-13 12:45 ⚠ coda_vuota | 11 pubblicati, 59 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | dom 15:30 | 12-12 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 6 | 1.5 gg | dom 13:30 | 12-13 09:00 ✅ | 26 pubblicati, 17 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 12:45 | 12-13 08:15 ⚠ mancato | 11 pubblicati, 17 saltati |
-| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | dom 11:30 | 12-13 08:00 ⚠ mancato | 0 pubblicati, 69 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | dom 11:30 | 12-13 10:00 ⚠ coda_vuota | 22 pubblicati, 48 saltati |
+| Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 6 | 1.5 gg | dom 13:30 | 12-13 09:00 ✅ | 25 pubblicati, 17 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 18:30 | 12-13 12:45 ⚠ coda_vuota | 10 pubblicati, 18 saltati |
+| PijamaMania | ✅ attiva · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | dom 13:00 | 12-13 09:45 ⚠ mancato | 0 pubblicati, 69 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | dom 13:00 | 12-13 11:30 ⚠ coda_vuota | 21 pubblicati, 49 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -22,7 +22,7 @@ Aggiornato: 13/12/2026 11:03
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (6 video ≈ 1.5 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **PijamaMania** turno 2026-12-13 09:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AP9
+- **PijamaMania** turno 2026-12-13 11:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AtU
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post
