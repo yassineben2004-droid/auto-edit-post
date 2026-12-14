@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-14T00:14",
+ "generato": "2026-12-14T02:21",
  "eventi": [
+  {
+   "t": "2026-12-14T02:21",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 52: 109 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-14T00:13",
    "tipo": "errore",
@@ -16,15 +25,6 @@
    "testo": "Turno 21:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-13T22:01",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 51: 120 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-13T22:00",
@@ -124,14 +124,6 @@
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
    "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
-   "t": "2026-12-13T00:25",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-12T21:05",
@@ -348,6 +340,15 @@
    "link": "https://www.instagram.com/reel/Dgp7KPfC7JY/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-07T14:54",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (donidinatale-00125)",
+   "link": "https://www.instagram.com/reel/DgplSetNOmN/",
+   "piano": "donidinatale",
+   "nome_piano": "Doni di Natale"
   }
  ],
  "piani": [
@@ -574,14 +575,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-13T00:25",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
     }
    ]
   },
@@ -721,7 +714,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 120
+     "v": 109
     },
     {
      "l": "Caldi",
@@ -747,24 +740,24 @@
      ],
      "link": [
       {
-       "t": "63 pt · 10,400,000",
-       "u": "https://www.tiktok.com/@the_hayeks/video/7627961929604140301"
+       "t": "62 pt · 8,000,000",
+       "u": "https://www.tiktok.com/@xo_official.uk/video/7702398492299349270"
       },
       {
-       "t": "57 pt · 1,000,000",
-       "u": "https://www.tiktok.com/@thesamfindz/video/7575234019479112968"
+       "t": "61 pt · 20,900,000",
+       "u": "https://www.tiktok.com/@hqucqun021/video/7665659698279943437"
       },
       {
-       "t": "55 pt · 3,400,000",
-       "u": "https://www.tiktok.com/@kong1239888/video/7685759496655736078"
+       "t": "59 pt · 85,789,625",
+       "u": "https://www.instagram.com/p/Dd4ihdyiVVh/"
       },
       {
-       "t": "46 pt · 9,150",
-       "u": "https://www.tiktok.com/@richard.allen6601/video/7717547997822831902"
+       "t": "54 pt · 231,000",
+       "u": "https://www.tiktok.com/@josh.blueprint7/video/7710284028414315790"
       },
       {
-       "t": "44 pt · 1,688",
-       "u": "https://www.tiktok.com/@getcastnova/video/7709911979837738262"
+       "t": "54 pt · 7,100,000",
+       "u": "https://www.tiktok.com/@user1970345639876/video/7646217623536979230"
       }
      ]
     },
@@ -774,9 +767,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@mycozysharkblanket: 25 video",
+      "@sharkblankieshop: 15 video",
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -786,8 +779,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #petgadgets, #crochettools: 30",
-      "Instagram #tiktokmademebuyit: 15"
+      "TikTok #cargadgets, #campinggadgets: 30",
+      "Instagram #amazonfinds: 14"
      ],
      "link": []
     },
@@ -797,12 +790,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#amazonproducts · +210990% · broad",
-      "#kitchen · +12286% · broad",
-      "#homegadgets · +4421% · nicchia",
-      "#kitchenmusthaves · +3109% · nicchia",
-      "#founditonamazon · +2412% · broad",
-      "#amazonmusthaves · +1194% · broad"
+      "#home · +7003000% · broad",
+      "#phoneholder · +177100% · nicchia",
+      "#productreview · +67400% · nicchia",
+      "#bedroom · +22535% · nicchia",
+      "#couplegoals · +19839% · nicchia",
+      "#amazonusa · +4516% · nicchia"
      ],
      "link": []
     },
@@ -839,12 +832,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-13T22:01",
+     "t": "2026-12-14T02:21",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 51: 120 video letti, 0 caldi",
+     "testo": "Radar giro 52: 109 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1623,12 +1616,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-13T00:25",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:30 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1664,7 +1651,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "0 reel usciti in 7 giorni, 69 turni non andati",
+      "0 reel usciti in 7 giorni, 70 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
