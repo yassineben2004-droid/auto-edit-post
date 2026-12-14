@@ -1,29 +1,26 @@
-# Radar prodotti — giro 56, 14/12 18:03 UTC
-120 video letti, 28 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 57, 14/12 21:03 UTC
+120 video letti, 12 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 58 | 79,200 | 1,205 | Apify TikTok | obviously so many more uses for this thing, but I'll start with making | https://www.tiktok.com/@mikkyruth1/video/7717095459751349517 |
-| 56 | 722,700 | 623 | Apify TikTok | 💕✨Nouveau gadget infirmière ✨💕 Trop pratique pour faire nos soins, les | https://www.tiktok.com/@salomehayat8/video/7656863774091103520 |
-| 46 | 455,200 | 275 | Apify TikTok | Love my little nursing accessories 🎀💌 on a real someone bann my amazon | https://www.tiktok.com/@phoebebodle/video/7624585510266146070 |
-| 44 | 1,100,000 | 300 | Apify TikTok | Nursing Must Haves #1: Nursing Pocket Pouch I started using my pocket  | https://www.tiktok.com/@ciaramelle_/video/7477758876524334379 |
-| 43 | 575,200 | 167 | Apify TikTok | What products you need to start your lashing journey ! Comment what vi | https://www.tiktok.com/@blinksbylola/video/7495142524072332587 |
-| 40 | 2,200,000 | 1,838 | Apify TikTok | So freaking cute!!🥰 #healthcareworker #rn #nurse #badgeholder #digital | https://www.tiktok.com/@tati_rosalie/video/7654595760939437342 |
-| 40 | 141,000 | 2,401 | Apify TikTok | some clips of my nursing equipment & nurse figures <3 i haven't posted | https://www.tiktok.com/@cinnam3w/video/7717359006339091732 |
-| 40 | 2,900,000 | 2,528 | Apify TikTok | DIY lash kit!💕💕 #lashextensions #lashclusters #yiduo #lashes #beautyha | https://www.tiktok.com/@nancyssharing/video/7657472431283653901 |
-| 39 | 3,400,000 | 2,249 | Apify TikTok | ❌ Stop using tissues and sponges to wipe your lash glue! ✔️ Switch to  | https://www.tiktok.com/@moonlashbeauty/video/7634122417408937230 |
-| 38 | 277,500 | 703 | Apify TikTok | #lash #cover | https://www.tiktok.com/@cilune0/video/7701692920079928609 |
-| 37 | 651,100 | 216 | Apify TikTok | I’m seriously obsessed 😍 #tiktokshop #nursesoftiktok #nurseessentials  | https://www.tiktok.com/@nancyygarcia0/video/7527117696551505183 |
-| 34 | 10,100 | 5 | Apify TikTok | ✨ Detachable Nursing Tray – Make Care Easy & Quick!#sishubanghu #organ | https://www.tiktok.com/@nursehelperstorage/video/7597228116464962871 |
-| 34 | 9,670 | 19 | Apify TikTok | Everything I brought as a beginner lash tech SHEIN EDITION ☁️ #lashtec | https://www.tiktok.com/@lashelle.uk/video/7695858544620440864 |
-| 33 | 327,000 | 134 | Apify TikTok | You can find all these products on chiclashesla.com Lash Kits availabl | https://www.tiktok.com/@chiclashesla/video/7569119738727763231 |
-| 32 | 939,100 | 873 | Apify TikTok | Every nurse desperately needs the last item #nursesoftiktok #nurselife | https://www.tiktok.com/@nurse.alexrn/video/7662186705897655583 |
+| 75 | 2,700,000 | 22,196 | Apify TikTok | #tiktokshop #tiktokmademebuyit #fyp | https://www.tiktok.com/@smd_leah1/video/7714879631085686029 |
+| 66 | 3,400,000 | 3,084 | Apify TikTok | Your home deserves these Amazon upgrades 💕 🔗🔗 in my Storefront. #creat | https://www.tiktok.com/@gaketing/video/7660585647886896398 |
+| 65 | 6,600,000 | 7,628 | Apify TikTok | my favorite iron steam, get yours now "Shop link in bio" #fyp AURINKO  | https://www.tiktok.com/@lumii.us/video/7675140606477339934 |
+| 63 | 2,800,000 | 1,034 | Apify TikTok | 10 things you need from Amazon SMALL SPACE Edition. Linked in my Amazo | https://www.tiktok.com/@sarah.colussi/video/7550315841238191361 |
+| 63 | 250,900 | 1,051 | Apify TikTok | link in our bio to all these finds🙂‍↕️ #homedecor #amazonfinds #amazon | https://www.tiktok.com/@444leafhome/video/7709571412335496461 |
+| 52 | 1,900,000 | 983 | Apify TikTok | Small Amazon home finds that make a big difference. #amazonhomefinds # | https://www.tiktok.com/@lifeupgradefinds24/video/7605616191796727070 |
+| 47 | 909,000 | 504 | Apify TikTok | Best product 2026 #tiktokmademebuyit #viralproducts #amazonfinds #bath | https://www.tiktok.com/@elvarel.store/video/7614611657121271060 |
+| 40 | 3,200,000 | 11,434 | Apify TikTok | This wireless electric lunch box has saved me so much money, I can hea | https://www.tiktok.com/@dfdg.14/video/7707571986150493470 |
+| 40 | 264,800 | 346 | Apify TikTok | 🎁 The Most Annoying Gift Ever! 😂 This 10-layer reusable prank gift box | https://www.tiktok.com/@slatkastore/video/7681130073549851925 |
+| 39 | 50,035,813 | 6,180 | Apify Instagram | Best renter hack! 🔐 link in bio… #lifehack #lock #diy #smart #home #am | https://www.instagram.com/p/CegwAjAKi2-/ |
+| 33 | 1,300,000 | 827 | Apify TikTok | Some solid finds 🤘🏼 #amazonfinds #desksetup #gamingsetup #techtok #tec | https://www.tiktok.com/@justinunboxed/video/7630204994284784910 |
+| 23 | 384,600 | 258 | Apify TikTok | Number 7 is worth every penny 😮‍💨🃏 #amazonfinds #amazonmusthaves #home | https://www.tiktok.com/@devdoesreviews/video/7635714879713709334 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #home | 78,375 | 7837400% | broad |
+| #home | 84,555 | 8455400% | broad |
 | #tiktokshopfinds | 79,194 | 879833% | broad |
 | #satisfying | 3,444 | 344300% | nicchia |
 | #phoneholder | 21,264 | 177100% | nicchia |
@@ -31,7 +28,7 @@
 | #productreview | 675 | 67400% | nicchia |
 | #petessentials | 4,884 | 60950% | nicchia |
 | #doglovers | 4,884 | 60950% | nicchia |
+| #bedroom | 34,247 | 27519% | nicchia |
 | #trend | 720 | 23900% | nicchia |
-| #bedroom | 28,067 | 22535% | nicchia |
-| #couplegoals | 28,255 | 19939% | nicchia |
+| #couplegoals | 28,302 | 19972% | nicchia |
 | #kitchenhack | 39,369 | 16035% | nicchia |
