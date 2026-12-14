@@ -1,14 +1,46 @@
 {
- "generato": "2026-12-14T02:21",
+ "generato": "2026-12-14T08:10",
  "eventi": [
   {
-   "t": "2026-12-14T02:21",
+   "t": "2026-12-14T08:08",
    "tipo": "analisi",
    "agente": "Radar",
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 52: 109 video letti, 0 caldi",
-   "link": null
+   "testo": "Radar giro 53: 119 video letti, 1 caldi — il top: Black Friday LIMITED-TIME MEGA SALE!!! 🔥",
+   "link": "https://www.tiktok.com/@txchigoo3/video/7709903807978769694"
+  },
+  {
+   "t": "2026-12-14T08:03",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
+  },
+  {
+   "t": "2026-12-14T08:02",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-14T07:03",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 22 prodotti: 6 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-14T07:03",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-14T00:13",
@@ -92,38 +124,6 @@
    "link": "https://www.instagram.com/reel/Dg4l14VTYBz/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-13T08:03",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
-  },
-  {
-   "t": "2026-12-13T08:02",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-13T07:03",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 22 prodotti: 6 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-13T07:03",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-12T21:05",
@@ -379,7 +379,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 55
+     "v": 54
     },
     {
      "l": "Allarmi",
@@ -495,7 +495,7 @@
       "BottiZero: 6 reel in 7 giorni",
       "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 5 reel in 7 giorni",
-      "Lanella: 21 reel in 7 giorni",
+      "Lanella: 20 reel in 7 giorni",
       "Luce di Fede: 8 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
       "PopDisegno: 14 reel in 7 giorni"
@@ -504,6 +504,22 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-14T08:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
+    {
+     "t": "2026-12-14T07:03",
+     "tipo": "errore",
+     "agente": "Agente Ad Library",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Ad Library: permesso Meta mancante"
+    },
     {
      "t": "2026-12-14T00:13",
      "tipo": "errore",
@@ -559,22 +575,6 @@
      "testo": "Turno 09:45 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-13T08:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:00 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-13T07:03",
-     "tipo": "errore",
-     "agente": "Agente Ad Library",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Ad Library: permesso Meta mancante"
     }
    ]
   },
@@ -714,11 +714,11 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 109
+     "v": 119
     },
     {
      "l": "Caldi",
-     "v": 0
+     "v": 1
     },
     {
      "l": "Trend",
@@ -740,24 +740,24 @@
      ],
      "link": [
       {
-       "t": "62 pt · 8,000,000",
-       "u": "https://www.tiktok.com/@xo_official.uk/video/7702398492299349270"
+       "t": "70 pt · 10,600,000",
+       "u": "https://www.tiktok.com/@txchigoo3/video/7709903807978769694"
       },
       {
-       "t": "61 pt · 20,900,000",
-       "u": "https://www.tiktok.com/@hqucqun021/video/7665659698279943437"
+       "t": "67 pt · 174,900",
+       "u": "https://www.tiktok.com/@wuaymiy/video/7716179430346984717"
       },
       {
-       "t": "59 pt · 85,789,625",
-       "u": "https://www.instagram.com/p/Dd4ihdyiVVh/"
+       "t": "66 pt · 427,600",
+       "u": "https://www.tiktok.com/@wuaymiy/video/7716158029091196173"
       },
       {
-       "t": "54 pt · 231,000",
-       "u": "https://www.tiktok.com/@josh.blueprint7/video/7710284028414315790"
+       "t": "63 pt · 5,700,000",
+       "u": "https://www.tiktok.com/@senpeo.shop/video/7707873663030201614"
       },
       {
-       "t": "54 pt · 7,100,000",
-       "u": "https://www.tiktok.com/@user1970345639876/video/7646217623536979230"
+       "t": "61 pt · 366,900",
+       "u": "https://www.tiktok.com/@sswdg93/video/7715736210366303501"
       }
      ]
     },
@@ -767,9 +767,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 15 video",
-      "@sheldonandgeorgie: 25 video"
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -779,8 +779,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #cargadgets, #campinggadgets: 30",
-      "Instagram #amazonfinds: 14"
+      "TikTok #viralproducts, #tiktokshopfinds: 30",
+      "Instagram #founditonamazon: 14"
      ],
      "link": []
     },
@@ -791,11 +791,11 @@
      "stato": "verde",
      "righe": [
       "#home · +7003000% · broad",
+      "#tiktokshopfinds · +871844% · broad",
       "#phoneholder · +177100% · nicchia",
       "#productreview · +67400% · nicchia",
-      "#bedroom · +22535% · nicchia",
-      "#couplegoals · +19839% · nicchia",
-      "#amazonusa · +4516% · nicchia"
+      "#giftideas · +63678% · nicchia",
+      "#trend · +23900% · nicchia"
      ],
      "link": []
     },
@@ -815,7 +815,7 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-13 08:03"
+      "Niente sopra la media · aggiornato 2026-12-14 08:03"
      ],
      "link": []
     },
@@ -832,16 +832,16 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-14T02:21",
+     "t": "2026-12-14T08:08",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 52: 109 video letti, 0 caldi",
-     "link": null
+     "testo": "Radar giro 53: 119 video letti, 1 caldi — il top: Black Friday LIMITED-TIME MEGA SALE!!! 🔥",
+     "link": "https://www.tiktok.com/@txchigoo3/video/7709903807978769694"
     },
     {
-     "t": "2026-12-13T08:03",
+     "t": "2026-12-14T08:03",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
@@ -849,7 +849,7 @@
      "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
     },
     {
-     "t": "2026-12-13T07:03",
+     "t": "2026-12-14T07:03",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -896,14 +896,14 @@
       "🪦 Soleo · Turno · 20 reel",
       "🪦 Doni di Natale · Stampa · 15 reel",
       "🪦 Doni di Natale · Natale · 26 reel",
-      "🪦 Luce di Fede · Amen · 38 reel",
+      "🪦 Luce di Fede · Amen · 36 reel",
       "🪦 PopDisegno · Disegna · 51 reel",
       "🧪 Soleo · Piedi · 11 reel",
       "🧪 Soleo · Ciabatte · 9 reel",
       "🧪 Doni di Natale · Babbo · 10 reel",
       "🧪 Doni di Natale · Fuoco · 11 reel",
       "🧪 Insegnia · 12_ · 1 reel",
-      "🧪 Lanella · Pecora · 55 reel"
+      "🧪 Lanella · Pecora · 58 reel"
      ],
      "link": []
     },
@@ -913,7 +913,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-13 07:03",
+      "Aggiornate 2026-12-14 07:03",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -921,7 +921,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-13T07:03",
+     "t": "2026-12-14T07:03",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
@@ -1383,7 +1383,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 21
+     "v": 20
     }
    ],
    "agenti": [
@@ -1401,7 +1401,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "21 reel usciti in 7 giorni, 18 turni non andati",
+      "20 reel usciti in 7 giorni, 18 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1416,7 +1416,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Pecora: In test · 55 reel, 0 outlier, 20 commenti-parola"
+      "Pecora: In test · 58 reel, 0 outlier, 20 commenti-parola"
      ]
     },
     {
@@ -1545,7 +1545,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Amen: Kill · 38 reel, 0 outlier, 5 commenti-parola"
+      "Amen: Kill · 36 reel, 0 outlier, 5 commenti-parola"
      ]
     },
     {
@@ -1569,6 +1569,12 @@
     "Pubblicazione bloccata: permesso Meta mancante"
    ],
    "eventi": [
+    {
+     "t": "2026-12-14T08:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:00 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-14T00:13",
      "tipo": "errore",
@@ -1610,12 +1616,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 09:45 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-13T08:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1651,7 +1651,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "0 reel usciti in 7 giorni, 70 turni non andati",
+      "0 reel usciti in 7 giorni, 69 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
@@ -1663,9 +1663,9 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Squalo: Senza numeri · 22 reel, 0 outlier, 0 commenti-parola",
-      "Girly: Senza numeri · 15 reel, 0 outlier, 0 commenti-parola",
+      "Squalo: Senza numeri · 19 reel, 0 outlier, 0 commenti-parola",
       "Rana: Senza numeri · 3 reel, 0 outlier, 0 commenti-parola",
+      "Girly: Senza numeri · 8 reel, 0 outlier, 0 commenti-parola",
       "Drago: Senza numeri · 2 reel, 0 outlier, 0 commenti-parola",
       "Tartaruga: Senza numeri · 3 reel, 0 outlier, 0 commenti-parola",
       "Pinguino: Senza numeri · 2 reel, 0 outlier, 0 commenti-parola",

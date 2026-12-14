@@ -5273,6 +5273,14 @@
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ANw_aq3Lprp2Ivf193A30YH\"}",
         "temporaneo": true
       }
+    ],
+    "2026-12-14 08:00": [
+      {
+        "quando": "2026-12-14T08:02+01:00",
+        "video": "pijamamania-00200",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AGGiYIC3PXG1GdYJ_OiAUEn\"}",
+        "temporaneo": true
+      }
     ]
   },
   "audio_usati": [

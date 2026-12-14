@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T07:03",
+ "aggiornato": "2026-12-14T07:03",
  "prodotti": [
   {
    "pagina": "ciabattepazze",
@@ -37,7 +37,7 @@
     "crx"
    ],
    "verdetto": "kill",
-   "giorni_test": 12,
+   "giorni_test": 13,
    "mancano_al_kill": 0
   },
   {
@@ -75,7 +75,7 @@
     "itx"
    ],
    "verdetto": "kill",
-   "giorni_test": 11,
+   "giorni_test": 12,
    "mancano_al_kill": 0
   },
   {
@@ -113,7 +113,7 @@
     "stampz"
    ],
    "verdetto": "kill",
-   "giorni_test": 12,
+   "giorni_test": 13,
    "mancano_al_kill": 0
   },
   {
@@ -152,7 +152,7 @@
     "dnz"
    ],
    "verdetto": "kill",
-   "giorni_test": 12,
+   "giorni_test": 13,
    "mancano_al_kill": 0
   },
   {
@@ -160,7 +160,7 @@
    "nome_pagina": "Luce di Fede",
    "prodotto": "AMEN",
    "sito": "lucedifede.it",
-   "reel": 38,
+   "reel": 36,
    "metrica": "like",
    "mediana": 10,
    "outlier": 0,
@@ -186,7 +186,6 @@
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
-    "lf",
     "lfk",
     "lfx"
    ],
@@ -229,7 +228,7 @@
     "pdn"
    ],
    "verdetto": "kill",
-   "giorni_test": 9,
+   "giorni_test": 10,
    "mancano_al_kill": 0
   },
   {
@@ -267,7 +266,7 @@
     "msx"
    ],
    "verdetto": "continua",
-   "giorni_test": 12,
+   "giorni_test": 13,
    "mancano_al_kill": 4
   },
   {
@@ -305,7 +304,7 @@
     "cpx"
    ],
    "verdetto": "continua",
-   "giorni_test": 10,
+   "giorni_test": 11,
    "mancano_al_kill": 6
   },
   {
@@ -343,7 +342,7 @@
     "ribz"
    ],
    "verdetto": "continua",
-   "giorni_test": 10,
+   "giorni_test": 11,
    "mancano_al_kill": 5
   },
   {
@@ -381,7 +380,7 @@
     "emz"
    ],
    "verdetto": "continua",
-   "giorni_test": 9,
+   "giorni_test": 10,
    "mancano_al_kill": 4
   },
   {
@@ -408,7 +407,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 21,
+   "giorni_test": 22,
    "mancano_al_kill": 14
   },
   {
@@ -416,7 +415,7 @@
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 55,
+   "reel": 58,
    "metrica": "like",
    "mediana": 1,
    "outlier": 0,
@@ -438,14 +437,14 @@
     }
    ],
    "cta": 20,
-   "cta_7g": 8,
+   "cta_7g": 0,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
     "ln"
    ],
    "verdetto": "continua",
-   "giorni_test": 9,
+   "giorni_test": 10,
    "mancano_al_kill": 0
   },
   {
@@ -471,25 +470,7 @@
    "nome_pagina": "PijamaMania",
    "prodotto": "SQUALO",
    "sito": "pijamamania.it",
-   "reel": 22,
-   "metrica": "—",
-   "mediana": 0,
-   "outlier": 0,
-   "migliori": [],
-   "cta": 0,
-   "cta_7g": 0,
-   "views_7g": 0,
-   "views_max": 0,
-   "prefissi": [],
-   "verdetto": "dati_mancanti",
-   "mancano_al_kill": 0
-  },
-  {
-   "pagina": "pijamamania",
-   "nome_pagina": "PijamaMania",
-   "prodotto": "GIRLY",
-   "sito": "pijamamania.it",
-   "reel": 15,
+   "reel": 19,
    "metrica": "—",
    "mediana": 0,
    "outlier": 0,
@@ -508,6 +489,24 @@
    "prodotto": "RANA",
    "sito": "pijamamania.it",
    "reel": 3,
+   "metrica": "—",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [],
+   "verdetto": "dati_mancanti",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "pijamamania",
+   "nome_pagina": "PijamaMania",
+   "prodotto": "GIRLY",
+   "sito": "pijamamania.it",
+   "reel": 8,
    "metrica": "—",
    "mediana": 0,
    "outlier": 0,

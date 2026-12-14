@@ -1,4 +1,4 @@
-# Statistiche reel — 13/12/2026 07:03 (ultimi 14 giorni)
+# Statistiche reel — 14/12/2026 07:03 (ultimi 14 giorni)
 
 
 ## BottiZero — 34 reel (parola CTA: quella di ogni caption)
@@ -170,7 +170,7 @@
 | ribz04_vicini.mp4 | 12-07 12:45 |  | 0 | 0 | 0 |  | Dfv1Hs6umL4.m4a |
 | ribz05_deciso.mp4 | 12-07 14:00 |  | 1 | 0 | 0 |  | DfxwXrQpgSh.m4a |
 
-## Lanella — 55 reel (parola CTA: quella di ogni caption)
+## Lanella — 58 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
@@ -229,13 +229,14 @@
 | ln52_ti_serviva_da_sempre.mp4 | 12-12 13:30 |  | 0 | 0 | 0 |  | - |
 | ln50_pov_scartato_regalo.mp4 | 12-12 18:00 |  | 0 | 0 | 0 |  | - |
 | ln56_pensiero_chi_crea.mp4 | 12-12 21:00 |  | 1 | 0 | 0 |  | - |
+| ln41_regalo_sorella.mp4 | 12-13 09:00 |  | 0 | 0 | 0 |  | - |
+| ln55_senza_impazzire.mp4 | 12-13 18:00 |  | 0 | 0 | 0 |  | - |
+| ln47_regalo_spopola.mp4 | 12-13 21:00 |  | 1 | 0 | 0 |  | - |
 
-## Luce di Fede — 38 reel (parola CTA: quella di ogni caption)
+## Luce di Fede — 36 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| lf62_scaletta_valeva.mp4 | 11-29 08:15 |  | 1 | 0 | 0 |  | tt_7366328334118096133_b |
-| lf63_manda_mamma.mp4 | 11-29 12:45 |  | 7 | 0 | 0 |  | Dfs2ZdTMnGw.m4a |
 | lfx07_tre_due_uno.mp4 | 11-30 08:15 |  | 13 | 0 | 0 |  | Dfv1Hs6umL4.m4a |
 | lfx26_regalo_l_ha.mp4 | 11-30 12:45 |  | 6 | 0 | 0 |  | Det5jkoxU4q.m4a |
 | lfx15_1_10_quanto.mp4 | 11-30 18:30 |  | 15 | 0 | 0 |  | DeZxXLPiEUV.m4a |
@@ -273,20 +274,10 @@
 | lfk05_regalo.mp4 | 12-08 18:30 |  | 12 | 0 | 0 |  | DfVk91wsXyg.m4a |
 | lfk06_momento_luce.mp4 | 12-08 21:00 |  | 10 | 0 | 0 |  | De9mXGYxfUc.m4a |
 
-## PijamaMania — 50 reel (parola CTA: quella di ogni caption)
+## PijamaMania — 40 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| sq07g_riscaldamento.mp4 | 11-29 08:00 |  |  |  |  |  | tt_7269010267881688362_c |
-| bg22c_aspetta.mp4 | 11-29 09:45 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| sq08g_secret_santa.mp4 | 11-29 11:30 |  |  |  |  |  | DfxfzLtKSwL.m4a |
-| bg20d_voto.mp4 | 11-29 13:00 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| sqh12_tagga_amico.mp4 | 11-29 14:45 |  |  |  |  |  | De4UoomsP0B.m4a |
-| bg21d_esiste.mp4 | 11-29 16:30 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| bg22d_regalo_lei.mp4 | 11-29 18:00 |  |  |  |  |  | tt_7366328334118096133_b |
-| bg20e_lista.mp4 | 11-29 19:30 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| bg21e_manda.mp4 | 11-29 21:00 |  |  |  |  |  | tt_7268720844577262894_c |
-| bg22e_pov.mp4 | 11-29 22:30 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
 | sqk05_secret_santa.mp4 | 11-30 08:00 |  |  |  |  |  | De2HYYvqdNK.m4a |
 | ranax03_natale_rana_chi.mp4 | 11-30 09:45 |  |  |  |  |  | De-DMbQPfLZ.m4a |
 | sqk01_faccia_regalo.mp4 | 11-30 11:30 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
@@ -385,9 +376,9 @@
 | pd07_super_veloce.mp4 | 12-08 13:00 |  | 0 | 0 | 0 |  | DgVc1TWpjHc.m4a |
 
 ## Errori Meta (primi)
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A_CsnW
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "Alqy85
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "Aaq_71
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AWR0L4
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A88rEG
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A8835U
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "Ab27p5
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AqJB7s
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A0z3g_
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "ATqM4U
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A6yEkD
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "Awux52

@@ -1,37 +1,37 @@
-# Radar prodotti — giro 52, 14/12 01:21 UTC
-109 video letti, 26 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 53, 14/12 07:08 UTC
+119 video letti, 27 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 62 | 8,000,000 | 21,264 | Apify TikTok | FOV: You Finally Bought a Phone Holder That Doesn’t Suck. #phoneholder | https://www.tiktok.com/@xo_official.uk/video/7702398492299349270 |
-| 61 | 20,900,000 | 20,572 | Apify TikTok | No more hand-drying your car! With this cordless blower, drying your r | https://www.tiktok.com/@hqucqun021/video/7665659698279943437 |
-| 59 | 85,789,625 | 146,325 | Apify Instagram | Laundry room setup 🧺🤎✨ Comment « LINK » to receive the product links v | https://www.instagram.com/p/Dd4ihdyiVVh/ |
-| 54 | 231,000 | 1,064 | Apify TikTok | That "beep, beep, beep" gets old real fast. #CarLife #CarAccessories # | https://www.tiktok.com/@josh.blueprint7/video/7710284028414315790 |
-| 54 | 7,100,000 | 5,365 | Apify TikTok | #car #cargadget #us #carsupplies | https://www.tiktok.com/@user1970345639876/video/7646217623536979230 |
-| 54 | 5,447,466 | 70,031 | Apify Instagram | Amazon finds ✨ Link in bio #decor #home #kitchen #vegetables #inspirat | https://www.instagram.com/p/DgoQ4_WoB3W/ |
-| 47 | 1,700,000 | 870 | Apify TikTok | Car seat hooks 🤯 #carseat #carseatheadrest #cargadgets #musthavegadget | https://www.tiktok.com/@cmarie_19/video/7603904442697633054 |
-| 47 | 19,820,276 | 50,012 | Apify Instagram | From home repairs to workshop projects, this heavy-duty claw hammer wi | https://www.instagram.com/p/De70uzwutFn/ |
-| 47 | 197,866,106 | 28,067 | Apify Instagram | World's most comfortable beds? ❤️ . . #bedroominspo #bedroom #couplego | https://www.instagram.com/p/Codv5v_v5bw/ |
-| 40 | 461,900 | 640 | Apify TikTok | A few things I always keep in my car. 🚗 Added everything to my Amazon  | https://www.tiktok.com/@brandonbalfourr/video/7683337041492479240 |
-| 40 | 145,100 | 1,070 | Apify TikTok | Shoulder season camping hack 🏕 🥶 The ground pulls heat out of you all  | https://www.tiktok.com/@campedouttwo/video/7713976118486813970 |
-| 36 | 362,200 | 1,555 | Apify TikTok | The Rock Tamers Traction Crate is a 2-in-1 storage and recovery system | https://www.tiktok.com/@gadgetglimpse/video/7709454513786195231 |
-| 36 | 0 | 0 | Apify Instagram | Turn every pour into a mess-free moment! This sleek stainless steel sa | https://www.instagram.com/p/DgxGmJGyjU0/ |
-| 36 | 3,963,447 | 6,053 | Apify Instagram | ✨ Finally, an under-sink space that actually stays organized! 🧼🧺 #Home | https://www.instagram.com/p/Ddb5rvfx2_9/ |
-| 35 | 50,700 | 253 | Apify TikTok | genius outdoorsy gifts!!! Items we love and highly recommend #giftguid | https://www.tiktok.com/@theadventureaddicts/video/7711066842235751693 |
+| 70 | 10,600,000 | 46,760 | Apify TikTok | Black Friday LIMITED-TIME MEGA SALE!!! 🔥🔥#TikTokShopFinds #ViralFinds  | https://www.tiktok.com/@txchigoo3/video/7709903807978769694 |
+| 67 | 174,900 | 2,061 | Apify TikTok | Treat yourself this Christmas! 🎄🎁 5 cute leopard prints, stretchy comf | https://www.tiktok.com/@wuaymiy/video/7716179430346984717 |
+| 66 | 427,600 | 5,007 | Apify TikTok | ¡Comodidad y estilo en un solo paquete! 🌸 5 prendas con estampados flo | https://www.tiktok.com/@wuaymiy/video/7716158029091196173 |
+| 63 | 5,700,000 | 21,777 | Apify TikTok | Regret Not Buying Earlier, Ease Nervousness#rings #anxietyrelief #gift | https://www.tiktok.com/@senpeo.shop/video/7707873663030201614 |
+| 61 | 366,900 | 3,827 | Apify TikTok | Thismotionsensorlightseriouslybooststhehappinessathomeitturnso#fyp #fy | https://www.tiktok.com/@sswdg93/video/7715736210366303501 |
+| 60 | 669,100 | 2,131 | Apify TikTok | Tiktok shop $0.01 haul 👀 #haul #free #coupon #tiktokshop #fyp | https://www.tiktok.com/@ft1melly/video/7705663210925395230 |
+| 60 | 8,100,000 | 7,715 | Apify TikTok | He is so lucky I bought this @Bedlore mattress cover‼️😮‍💨 #tiktokshop  | https://www.tiktok.com/@shopwithmatos/video/7663644582508334367 |
+| 55 | 37,300 | 243 | Apify TikTok | This is one of the easiest side hustles out there. #dropshipping #ai # | https://www.tiktok.com/@shannondrops/video/7713292808559283469 |
+| 53 | 395,900 | 2,870 | Apify TikTok | Amiga, este vestido con botas queda precioso #SweaterDress #WinterOutf | https://www.tiktok.com/@.ruruuc47/video/7713964760194223390 |
+| 53 | 107,000 | 441 | Apify TikTok | Let’s help get you this free stuff from the TikTok shop !! Follow my l | https://www.tiktok.com/@cynthh444/video/7709170716133936414 |
+| 52 | 119,100 | 147 | Apify TikTok | #TikTokMadeMeBuyIt#Product Testing#viralproducts#product#lifehack | https://www.tiktok.com/@pkd.xon222/video/7678160334225460511 |
+| 50 | 45,561,305 | 53,264 | Apify Instagram | Which is your favorite? 🤩 Shop these on my Amazon storefront through t | https://www.instagram.com/p/DbcYP9POuoI/ |
+| 49 | 254,400 | 962 | Apify TikTok | so cute and comfy #fypシ #tiktokshopfind #sweatsuit #sweatshirt #sweatp | https://www.tiktok.com/@n.orrah/video/7708108516883451149 |
+| 40 | 243,400 | 8,071 | Apify TikTok | ¡Chicas, necesitan estos básicos en su cajón! 😍 Cinco colores hermosos | https://www.tiktok.com/@wuaymiy9/video/7718202510107888910 |
+| 40 | 1,020 | 91 | Apify TikTok | 3 winning dropshipping products will go viral in 2027. If you are doin | https://www.tiktok.com/@dailyfulfillsource/video/7718786271354621215 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
 | #home | 70,031 | 7003000% | broad |
+| #tiktokshopfinds | 78,475 | 871844% | broad |
 | #phoneholder | 21,264 | 177100% | nicchia |
 | #productreview | 675 | 67400% | nicchia |
+| #giftideas | 5,740 | 63678% | nicchia |
+| #trend | 720 | 23900% | nicchia |
 | #bedroom | 28,067 | 22535% | nicchia |
-| #couplegoals | 28,114 | 19839% | nicchia |
+| #couplegoals | 28,161 | 19872% | nicchia |
 | #amazonusa | 28,067 | 4516% | nicchia |
 | #caraccessories | 54,520 | 2222% | broad |
-| #homeessentials | 6,053 | 395% | nicchia |
-| #car | 6,040 | 157% | nicchia |
-| #asmr | 176,578 | 134% | broad |
-| #usa | 28,067 | 130% | nicchia |
-| #cozy | 28,067 | 114% | nicchia |
+| #tiktokshopbacktoschool | 3,827 | 737% | nicchia |
+| #usa | 81,331 | 567% | broad |
