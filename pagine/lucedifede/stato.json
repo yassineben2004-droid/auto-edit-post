@@ -1171,6 +1171,10 @@
     },
     "2026-12-13 21:00": {
       "esito": "coda_vuota"
+    },
+    "2026-12-14 08:15": {
+      "esito": "mancato",
+      "motivo": "nessuna esecuzione in tempo"
     }
   },
   "usati": [
