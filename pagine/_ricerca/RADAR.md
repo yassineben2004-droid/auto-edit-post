@@ -1,34 +1,34 @@
-# Radar prodotti — giro 54, 14/12 11:47 UTC
-120 video letti, 25 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 55, 14/12 15:03 UTC
+120 video letti, 31 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 69 | 165,800 | 10,237 | Apify TikTok | #fyp #dealsforyoudays#kitchengadget #cookingtool | https://www.tiktok.com/@youstink.101/video/7718715244465409293 |
-| 60 | 1,100,000 | 4,810 | Apify TikTok | #TikTokShopBlackFriday #DealsForYouDays #steam #mop #clean | https://www.tiktok.com/@devoac_us0/video/7709902478732496158 |
-| 59 | 221,000 | 1,500 | Apify TikTok | Si el humo de la cocina no se va, prueba esto. #herramientas #kitcheng | https://www.tiktok.com/@eihmyroh8li/video/7713627099373784350 |
-| 57 | 1,700,000 | 9,926 | Apify TikTok | 😩 تعبت من تشكيل كرات الكفتة وحدة وحدة؟ 🍖 12-Hole Meatball Maker! 👌 Sha | https://www.tiktok.com/@nanostore48/video/7712561612552408328 |
-| 57 | 1,100,000 | 5,155 | Apify TikTok | One of those kitchen gadgets you didn't know you needed! 😍 This electr | https://www.tiktok.com/@kivasofficial/video/7710624707090976031 |
-| 57 | 992,500 | 4,782 | Apify TikTok | Powering through the Sunday reset with my ultimate cleaning gadgets! 💪 | https://www.tiktok.com/@hall_at_home/video/7710896545587154208 |
-| 57 | 5,200,000 | 10,515 | Apify TikTok | Replying to @Maria Causon Yess!! 🙌 there’s so better time to grab one! | https://www.tiktok.com/@sara_boymum3/video/7696274106592824598 |
-| 56 | 128,700 | 1,019 | Apify TikTok | My Favorite Kitchen Tool for Chicken Meal Prep #ChickenShredder #Kitch | https://www.tiktok.com/@homecaredaily/video/7713881692808809741 |
-| 55 | 6,100,000 | 3,748 | Apify TikTok | ❤️All-in-one cleaning powerhouse! 🚀 From windows to bathrooms, this st | https://www.tiktok.com/@dao257277/video/7626315141344202006 |
-| 52 | 376,600 | 3,444 | Apify TikTok | Oil Skimmer Ladle That Pulls the Grease Off Soup and Curry 🍲 The oil g | https://www.tiktok.com/@baopals_official/video/7715253900353342734 |
-| 48 | 401,800 | 1,727 | Apify TikTok | #cleaningtools #blackfriday #useful #magicbroom #tiktokshop | https://www.tiktok.com/@meihongfu20/video/7709499420143897869 |
-| 47 | 15,400 | 140 | Apify TikTok | Showed my mom this kitchen gadget and now she wants one too 😂🙌❤️ #Kitc | https://www.tiktok.com/@lizhuliang/video/7715170792283114766 |
-| 45 | 94,200 | 946 | Apify TikTok | This gap brush gets every hidden dusty spot!#amazonfinds #deepclean #c | https://www.tiktok.com/@livov111/video/7715657017368628510 |
-| 45 | 572,700 | 5,677 | Apify TikTok | #moneyhackstiktokcontest Dollar Tree has cleaning tools you’re paying  | https://www.tiktok.com/@zapatas_cleaningservices/video/7715603527430704397 |
-| 43 | 109,100 | 626 | Apify TikTok | No sticky hands, no messy peeling! 🧄Perfectly peeled garlic every sing | https://www.tiktok.com/@tinykitchen.verse/video/7712431312610594068 |
+| 67 | 23,700 | 10,960 | Apify TikTok | qualche idea regalo per lui, che puntualmente dice di non volere nient | https://www.tiktok.com/@virginialabella/video/7719137112158752033 |
+| 63 | 85,300 | 1,233 | Apify TikTok | A caccia di idee regalo di Natale? Sono passata da @Actionitalia e ho  | https://www.tiktok.com/@klarhoffmann/video/7716915560746978593 |
+| 55 | 833,200 | 7,011 | Apify TikTok | 🎄❤️ Christmas gifts for your BOYFRIEND that he'll actually LOVE! 🎁 Not | https://www.tiktok.com/@thewishlistdaily/video/7714905585057058062 |
+| 43 | 99,501,135 | 11,496 | Apify Instagram | Using My Potato Slicer to Dice Onions. #onion #kitchen #cooking #cook  | https://www.instagram.com/p/CZE4MnBlGfI/ |
+| 41 | 279,600 | 126 | Apify TikTok | Ditemi che la 7 non è la più bella✨😂 #ideeregalo #giftideas #natale #r | https://www.tiktok.com/@itssralii/video/7585630868350242071 |
+| 40 | 526,900 | 2,012 | Apify TikTok | Idee originali per regali di natale⭐️🎄 (1G: itssralii) #regali #idee # | https://www.tiktok.com/@itssralii/video/7708357029127130400 |
+| 40 | 12,400 | 913 | Apify TikTok | #parma #natale #idee #regalo #italianiallestero | https://www.tiktok.com/@lauragemmapioli/video/7718842818998930727 |
+| 40 | 569,500 | 1,595 | Apify TikTok | 5 idee regalo di Natale BELLE sotto i 10€ 🎅🏻🤝🎅🏻 ;;) Ok per secret sant | https://www.tiktok.com/@laposhhhhh/video/7703602390880062753 |
+| 40 | 58,000 | 3,516 | Apify TikTok |  | https://www.tiktok.com/@la_bottega_del_risparmio/video/7718757220195863847 |
+| 40 | 1,100,000 | 1,903 | Apify TikTok | A plain box, some candy and a little glue — and it looks like a gift f | https://www.tiktok.com/@studio.bloom.craft/video/7691714592895945997 |
+| 40 | 27,300 | 767 | Apify TikTok | Idee regalo di Natale per chi ama cucinare 🎄🍞 tutto sotto i 30€ 1. tar | https://www.tiktok.com/@italiangirlincornwall/video/7718141712480161046 |
+| 40 | 1,900,000 | 14,636 | Apify TikTok | DIY Easy Christmas Card Idea🎄 Cute and Unique Gift Card ✨ #diy #christ | https://www.tiktok.com/@justyanastudio/video/7714438272805653799 |
+| 40 | 4,600,000 | 747 | Apify TikTok | Come si chiamano da voi le #mollette per il #bucato? 🤔😲 #lifetips #lif | https://www.tiktok.com/@marcocritelli/video/7274968208820522272 |
+| 40 | 3,600,000 | 606 | Apify TikTok | Fatti Casuali 👁️🤯 #curiosityitaliane #curiosità #fattireali #sapeviche | https://www.tiktok.com/@enigm4tique/video/7293899681938033953 |
+| 40 | 6,200,000 | 1,471 | Apify TikTok | Ovviamente servono buste bene resistenti 🤓 #bag #shopper #bottiglia #b | https://www.tiktok.com/@marcocritelli/video/7434888966135876897 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #home | 77,628 | 7762700% | broad |
+| #home | 78,375 | 7837400% | broad |
 | #tiktokshopfinds | 79,194 | 879833% | broad |
 | #satisfying | 3,444 | 344300% | nicchia |
 | #phoneholder | 21,264 | 177100% | nicchia |
+| #giftideas | 7,769 | 86222% | nicchia |
 | #productreview | 675 | 67400% | nicchia |
-| #giftideas | 5,740 | 63678% | nicchia |
 | #petessentials | 4,884 | 60950% | nicchia |
 | #doglovers | 4,884 | 60950% | nicchia |
 | #trend | 720 | 23900% | nicchia |
