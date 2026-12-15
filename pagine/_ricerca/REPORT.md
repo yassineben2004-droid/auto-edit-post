@@ -1,4 +1,4 @@
-# Ricerca prodotto — 15/12/2026 07:02 UTC
+# Ricerca prodotto — 15/12/2026 07:48 UTC
 0 annunci attivi in IT letti dalla Meta Ad Library, 0 store. Punteggio = longevità + scaling + copertura UE + creatività nuove.
 
 ## Errori
