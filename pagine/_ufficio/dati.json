@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-15T12:48",
+ "generato": "2026-12-15T13:02",
  "eventi": [
+  {
+   "t": "2026-12-15T13:02",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 13:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-15T12:47",
    "tipo": "errore",
@@ -196,15 +204,6 @@
    "link": "https://www.instagram.com/reel/Dgsm1BniVwI/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-08T13:05",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00045)",
-   "link": "https://www.instagram.com/reel/Dgr9lT7hrPT/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -235,7 +234,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 28
+     "v": 27
     },
     {
      "l": "Allarmi",
@@ -354,12 +353,20 @@
       "Lanella: 24 reel in 7 giorni",
       "Luce di Fede: 2 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 1 reel in 7 giorni"
+      "PopDisegno: 0 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-15T13:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 13:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-15T12:47",
      "tipo": "errore",
@@ -1293,6 +1300,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-15T13:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 13:00 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-15T12:47",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1418,15 +1431,7 @@
     "Coda quasi vuota: 0 video",
     "🪦 Verso il kill: Disegna"
    ],
-   "eventi": [
-    {
-     "t": "2026-12-08T13:05",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00045)",
-     "link": "https://www.instagram.com/reel/Dgr9lT7hrPT/"
-    }
-   ],
+   "eventi": [],
    "kpi": [
     {
      "l": "In coda",
@@ -1442,7 +1447,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 1
+     "v": 0
     }
    ],
    "agenti": [
@@ -1459,15 +1464,10 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "1 reel usciti in 7 giorni, 69 turni non andati",
+      "0 reel usciti in 7 giorni, 70 turni non andati",
       "10 turni al giorno"
      ],
-     "link": [
-      {
-       "t": "Ultimo reel · 12-08 13:00",
-       "u": "https://www.instagram.com/reel/Dgr9lT7hrPT/"
-      }
-     ]
+     "link": []
     },
     {
      "nome": "Validazione",
