@@ -1,22 +1,22 @@
 {
- "generato": "2026-12-15T18:02",
+ "generato": "2026-12-15T19:03",
  "eventi": [
   {
-   "t": "2026-12-15T18:02",
+   "t": "2026-12-15T19:03",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 63: 117 video letti, 2 caldi — il top: Amazon products too good to ignore #Cool",
+   "link": "https://www.tiktok.com/@mr.xfinds/video/7719141103991098637"
+  },
+  {
+   "t": "2026-12-15T19:02",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 18:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-15T16:03",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 62: 110 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-15T16:02",
@@ -195,15 +195,6 @@
    "link": "https://www.instagram.com/reel/Dgs1skECQSM/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-08T19:05",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00099)",
-   "link": "https://www.instagram.com/reel/Dgsm1BniVwI/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   }
  ],
  "piani": [
@@ -234,7 +225,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 27
+     "v": 26
     },
     {
      "l": "Allarmi",
@@ -351,7 +342,7 @@
       "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 24 reel in 7 giorni",
-      "Luce di Fede: 2 reel in 7 giorni",
+      "Luce di Fede: 1 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
       "PopDisegno: 0 reel in 7 giorni"
      ],
@@ -360,7 +351,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-15T18:02",
+     "t": "2026-12-15T19:02",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante",
@@ -577,11 +568,11 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 110
+     "v": 117
     },
     {
      "l": "Caldi",
-     "v": 0
+     "v": 2
     },
     {
      "l": "Trend",
@@ -603,24 +594,24 @@
      ],
      "link": [
       {
-       "t": "49 pt · 65,000",
-       "u": "https://www.tiktok.com/@amandabhome/video/7718939986657103134"
+       "t": "72 pt · 67,000",
+       "u": "https://www.tiktok.com/@mr.xfinds/video/7719141103991098637"
       },
       {
-       "t": "46 pt · 100,261",
-       "u": "https://www.instagram.com/p/Dg7r0bZtF93/"
+       "t": "70 pt · 1,100,000",
+       "u": "https://www.tiktok.com/@zoedesk3/video/7709533500709424415"
       },
       {
-       "t": "45 pt · 2,100,000",
-       "u": "https://www.tiktok.com/@thesistershoppers/video/7457475981704629550"
+       "t": "58 pt · 2,100,000",
+       "u": "https://www.tiktok.com/@noxenellis/video/7696430197117127950"
       },
       {
-       "t": "42 pt · 682,900",
-       "u": "https://www.tiktok.com/@gladwegotit/video/7575598313521696030"
+       "t": "43 pt · 269,400",
+       "u": "https://www.tiktok.com/@everythingenvy/video/7717729468827045133"
       },
       {
-       "t": "41 pt · 27,000",
-       "u": "https://www.tiktok.com/@athomewithclaudiaa/video/7711025649749593374"
+       "t": "37 pt · 84,307",
+       "u": "https://www.instagram.com/p/Dg780SbCer_/"
       }
      ]
     },
@@ -630,9 +621,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -642,8 +633,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #founditonamazon, #amazonmusthaves: 30",
-      "Instagram #amazonfinds: 7"
+      "TikTok #coolgadgets, #homegadgets: 30",
+      "Instagram #founditonamazon: 14"
      ],
      "link": []
     },
@@ -654,11 +645,11 @@
      "stato": "verde",
      "righe": [
       "#kitchenorganization · +35812% · nicchia",
-      "#techfinds · +20853% · broad",
+      "#techfinds · +34753% · broad",
       "#foodprep · +12447% · nicchia",
       "#giftguide · +10576% · nicchia",
-      "#smartgadget · +6705% · nicchia",
-      "#techtok · +4555% · nicchia"
+      "#techtok · +8902% · broad",
+      "#smartgadget · +6705% · nicchia"
      ],
      "link": []
     },
@@ -695,13 +686,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-15T16:03",
+     "t": "2026-12-15T19:03",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 62: 110 video letti, 0 caldi",
-     "link": null
+     "testo": "Radar giro 63: 117 video letti, 2 caldi — il top: Amazon products too good to ignore #Cool",
+     "link": "https://www.tiktok.com/@mr.xfinds/video/7719141103991098637"
     },
     {
      "t": "2026-12-15T08:01",
@@ -1219,13 +1210,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00100)",
      "link": "https://www.instagram.com/reel/Dgs1skECQSM/"
-    },
-    {
-     "t": "2026-12-08T19:05",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lucedifede-00099)",
-     "link": "https://www.instagram.com/reel/Dgsm1BniVwI/"
     }
    ],
    "kpi": [
@@ -1243,7 +1227,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 2
+     "v": 1
     }
    ],
    "agenti": [
@@ -1260,7 +1244,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "2 reel usciti in 7 giorni, 26 turni non andati",
+      "1 reel usciti in 7 giorni, 27 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1300,7 +1284,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-15T18:02",
+     "t": "2026-12-15T19:02",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: permesso Meta mancante"

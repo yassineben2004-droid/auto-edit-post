@@ -1,34 +1,32 @@
-# Radar prodotti — giro 62, 15/12 15:03 UTC
-110 video letti, 12 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 63, 15/12 18:03 UTC
+117 video letti, 10 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 49 | 65,000 | 2,873 | Apify TikTok | Shop at the link 🔗 in my bio! Amazon buys that quietly fixed my kitche | https://www.tiktok.com/@amandabhome/video/7718939986657103134 |
-| 46 | 100,261 | 6,631 | Apify Instagram | All those packages that showed up late during the holidays… 👀 This is  | https://www.instagram.com/p/Dg7r0bZtF93/ |
-| 45 | 2,100,000 | 534 | Apify TikTok | ✨Follow the link in our bio ➡️ “AS SEEN IN VIDEOS 2” for the link to t | https://www.tiktok.com/@thesistershoppers/video/7457475981704629550 |
-| 42 | 682,900 | 289 | Apify TikTok | If you’re looking for an affordable gift idea, this is the Amazon find | https://www.tiktok.com/@gladwegotit/video/7575598313521696030 |
-| 41 | 27,000 | 126 | Apify TikTok | Shop my Amazon Storefront - link in bio Some of my favorite Amazon hom | https://www.tiktok.com/@athomewithclaudiaa/video/7711025649749593374 |
-| 39 | 134,800 | 519 | Apify TikTok | Zero regret Amazon kitchen finds 🏡 🙌 Shop at the link 🔗 in my bio! Ama | https://www.tiktok.com/@amandabhome/video/7708840184149724447 |
-| 38 | 1,965 | 30 | Apify TikTok | Tap the link in my bio to purchase yours. #amazonfinds #tiktokmademebu | https://www.tiktok.com/@getbackease/video/7717438713814404360 |
-| 36 | 0 | 0 | Apify Instagram | My latest Amazon Find! This beautiful rotating mirror perfect for your | https://www.instagram.com/p/DgsyW_MhyN0/ |
-| 36 | 0 | 0 | Apify Instagram | ALL DEALS ARE ON PRICEDROPCLUB .com #amazondeals #amazonpromocodes #am | https://www.instagram.com/p/DgtF-p1y6Lp/ |
-| 31 | 49,200 | 964 | Apify TikTok | Deze dingen zijn voor mij echt onmisbaar!! ad 😍 De allerleukste Amazon | https://www.tiktok.com/@saraverwoerd/video/7717966642013162785 |
-| 30 | 0 | 0 | Apify Instagram | 6 Amazon Home Finds that you NEED to check out! 😍🏡 Useful, smart and a | https://www.instagram.com/p/DgNQESvxMni/ |
-| 21 | 40,900 | 57 | Apify TikTok |  | https://www.tiktok.com/@jonny_2204/video/7683962897734683937 |
+| 72 | 67,000 | 3,805 | Apify TikTok | Amazon products too good to ignore #CoolGadgets | https://www.tiktok.com/@mr.xfinds/video/7719141103991098637 |
+| 70 | 1,100,000 | 4,468 | Apify TikTok | would you rock this iron man earbuds? iron man's helmet design comes t | https://www.tiktok.com/@zoedesk3/video/7709533500709424415 |
+| 58 | 2,100,000 | 4,198 | Apify TikTok | With every drop, find a little more peace. #WhiteNoise#DeskSetup #Desk | https://www.tiktok.com/@noxenellis/video/7696430197117127950 |
+| 43 | 269,400 | 4,587 | Apify TikTok | Keep your toilet fresher between cleanings🤍 #founditonamazon #amazonho | https://www.tiktok.com/@everythingenvy/video/7717729468827045133 |
+| 37 | 84,307 | 5,476 | Apify Instagram | Romanticizing your daily water refill✨ Cucumber and lime or strawberry | https://www.instagram.com/p/Dg780SbCer_/ |
+| 34 | 34,642,261 | 4,456 | Apify Instagram | These kitchen gadgets are PAW-fect 🐶 for mess free cooking and are SO  | https://www.instagram.com/p/ChpzQIEsbuS/ |
+| 29 | 5,223,110 | 10,791 | Apify Instagram | We had these before they were everywhere👀 We bought these Amazon finds | https://www.instagram.com/p/DekB96kDXiH/ |
+| 26 | 110,500 | 422 | Apify TikTok | Smart Kitchen Gadgets Make your Life Easier... Home Gadgets 😍 . Like❣️ | https://www.tiktok.com/@wareviews/video/7708763215609482503 |
+| 20 | 0 | 0 | Apify Instagram | Automatically open/close your curtains!🤯 These automatic Bluetooth cur | https://www.instagram.com/p/C4vmtmlxDCz/ |
+| 17 | 161,753 | 1,024 | Apify Instagram | Comment “LAMP” and I’ll send you the link straight to your DMs! 💡✨ Zer | https://www.instagram.com/p/DgVO4aVPouW/ |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
 | #kitchenorganization | 2,873 | 35812% | nicchia |
-| #techfinds | 54,058 | 20853% | broad |
+| #techfinds | 89,922 | 34753% | broad |
 | #foodprep | 6,650 | 12447% | nicchia |
 | #giftguide | 27,010 | 10576% | nicchia |
+| #techtok | 74,444 | 8902% | broad |
 | #smartgadget | 16,603 | 6705% | nicchia |
-| #techtok | 38,494 | 4555% | nicchia |
+| #travel | 16,082 | 3657% | nicchia |
 | #selfcare | 8,393 | 2420% | nicchia |
 | #christmasgiftideas | 43,306 | 2001% | nicchia |
-| #travel | 8,361 | 1854% | nicchia |
-| #neelafinds | 715,109 | 1243% | broad |
-| #amazonproducts | 715,460 | 1232% | broad |
-| #giftideas | 96,950 | 1113% | broad |
+| #homedecor | 25,643 | 1341% | nicchia |
+| #neelafinds | 716,008 | 1244% | broad |
+| #amazonproducts | 716,359 | 1234% | broad |
