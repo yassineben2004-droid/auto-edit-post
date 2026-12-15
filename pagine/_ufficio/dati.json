@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-15T16:05",
+ "generato": "2026-12-15T18:02",
  "eventi": [
+  {
+   "t": "2026-12-15T18:02",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-15T16:03",
    "tipo": "analisi",
@@ -351,6 +359,14 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-15T18:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-15T16:02",
      "tipo": "errore",
@@ -1157,7 +1173,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "24 reel usciti in 7 giorni, 5 turni non andati",
+      "24 reel usciti in 7 giorni, 4 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1283,6 +1299,12 @@
     "Pubblicazione bloccata: permesso Meta mancante"
    ],
    "eventi": [
+    {
+     "t": "2026-12-15T18:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-15T16:02",
      "tipo": "errore",

@@ -3475,6 +3475,14 @@
     "2026-12-15 13:00": {
       "esito": "mancato",
       "motivo": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\""
+    },
+    "2026-12-15 14:45": {
+      "esito": "mancato",
+      "motivo": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\""
+    },
+    "2026-12-15 16:30": {
+      "esito": "mancato",
+      "motivo": "più turni arretrati: pubblicato solo il più recente"
     }
   },
   "usati": [
@@ -5467,6 +5475,14 @@
         "quando": "2026-12-15T16:02+01:00",
         "video": "pijamamania-00200",
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AVn-EwlGhoqNDODKyyIqkHm\"}",
+        "temporaneo": true
+      }
+    ],
+    "2026-12-15 18:00": [
+      {
+        "quando": "2026-12-15T18:02+01:00",
+        "video": "pijamamania-00200",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Aai81cLWNHrK4r696FMxPBo\"}",
         "temporaneo": true
       }
     ]
