@@ -1668,6 +1668,13 @@
     },
     "2026-12-15 12:45": {
       "esito": "coda_vuota"
+    },
+    "2026-12-15 14:00": {
+      "esito": "mancato",
+      "motivo": "più turni arretrati: pubblicato solo il più recente"
+    },
+    "2026-12-15 15:30": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
