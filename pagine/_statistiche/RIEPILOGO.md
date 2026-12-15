@@ -1,14 +1,10 @@
-# Statistiche reel — 14/12/2026 07:03 (ultimi 14 giorni)
+# Statistiche reel — 15/12/2026 07:02 (ultimi 14 giorni)
 
 
-## BottiZero — 34 reel (parola CTA: quella di ogni caption)
+## BottiZero — 30 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| bzx29_botto_piu_forte.mp4 | 11-30 08:15 |  | 0 | 0 | 0 |  | DfeoQ4DAUuf.m4a |
-| bzx07_padrone_cane_averla.mp4 | 11-30 12:45 |  | 0 | 0 | 0 |  | DfXlxErt7yv.m4a |
-| bzx03_come_faccio_festeggiare.mp4 | 11-30 18:30 |  | 0 | 0 | 0 |  | Dfc14MBxfoy.m4a |
-| bzx12_babbo_natale_quest.mp4 | 11-30 21:00 |  | 0 | 0 | 0 |  | DeZxXLPiEUV.m4a |
 | bzx10_capodanno_col_cane.mp4 | 12-01 08:15 |  | 0 | 0 | 0 |  | DetkbnLv9bW.m4a |
 | bzx27_mezzanotte_tuo_cane.mp4 | 12-01 12:45 |  | 0 | 0 | 0 |  | DeWAYKMIsHe.m4a |
 | bzx05_grazie_cielo_quest.mp4 | 12-01 18:30 |  | 0 | 0 | 0 |  | tt_7269010267881688362_c |
@@ -40,16 +36,10 @@
 | bzn02_giudica.mp4 | 12-08 08:15 |  | 0 | 0 | 0 |  | DfxfzLtKSwL.m4a |
 | bzx28_temporale_nascondeva_bagno.m | 12-08 12:45 |  | 0 | 0 | 0 |  | DfblaVNxHsY.m4a |
 
-## Soleo — 58 reel (parola CTA: quella di ogni caption)
+## Soleo — 52 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| crk02_freddolosa.mp4 | 11-30 08:15 |  | 0 | 0 | 0 |  | De9mXGYxfUc.m4a |
-| msx01_mamma.mp4 | 11-30 10:45 |  | 2 | 0 | 0 |  | DemuZChuX50.m4a |
-| crk01_lui_nasconde.mp4 | 11-30 12:45 |  | 12 | 2 | 1 |  | De-DMbQPfLZ.m4a |
-| msx02_vostra_madre_prima.mp4 | 11-30 15:30 |  | 10 | 0 | 0 |  | DemuZChuX50.m4a |
-| crk03_piastrelle.mp4 | 11-30 18:30 |  | 0 | 0 | 0 |  | De-DMbQPfLZ.m4a |
-| msx09_1_10_quanto.mp4 | 11-30 21:00 |  | 0 | 0 | 0 |  | DemuZChuX50.m4a |
 | crk04_fidanzata.mp4 | 12-01 08:15 |  | 1 | 0 | 0 |  | DfZ_7-fJC7N.m4a |
 | crx07_chi_ha_sempre.mp4 | 12-01 10:45 |  | 1 | 0 | 0 |  | De-DMbQPfLZ.m4a |
 | crx08_regalo_fidanzata_freddolosa. | 12-01 12:45 |  | 0 | 0 | 0 |  | DemuZChuX50.m4a |
@@ -103,14 +93,10 @@
 | crv01_prese_per_me.mp4 | 12-06 12:45 |  | 8 | 2 | 0 |  | De-DMbQPfLZ.m4a |
 | cp45_ordinate_di_notte.mp4 | 12-11 15:30 |  | 2 | 0 | 0 |  | Dfsgh1CIpAO.m4a |
 
-## Doni di Natale — 62 reel (parola CTA: quella di ogni caption)
+## Doni di Natale — 58 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| stampx05_cosa_farebbero_tuoi.mp4 | 11-30 08:15 |  | 0 | 0 | 0 |  | stampa_voce_A.m4a |
-| stampx02_ai_nonni_prima.mp4 | 11-30 12:45 |  | 1 | 0 | 0 |  | DfxwXrQpgSh.m4a |
-| dnk05_reazione.mp4 | 11-30 18:30 |  | 2 | 0 | 0 |  | DfxwXrQpgSh.m4a |
-| stampx06_natale_2026_foto.mp4 | 11-30 21:00 |  | 0 | 0 | 0 |  | DfxfzLtKSwL.m4a |
 | dnk02_magia_bimbi.mp4 | 12-01 08:15 |  | 3 | 0 | 0 |  | DfZ_7-fJC7N.m4a |
 | stampx07_tagga_chi_ha.mp4 | 12-01 12:45 |  | 0 | 0 | 0 |  | stampa_voce_A.m4a |
 | dnx08_mamma_o_vorra.mp4 | 12-01 18:30 |  | 0 | 0 | 0 |  | DfxfzLtKSwL.m4a |
@@ -170,7 +156,7 @@
 | ribz04_vicini.mp4 | 12-07 12:45 |  | 0 | 0 | 0 |  | Dfv1Hs6umL4.m4a |
 | ribz05_deciso.mp4 | 12-07 14:00 |  | 1 | 0 | 0 |  | DfxwXrQpgSh.m4a |
 
-## Lanella — 58 reel (parola CTA: quella di ogni caption)
+## Lanella — 61 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
@@ -214,7 +200,7 @@
 | ln40_amiche_v2.mp4 | 12-07 07:30 |  | 1 | 0 | 0 |  | DfxwXrQpgSh.m4a |
 | ln59_non_pensavi_di_volere.mp4 | 12-08 21:00 |  | 1 | 0 | 0 |  | - |
 | ln42_ancora_non_ce_lhai.mp4 | 12-09 09:00 |  | 0 | 0 | 0 |  | - |
-| ln48_nessuno_meme.mp4 | 12-09 13:30 |  | 1 | 1 | 0 |  | - |
+| ln48_nessuno_meme.mp4 | 12-09 13:30 |  | 2 | 1 | 0 |  | - |
 | ln64_dettaglio_ogni_angolo.mp4 | 12-09 18:00 |  | 0 | 0 | 0 |  | - |
 | ln45_sai_gia_cosa_regalarle.mp4 | 12-09 21:00 |  | 0 | 0 | 0 |  | - |
 | ln58_lo_capisce_al_volo.mp4 | 12-10 09:00 |  | 0 | 0 | 0 |  | - |
@@ -230,17 +216,16 @@
 | ln50_pov_scartato_regalo.mp4 | 12-12 18:00 |  | 0 | 0 | 0 |  | - |
 | ln56_pensiero_chi_crea.mp4 | 12-12 21:00 |  | 1 | 0 | 0 |  | - |
 | ln41_regalo_sorella.mp4 | 12-13 09:00 |  | 0 | 0 | 0 |  | - |
-| ln55_senza_impazzire.mp4 | 12-13 18:00 |  | 0 | 0 | 0 |  | - |
+| ln55_senza_impazzire.mp4 | 12-13 18:00 |  | 2 | 0 | 0 |  | - |
 | ln47_regalo_spopola.mp4 | 12-13 21:00 |  | 1 | 0 | 0 |  | - |
+| ln61_tagga_amica.mp4 | 12-14 09:00 |  | 1 | 0 | 0 |  | - |
+| ln44_non_perdo_il_filo.mp4 | 12-14 18:00 |  | 3 | 0 | 0 |  | - |
+| ln46_nonna_non_si_stacca.mp4 | 12-14 21:00 |  | 0 | 0 | 0 |  | - |
 
-## Luce di Fede — 36 reel (parola CTA: quella di ogni caption)
+## Luce di Fede — 32 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| lfx07_tre_due_uno.mp4 | 11-30 08:15 |  | 13 | 0 | 0 |  | Dfv1Hs6umL4.m4a |
-| lfx26_regalo_l_ha.mp4 | 11-30 12:45 |  | 6 | 0 | 0 |  | Det5jkoxU4q.m4a |
-| lfx15_1_10_quanto.mp4 | 11-30 18:30 |  | 15 | 0 | 0 |  | DeZxXLPiEUV.m4a |
-| lfx22_ho_rischiato_grosso.mp4 | 11-30 21:00 |  | 1 | 0 | 0 |  | DfcePltxWpz.m4a |
 | lfx05_salotto_natale_quest.mp4 | 12-01 08:15 |  | 8 | 0 | 0 |  | DelynysP4YQ.m4a |
 | lfx24_sua_faccia_quando.mp4 | 12-01 12:45 |  | 10 | 0 | 0 |  | tt_7268720844577262894_c |
 | lfk02_spegni.mp4 | 12-01 18:30 |  | 64 | 0 | 0 |  | De9mXGYxfUc.m4a |
@@ -274,20 +259,10 @@
 | lfk05_regalo.mp4 | 12-08 18:30 |  | 12 | 0 | 0 |  | DfVk91wsXyg.m4a |
 | lfk06_momento_luce.mp4 | 12-08 21:00 |  | 10 | 0 | 0 |  | De9mXGYxfUc.m4a |
 
-## PijamaMania — 40 reel (parola CTA: quella di ogni caption)
+## PijamaMania — 30 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| sqk05_secret_santa.mp4 | 11-30 08:00 |  |  |  |  |  | De2HYYvqdNK.m4a |
-| ranax03_natale_rana_chi.mp4 | 11-30 09:45 |  |  |  |  |  | De-DMbQPfLZ.m4a |
-| sqk01_faccia_regalo.mp4 | 11-30 11:30 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| ranax01_regalo_piu_brutto.mp4 | 11-30 13:00 |  |  |  |  |  | DeWAYKMIsHe.m4a |
-| sqk03_cosa_farebbe.mp4 | 11-30 14:45 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| sqx02_vostro_ragazzo.mp4 | 11-30 16:30 |  |  |  |  |  | DfZ_7-fJC7N.m4a |
-| sqk02_5min_dopo.mp4 | 11-30 18:00 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| sqx05_cosa_farebbe_tuo.mp4 | 11-30 19:30 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
-| sqx14_sera_esisto_nessuno.mp4 | 11-30 21:00 |  |  |  |  |  | DfcePltxWpz.m4a |
-| bgx07_pigiama_brilla_buio.mp4 | 11-30 22:30 |  |  |  |  |  | Df1AKcmND2p.m4a |
 | bgx08_manda_tua_amica.mp4 | 12-01 08:00 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
 | dtx02_regalo_coppia_piu.mp4 | 12-01 09:45 |  |  |  |  |  | Dfc14MBxfoy.m4a |
 | bgx04_pigiama_party_spegne.mp4 | 12-01 11:30 |  |  |  |  |  | VIRALE_squalo_3M6.mp3 |
@@ -376,9 +351,9 @@
 | pd07_super_veloce.mp4 | 12-08 13:00 |  | 0 | 0 | 0 |  | DgVc1TWpjHc.m4a |
 
 ## Errori Meta (primi)
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "Ab27p5
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AqJB7s
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A0z3g_
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "ATqM4U
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A6yEkD
-- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "Awux52
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AA_SFE
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AVRa-D
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "AUVaHz
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A2B5HY
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "A110y5
+- FB video_insights: HTTP 403: {"message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)", "type": "OAuthException", "code": 200, "fbtrace_id": "ASqzQO
