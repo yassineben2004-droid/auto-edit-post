@@ -1,13 +1,22 @@
 {
- "generato": "2026-12-15T08:05",
+ "generato": "2026-12-15T08:11",
  "eventi": [
   {
-   "t": "2026-12-15T08:01",
+   "t": "2026-12-15T08:10",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 08:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-15T08:10",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 60: 115 video letti, 1 caldi — il top: #tiktokshop #tiktokblackfriday #fyp #chr",
+   "link": "https://www.tiktok.com/@user9114317781445/video/7716976388540026143"
   },
   {
    "t": "2026-12-15T08:01",
@@ -32,15 +41,6 @@
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
    "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
-   "t": "2026-12-15T05:06",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 59: 115 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-15T00:02",
@@ -424,7 +424,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-15T08:01",
+     "t": "2026-12-15T08:10",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:00 non uscito: permesso Meta mancante",
@@ -637,7 +637,7 @@
     },
     {
      "l": "Caldi",
-     "v": 0
+     "v": 1
     },
     {
      "l": "Trend",
@@ -659,24 +659,24 @@
      ],
      "link": [
       {
-       "t": "66 pt · 1,200,000",
-       "u": "https://www.tiktok.com/@katiegeorges/video/7709619388609056030"
+       "t": "77 pt · 335,100",
+       "u": "https://www.tiktok.com/@user9114317781445/video/7716976388540026143"
       },
       {
-       "t": "40 pt · 1,100,000",
-       "u": "https://www.tiktok.com/@viva_la_vika_art/video/7718982176326389023"
+       "t": "66 pt · 8,200,000",
+       "u": "https://www.tiktok.com/@mypawb/video/7707484404171410695"
       },
       {
-       "t": "40 pt · 25,500",
-       "u": "https://www.tiktok.com/@td_mom_/video/7719279867467975949"
+       "t": "50 pt · 754",
+       "u": "https://www.tiktok.com/@everydayneeds7/video/7714930336022498573"
       },
       {
-       "t": "40 pt · 354,900",
-       "u": "https://www.tiktok.com/@annika_marie_/video/7711021196690640142"
+       "t": "46 pt · 8,613",
+       "u": "https://www.tiktok.com/@paworashop0/video/7718172853501267218"
       },
       {
-       "t": "40 pt · 525,900",
-       "u": "https://www.tiktok.com/@kyleetalbert/video/7708578888942652686"
+       "t": "40 pt · 2,300,000",
+       "u": "https://www.tiktok.com/@viking.paws/video/7689358904148413703"
       }
      ]
     },
@@ -686,9 +686,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -698,8 +698,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #giftideas, #christmasgiftideas: 30",
-      "Instagram #musthaveproducts: 15"
+      "TikTok #catproducts, #dogproducts: 30",
+      "Instagram #gadgets: 10"
      ],
      "link": []
     },
@@ -714,7 +714,7 @@
       "#giftguide · +10195% · nicchia",
       "#smartgadget · +6705% · nicchia",
       "#techtok · +4455% · nicchia",
-      "#travel · +1854% · nicchia"
+      "#christmasgiftideas · +2001% · nicchia"
      ],
      "link": []
     },
@@ -751,6 +751,15 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-15T08:10",
+     "tipo": "analisi",
+     "agente": "Radar",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Radar giro 60: 115 video letti, 1 caldi — il top: #tiktokshop #tiktokblackfriday #fyp #chr",
+     "link": "https://www.tiktok.com/@user9114317781445/video/7716976388540026143"
+    },
+    {
      "t": "2026-12-15T08:01",
      "tipo": "analisi",
      "agente": "Scout virale",
@@ -765,15 +774,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-15T05:06",
-     "tipo": "analisi",
-     "agente": "Radar",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 59: 115 video letti, 0 caldi",
-     "link": null
     }
    ]
   },
@@ -1391,7 +1391,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-15T08:01",
+     "t": "2026-12-15T08:10",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:00 non uscito: permesso Meta mancante"

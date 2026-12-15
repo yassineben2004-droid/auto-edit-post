@@ -1,23 +1,24 @@
-# Radar prodotti — giro 59, 15/12 04:06 UTC
-115 video letti, 14 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 60, 15/12 07:10 UTC
+115 video letti, 27 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 66 | 1,200,000 | 5,002 | Apify TikTok | in a surprise to no one, i loveeeeeeee gift giving, but these are some | https://www.tiktok.com/@katiegeorges/video/7709619388609056030 |
-| 40 | 1,100,000 | 69,991 | Apify TikTok | DIY Christmas gift box 💕 #giftideas #christmasgift #diy #giftwrapping  | https://www.tiktok.com/@viva_la_vika_art/video/7718982176326389023 |
-| 40 | 25,500 | 5,336 | Apify TikTok | DIY CHRISTMAS GIFT IN JUST 30 SECONDS! 🎁🎄 Need a last-minute Christmas | https://www.tiktok.com/@td_mom_/video/7719279867467975949 |
-| 40 | 354,900 | 1,688 | Apify TikTok | UNIQUE HOLIDAY GIFT GUIDE PART 2!! I tried to keep most things under $ | https://www.tiktok.com/@annika_marie_/video/7711021196690640142 |
-| 40 | 525,900 | 2,011 | Apify TikTok | gift guide for the cool girl in your life that has everything!! ⭐️ #gi | https://www.tiktok.com/@kyleetalbert/video/7708578888942652686 |
-| 40 | 385,200 | 2,697 | Apify TikTok | Tried to find all the hidden gems for this one 🎁 #giftguide #affordabl | https://www.tiktok.com/@annika.stevie/video/7714075695596555550 |
-| 40 | 2,600,000 | 12,354 | Apify TikTok | Christmas Wishlist pt 2 #christmas #wishlist #wishlistinspo #expensive | https://www.tiktok.com/@preppytrio4ev/video/7711013574423891230 |
-| 37 | 26,900 | 1,602 | Apify TikTok | 🎄🎮 Christmas gifts for TEEN BOYS they'll actually LOVE! 🔥🎁 Not sure wh | https://www.tiktok.com/@thewishlistdaily/video/7718950295069265182 |
-| 32 | 384,200 | 1,139 | Apify TikTok | THE LAUREN LINEUP 🎁🎀 The ultimate Christmas gift guide for 2026 is HER | https://www.tiktok.com/@laurenashleythompson/video/7704815081875393805 |
-| 30 | 9,129 | 422 | Apify TikTok | Things to add to your wishlist🤩🎄☀️🧑🏻‍🎄🎅🏻#wishlistinspo #christmasgifti | https://www.tiktok.com/@blondeslikejellycats/video/7718802653815246110 |
-| 30 | 16,700 | 403 | Apify TikTok | things I would add to my christmas list if i didn’t already have them🎄 | https://www.tiktok.com/@ashleysigler05/video/7718141520024538398 |
-| 27 | 265,700 | 581 | Apify TikTok | I swear by these gifts, y’all. Help me get to 1,000 followers so I can | https://www.tiktok.com/@gachelribbs/video/7698523869618998541 |
-| 20 | 3,888 | 94 | Apify TikTok | Teens + screens = this, but they actually move 👀🎄 The kettlebell proje | https://www.tiktok.com/@sunnyvale.goods/video/7718151362189511950 |
-| 19 | 4,844,601 | 1,299 | Apify Instagram | Say goodbye to bulky tape measures! 📏✨ This Electronic Digital Tape Me | https://www.instagram.com/p/DGQVvCRyjj3/ |
+| 77 | 335,100 | 4,524 | Apify TikTok | #tiktokshop #tiktokblackfriday #fyp #christmas#catsoftiktok | https://www.tiktok.com/@user9114317781445/video/7716976388540026143 |
+| 66 | 8,200,000 | 28,789 | Apify TikTok | This is a game changer! pawb.com.au #pawb #dog | https://www.tiktok.com/@mypawb/video/7707484404171410695 |
+| 50 | 754 | 6 | Apify TikTok | LED Light‑Up Transforming Pet Toy Ball Disc, Auto Pop‑Open 2‑In‑1 Outd | https://www.tiktok.com/@everydayneeds7/video/7714930336022498573 |
+| 46 | 8,613 | 206 | Apify TikTok | 🛍️ SHOP NOW! 🐾 👇 BUY YOURS HERE: https://paworastore-3.myshopify.com Y | https://www.tiktok.com/@paworashop0/video/7718172853501267218 |
+| 40 | 2,300,000 | 3,683 | Apify TikTok | Comment “Dog” if you want one for yours 🥰🐾🐶#christmasdog #dog #dogmom  | https://www.tiktok.com/@viking.paws/video/7689358904148413703 |
+| 40 | 294,700 | 3,199 | Apify TikTok | From the idea to a cozy little spot your pup will actually love. 🐶🤎#do | https://www.tiktok.com/@pawluumie/video/7716259845749394702 |
+| 40 | 642,300 | 3,191 | Apify TikTok | He was always cold, even inside the house 🥺🐶 #italiangreyhound #iggyli | https://www.tiktok.com/@purrnook5/video/7711489204965920030 |
+| 40 | 625,300 | 839 | Apify TikTok | GET YOURS IN MY PROFILE 👆🔗 #dog #dogmomlife #frenchies #frenchie #dogm | https://www.tiktok.com/@tranquican.us/video/7682419911234194719 |
+| 40 | 1,100,000 | 5,086 | Apify TikTok | Get yours with the link in my bio! Dog moms, tired of drying off your  | https://www.tiktok.com/@rain.pup2/video/7710787459386199327 |
+| 40 | 80,500 | 1,274 | Apify TikTok | Лучшие покупки для кота в этом месяце 🐈❤️ ➡️ Чесалка для щёчек ВБ: 386 | https://www.tiktok.com/@ronni.mews/video/7717393481437793539 |
+| 40 | 11,500,000 | 3,999 | Apify TikTok | The toy they’ll never get bored of 🎯 #catfunny #interactivecattoy #pet | https://www.tiktok.com/@catnamicshop/video/7538160060137033015 |
+| 40 | 277,900 | 1,132 | Apify TikTok | Гениальные находки для котиков! #распаковка #вб #wildberries #вайлдбер | https://www.tiktok.com/@olyanashla/video/7709401954870463765 |
+| 40 | 534,500 | 272 | Apify TikTok | Asa salvezi si bani si nici nu iti imbolnavesti animalutul ☺️❤️ Nu, nu | https://www.tiktok.com/@mariabmtm/video/7603368003132050710 |
+| 40 | 5,700,000 | 10,052 | Apify TikTok | Cat sleeping bag for cozy nights. 🐱 #CozyDesign | https://www.tiktok.com/@luxarts_ai/video/7692583215038549278 |
+| 40 | 3,400,000 | 16,387 | Apify TikTok | POV: You found the cutest cat socks ever 😭😂 Your cat will not stop sta | https://www.tiktok.com/@pawsnug7/video/7711199849873542431 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
@@ -27,10 +28,10 @@
 | #giftguide | 26,046 | 10195% | nicchia |
 | #smartgadget | 16,603 | 6705% | nicchia |
 | #techtok | 37,669 | 4455% | nicchia |
+| #christmasgiftideas | 43,306 | 2001% | nicchia |
 | #travel | 8,361 | 1854% | nicchia |
-| #christmasgiftideas | 40,115 | 1846% | nicchia |
 | #neelafinds | 715,109 | 1243% | broad |
 | #amazonproducts | 715,155 | 1231% | broad |
 | #giftideas | 96,477 | 1107% | broad |
 | #founditonamazon | 741,108 | 1006% | broad |
-| #kitchen | 723,470 | 620% | broad |
+| #smartgadgets | 3,611 | 871% | nicchia |
