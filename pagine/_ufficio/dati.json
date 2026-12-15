@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-15T00:02",
+ "generato": "2026-12-15T01:47",
  "eventi": [
+  {
+   "t": "2026-12-15T01:46",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 58: 119 video letti, 1 caldi — il top: Music lovers, this one’s for you. Take y",
+   "link": "https://www.tiktok.com/@shopzipzo/video/7706856076859313429"
+  },
   {
    "t": "2026-12-15T00:02",
    "tipo": "errore",
@@ -8,15 +17,6 @@
    "testo": "Turno 22:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-14T22:03",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 57: 120 video letti, 1 caldi — il top: #tiktokshop #tiktokmademebuyit #fyp",
-   "link": "https://www.tiktok.com/@smd_leah1/video/7714879631085686029"
   },
   {
    "t": "2026-12-14T22:02",
@@ -124,14 +124,6 @@
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
    "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
-   "t": "2026-12-14T00:13",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-13T22:00",
@@ -502,14 +494,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-14T00:13",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
     }
    ]
   },
@@ -649,7 +633,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 120
+     "v": 119
     },
     {
      "l": "Caldi",
@@ -675,24 +659,24 @@
      ],
      "link": [
       {
-       "t": "75 pt · 2,700,000",
-       "u": "https://www.tiktok.com/@smd_leah1/video/7714879631085686029"
+       "t": "73 pt · 1,800,000",
+       "u": "https://www.tiktok.com/@shopzipzo/video/7706856076859313429"
       },
       {
-       "t": "66 pt · 3,400,000",
-       "u": "https://www.tiktok.com/@gaketing/video/7660585647886896398"
+       "t": "66 pt · 2,500,000",
+       "u": "https://www.tiktok.com/@flipsmart1/video/7713685021269249286"
       },
       {
-       "t": "65 pt · 6,600,000",
-       "u": "https://www.tiktok.com/@lumii.us/video/7675140606477339934"
+       "t": "66 pt · 2,300,000",
+       "u": "https://www.tiktok.com/@retrotechlab/video/7645501023393549582"
       },
       {
-       "t": "63 pt · 2,800,000",
-       "u": "https://www.tiktok.com/@sarah.colussi/video/7550315841238191361"
+       "t": "62 pt · 360,900",
+       "u": "https://www.tiktok.com/@elowenara8/video/7717587078904565006"
       },
       {
-       "t": "63 pt · 250,900",
-       "u": "https://www.tiktok.com/@444leafhome/video/7709571412335496461"
+       "t": "62 pt · 14,400,000",
+       "u": "https://www.tiktok.com/@velora8892/video/7669454808062905622"
       }
      ]
     },
@@ -702,9 +686,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -714,8 +698,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #tiktokmademebuyit, #amazonfinds: 30",
-      "Instagram #amazonfinds: 15"
+      "TikTok #musthaveproducts, #gadgets: 30",
+      "Instagram #founditonamazon: 14"
      ],
      "link": []
     },
@@ -725,12 +709,12 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#home · +8455400% · broad",
-      "#tiktokshopfinds · +879833% · broad",
-      "#satisfying · +344300% · nicchia",
-      "#phoneholder · +177100% · nicchia",
-      "#giftideas · +88733% · nicchia",
-      "#productreview · +67400% · nicchia"
+      "#techfinds · +20753% · broad",
+      "#foodprep · +12447% · nicchia",
+      "#smartgadget · +6705% · nicchia",
+      "#techtok · +4455% · nicchia",
+      "#travel · +1854% · nicchia",
+      "#neelafinds · +1243% · broad"
      ],
      "link": []
     },
@@ -767,13 +751,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-14T22:03",
+     "t": "2026-12-15T01:46",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 57: 120 video letti, 1 caldi — il top: #tiktokshop #tiktokmademebuyit #fyp",
-     "link": "https://www.tiktok.com/@smd_leah1/video/7714879631085686029"
+     "testo": "Radar giro 58: 119 video letti, 1 caldi — il top: Music lovers, this one’s for you. Take y",
+     "link": "https://www.tiktok.com/@shopzipzo/video/7706856076859313429"
     },
     {
      "t": "2026-12-14T08:03",
@@ -1454,12 +1438,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-14T00:13",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:30 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1495,7 +1473,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "0 reel usciti in 7 giorni, 69 turni non andati",
+      "0 reel usciti in 7 giorni, 70 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"

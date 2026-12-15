@@ -1,34 +1,37 @@
-# Radar prodotti — giro 57, 14/12 21:03 UTC
-120 video letti, 12 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 58, 15/12 00:46 UTC
+119 video letti, 16 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
-| 75 | 2,700,000 | 22,196 | Apify TikTok | #tiktokshop #tiktokmademebuyit #fyp | https://www.tiktok.com/@smd_leah1/video/7714879631085686029 |
-| 66 | 3,400,000 | 3,084 | Apify TikTok | Your home deserves these Amazon upgrades 💕 🔗🔗 in my Storefront. #creat | https://www.tiktok.com/@gaketing/video/7660585647886896398 |
-| 65 | 6,600,000 | 7,628 | Apify TikTok | my favorite iron steam, get yours now "Shop link in bio" #fyp AURINKO  | https://www.tiktok.com/@lumii.us/video/7675140606477339934 |
-| 63 | 2,800,000 | 1,034 | Apify TikTok | 10 things you need from Amazon SMALL SPACE Edition. Linked in my Amazo | https://www.tiktok.com/@sarah.colussi/video/7550315841238191361 |
-| 63 | 250,900 | 1,051 | Apify TikTok | link in our bio to all these finds🙂‍↕️ #homedecor #amazonfinds #amazon | https://www.tiktok.com/@444leafhome/video/7709571412335496461 |
-| 52 | 1,900,000 | 983 | Apify TikTok | Small Amazon home finds that make a big difference. #amazonhomefinds # | https://www.tiktok.com/@lifeupgradefinds24/video/7605616191796727070 |
-| 47 | 909,000 | 504 | Apify TikTok | Best product 2026 #tiktokmademebuyit #viralproducts #amazonfinds #bath | https://www.tiktok.com/@elvarel.store/video/7614611657121271060 |
-| 40 | 3,200,000 | 11,434 | Apify TikTok | This wireless electric lunch box has saved me so much money, I can hea | https://www.tiktok.com/@dfdg.14/video/7707571986150493470 |
-| 40 | 264,800 | 346 | Apify TikTok | 🎁 The Most Annoying Gift Ever! 😂 This 10-layer reusable prank gift box | https://www.tiktok.com/@slatkastore/video/7681130073549851925 |
-| 39 | 50,035,813 | 6,180 | Apify Instagram | Best renter hack! 🔐 link in bio… #lifehack #lock #diy #smart #home #am | https://www.instagram.com/p/CegwAjAKi2-/ |
-| 33 | 1,300,000 | 827 | Apify TikTok | Some solid finds 🤘🏼 #amazonfinds #desksetup #gamingsetup #techtok #tec | https://www.tiktok.com/@justinunboxed/video/7630204994284784910 |
-| 23 | 384,600 | 258 | Apify TikTok | Number 7 is worth every penny 😮‍💨🃏 #amazonfinds #amazonmusthaves #home | https://www.tiktok.com/@devdoesreviews/video/7635714879713709334 |
+| 73 | 1,800,000 | 6,091 | Apify TikTok | Music lovers, this one’s for you. Take your favourite music, videos an | https://www.tiktok.com/@shopzipzo/video/7706856076859313429 |
+| 66 | 2,500,000 | 16,603 | Apify TikTok | Laziness level 100 😭🔘 #lazygadgets #smartgadget #techfinds #fyp #viral | https://www.tiktok.com/@flipsmart1/video/7713685021269249286 |
+| 66 | 2,300,000 | 1,716 | Apify TikTok | Wait... this is a PC? A tiny modular computer that can transform from  | https://www.tiktok.com/@retrotechlab/video/7645501023393549582 |
+| 62 | 360,900 | 6,518 | Apify TikTok | What are the top 10 most useful products ever featured on Shark Tank?  | https://www.tiktok.com/@elowenara8/video/7717587078904565006 |
+| 62 | 14,400,000 | 14,999 | Apify TikTok | Website in bio 👀 #fyp #homeimprovement #gadgets #tiktokmademebuylt | https://www.tiktok.com/@velora8892/video/7669454808062905622 |
+| 50 | 398,400 | 385 | Apify TikTok | / actually gasped at #7...📦 I didn't even know half of these existed!  | https://www.tiktok.com/@amazon.finds557/video/7664893124044492054 |
+| 44 | 191,400 | 852 | Apify TikTok | 4 accessoires super pratiques pour la cuisine 🧺💗 Et toi, dis-moi, lequ | https://www.tiktok.com/@cleanwithcha/video/7710288619788963105 |
+| 40 | 1,285 | 46 | Apify TikTok | Shop through my Amazon link in bio! These Amazon finds are the clever  | https://www.tiktok.com/@ahafindsusa/video/7718542816665701645 |
+| 34 | 1,150 | 44 | Apify TikTok | 🛍️ SHOP THESE SMART FINDS — LINK IN BIO! 👆 20 Amazon products that sol | https://www.tiktok.com/@findique.co/video/7718144423892176141 |
+| 33 | 284,100 | 1,927 | Apify TikTok | Want it? Get it through the link in my TikTok account profile 👆✨ #tikt | https://www.tiktok.com/@snappypick/video/7713546257318333709 |
+| 32 | 11,505,161 | 1,592 | Apify Instagram | Code: 553 ( Link in bio ) . . . #amazonreviewer #amazonreview #amazons | https://www.instagram.com/p/Cm1RhKShDRR/ |
+| 30 | 0 | 0 | Apify Instagram | Amazon Find! Details on our blog www.simpletechreviews. com ✅️ . 🔗🔗🔗 S | https://www.instagram.com/p/CmuQrU4IoGL/ |
+| 30 | 0 | 0 | Apify Instagram | Amazon Mini Portable Jewel Box! 🔗COMMENT “MINI” to receive a DM. This  | https://www.instagram.com/p/DSI3twHkjdW/ |
+| 27 | 82,300 | 1,027 | Apify TikTok | Want it? Get it through the link in my TikTok account profile 👆✨ #tikt | https://www.tiktok.com/@snappypick/video/7716491235455667486 |
+| 25 | 201,785 | 1,215 | Apify Instagram | Comment DETAIL for the link 🔗 This hot and cold facial towel dispenser | https://www.instagram.com/p/DgQ3FLntYaV/ |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #home | 84,555 | 8455400% | broad |
-| #tiktokshopfinds | 79,194 | 879833% | broad |
-| #satisfying | 3,444 | 344300% | nicchia |
-| #phoneholder | 21,264 | 177100% | nicchia |
-| #giftideas | 7,995 | 88733% | nicchia |
-| #productreview | 675 | 67400% | nicchia |
-| #petessentials | 4,884 | 60950% | nicchia |
-| #doglovers | 4,884 | 60950% | nicchia |
-| #bedroom | 34,247 | 27519% | nicchia |
-| #trend | 720 | 23900% | nicchia |
-| #couplegoals | 28,302 | 19972% | nicchia |
-| #kitchenhack | 39,369 | 16035% | nicchia |
+| #techfinds | 53,800 | 20753% | broad |
+| #foodprep | 6,650 | 12447% | nicchia |
+| #smartgadget | 16,603 | 6705% | nicchia |
+| #techtok | 37,669 | 4455% | nicchia |
+| #travel | 8,361 | 1854% | nicchia |
+| #neelafinds | 715,109 | 1243% | broad |
+| #amazonproducts | 715,155 | 1231% | broad |
+| #founditonamazon | 734,350 | 996% | broad |
+| #kitchen | 723,470 | 620% | broad |
+| #homedecor | 12,477 | 601% | nicchia |
+| #amazonmusthaves | 718,746 | 493% | broad |
+| #homeimprovement | 14,999 | 292% | nicchia |
