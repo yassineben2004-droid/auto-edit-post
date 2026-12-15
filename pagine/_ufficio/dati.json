@@ -1,14 +1,22 @@
 {
- "generato": "2026-12-15T19:03",
+ "generato": "2026-12-15T22:05",
  "eventi": [
   {
-   "t": "2026-12-15T19:03",
+   "t": "2026-12-15T22:04",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-15T22:04",
    "tipo": "analisi",
    "agente": "Radar",
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 63: 117 video letti, 2 caldi — il top: Amazon products too good to ignore #Cool",
-   "link": "https://www.tiktok.com/@mr.xfinds/video/7719141103991098637"
+   "testo": "Radar giro 64: 120 video letti, 0 caldi",
+   "link": null
   },
   {
    "t": "2026-12-15T19:02",
@@ -109,22 +117,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-14T22:02",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-14T19:03",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
    "t": "2026-12-14T18:03",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -186,15 +178,6 @@
    "link": "https://www.instagram.com/reel/Dgz82vhzloy/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2026-12-08T21:15",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00100)",
-   "link": "https://www.instagram.com/reel/Dgs1skECQSM/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   }
  ],
  "piani": [
@@ -225,7 +208,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 26
+     "v": 24
     },
     {
      "l": "Allarmi",
@@ -341,8 +324,8 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 24 reel in 7 giorni",
-      "Luce di Fede: 1 reel in 7 giorni",
+      "Lanella: 23 reel in 7 giorni",
+      "Luce di Fede: 0 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
       "PopDisegno: 0 reel in 7 giorni"
      ],
@@ -350,6 +333,14 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-15T22:04",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 21:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-15T19:02",
      "tipo": "errore",
@@ -411,22 +402,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-14T22:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-14T19:03",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -568,11 +543,11 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 117
+     "v": 120
     },
     {
      "l": "Caldi",
-     "v": 2
+     "v": 0
     },
     {
      "l": "Trend",
@@ -594,24 +569,24 @@
      ],
      "link": [
       {
-       "t": "72 pt · 67,000",
-       "u": "https://www.tiktok.com/@mr.xfinds/video/7719141103991098637"
+       "t": "67 pt · 869,600",
+       "u": "https://www.tiktok.com/@claudiaa.home/video/7714083993871781134"
       },
       {
-       "t": "70 pt · 1,100,000",
-       "u": "https://www.tiktok.com/@zoedesk3/video/7709533500709424415"
+       "t": "59 pt · 2,700,000",
+       "u": "https://www.tiktok.com/@mrs.nikialexa/video/7685069384498515202"
       },
       {
-       "t": "58 pt · 2,100,000",
-       "u": "https://www.tiktok.com/@noxenellis/video/7696430197117127950"
+       "t": "57 pt · 431,700",
+       "u": "https://www.tiktok.com/@cozyprimefinds/video/7709342905705516308"
       },
       {
-       "t": "43 pt · 269,400",
-       "u": "https://www.tiktok.com/@everythingenvy/video/7717729468827045133"
+       "t": "57 pt · 472,600",
+       "u": "https://www.tiktok.com/@mackenzie.nadeau/video/7680207859937742110"
       },
       {
-       "t": "37 pt · 84,307",
-       "u": "https://www.instagram.com/p/Dg780SbCer_/"
+       "t": "52 pt · 746,000",
+       "u": "https://www.tiktok.com/@sweetandtidy_/video/7693387247407697166"
       }
      ]
     },
@@ -621,9 +596,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -633,8 +608,8 @@
      "compito": "TikTok + Instagram hashtag via Apify, entro il piano gratis",
      "stato": "verde",
      "righe": [
-      "TikTok #coolgadgets, #homegadgets: 30",
-      "Instagram #founditonamazon: 14"
+      "TikTok #amazonitalia, #prodottiamazon: 30",
+      "Instagram #musthaveproducts: 15"
      ],
      "link": []
     },
@@ -686,13 +661,13 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-15T19:03",
+     "t": "2026-12-15T22:04",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 63: 117 video letti, 2 caldi — il top: Amazon products too good to ignore #Cool",
-     "link": "https://www.tiktok.com/@mr.xfinds/video/7719141103991098637"
+     "testo": "Radar giro 64: 120 video letti, 0 caldi",
+     "link": null
     },
     {
      "t": "2026-12-15T08:01",
@@ -1147,7 +1122,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 24
+     "v": 23
     }
    ],
    "agenti": [
@@ -1164,7 +1139,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "24 reel usciti in 7 giorni, 4 turni non andati",
+      "23 reel usciti in 7 giorni, 5 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1203,15 +1178,7 @@
     "Coda quasi vuota: 0 video",
     "🪦 Verso il kill: Amen"
    ],
-   "eventi": [
-    {
-     "t": "2026-12-08T21:15",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lucedifede-00100)",
-     "link": "https://www.instagram.com/reel/Dgs1skECQSM/"
-    }
-   ],
+   "eventi": [],
    "kpi": [
     {
      "l": "In coda",
@@ -1227,7 +1194,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 1
+     "v": 0
     }
    ],
    "agenti": [
@@ -1244,15 +1211,10 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "1 reel usciti in 7 giorni, 27 turni non andati",
+      "0 reel usciti in 7 giorni, 28 turni non andati",
       "4 turni al giorno"
      ],
-     "link": [
-      {
-       "t": "Ultimo reel · 12-08 21:00",
-       "u": "https://www.instagram.com/reel/Dgs1skECQSM/"
-      }
-     ]
+     "link": []
     },
     {
      "nome": "Validazione",
@@ -1283,6 +1245,12 @@
     "Pubblicazione bloccata: permesso Meta mancante"
    ],
    "eventi": [
+    {
+     "t": "2026-12-15T22:04",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 21:00 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-15T19:02",
      "tipo": "errore",
@@ -1324,18 +1292,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:30 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-14T22:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 21:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-14T19:03",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
