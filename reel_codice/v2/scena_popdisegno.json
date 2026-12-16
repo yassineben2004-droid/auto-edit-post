@@ -1,0 +1,27 @@
+{
+  "nome": "pd_codice01",
+  "durata": 11.4,
+  "fps": 30,
+  "clip_fps": 24,
+  "audio": "pagine/popdisegno/audio/Dgb90LHhBXO.m4a",
+  "pagina": "popdisegno",
+  "segmenti": [
+    { "clip": "h_super",  "t0": 0.0,  "t1": 2.2,  "da_clip": 0.0, "entrata": "punch", "deriva": 0 },
+    { "clip": "p_regalo", "t0": 2.2,  "t1": 3.5,  "da_clip": 0.3, "entrata": "whip",  "deriva": 1 },
+    { "clip": "p_angelo", "t0": 3.5,  "t1": 4.8,  "da_clip": 0.5, "entrata": "whip",  "deriva": -1 },
+    { "clip": "p_colora", "t0": 4.8,  "t1": 6.1,  "da_clip": 0.4, "entrata": "whip",  "deriva": 1 },
+    { "clip": "p_gonfia", "t0": 6.1,  "t1": 7.6,  "da_clip": 0.9, "entrata": "whip",  "deriva": -1, "luce": 1.04 },
+    { "clip": "u_gonfia", "t0": 7.6,  "t1": 8.9,  "da_clip": 0.6, "entrata": "punch", "deriva": 0 },
+    { "clip": "p_mostra", "t0": 8.9,  "t1": 11.4, "da_clip": 0.0, "entrata": "drop",  "deriva": 0 }
+  ],
+  "testi": [
+    { "t0": 0.15, "t1": 3.35, "y": 0.58, "testo": "Ero al *supermercato*\nquando mi arriva\nquesta foto" },
+    { "t0": 5.0,  "t1": 8.8,  "y": 0.6,  "testo": "i pennarelli che si\n*gonfiano* col phon", "passo": 0.1 }
+  ],
+  "fine": {
+    "t0": 9.2,
+    "brand": "PopDisegno",
+    "sub": "I pennarelli magici 3D che si gonfiano col phon",
+    "cta": "Commenta DISEGNA"
+  }
+}
