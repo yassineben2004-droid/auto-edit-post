@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-16T12:47",
+ "generato": "2026-12-16T13:02",
  "eventi": [
+  {
+   "t": "2026-12-16T13:02",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 13:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-16T12:47",
    "tipo": "errore",
@@ -95,14 +103,6 @@
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 13:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-15T12:47",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 11:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
   },
@@ -342,6 +342,14 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-16T13:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 13:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
+    {
      "t": "2026-12-16T12:47",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -410,14 +418,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-15T12:47",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 11:30 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -1234,6 +1234,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-16T13:02",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 13:00 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-16T12:47",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1280,12 +1286,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-15T12:47",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 11:30 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
