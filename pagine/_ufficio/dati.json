@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-16T22:05",
+ "generato": "2026-12-17T00:03",
  "eventi": [
+  {
+   "t": "2026-12-17T00:03",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-17T00:03",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 70: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-16T22:04",
    "tipo": "reel",
@@ -34,15 +51,6 @@
    "testo": "Turno 19:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-16T19:30",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 69: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-16T19:03",
@@ -159,14 +167,6 @@
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
    "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
-   "t": "2026-12-16T00:03",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 22:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
   },
   {
    "t": "2026-12-15T10:47",
@@ -404,6 +404,14 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-17T00:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 22:30 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
+    {
      "t": "2026-12-16T22:03",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -474,14 +482,6 @@
      "testo": "Turno 08:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-16T07:04",
-     "tipo": "errore",
-     "agente": "Agente Ad Library",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Ad Library: permesso Meta mancante"
     }
    ]
   },
@@ -653,9 +653,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -675,10 +675,10 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · -20% · nicchia",
-      "#couplegoalsc · -20% · nicchia",
-      "#trendingv · -20% · nicchia",
-      "#cozysharkfyp · -20% · nicchia"
+      "#viralc · +0% · nicchia",
+      "#couplegoalsc · +0% · nicchia",
+      "#trendingv · +0% · nicchia",
+      "#cozysharkfyp · +0% · nicchia"
      ],
      "link": []
     },
@@ -715,12 +715,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-16T19:30",
+     "t": "2026-12-17T00:03",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 69: 75 video letti, 0 caldi",
+     "testo": "Radar giro 70: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1299,6 +1299,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-17T00:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 22:30 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-16T22:03",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1351,12 +1357,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-16T00:03",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:30 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1488,7 +1488,7 @@
     },
     {
      "l": "Oggi",
-     "v": "6/10"
+     "v": "0/10"
     },
     {
      "l": "7 giorni",

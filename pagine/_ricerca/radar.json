@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-16T18:30+00:00",
- "giro": 69,
+ "aggiornato": "2026-12-16T23:03+00:00",
+ "giro": 70,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -21,72 +21,72 @@
  "trend": [
   {
    "tag": "viralc",
-   "oggi": 550,
+   "oggi": 687,
    "ieri": 690,
-   "crescita": -20,
+   "crescita": 0,
    "tipo": "nicchia"
   },
   {
    "tag": "couplegoalsc",
-   "oggi": 550,
+   "oggi": 687,
    "ieri": 690,
-   "crescita": -20,
+   "crescita": 0,
    "tipo": "nicchia"
   },
   {
    "tag": "trendingv",
-   "oggi": 550,
+   "oggi": 687,
    "ieri": 690,
-   "crescita": -20,
+   "crescita": 0,
    "tipo": "nicchia"
   },
   {
    "tag": "cozysharkfyp",
-   "oggi": 550,
+   "oggi": 687,
    "ieri": 690,
-   "crescita": -20,
+   "crescita": 0,
    "tipo": "nicchia"
   }
  ],
  "google_trends": [
   {
-   "keyword": "simona izzo",
+   "keyword": "diaco",
    "traffico": null
   },
   {
-   "keyword": "fiorentina bologna primavera",
+   "keyword": "canada",
    "traffico": null
   },
   {
-   "keyword": "margot robbie",
+   "keyword": "allegri esonero",
    "traffico": null
   },
   {
-   "keyword": "ignazio la russa",
+   "keyword": "pedro gonçalves",
    "traffico": null
   },
   {
-   "keyword": "reus fcr - real sociedad",
+   "keyword": "portiere napoli",
    "traffico": null
   },
   {
-   "keyword": "bff",
+   "keyword": "tabellone coppa italia",
    "traffico": null
   },
   {
-   "keyword": "al nassr",
+   "keyword": "brescianini",
    "traffico": null
   },
   {
-   "keyword": "esami università telematiche",
+   "keyword": "rai 1",
    "traffico": null
   },
   {
-   "keyword": "girona - alavés",
+   "keyword": "allenatore fiorentina",
    "traffico": null
   },
   {
-   "keyword": "mario giuliacci",
+   "keyword": "mediaset infinity",
    "traffico": null
   }
  ],
