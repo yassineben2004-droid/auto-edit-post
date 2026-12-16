@@ -32,7 +32,7 @@ def _cfg():
     except ValueError:
         seg = {}
     g = lambda k: os.environ.get(k) or seg.get(k)
-    return g("BURNER_SESSIONID"), g("BURNER_PROXY"), int(g("BURNER_QUANTI") or 30)
+    return g("BURNER_SESSIONID"), g("BURNER_PROXY"), int(g("BURNER_QUANTI") or 60)
 
 
 def _assicura_instagrapi(timeout=240):
@@ -62,16 +62,60 @@ def _da_media(m):
     }
 
 
+def _da_raw(d):
+    """Mappa un media 'grezzo' (dict) dell'Esplora generale nella stessa forma."""
+    code = d.get("code")
+    if not code:
+        return None
+    cap = d.get("caption")
+    testo = (cap.get("text") if isinstance(cap, dict) else cap) or ""
+    u = d.get("user") or {}
+    return {
+        "id": f"ig:{code}", "piattaforma": "Instagram", "fonte": "Burner Esplora",
+        "link": f"https://www.instagram.com/reel/{code}/",
+        "autore": u.get("username", "") if isinstance(u, dict) else "",
+        "testo": " ".join(str(testo).split())[:300],
+        "views": int(d.get("play_count") or d.get("view_count") or d.get("ig_play_count") or 0),
+        "like": int(d.get("like_count") or 0), "commenti": int(d.get("comment_count") or 0),
+        "condivisioni": 0, "ts": d.get("taken_at"), "follower": None, "x_profilo": None,
+    }
+
+
+def _scan_raw(obj, out, viste):
+    """Cerca a fondo nel dict dell'Esplora generale tutti gli oggetti che sembrano un media."""
+    if isinstance(obj, dict):
+        if obj.get("code") and obj.get("pk") and ("caption" in obj or "like_count" in obj or "play_count" in obj):
+            v = _da_raw(obj)
+            if v and v["id"] not in viste:
+                viste.add(v["id"])
+                out.append(v)
+        for x in obj.values():
+            _scan_raw(x, out, viste)
+    elif isinstance(obj, list):
+        for x in obj:
+            _scan_raw(x, out, viste)
+
+
 def leggi_esplora(sessionid, proxy, quanti):
-    """Reel dell'Esplora dell'account loggato. Solleva se non raggiungibile."""
+    """Legge l'Esplora dell'account loggato — SOLO lettura (non guarda né scrolla i video: l'algoritmo è già
+    caldo, serve solo trovare prodotti): i reel dell'Esplora (più a fondo se 'quanti' è alto) + l'Esplora
+    generale (non solo reel). Solleva se non raggiungibile."""
     _assicura_instagrapi()
     from instagrapi import Client
     cl = Client()
     if proxy:
         cl.set_proxy(proxy)
     cl.login_by_sessionid(sessionid)
-    media = cl.explore_reels(amount=quanti)
-    return [v for v in (_da_media(m) for m in (media or [])) if v]
+    out, viste = [], set()
+    for v in (_da_media(m) for m in (cl.explore_reels(amount=quanti) or [])):
+        if v and v["id"] not in viste:
+            viste.add(v["id"])
+            out.append(v)
+    try:   # Esplora generale (non solo reel): copertura più ampia, fail-soft
+        _scan_raw(cl.explore_page(), out, viste)
+    except Exception as e:  # noqa: BLE001
+        print(f"   esplora generale non letta: {str(e)[:120]}")
+    return out
 
 
 def burner(P, invia=True, adesso=None):
