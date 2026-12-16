@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-16T13:07",
+ "generato": "2026-12-16T15:34",
  "eventi": [
+  {
+   "t": "2026-12-16T15:34",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00052)",
+   "link": "https://www.instagram.com/reel/DhA0_F7B_fN/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-16T15:33",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 14:45 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-16T13:07",
    "tipo": "errore",
@@ -204,7 +221,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 63
+     "v": 100
     },
     {
      "l": "Reel 7 gg",
@@ -212,7 +229,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 11
+     "v": 10
     }
    ],
    "agenti": [
@@ -270,7 +287,7 @@
       "Lanella: Coda quasi vuota: 0 video",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
-      "PopDisegno: Coda quasi vuota: 0 video",
+      "PopDisegno: 🪦 Verso il kill: Disegna",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -311,7 +328,7 @@
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
-      "PopDisegno: 0 video, 0.0 giorni"
+      "PopDisegno: 37 video, 3.7 giorni"
      ],
      "link": []
     },
@@ -324,15 +341,23 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 22 reel in 7 giorni",
+      "Lanella: 21 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 0 reel in 7 giorni"
+      "PopDisegno: 1 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-16T15:33",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 14:45 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-16T13:07",
      "tipo": "errore",
@@ -742,7 +767,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 63
+     "v": 100
     },
     {
      "l": "Crediti usati",
@@ -1094,7 +1119,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 22
+     "v": 21
     }
    ],
    "agenti": [
@@ -1111,7 +1136,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "22 reel usciti in 7 giorni, 6 turni non andati",
+      "21 reel usciti in 7 giorni, 7 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1217,6 +1242,12 @@
     "Pubblicazione bloccata: permesso Meta mancante"
    ],
    "eventi": [
+    {
+     "t": "2026-12-16T15:33",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 14:45 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-16T13:07",
      "tipo": "errore",
@@ -1336,37 +1367,45 @@
    "tipo": "store",
    "nome": "PopDisegno",
    "sottotitolo": "popdisegno.art",
-   "stato": "rosso",
+   "stato": "giallo",
    "allarmi": [
-    "Coda quasi vuota: 0 video",
     "🪦 Verso il kill: Disegna"
    ],
-   "eventi": [],
+   "eventi": [
+    {
+     "t": "2026-12-16T15:34",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00052)",
+     "link": "https://www.instagram.com/reel/DhA0_F7B_fN/"
+    }
+   ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 0
+     "v": 37
     },
     {
      "l": "Giorni",
-     "v": 0.0
+     "v": 3.7
     },
     {
      "l": "Oggi",
-     "v": "0/10"
+     "v": "1/10"
     },
     {
      "l": "7 giorni",
-     "v": 0
+     "v": 1
     }
    ],
    "agenti": [
     {
      "nome": "Contenuti",
      "tipo": "operaio",
-     "stato": "rosso",
+     "stato": "verde",
      "righe": [
-      "0 video pronti, 0.0 giorni di copertura"
+      "37 video pronti, 3.7 giorni di copertura",
+      "Prossimo: pd_c02"
      ]
     },
     {
@@ -1374,10 +1413,15 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "0 reel usciti in 7 giorni, 70 turni non andati",
+      "1 reel usciti in 7 giorni, 69 turni non andati",
       "10 turni al giorno"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "Ultimo reel · 12-16 14:30",
+       "u": "https://www.instagram.com/reel/DhA0_F7B_fN/"
+      }
+     ]
     },
     {
      "nome": "Validazione",
