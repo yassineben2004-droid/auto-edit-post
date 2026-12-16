@@ -1,8 +1,8 @@
 {
- "generato": "2026-12-16T13:02",
+ "generato": "2026-12-16T13:07",
  "eventi": [
   {
-   "t": "2026-12-16T13:02",
+   "t": "2026-12-16T13:07",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 13:00 non uscito: permesso Meta mancante",
@@ -95,14 +95,6 @@
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 14:45 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-15T13:02",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 13:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
   },
@@ -342,7 +334,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-16T13:02",
+     "t": "2026-12-16T13:07",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante",
@@ -410,14 +402,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 14:45 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-15T13:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 13:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -1234,7 +1218,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-16T13:02",
+     "t": "2026-12-16T13:07",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante"
@@ -1280,12 +1264,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 14:45 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-15T13:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 13:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
