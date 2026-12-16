@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-16T11:02",
+ "generato": "2026-12-16T12:47",
  "eventi": [
+  {
+   "t": "2026-12-16T12:47",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 11:30 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-16T12:47",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 67: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-16T11:02",
    "tipo": "errore",
@@ -8,15 +25,6 @@
    "testo": "Turno 09:45 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-16T08:08",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 66: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-16T08:04",
@@ -95,14 +103,6 @@
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 11:30 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-15T11:02",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 09:45 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
   },
@@ -342,6 +342,14 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-16T12:47",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 11:30 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
+    {
      "t": "2026-12-16T11:02",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -410,14 +418,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-15T11:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 09:45 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -591,9 +591,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -650,12 +650,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-16T08:08",
+     "t": "2026-12-16T12:47",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 66: 75 video letti, 0 caldi",
+     "testo": "Radar giro 67: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1234,6 +1234,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-16T12:47",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 11:30 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-16T11:02",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1280,12 +1286,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-15T11:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 09:45 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
