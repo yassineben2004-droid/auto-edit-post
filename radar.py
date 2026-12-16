@@ -207,13 +207,23 @@ def radar(P, invia=True, adesso=None):
         squadre["Trend Google"] = [f"{len(gtrend)} ricerche di tendenza in {cfg.get('google_geo', 'IT')}"]
     except Exception as e:  # noqa: BLE001
         squadre["Trend Google"] = [f"non disponibile: {str(e)[:120]}"]
+    # Creative Center (hashtag ufficiali TikTok, aggiornati una volta al giorno): sola lettura del file
+    cc = []
+    try:
+        ccf = cartella / "creative_center.json"
+        if ccf.exists():
+            ccd = json.loads(ccf.read_text())
+            if ccd.get("ok"):
+                cc = ccd.get("hashtag", [])
+    except Exception:  # noqa: BLE001
+        cc = []
     # salva
     storico["visti"] = (storico.get("visti", []) + [v["id"] for v in caldi[:200]])[-6000:]
     storico["giro"] = giro + 1
     fs.write_text(json.dumps(storico, ensure_ascii=False), encoding="utf-8")
     soglia = cfg.get("soglia_caldo", 70)
     dati = {"aggiornato": adesso.isoformat(timespec="minutes"), "giro": giro + 1, "video_letti": len(unici), "nuovi": len(caldi),
-            "squadre": squadre, "errori": errori, "caldi": caldi[:25], "trend": trend[:20], "google_trends": gtrend[:15], "soglia": soglia}
+            "squadre": squadre, "errori": errori, "caldi": caldi[:25], "trend": trend[:20], "google_trends": gtrend[:15], "creative_center": cc[:15], "soglia": soglia}
     (cartella / "radar.json").write_text(json.dumps(dati, ensure_ascii=False, indent=1), encoding="utf-8")
     md = [f"# Radar prodotti — giro {giro + 1}, {adesso:%d/%m %H:%M} UTC",
           f"{len(unici)} video letti, {len(caldi)} mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.", ""]
@@ -224,6 +234,9 @@ def radar(P, invia=True, adesso=None):
     if gtrend:
         md += ["", "## Trend Google (ricerche in salita in Italia)", "| ricerca | traffico |", "|---|---|"]
         md += [f"| {g['keyword'].replace('|', '/')} | {g.get('traffico') or '—'} |" for g in gtrend[:12]]
+    if cc:
+        md += ["", "## Creative Center TikTok (hashtag di tendenza in Italia)", "| hashtag | post | views |", "|---|---|---|"]
+        md += [f"| #{h['hashtag']} | {h.get('posts') or '—'} | {h.get('views') or '—'} |" for h in cc[:12]]
     if errori:
         md += ["", "## Errori", *[f"- {e}" for e in errori]]
     (cartella / "RADAR.md").write_text("\n".join(md) + "\n", encoding="utf-8")
