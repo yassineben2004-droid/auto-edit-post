@@ -378,6 +378,12 @@ def esegui(prova=False, adesso=None):
             creative_center.una_volta_al_giorno(sys.modules[__name__])
         except Exception as e:  # noqa: BLE001
             print(f"creative_center non riuscito: {str(e)[:200]}")
+        # burner scroll (Esplora di un account burner loggato), una volta al giorno: mai bloccante, si salta senza secret
+        try:
+            import burner
+            burner.una_volta_al_giorno(sys.modules[__name__])
+        except Exception as e:  # noqa: BLE001
+            print(f"burner non riuscito: {str(e)[:200]}")
         # dati dell'app Ufficio (pijamamania.it/ufficio): veloce, scrive solo se è cambiato qualcosa
         try:
             import importlib.util
@@ -993,6 +999,7 @@ def main():
     su = sub.add_parser("subito"); su.add_argument("pagina"); su.add_argument("--prova", action="store_true")
     sub.add_parser("verifica")
     sub.add_parser("creative_center")
+    sub.add_parser("burner")
     sub.add_parser("account")
     au = sub.add_parser("audio"); au.add_argument("pagina"); au.add_argument("parole", nargs="*")
     au.add_argument("--grezzo", action="store_true", help="mostra la risposta completa di Meta")
@@ -1018,6 +1025,9 @@ def main():
     elif x.cmd == "creative_center":
         import creative_center
         creative_center.creative_center(sys.modules[__name__])
+    elif x.cmd == "burner":
+        import burner
+        burner.burner(sys.modules[__name__])
     elif x.cmd == "ricerca":
         import ricerca
         ricerca.ricerca(sys.modules[__name__], invia=not x.senza_invio)
