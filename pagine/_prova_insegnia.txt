@@ -1,4 +1,4 @@
-✅ permessi del token: business_management, instagram_basic, instagram_content_publish, pages_manage_posts, pages_read_engagement, pages_show_list, public_profile
+✅ permessi del token: business_management, catalog_management, facebook_branded_content_ads_brand, instagram_basic, instagram_branded_content_ads_brand, instagram_branded_content_brand, instagram_content_publish, instagram_manage_comments, instagram_manage_contents, instagram_manage_insights, instagram_manage_messages, instagram_shopping_tag_products, pages_manage_engagement, pages_manage_metadata, pages_manage_posts, pages_read_engagement, pages_read_user_content, pages_show_list, public_profile, read_insights
 ✅ permesso instagram_content_publish
 ✅ permesso instagram_basic
 ✅ permesso pages_manage_posts
@@ -6,6 +6,6 @@
 ✅ permesso pages_show_list
 ✅ Instagram raggiungibile: @insegnia.it (None)
 ✅ Pagina Facebook raggiungibile: Insegnia.it
-❌ Instagram collegato alla Pagina: None
+✅ Instagram collegato alla Pagina: 17841462126814223
 ✅ token della Pagina ottenuto (può pubblicare Reel su FB)
 ✅ Pagina tra quelle del token; ruoli: ['MANAGE', 'CREATE_CONTENT', 'MODERATE', 'MESSAGING', 'ADVERTISE', 'ANALYZE', 'MANAGE_LEADS', 'VIEW_MONETIZATION_INSIGHTS']
