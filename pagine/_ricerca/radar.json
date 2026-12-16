@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-16T15:07+00:00",
- "giro": 68,
+ "aggiornato": "2026-12-16T18:30+00:00",
+ "giro": 69,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mrcomfyshark: 25 video",
    "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,48 +18,78 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 550,
+   "ieri": 690,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 550,
+   "ieri": 690,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 550,
+   "ieri": 690,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 550,
+   "ieri": 690,
+   "crescita": -20,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "samira lui",
+   "keyword": "simona izzo",
    "traffico": null
   },
   {
-   "keyword": "george clooney",
+   "keyword": "fiorentina bologna primavera",
    "traffico": null
   },
   {
-   "keyword": "ascolti tv ieri",
+   "keyword": "margot robbie",
    "traffico": null
   },
   {
-   "keyword": "megan fox",
+   "keyword": "ignazio la russa",
    "traffico": null
   },
   {
-   "keyword": "film stasera in tv",
+   "keyword": "reus fcr - real sociedad",
    "traffico": null
   },
   {
-   "keyword": "unione calcio sampdoria",
+   "keyword": "bff",
    "traffico": null
   },
   {
-   "keyword": "procedura di infrazione",
+   "keyword": "al nassr",
    "traffico": null
   },
   {
-   "keyword": "esplosione",
+   "keyword": "esami università telematiche",
    "traffico": null
   },
   {
-   "keyword": "anatra zoppa",
+   "keyword": "girona - alavés",
    "traffico": null
   },
   {
-   "keyword": "juve news",
+   "keyword": "mario giuliacci",
    "traffico": null
   }
  ],
+ "creative_center": [],
  "soglia": 70
 }

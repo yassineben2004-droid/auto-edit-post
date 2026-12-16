@@ -1,4 +1,4 @@
-# Radar prodotti — giro 68, 16/12 15:07 UTC
+# Radar prodotti — giro 69, 16/12 18:30 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -8,17 +8,21 @@
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #viralc | 550 | -20% | nicchia |
+| #couplegoalsc | 550 | -20% | nicchia |
+| #trendingv | 550 | -20% | nicchia |
+| #cozysharkfyp | 550 | -20% | nicchia |
 
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| samira lui | — |
-| george clooney | — |
-| ascolti tv ieri | — |
-| megan fox | — |
-| film stasera in tv | — |
-| unione calcio sampdoria | — |
-| procedura di infrazione | — |
-| esplosione | — |
-| anatra zoppa | — |
-| juve news | — |
+| simona izzo | — |
+| fiorentina bologna primavera | — |
+| margot robbie | — |
+| ignazio la russa | — |
+| reus fcr - real sociedad | — |
+| bff | — |
+| al nassr | — |
+| esami università telematiche | — |
+| girona - alavés | — |
+| mario giuliacci | — |
