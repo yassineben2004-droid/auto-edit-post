@@ -199,13 +199,21 @@ def radar(P, invia=True, adesso=None):
             trend.append({"tag": t, "oggi": a, "ieri": b, "crescita": round((a - b) / max(b, 1) * 100) if b else None,
                           "tipo": "broad" if a >= 50000 else "nicchia"})
     trend.sort(key=lambda x: (x["crescita"] is None, -(x["crescita"] or 0), -x["oggi"]))
+    # Trend Google: ricerche in salita in Italia adesso (fonte ufficiale, gratis, HTTP). Fail-soft.
+    gtrend = []
+    try:
+        import trend_google as TG
+        gtrend = TG.trending_now(cfg.get("google_geo", "IT"))
+        squadre["Trend Google"] = [f"{len(gtrend)} ricerche di tendenza in {cfg.get('google_geo', 'IT')}"]
+    except Exception as e:  # noqa: BLE001
+        squadre["Trend Google"] = [f"non disponibile: {str(e)[:120]}"]
     # salva
     storico["visti"] = (storico.get("visti", []) + [v["id"] for v in caldi[:200]])[-6000:]
     storico["giro"] = giro + 1
     fs.write_text(json.dumps(storico, ensure_ascii=False), encoding="utf-8")
     soglia = cfg.get("soglia_caldo", 70)
     dati = {"aggiornato": adesso.isoformat(timespec="minutes"), "giro": giro + 1, "video_letti": len(unici), "nuovi": len(caldi),
-            "squadre": squadre, "errori": errori, "caldi": caldi[:25], "trend": trend[:20], "soglia": soglia}
+            "squadre": squadre, "errori": errori, "caldi": caldi[:25], "trend": trend[:20], "google_trends": gtrend[:15], "soglia": soglia}
     (cartella / "radar.json").write_text(json.dumps(dati, ensure_ascii=False, indent=1), encoding="utf-8")
     md = [f"# Radar prodotti — giro {giro + 1}, {adesso:%d/%m %H:%M} UTC",
           f"{len(unici)} video letti, {len(caldi)} mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.", ""]
@@ -213,6 +221,9 @@ def radar(P, invia=True, adesso=None):
     md += [f"| {v['punti']} | {v['views']:,} | {v['views_ora']:,} | {v['fonte']} | {v['testo'][:70].replace('|', '/')} | {v['link']} |" for v in caldi[:15]]
     md += ["", "## Trend hashtag", "| hashtag | oggi | crescita | tipo |", "|---|---|---|---|"]
     md += [f"| #{t['tag']} | {t['oggi']:,} | {'nuovo' if t['crescita'] is None else str(t['crescita']) + '%'} | {t['tipo']} |" for t in trend[:12]]
+    if gtrend:
+        md += ["", "## Trend Google (ricerche in salita in Italia)", "| ricerca | traffico |", "|---|---|"]
+        md += [f"| {g['keyword'].replace('|', '/')} | {g.get('traffico') or '—'} |" for g in gtrend[:12]]
     if errori:
         md += ["", "## Errori", *[f"- {e}" for e in errori]]
     (cartella / "RADAR.md").write_text("\n".join(md) + "\n", encoding="utf-8")

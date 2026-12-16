@@ -43,6 +43,7 @@ hashtag_instagram: [tiktokmademebuyit, amazonfinds, founditonamazon, musthavepro
 apify_per_giro: 15
 apify_risultati_mese: 1500
 
+google_geo: IT       # Trend Google: paese delle ricerche di tendenza (feed RSS, gratis)
 per_giro: 6           # hashtag TikTok per giro (ogni 3 ore → ~48 al giorno, la lista gira tutta)
 soglia_caldo: 70      # da questo punteggio in su il video va all'Ufficio come "prodotto caldo" (con notifica)
 proposte_max: 3       # proposte al massimo per giro
