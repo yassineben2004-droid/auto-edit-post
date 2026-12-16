@@ -1,20 +1,65 @@
 {
- "aggiornato": "2026-12-16T11:47+00:00",
- "giro": 67,
+ "aggiornato": "2026-12-16T15:07+00:00",
+ "giro": 68,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mycozysharkblanket: 25 video",
    "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video"
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
+  ],
+  "Trend Google": [
+   "10 ricerche di tendenza in IT"
   ]
  },
  "errori": [],
  "caldi": [],
  "trend": [],
+ "google_trends": [
+  {
+   "keyword": "samira lui",
+   "traffico": null
+  },
+  {
+   "keyword": "george clooney",
+   "traffico": null
+  },
+  {
+   "keyword": "ascolti tv ieri",
+   "traffico": null
+  },
+  {
+   "keyword": "megan fox",
+   "traffico": null
+  },
+  {
+   "keyword": "film stasera in tv",
+   "traffico": null
+  },
+  {
+   "keyword": "unione calcio sampdoria",
+   "traffico": null
+  },
+  {
+   "keyword": "procedura di infrazione",
+   "traffico": null
+  },
+  {
+   "keyword": "esplosione",
+   "traffico": null
+  },
+  {
+   "keyword": "anatra zoppa",
+   "traffico": null
+  },
+  {
+   "keyword": "juve news",
+   "traffico": null
+  }
+ ],
  "soglia": 70
 }
