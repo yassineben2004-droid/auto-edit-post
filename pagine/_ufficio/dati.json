@@ -1,14 +1,46 @@
 {
- "generato": "2026-12-16T02:59",
+ "generato": "2026-12-16T08:08",
  "eventi": [
   {
-   "t": "2026-12-16T02:59",
+   "t": "2026-12-16T08:08",
    "tipo": "analisi",
    "agente": "Radar",
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 65: 75 video letti, 0 caldi",
+   "testo": "Radar giro 66: 75 video letti, 0 caldi",
    "link": null
+  },
+  {
+   "t": "2026-12-16T08:04",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
+  },
+  {
+   "t": "2026-12-16T08:03",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-16T07:04",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 20 prodotti: 4 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-16T07:04",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-16T00:03",
@@ -82,30 +114,6 @@
    "testo": "Turno 08:00 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-15T08:01",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
-  },
-  {
-   "t": "2026-12-15T07:48",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
-   "t": "2026-12-15T07:02",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 22 prodotti: 5 verso il kill, 0 store, 0 scala"
   },
   {
    "t": "2026-12-14T22:02",
@@ -190,12 +198,12 @@
    "allarmi": [
     "BottiZero: Coda quasi vuota: 0 video",
     "Soleo: Coda quasi vuota: 0 video",
-    "Soleo: 🪦 Verso il kill: Calde",
     "Soleo: 🪦 Verso il kill: Turno",
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Doni di Natale: 🪦 Verso il kill: Natale",
     "Lanella: Coda quasi vuota: 0 video",
-    "Luce di Fede: Coda quasi vuota: 0 video"
+    "Luce di Fede: Coda quasi vuota: 0 video",
+    "Luce di Fede: 🪦 Verso il kill: Amen"
    ],
    "kpi": [
     {
@@ -212,7 +220,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 12
+     "v": 11
     }
    ],
    "agenti": [
@@ -234,7 +242,7 @@
      "stato": "rosso",
      "righe": [
       "Ricerca prodotto: Ad Library: permesso Meta mancante — serve la verifica dell'identità su facebook.com/ads/library/api",
-      "Validazione: 10 prodotti senza numeri da Meta (token o permessi)"
+      "Validazione: 8 prodotti senza numeri da Meta (token o permessi)"
      ],
      "link": [],
      "gestisce": [
@@ -334,6 +342,22 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-16T08:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
+    {
+     "t": "2026-12-16T07:04",
+     "tipo": "errore",
+     "agente": "Agente Ad Library",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Ad Library: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-16T00:03",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -396,14 +420,6 @@
      "testo": "Turno 08:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-15T07:48",
-     "tipo": "errore",
-     "agente": "Agente Ad Library",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Ad Library: permesso Meta mancante"
     }
    ]
   },
@@ -575,9 +591,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -617,7 +633,7 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-15 08:01"
+      "Niente sopra la media · aggiornato 2026-12-16 08:04"
      ],
      "link": []
     },
@@ -634,16 +650,16 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-16T02:59",
+     "t": "2026-12-16T08:08",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 65: 75 video letti, 0 caldi",
+     "testo": "Radar giro 66: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-15T08:01",
+     "t": "2026-12-16T08:04",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
@@ -651,7 +667,7 @@
      "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
     },
     {
-     "t": "2026-12-15T07:48",
+     "t": "2026-12-16T07:04",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -667,16 +683,16 @@
    "sottotitolo": "Kill · Store · Scala",
    "stato": "giallo",
    "allarmi": [
-    "10 prodotti senza numeri da Meta (token o permessi)"
+    "8 prodotti senza numeri da Meta (token o permessi)"
    ],
    "kpi": [
     {
      "l": "Prodotti",
-     "v": 22
+     "v": 20
     },
     {
      "l": "Kill",
-     "v": 5
+     "v": 4
     },
     {
      "l": "Store",
@@ -694,18 +710,18 @@
      "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
      "stato": "giallo",
      "righe": [
-      "🪦 Soleo · Calde · 15 reel",
-      "🪦 Soleo · Turno · 20 reel",
-      "🪦 Doni di Natale · Natale · 25 reel",
-      "🪦 Luce di Fede · Amen · 32 reel",
+      "🪦 Soleo · Turno · 19 reel",
+      "🪦 Doni di Natale · Natale · 22 reel",
+      "🪦 Luce di Fede · Amen · 28 reel",
       "🪦 PopDisegno · Disegna · 51 reel",
+      "🧪 Soleo · Calde · 9 reel",
       "🧪 Soleo · Ciabatte · 9 reel",
       "🧪 Soleo · Piedi · 8 reel",
-      "🧪 Doni di Natale · Stampa · 12 reel",
       "🧪 Doni di Natale · Babbo · 10 reel",
+      "🧪 Doni di Natale · Stampa · 11 reel",
       "🧪 Doni di Natale · Fuoco · 11 reel",
       "🧪 Insegnia · 12_ · 1 reel",
-      "🧪 Lanella · Pecora · 61 reel"
+      "🧪 Lanella · Pecora · 62 reel"
      ],
      "link": []
     },
@@ -715,7 +731,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-15 07:02",
+      "Aggiornate 2026-12-16 07:04",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -723,12 +739,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-15T07:02",
+     "t": "2026-12-16T07:04",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
      "nome_piano": "Validazione",
-     "testo": "Valutati 22 prodotti: 5 verso il kill, 0 store, 0 scala"
+     "testo": "Valutati 20 prodotti: 4 verso il kill, 0 store, 0 scala"
     }
    ]
   },
@@ -867,7 +883,6 @@
    "stato": "rosso",
    "allarmi": [
     "Coda quasi vuota: 0 video",
-    "🪦 Verso il kill: Calde",
     "🪦 Verso il kill: Turno"
    ],
    "eventi": [
@@ -926,8 +941,8 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Calde: Kill · 15 reel, 0 outlier, 1 commenti-parola",
-      "Turno: Kill · 20 reel, 0 outlier, 0 commenti-parola",
+      "Turno: Kill · 19 reel, 0 outlier, 0 commenti-parola",
+      "Calde: In test · 9 reel, 0 outlier, 0 commenti-parola",
       "Ciabatte: In test · 9 reel, 0 outlier, 0 commenti-parola",
       "Piedi: In test · 8 reel, 0 outlier, 0 commenti-parola"
      ]
@@ -996,9 +1011,9 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Natale: Kill · 25 reel, 0 outlier, 1 commenti-parola",
-      "Stampa: In test · 12 reel, 0 outlier, 0 commenti-parola",
+      "Natale: Kill · 22 reel, 0 outlier, 1 commenti-parola",
       "Babbo: In test · 10 reel, 0 outlier, 1 commenti-parola",
+      "Stampa: In test · 11 reel, 0 outlier, 0 commenti-parola",
       "Fuoco: In test · 11 reel, 0 outlier, 0 commenti-parola"
      ]
     },
@@ -1127,7 +1142,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Pecora: In test · 61 reel, 0 outlier, 20 commenti-parola"
+      "Pecora: In test · 62 reel, 0 outlier, 20 commenti-parola"
      ]
     },
     {
@@ -1194,7 +1209,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Amen: Kill · 32 reel, 0 outlier, 5 commenti-parola"
+      "Amen: Kill · 28 reel, 0 outlier, 5 commenti-parola"
      ]
     },
     {
@@ -1218,6 +1233,12 @@
     "Pubblicazione bloccata: permesso Meta mancante"
    ],
    "eventi": [
+    {
+     "t": "2026-12-16T08:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:00 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-16T00:03",
      "tipo": "errore",
@@ -1300,7 +1321,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "0 reel usciti in 7 giorni, 70 turni non andati",
+      "0 reel usciti in 7 giorni, 69 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
@@ -1312,10 +1333,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Girly: Senza numeri · 7 reel, 0 outlier, 0 commenti-parola",
-      "Drago: Senza numeri · 2 reel, 0 outlier, 0 commenti-parola",
-      "Squalo: Senza numeri · 12 reel, 0 outlier, 0 commenti-parola",
-      "Rana: Senza numeri · 1 reel, 0 outlier, 0 commenti-parola",
+      "Squalo: Senza numeri · 8 reel, 0 outlier, 0 commenti-parola",
+      "Girly: Senza numeri · 4 reel, 0 outlier, 0 commenti-parola",
       "Tartaruga: Senza numeri · 3 reel, 0 outlier, 0 commenti-parola",
       "Pinguino: Senza numeri · 2 reel, 0 outlier, 0 commenti-parola",
       "Mucca: Senza numeri · 1 reel, 0 outlier, 0 commenti-parola",
