@@ -1,9 +1,8 @@
 """Controllo SOLO LETTURA di una pagina: token, account Instagram, Pagina Facebook, permessi. Non pubblica nulla.
 Uso: python verifica_pagina.py <pagina>   (scrive anche pagine/_prova_<pagina>.txt)"""
 import sys
-from piattaforma import cfg_generale, cfg_pagina, token_per, PAGINE, account
+from piattaforma import cfg_generale, cfg_pagina, token_per, PAGINE
 from lib_meta import Meta
-account()  # TEMP: elenco account per trovare ig_user_id (rimosso subito dopo)
 
 nome = sys.argv[1]
 pag, g = cfg_pagina(nome), cfg_generale()

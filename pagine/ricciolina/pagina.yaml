@@ -1,0 +1,42 @@
+# Pagina: Ricciolina — cuffia asciugacapelli mani libere (dic 2026). Sito: ricciolina-store.vercel.app (dominio ricciolina.it da collegare).
+nome: "Ricciolina"
+attiva: true
+ig_user_id: "17841458830191291"   # @ricciolina.store
+token_env: TOKEN_META_STORE       # portafoglio Business del profilo personale
+anche_nel_feed: true
+elimina_dopo: true
+
+facebook:
+  attivo: true
+  fb_page_id: "1568967469624663"   # Pagina FB "Ricciolina.storee"
+  orari: "tutti"
+
+# 6 AL GIORNO (richiesta di Yasso 16/12/2026), orari peak
+orari:
+  ogni_giorno: ["09:30", "12:30", "15:00", "18:00", "20:30", "22:00"]
+
+caption_cta: "Link in Bio o Commenta RICCI e ti mando il link 🌀"
+
+hashtag: "#capelliricci #ricci #curlyhair #asciugacapelli #phon #hairtok #beautytok #ideeregalo #regalidinatale #natale2026"
+
+caption:
+  - "Link in Bio o Commenta RICCI 🌀 e ti mando il link"
+  - "Link in Bio o Commenta RICCI 💆‍♀️ asciuga i ricci a mani libere"
+  - "Link in Bio o Commenta RICCI 🎁 il regalo perfetto per chi ha i ricci"
+  - "Link in Bio o Commenta RICCI 🌀 la piega da salone, a casa"
+  - "Link in Bio o Commenta RICCI ✨ mani libere mentre asciughi"
+
+audio_inseriti:
+  pesi: {}
+
+audio:
+  attivo: false
+
+# RISPOSTA AUTOMATICA AI COMMENTI (risposte.py): solo risposta pubblica sotto il commento, niente DM.
+risposte:
+  attivo: true
+  sito: "ricciolina.store"
+  testi:
+    - "🛍️ Come acquistare? Vai sul nostro profilo 👆, clicca sul link nella bio e scegli il prodotto che preferisci."
+    - "🛍️ Per ordinarla vai sul nostro profilo 👆 e apri il link nella bio."
+    - "🛍️ La trovi dal link in bio del nostro profilo 👆 scegli e ordina!"
