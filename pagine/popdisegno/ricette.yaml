@@ -760,3 +760,445 @@ reel:
   - n_colora 0.3 2.1
   - n_phon 0 4.5
   - n_dito 0 3.0
+
+# --- 30 varianti nuove (wave pdx, 16/12/2026): formati vincenti nonna/presepe, hook freschi, audio top ---
+- nome: pdx01
+  testo: Mia suocera l'ha comprato e ora i nipoti non mollano più la penna 🎨
+  posizione: 0.48
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: Dgc-EQGSnkS.m4a
+  pezzi:
+  - n_negozio 0 5.0
+  - n_scatola 1.0 3.0
+  - n_colora 0.3 2.1
+  - n_phon 0 4.5
+  - n_dito 0 4.7
+- nome: pdx02
+  testo: La nonna ha fatto il colpo grosso coi regali quest'anno 🎄
+  posizione: 0.48
+  cta: Commenta DISEGNA se ne vuoi uno 🥹🎨
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: Dgc-EQGSnkS.m4a
+  pezzi:
+  - n_negozio 1.0 5.0
+  - n_phon 0 4.5
+  - n_dito 0 3.0
+- nome: pdx03
+  testo: Regalo da nonna promossa a migliore di sempre 🥹🎁
+  posizione: 0.48
+  cta: Commenta DISEGNA se vuoi il kit 🎄🎨
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: Dgc-EQGSnkS.m4a
+  pezzi:
+  - n_phon 0 4.5
+  - n_dito 0 3.5
+  - n_scatola 1.0 3.0
+- nome: pdx04
+  testo: Non sapevo cosa regalarle… poi ho trovato questi 🥹
+  posizione: 0.48
+  cta: Commenta DISEGNA e trovi il link in bio 🎨💗
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - n_negozio 0 5.0
+  - n_scatola 1.0 3.0
+  - n_colora 0.3 2.1
+  - n_phon 0 4.5
+  - n_dito 0 4.7
+- nome: pdx05
+  testo: Il regalo che li tiene occupati per ore senza schermi 📵🎨
+  posizione: 0.48
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.48
+  cta_secondi: 3.0
+  audio: Dgc-EQGSnkS.m4a
+  pezzi:
+  - n_negozio 1.0 5.0
+  - n_phon 0 4.5
+  - n_dito 0 3.0
+- nome: pdx06
+  testo: Il presepe l'ha disegnato lei… e si gonfia 😳🎄
+  posizione: 0.6
+  cta: Commenta DISEGNA se ne vuoi uno 🥹🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgVc1TWpjHc.m4a
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdx07
+  testo: Mai vista mia figlia così concentrata su un disegno 🎨
+  posizione: 0.6
+  cta: Commenta DISEGNA se vuoi il kit 🎄🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdx08
+  testo: Ho messo questo sotto l'albero e ha vinto su tutto il resto 🎁
+  posizione: 0.6
+  cta: Commenta DISEGNA e trovi il link in bio 🎨💗
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgcwugmxyJM.m4a
+  pezzi:
+  - h_caffe 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdx09
+  testo: Pronti a vedere il disegno diventare 3D? 🎨🤯
+  posizione: 0.6
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgVc1TWpjHc.m4a
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdx10
+  testo: I lavoretti di Natale non saranno più gli stessi 🎄🎨
+  posizione: 0.6
+  cta: Commenta DISEGNA se ne vuoi uno 🥹🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - p_colora 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdx11
+  testo: Stavo pagando alla cassa e mi arriva questo video 😳
+  posizione: 0.6
+  cta: Commenta DISEGNA se vuoi il kit 🎄🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgVc1TWpjHc.m4a
+  pezzi:
+  - h_super 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx12
+  testo: Ho quasi mollato la spesa per guardare meglio 🎨😭
+  posizione: 0.6
+  cta: Commenta DISEGNA e trovi il link in bio 🎨💗
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdx13
+  testo: Il caffè era ancora caldo quando ho visto il disegno gonfiarsi ☕️🤯
+  posizione: 0.6
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgcwugmxyJM.m4a
+  pezzi:
+  - h_caffe 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx14
+  testo: Ho rischiato di rovesciare tutto per guardarlo ☕️😭
+  posizione: 0.6
+  cta: Commenta DISEGNA se ne vuoi uno 🥹🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - h_caffe 0 2.5
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdx15
+  testo: Ma come fa un disegno a diventare in rilievo? 🤯
+  posizione: 0.6
+  cta: Commenta DISEGNA se vuoi il kit 🎄🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgdDYgmoUIU.m4a
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx16
+  testo: 'POV: scopri i pennarelli che si gonfiano col phon 🎨'
+  posizione: 0.6
+  cta: Commenta DISEGNA e trovi il link in bio 🎨💗
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgVc1TWpjHc.m4a
+  pezzi:
+  - p_colora 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx17
+  testo: Non ci credevo finché non l'ho scaldato col phon 😳
+  posizione: 0.6
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgcwugmxyJM.m4a
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdx18
+  testo: Guarda cosa succede quando lo scaldi 🤯
+  posizione: 0.6
+  cta: Commenta DISEGNA se ne vuoi uno 🥹🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgdDYgmoUIU.m4a
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdx19
+  testo: Maestre, in classe questo diventa l'attività preferita 🍎🎨
+  posizione: 0.6
+  cta: Commenta DISEGNA se vuoi il kit 🎄🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgcwugmxyJM.m4a
+  pezzi:
+  - p_colora 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdx20
+  testo: A scuola non li conosceva nessuno… ora li vogliono tutti 🎨
+  posizione: 0.6
+  cta: Commenta DISEGNA e trovi il link in bio 🎨💗
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - p_colora 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx21
+  testo: Idea regalo per bimbi che amano disegnare (e costa poco) 🎁
+  posizione: 0.6
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdx22
+  testo: Se cerchi un regalo diverso per Natale, eccolo 🎄🎨
+  posizione: 0.6
+  cta: Commenta DISEGNA se ne vuoi uno 🥹🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgcwugmxyJM.m4a
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdx23
+  testo: Il regalo furbo per le feste quest'anno 🎁✨
+  posizione: 0.6
+  cta: Commenta DISEGNA se vuoi il kit 🎄🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgVc1TWpjHc.m4a
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx24
+  testo: Mamme, non dite che non vi avevo avvisato 🎨😍
+  posizione: 0.6
+  cta: Commenta DISEGNA e trovi il link in bio 🎨💗
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdx25
+  testo: Tre minuti e il disegno prende vita 🎨✨
+  posizione: 0.6
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgcwugmxyJM.m4a
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx26
+  testo: L'unicorno che esce dal foglio 🦄🎨
+  posizione: 0.6
+  cta: Commenta DISEGNA se ne vuoi uno 🥹🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgVc1TWpjHc.m4a
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx27
+  testo: Ha scelto l'unicorno… ovvio 🦄💗
+  posizione: 0.6
+  cta: Commenta DISEGNA se vuoi il kit 🎄🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdx28
+  testo: 'Albero, angelo, unicorno: tutti in 3D 🎄🦄'
+  posizione: 0.6
+  cta: Commenta DISEGNA e trovi il link in bio 🎨💗
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgcwugmxyJM.m4a
+  pezzi:
+  - p_colora 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdx29
+  testo: Una penna, mille disegni che si gonfiano 🎨
+  posizione: 0.6
+  cta: Commenta DISEGNA e ti mando il link 🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: DgVc1TWpjHc.m4a
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdx30
+  testo: Il dettaglio che fa impazzire i bambini 😍
+  posizione: 0.6
+  cta: Commenta DISEGNA se ne vuoi uno 🥹🎨
+  cta_posizione: 0.6
+  cta_secondi: 3.0
+  audio: Dgb90LHhBXO.m4a
+  pezzi:
+  - h_super 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
