@@ -18,7 +18,8 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 
-API_RE = re.compile(r"creative_radar_api/.*?(popular_trend|trends?)/hashtag", re.I)
+API_RE = re.compile(r"creative_radar_api/.*hashtag", re.I)
+SPIA_RE = re.compile(r"creative_radar_api|/api/.*(trend|hashtag|popular)", re.I)
 
 
 def _assicura_playwright(timeout=300):
@@ -52,32 +53,52 @@ def _estrai(j):
     return out
 
 
-def trending_hashtag(region="IT", period=7, limit=50, timeout_ms=45000):
-    """Hashtag di tendenza su TikTok Creative Center per <region>. Solleva se non raggiungibile."""
+def trending_hashtag(region="IT", period=7, limit=50, timeout_ms=60000):
+    """Hashtag di tendenza su TikTok Creative Center per <region>. Ritorna (lista, debug).
+    debug aiuta a capire, se la lista è vuota, quale chiamata JSON fa davvero la pagina."""
     _assicura_playwright()
     from playwright.sync_api import sync_playwright
     url = (f"https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en"
            f"?region={region}&period={period}")
-    catturati = []
+    catturati, viste = [], []
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True, args=["--no-sandbox", "--disable-dev-shm-usage"])
-        pg = b.new_page()
+        pg = b.new_page(locale="it-IT")
 
         def on_resp(resp):
             try:
-                if API_RE.search(resp.url):
+                u = resp.url
+                if SPIA_RE.search(u):
+                    viste.append({"url": u[:200], "status": resp.status})
+                if API_RE.search(u):
                     catturati.append(resp.json())
             except Exception:  # noqa: BLE001
                 pass
         pg.on("response", on_resp)
         try:
             pg.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+            # banner cookie: prova ad accettarlo (la lista a volte carica solo dopo)
+            for sel in ("button:has-text('Accept all')", "button:has-text('Accetta tutti')",
+                        "button:has-text('Accept')", "[data-testid='cookie-banner-accept']"):
+                try:
+                    pg.click(sel, timeout=2500)
+                    break
+                except Exception:  # noqa: BLE001
+                    pass
+            try:
+                pg.wait_for_load_state("networkidle", timeout=20000)
+            except Exception:  # noqa: BLE001
+                pass
+            pg.mouse.wheel(0, 2000)
             pg.wait_for_timeout(5000)
         except Exception:  # noqa: BLE001
-            pass  # anche se il goto va in timeout, potremmo aver già catturato il JSON
+            pass  # anche col timeout, potremmo aver già catturato il JSON
         b.close()
     hs = []
+    debug = {"urls_viste": viste[:20], "match_api": len(catturati), "chiavi_json": []}
     for j in catturati:
+        if isinstance(j, dict):
+            debug["chiavi_json"].append(list(j.keys())[:12])
         hs += _estrai(j)
     seen, uniq = set(), []
     for h in hs:
@@ -86,7 +107,7 @@ def trending_hashtag(region="IT", period=7, limit=50, timeout_ms=45000):
             continue
         seen.add(k)
         uniq.append(h)
-    return uniq[:limit]
+    return uniq[:limit], debug
 
 
 def creative_center(P, region="IT"):
@@ -95,8 +116,11 @@ def creative_center(P, region="IT"):
     adesso = datetime.now(timezone.utc)
     dati = {"aggiornato": adesso.isoformat(timespec="minutes"), "region": region}
     try:
-        dati["hashtag"] = trending_hashtag(region)
+        hs, debug = trending_hashtag(region)
+        dati["hashtag"] = hs
         dati["ok"] = True
+        if not hs:   # ha girato ma non ha trovato nulla: salva la diagnostica per capire l'endpoint vero
+            dati["debug"] = debug
     except Exception as e:  # noqa: BLE001
         dati["ok"] = False
         dati["errore"] = str(e)[:300]
