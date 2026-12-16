@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-16T17:50",
+ "generato": "2026-12-16T18:03",
  "eventi": [
+  {
+   "t": "2026-12-16T18:03",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-16T17:49",
    "tipo": "reel",
@@ -243,7 +251,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 25
+     "v": 24
     },
     {
      "l": "Allarmi",
@@ -359,7 +367,7 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 21 reel in 7 giorni",
+      "Lanella: 20 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
       "PopDisegno: 3 reel in 7 giorni"
@@ -368,6 +376,14 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-16T18:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-16T17:48",
      "tipo": "errore",
@@ -437,14 +453,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-15T19:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -1137,7 +1145,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 21
+     "v": 20
     }
    ],
    "agenti": [
@@ -1154,7 +1162,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "21 reel usciti in 7 giorni, 7 turni non andati",
+      "20 reel usciti in 7 giorni, 8 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1260,6 +1268,12 @@
     "Pubblicazione bloccata: permesso Meta mancante"
    ],
    "eventi": [
+    {
+     "t": "2026-12-16T18:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-16T17:48",
      "tipo": "errore",
