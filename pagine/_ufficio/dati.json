@@ -1,6 +1,47 @@
 {
- "generato": "2026-12-17T02:38",
+ "generato": "2026-12-17T08:07",
  "eventi": [
+  {
+   "t": "2026-12-17T08:06",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 71: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-17T08:03",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
+  {
+   "t": "2026-12-17T08:03",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 9 video sopra la media, 10 profili non letti"
+  },
+  {
+   "t": "2026-12-17T07:04",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 19 prodotti: 3 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-17T07:04",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
+  },
   {
    "t": "2026-12-17T00:23",
    "tipo": "errore",
@@ -8,15 +49,6 @@
    "testo": "Turno 22:30 non uscito: permesso Meta mancante",
    "piano": "pijamamania",
    "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-17T00:03",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 70: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-16T22:04",
@@ -137,38 +169,6 @@
    "nome_piano": "PijamaMania"
   },
   {
-   "t": "2026-12-16T08:04",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
-  },
-  {
-   "t": "2026-12-16T08:03",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 08:00 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
-   "t": "2026-12-16T07:04",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 20 prodotti: 4 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-16T07:04",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
    "t": "2026-12-15T10:47",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -260,12 +260,12 @@
    "allarmi": [
     "BottiZero: Coda quasi vuota: 0 video",
     "Soleo: Coda quasi vuota: 0 video",
-    "Soleo: 🪦 Verso il kill: Turno",
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Doni di Natale: 🪦 Verso il kill: Natale",
     "Lanella: Coda quasi vuota: 0 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
-    "Luce di Fede: 🪦 Verso il kill: Amen"
+    "Luce di Fede: 🪦 Verso il kill: Amen",
+    "PijamaMania: Pubblicazione bloccata: permesso Meta mancante"
    ],
    "kpi": [
     {
@@ -282,7 +282,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 10
+     "v": 9
     }
    ],
    "agenti": [
@@ -304,7 +304,7 @@
      "stato": "rosso",
      "righe": [
       "Ricerca prodotto: Ad Library: permesso Meta mancante — serve la verifica dell'identità su facebook.com/ads/library/api",
-      "Validazione: 8 prodotti senza numeri da Meta (token o permessi)"
+      "Validazione: 7 prodotti senza numeri da Meta (token o permessi)"
      ],
      "link": [],
      "gestisce": [
@@ -408,6 +408,22 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-17T08:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:00 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
+    {
+     "t": "2026-12-17T07:04",
+     "tipo": "errore",
+     "agente": "Agente Ad Library",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Ad Library: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-17T00:23",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -468,22 +484,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-16T11:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 09:45 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-16T08:03",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:00 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -620,7 +620,7 @@
    "stato": "rosso",
    "allarmi": [
     "Ad Library: permesso Meta mancante — serve la verifica dell'identità su facebook.com/ads/library/api",
-    "Scout: 16 profili Instagram non leggibili"
+    "Scout: 10 profili Instagram non leggibili"
    ],
    "kpi": [
     {
@@ -633,11 +633,11 @@
     },
     {
      "l": "Trend",
-     "v": 4
+     "v": 0
     },
     {
      "l": "Errori",
-     "v": 17
+     "v": 11
     }
    ],
    "agenti": [
@@ -657,9 +657,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -679,10 +679,7 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · +0% · nicchia",
-      "#couplegoalsc · +0% · nicchia",
-      "#trendingv · +0% · nicchia",
-      "#cozysharkfyp · +0% · nicchia"
+      "Servono almeno 2 giorni di dati per vedere la crescita"
      ],
      "link": []
     },
@@ -702,9 +699,34 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-16 08:04"
+      "donidinatale: @merrylux.shop ×42.3",
+      "ciabattepazze: @alldaylegs.co ×26.2",
+      "ciabattepazze: @alldaylegs.co ×12.6",
+      "ciabattepazze: @alldaylegs.co ×6.4",
+      "donidinatale: @merrylux.shop ×6.0"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "@merrylux.shop ×42.3",
+       "u": "https://www.instagram.com/reel/Dg7-r4dt1m8/"
+      },
+      {
+       "t": "@alldaylegs.co ×26.2",
+       "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
+      },
+      {
+       "t": "@alldaylegs.co ×12.6",
+       "u": "https://www.instagram.com/reel/Dg79njntfYt/"
+      },
+      {
+       "t": "@alldaylegs.co ×6.4",
+       "u": "https://www.instagram.com/reel/Dg786J5t62j/"
+      },
+      {
+       "t": "@merrylux.shop ×6.0",
+       "u": "https://www.instagram.com/reel/Dg0Lwv3KZUQ/"
+      }
+     ]
     },
     {
      "nome": "Analista prodotto",
@@ -719,24 +741,24 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-17T00:03",
+     "t": "2026-12-17T08:06",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 70: 75 video letti, 0 caldi",
+     "testo": "Radar giro 71: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-16T08:04",
+     "t": "2026-12-17T08:03",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Giro dello scout: 0 video sopra la media, 16 profili non letti"
+     "testo": "Giro dello scout: 9 video sopra la media, 10 profili non letti"
     },
     {
-     "t": "2026-12-16T07:04",
+     "t": "2026-12-17T07:04",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -752,16 +774,16 @@
    "sottotitolo": "Kill · Store · Scala",
    "stato": "giallo",
    "allarmi": [
-    "8 prodotti senza numeri da Meta (token o permessi)"
+    "7 prodotti senza numeri da Meta (token o permessi)"
    ],
    "kpi": [
     {
      "l": "Prodotti",
-     "v": 20
+     "v": 19
     },
     {
      "l": "Kill",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Store",
@@ -779,16 +801,16 @@
      "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
      "stato": "giallo",
      "righe": [
-      "🪦 Soleo · Turno · 19 reel",
-      "🪦 Doni di Natale · Natale · 22 reel",
-      "🪦 Luce di Fede · Amen · 28 reel",
-      "🪦 PopDisegno · Disegna · 51 reel",
-      "🧪 Soleo · Calde · 9 reel",
-      "🧪 Soleo · Ciabatte · 9 reel",
+      "🪦 Doni di Natale · Natale · 19 reel",
+      "🪦 Luce di Fede · Amen · 24 reel",
+      "🪦 PopDisegno · Disegna · 57 reel",
+      "🧪 Soleo · Ciabatte · 5 reel",
+      "🧪 Soleo · Turno · 14 reel",
+      "🧪 Soleo · Calde · 8 reel",
       "🧪 Soleo · Piedi · 8 reel",
-      "🧪 Doni di Natale · Babbo · 10 reel",
-      "🧪 Doni di Natale · Stampa · 11 reel",
+      "🧪 Doni di Natale · Stampa · 10 reel",
       "🧪 Doni di Natale · Fuoco · 11 reel",
+      "🧪 Doni di Natale · Babbo · 5 reel",
       "🧪 Insegnia · 12_ · 1 reel",
       "🧪 Lanella · Pecora · 62 reel"
      ],
@@ -800,7 +822,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-16 07:04",
+      "Aggiornate 2026-12-17 07:04",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -808,12 +830,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-16T07:04",
+     "t": "2026-12-17T07:04",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
      "nome_piano": "Validazione",
-     "testo": "Valutati 20 prodotti: 4 verso il kill, 0 store, 0 scala"
+     "testo": "Valutati 19 prodotti: 3 verso il kill, 0 store, 0 scala"
     }
    ]
   },
@@ -951,8 +973,7 @@
    "sottotitolo": "soleostore.eu",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 0 video",
-    "🪦 Verso il kill: Turno"
+    "Coda quasi vuota: 0 video"
    ],
    "eventi": [
     {
@@ -1008,11 +1029,11 @@
     {
      "nome": "Validazione",
      "tipo": "operaio",
-     "stato": "giallo",
+     "stato": "verde",
      "righe": [
-      "Turno: Kill · 19 reel, 0 outlier, 0 commenti-parola",
-      "Calde: In test · 9 reel, 0 outlier, 0 commenti-parola",
-      "Ciabatte: In test · 9 reel, 0 outlier, 0 commenti-parola",
+      "Ciabatte: In test · 5 reel, 0 outlier, 0 commenti-parola",
+      "Turno: In test · 14 reel, 0 outlier, 0 commenti-parola",
+      "Calde: In test · 8 reel, 0 outlier, 0 commenti-parola",
       "Piedi: In test · 8 reel, 0 outlier, 0 commenti-parola"
      ]
     },
@@ -1021,9 +1042,29 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "4 profili non leggibili (permesso Meta mancante)"
+      "@alldaylegs.co ×26.2",
+      "@alldaylegs.co ×12.6",
+      "@alldaylegs.co ×6.4",
+      "@alldaylegs.co ×3.0"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "@alldaylegs.co ×26.2",
+       "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
+      },
+      {
+       "t": "@alldaylegs.co ×12.6",
+       "u": "https://www.instagram.com/reel/Dg79njntfYt/"
+      },
+      {
+       "t": "@alldaylegs.co ×6.4",
+       "u": "https://www.instagram.com/reel/Dg786J5t62j/"
+      },
+      {
+       "t": "@alldaylegs.co ×3.0",
+       "u": "https://www.instagram.com/reel/Dg9zfFbTVBd/"
+      }
+     ]
     }
    ]
   },
@@ -1080,10 +1121,10 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Natale: Kill · 22 reel, 0 outlier, 1 commenti-parola",
-      "Babbo: In test · 10 reel, 0 outlier, 1 commenti-parola",
-      "Stampa: In test · 11 reel, 0 outlier, 0 commenti-parola",
-      "Fuoco: In test · 11 reel, 0 outlier, 0 commenti-parola"
+      "Natale: Kill · 19 reel, 0 outlier, 1 commenti-parola",
+      "Stampa: In test · 10 reel, 0 outlier, 0 commenti-parola",
+      "Fuoco: In test · 11 reel, 0 outlier, 0 commenti-parola",
+      "Babbo: In test · 5 reel, 0 outlier, 1 commenti-parola"
      ]
     },
     {
@@ -1091,9 +1132,29 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "4 profili non leggibili (permesso Meta mancante)"
+      "@merrylux.shop ×42.3",
+      "@merrylux.shop ×6.0",
+      "@merrylux.shop ×2.6",
+      "@merrylux.shop ×2.0"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "@merrylux.shop ×42.3",
+       "u": "https://www.instagram.com/reel/Dg7-r4dt1m8/"
+      },
+      {
+       "t": "@merrylux.shop ×6.0",
+       "u": "https://www.instagram.com/reel/Dg0Lwv3KZUQ/"
+      },
+      {
+       "t": "@merrylux.shop ×2.6",
+       "u": "https://www.instagram.com/reel/Dg0Yp9nq37V/"
+      },
+      {
+       "t": "@merrylux.shop ×2.0",
+       "u": "https://www.instagram.com/reel/Dg0ekSgq_DX/"
+      }
+     ]
     }
    ]
   },
@@ -1278,7 +1339,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Amen: Kill · 28 reel, 0 outlier, 5 commenti-parola"
+      "Amen: Kill · 24 reel, 0 outlier, 3 commenti-parola"
      ]
     },
     {
@@ -1286,7 +1347,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "1 profili non leggibili (permesso Meta mancante)"
+      "1 profili non leggibili (@holyveil: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuth…)"
      ],
      "link": []
     }
@@ -1302,6 +1363,12 @@
     "Pubblicazione bloccata: permesso Meta mancante"
    ],
    "eventi": [
+    {
+     "t": "2026-12-17T08:03",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:00 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-17T00:23",
      "tipo": "errore",
@@ -1355,12 +1422,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 09:45 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-16T08:03",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:00 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1396,7 +1457,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "0 reel usciti in 7 giorni, 70 turni non andati",
+      "0 reel usciti in 7 giorni, 69 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
@@ -1408,8 +1469,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Squalo: Senza numeri · 8 reel, 0 outlier, 0 commenti-parola",
-      "Girly: Senza numeri · 4 reel, 0 outlier, 0 commenti-parola",
+      "Girly: Senza numeri · 2 reel, 0 outlier, 0 commenti-parola",
       "Tartaruga: Senza numeri · 3 reel, 0 outlier, 0 commenti-parola",
       "Pinguino: Senza numeri · 2 reel, 0 outlier, 0 commenti-parola",
       "Mucca: Senza numeri · 1 reel, 0 outlier, 0 commenti-parola",
@@ -1422,7 +1482,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "5 profili non leggibili (permesso Meta mancante)"
+      "3 profili non leggibili (@rosyblink_: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAu…)"
      ],
      "link": []
     }
@@ -1529,7 +1589,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Disegna: Kill · 51 reel, 0 outlier, 0 commenti-parola"
+      "Disegna: Kill · 57 reel, 0 outlier, 1 commenti-parola"
      ]
     },
     {
@@ -1537,7 +1597,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "2 profili non leggibili (permesso Meta mancante)"
+      "2 profili non leggibili (@puffdraw: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuth…)"
      ],
      "link": []
     }

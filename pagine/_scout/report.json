@@ -1,49 +1,153 @@
 {
- "aggiornato": "2026-12-16 08:04",
+ "aggiornato": "2026-12-17 08:03",
  "pagine": {
   "pijamamania": {
    "trovati": [],
    "errori": [
-    "@rosyblink_: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AEA83U1DqaWXR",
-    "@mycozysharkblanket: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A-6GuT-zGKY7A",
-    "@sharkblankieshop: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AhxN9ENHRZCtc",
-    "@mrcomfyshark: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Aea07uCLv-Nxv",
-    "@cozyco: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A6oQSezxBB3w8"
+    "@rosyblink_: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
+    "@sharkblankieshop: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
+    "@mrcomfyshark: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
    ],
    "profili": 9
   },
   "donidinatale": {
-   "trovati": [],
+   "trovati": [
+    {
+     "profilo": "merrylux.shop",
+     "follower": 62069,
+     "x": 42.3,
+     "like": 1770,
+     "commenti": 44,
+     "views": 354317,
+     "link": "https://www.instagram.com/reel/Dg7-r4dt1m8/",
+     "data": "14/12",
+     "caption": "Comment “Xmas” if you want this🎄 #xmasdecor #giftideas #christmas #xmaslights",
+     "n": 1
+    },
+    {
+     "profilo": "merrylux.shop",
+     "follower": 62069,
+     "x": 6.0,
+     "like": 269,
+     "commenti": 1,
+     "views": 40910,
+     "link": "https://www.instagram.com/reel/Dg0Lwv3KZUQ/",
+     "data": "11/12",
+     "caption": "Comment “Lamp” if you need this✨💕 #xmaslights #christmas #giftideas",
+     "n": 2
+    },
+    {
+     "profilo": "merrylux.shop",
+     "follower": 62069,
+     "x": 2.6,
+     "like": 116,
+     "commenti": 1,
+     "views": 9585,
+     "link": "https://www.instagram.com/reel/Dg0Yp9nq37V/",
+     "data": "11/12",
+     "caption": "Comment “Tree” if you need this💕✨ #xmasdecor #christmas #giftideas",
+     "n": 3
+    },
+    {
+     "profilo": "merrylux.shop",
+     "follower": 62069,
+     "x": 2.0,
+     "like": 76,
+     "commenti": 4,
+     "views": 7864,
+     "link": "https://www.instagram.com/reel/Dg0ekSgq_DX/",
+     "data": "11/12",
+     "caption": "Comment “Tree” if you want this🎄✨ #christmas #giftideas #xmasdecor #xmaslights",
+     "n": 4
+    },
+    {
+     "profilo": "merrylux.shop",
+     "follower": 62069,
+     "x": 1.9,
+     "like": 75,
+     "commenti": 4,
+     "views": 20321,
+     "link": "https://www.instagram.com/reel/DhBHoC6N7A4/",
+     "data": "16/12",
+     "caption": "Comment “Santa” if you want one❄️ #christmas #xmasdecor #xmaslights",
+     "n": 5
+    }
+   ],
    "errori": [
-    "@merrylux.shop: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A51R9Lrnq2u7h",
-    "@hohoveil: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Av2nTZOTUCvwR",
-    "@printlovely: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ALlCsUZ-ACz3r",
-    "@eternafee: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AvGfkytNVKmSY"
+    "@hohoveil: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
+    "@printlovely: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
+    "@eternafee: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
    ],
    "profili": 4
   },
   "ciabattepazze": {
-   "trovati": [],
+   "trovati": [
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12399,
+     "x": 26.2,
+     "like": 917,
+     "commenti": 52,
+     "views": 87698,
+     "link": "https://www.instagram.com/reel/Dg78ui7t4Gw/",
+     "data": "14/12",
+     "caption": "Every American line cook already owns the knives, the clogs and three hoodies. What he doesn’t own is something for his feet after a double ",
+     "n": 6
+    },
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12399,
+     "x": 12.6,
+     "like": 383,
+     "commenti": 44,
+     "views": 28116,
+     "link": "https://www.instagram.com/reel/Dg79njntfYt/",
+     "data": "14/12",
+     "caption": "Hardest person on the list? The one who stands through every rush and never says a word about his feet 🥹 Drop “CHEF” in the comments and we’",
+     "n": 7
+    },
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12399,
+     "x": 6.4,
+     "like": 210,
+     "commenti": 17,
+     "views": 36426,
+     "link": "https://www.instagram.com/reel/Dg786J5t62j/",
+     "data": "14/12",
+     "caption": "If your husband works the line and swears he doesn’t need anything, his feet after a 12-hour shift probably disagree 🥲 Type “CHEF” below and",
+     "n": 8
+    },
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12399,
+     "x": 3.0,
+     "like": 102,
+     "commenti": 7,
+     "views": 15326,
+     "link": "https://www.instagram.com/reel/Dg9zfFbTVBd/",
+     "data": "15/12",
+     "caption": "Snow piling up on a Chicago street outside, a full rail inside, and the grill cook hasn’t sat down since open ❄️🔥 Say “CHEF” below and we’ll",
+     "n": 9
+    }
+   ],
    "errori": [
-    "@alldaylegs.co: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AJRLjwPED-BKX",
-    "@yourelief: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A0mEwny1eDZhb",
-    "@snugtoes: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A0szmR6BsKEOY",
-    "@plushwalk: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"A5cj8w5JY98fN"
+    "@plushwalk: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
    ],
    "profili": 4
   },
   "lucedifede": {
    "trovati": [],
    "errori": [
-    "@holyveil: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"Aifeglep1M8x-"
+    "@holyveil: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
    ],
    "profili": 1
   },
   "popdisegno": {
    "trovati": [],
    "errori": [
-    "@puffdraw: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AEvfhuH_KVWvX",
-    "@flipora: HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AWx13y6snMJ6V"
+    "@puffdraw: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
+    "@flipora: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
    ],
    "profili": 2
   }

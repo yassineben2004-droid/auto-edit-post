@@ -1,6 +1,11 @@
 {
- "aggiornato": "2026-12-16T17:10+00:00",
+ "aggiornato": "2026-12-17T07:06+00:00",
  "region": "IT",
  "hashtag": [],
- "ok": true
+ "ok": true,
+ "debug": {
+  "urls_viste": [],
+  "match_api": 0,
+  "chiavi_json": []
+ }
 }

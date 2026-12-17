@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-16T23:03+00:00",
- "giro": 70,
+ "aggiornato": "2026-12-17T07:06+00:00",
+ "giro": 71,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sharkblankieshop: 25 video",
    "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video"
+   "@mrcomfyshark: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,75 +18,46 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 687,
-   "ieri": 690,
-   "crescita": 0,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 687,
-   "ieri": 690,
-   "crescita": 0,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 687,
-   "ieri": 690,
-   "crescita": 0,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 687,
-   "ieri": 690,
-   "crescita": 0,
-   "tipo": "nicchia"
-  }
- ],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "diaco",
+   "keyword": "federica pellegrini",
    "traffico": null
   },
   {
-   "keyword": "canada",
+   "keyword": "gian carlo caselli",
    "traffico": null
   },
   {
-   "keyword": "allegri esonero",
+   "keyword": "come disattivare muse da whatsapp",
    "traffico": null
   },
   {
-   "keyword": "pedro gonçalves",
+   "keyword": "euribor",
    "traffico": null
   },
   {
-   "keyword": "portiere napoli",
+   "keyword": "banca centrale europea",
    "traffico": null
   },
   {
-   "keyword": "tabellone coppa italia",
+   "keyword": "discesa libera",
    "traffico": null
   },
   {
-   "keyword": "brescianini",
+   "keyword": "tomás palacios",
    "traffico": null
   },
   {
-   "keyword": "rai 1",
+   "keyword": "al feiha",
    "traffico": null
   },
   {
-   "keyword": "allenatore fiorentina",
+   "keyword": "j. k. rowling",
    "traffico": null
   },
   {
-   "keyword": "mediaset infinity",
+   "keyword": "la promessa",
    "traffico": null
   }
  ],
