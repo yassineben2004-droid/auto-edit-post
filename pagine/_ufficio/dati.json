@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-17T14:33",
+ "generato": "2026-12-17T14:58",
  "eventi": [
+  {
+   "t": "2026-12-17T14:57",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 73: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-17T14:32",
    "tipo": "reel",
@@ -36,15 +45,6 @@
    "link": "https://www.instagram.com/reel/DhC-p6FIt9h/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-17T11:37",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 72: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-17T10:49",
@@ -537,9 +537,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video"
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -621,12 +621,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-17T11:37",
+     "t": "2026-12-17T14:57",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 72: 75 video letti, 0 caldi",
+     "testo": "Radar giro 73: 75 video letti, 0 caldi",
      "link": null
     },
     {
