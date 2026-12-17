@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 17/12/2026 15:44
+Aggiornato: 17/12/2026 16:05
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Aggiornato: 17/12/2026 15:44
 | Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 0 | 0.0 gg | gio 18:00 | 12-17 13:30 ⚠ coda_vuota | 17 pubblicati, 11 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | gio 18:30 | 12-17 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 66 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 27 | 2.7 gg | gio 16:00 | 12-17 14:30 ✅ | 11 pubblicati, 59 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 26 | 2.6 gg | gio 17:30 | 12-17 16:00 ✅ | 12 pubblicati, 58 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 17 | 2.8 gg | gio 18:00 | 12-17 15:00 ✅ | 3 pubblicati |
 
@@ -29,6 +29,7 @@ Aggiornato: 17/12/2026 15:44
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-17 16:00 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/DhDdSh8TBUE/ · FB: https://www.facebook.com/reel/29068109759537971 |
 | 2026-12-17 15:00 | Ricciolina | inserito: DfVk91wsXyg.m4a | https://www.instagram.com/reel/DhDZ1FgRtVg/ · FB: https://www.facebook.com/reel/1157745283562557 |
 | 2026-12-17 14:30 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/DhDStDnqg7E/ · FB: https://www.facebook.com/reel/2062273727794986 |
 | 2026-12-17 13:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhDIoUno2es/ · FB: https://www.facebook.com/reel/1957628861890531 |
@@ -48,4 +49,3 @@ Aggiornato: 17/12/2026 15:44
 | 2026-12-14 18:00 | Lanella | - | https://www.instagram.com/reel/Dg78ek3AFwI/ |
 | 2026-12-14 09:00 | Lanella | - | https://www.instagram.com/reel/Dg7KlHYAzqD/ |
 | 2026-12-13 21:00 | Lanella | - | https://www.instagram.com/reel/Dg5yzOnM8Ve/ |
-| 2026-12-13 18:00 | Lanella | - | https://www.instagram.com/reel/Dg5XngYwsOM/ |
