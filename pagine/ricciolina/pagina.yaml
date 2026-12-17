@@ -27,6 +27,7 @@ caption:
   - "Link in Bio o Commenta RICCI ✨ mani libere mentre asciughi"
 
 audio_inseriti:
+  comuni: false          # NON usare audio_comuni/: contiene gli audio originali del competitor
   pesi: {}
 
 audio:
