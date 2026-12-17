@@ -1,6 +1,32 @@
 {
- "generato": "2026-12-17T08:12",
+ "generato": "2026-12-17T09:58",
  "eventi": [
+  {
+   "t": "2026-12-17T09:57",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00001)",
+   "link": "https://www.instagram.com/reel/DhCzP_BpPA7/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-17T09:56",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00058)",
+   "link": "https://www.instagram.com/reel/DhCzIscJiYv/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-17T09:55",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 09:45 non uscito: permesso Meta mancante",
+   "piano": "pijamamania",
+   "nome_piano": "PijamaMania"
+  },
   {
    "t": "2026-12-17T08:12",
    "tipo": "errore",
@@ -161,14 +187,6 @@
    "nome_piano": "PijamaMania"
   },
   {
-   "t": "2026-12-16T11:02",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 09:45 non uscito: permesso Meta mancante",
-   "piano": "pijamamania",
-   "nome_piano": "PijamaMania"
-  },
-  {
    "t": "2026-12-15T10:47",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -274,11 +292,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 115
+     "v": 113
     },
     {
      "l": "Reel 7 gg",
-     "v": 26
+     "v": 27
     },
     {
      "l": "Allarmi",
@@ -383,8 +401,8 @@
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
-      "PopDisegno: 32 video, 3.2 giorni",
-      "Ricciolina: 20 video, 3.3 giorni"
+      "PopDisegno: 31 video, 3.1 giorni",
+      "Ricciolina: 19 video, 3.2 giorni"
      ],
      "link": []
     },
@@ -397,16 +415,24 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 19 reel in 7 giorni",
+      "Lanella: 18 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 6 reel in 7 giorni",
-      "Ricciolina: 0 reel in 7 giorni"
+      "PopDisegno: 7 reel in 7 giorni",
+      "Ricciolina: 1 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-17T09:55",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 09:45 non uscito: permesso Meta mancante",
+     "piano": "pijamamania",
+     "nome_piano": "PijamaMania"
+    },
     {
      "t": "2026-12-17T08:12",
      "tipo": "errore",
@@ -476,14 +502,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 13:00 non uscito: permesso Meta mancante",
-     "piano": "pijamamania",
-     "nome_piano": "PijamaMania"
-    },
-    {
-     "t": "2026-12-16T12:47",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 11:30 non uscito: permesso Meta mancante",
      "piano": "pijamamania",
      "nome_piano": "PijamaMania"
     }
@@ -849,7 +867,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 115
+     "v": 113
     },
     {
      "l": "Crediti usati",
@@ -1240,7 +1258,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 19
+     "v": 18
     }
    ],
    "agenti": [
@@ -1257,7 +1275,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "19 reel usciti in 7 giorni, 9 turni non andati",
+      "18 reel usciti in 7 giorni, 10 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1364,6 +1382,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-17T09:55",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 09:45 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-17T08:12",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1416,12 +1440,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 11:30 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-16T11:02",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 09:45 non uscito: permesso Meta mancante"
     }
    ],
    "kpi": [
@@ -1499,6 +1517,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-17T09:56",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00058)",
+     "link": "https://www.instagram.com/reel/DhCzIscJiYv/"
+    },
+    {
      "t": "2026-12-16T22:04",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1544,19 +1569,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 32
+     "v": 31
     },
     {
      "l": "Giorni",
-     "v": 3.2
+     "v": 3.1
     },
     {
      "l": "Oggi",
-     "v": "0/10"
+     "v": "1/10"
     },
     {
      "l": "7 giorni",
-     "v": 6
+     "v": 7
     }
    ],
    "agenti": [
@@ -1565,8 +1590,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 video pronti, 3.2 giorni di copertura",
-      "Prossimo: pd_c07"
+      "31 video pronti, 3.1 giorni di copertura",
+      "Prossimo: pd_c08"
      ]
     },
     {
@@ -1574,13 +1599,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "6 reel usciti in 7 giorni, 64 turni non andati",
+      "7 reel usciti in 7 giorni, 63 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-16 22:00",
-       "u": "https://www.instagram.com/reel/DhBhoRzMPDI/"
+       "t": "Ultimo reel · 12-17 08:30",
+       "u": "https://www.instagram.com/reel/DhCzIscJiYv/"
       }
      ]
     },
@@ -1610,23 +1635,31 @@
    "sottotitolo": "ricciolina.store",
    "stato": "verde",
    "allarmi": [],
-   "eventi": [],
+   "eventi": [
+    {
+     "t": "2026-12-17T09:57",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00001)",
+     "link": "https://www.instagram.com/reel/DhCzP_BpPA7/"
+    }
+   ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 20
+     "v": 19
     },
     {
      "l": "Giorni",
-     "v": 3.3
+     "v": 3.2
     },
     {
      "l": "Oggi",
-     "v": "0/6"
+     "v": "1/6"
     },
     {
      "l": "7 giorni",
-     "v": 0
+     "v": 1
     }
    ],
    "agenti": [
@@ -1635,8 +1668,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 video pronti, 3.3 giorni di copertura",
-      "Prossimo: ricciolina-00001"
+      "19 video pronti, 3.2 giorni di copertura",
+      "Prossimo: ricciolina-00002"
      ]
     },
     {
@@ -1644,10 +1677,15 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "0 reel usciti in 7 giorni, 0 turni non andati",
+      "1 reel usciti in 7 giorni, 0 turni non andati",
       "6 turni al giorno"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "Ultimo reel · 12-17 09:30",
+       "u": "https://www.instagram.com/reel/DhCzP_BpPA7/"
+      }
+     ]
     },
     {
      "nome": "Validazione",
