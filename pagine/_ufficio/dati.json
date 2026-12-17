@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-17T14:58",
+ "generato": "2026-12-17T15:35",
  "eventi": [
+  {
+   "t": "2026-12-17T15:34",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00003)",
+   "link": "https://www.instagram.com/reel/DhDZ1FgRtVg/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-17T14:57",
    "tipo": "analisi",
@@ -230,11 +239,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 44
     },
     {
      "l": "Reel 7 gg",
-     "v": 31
+     "v": 32
     },
     {
      "l": "Allarmi",
@@ -337,7 +346,7 @@
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 27 video, 2.7 giorni",
-      "Ricciolina: 18 video, 3.0 giorni"
+      "Ricciolina: 17 video, 2.8 giorni"
      ],
      "link": []
     },
@@ -353,7 +362,7 @@
       "Lanella: 17 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "PopDisegno: 11 reel in 7 giorni",
-      "Ricciolina: 2 reel in 7 giorni"
+      "Ricciolina: 3 reel in 7 giorni"
      ],
      "link": []
     }
@@ -729,7 +738,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 44
     },
     {
      "l": "Crediti usati",
@@ -1371,6 +1380,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-17T15:34",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00003)",
+     "link": "https://www.instagram.com/reel/DhDZ1FgRtVg/"
+    },
+    {
      "t": "2026-12-17T12:48",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1388,19 +1404,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 18
+     "v": 17
     },
     {
      "l": "Giorni",
-     "v": 3.0
+     "v": 2.8
     },
     {
      "l": "Oggi",
-     "v": "2/6"
+     "v": "3/6"
     },
     {
      "l": "7 giorni",
-     "v": 2
+     "v": 3
     }
    ],
    "agenti": [
@@ -1409,8 +1425,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "18 video pronti, 3.0 giorni di copertura",
-      "Prossimo: ricciolina-00003"
+      "17 video pronti, 2.8 giorni di copertura",
+      "Prossimo: ricciolina-00004"
      ]
     },
     {
@@ -1418,13 +1434,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "2 reel usciti in 7 giorni, 0 turni non andati",
+      "3 reel usciti in 7 giorni, 0 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-17 12:30",
-       "u": "https://www.instagram.com/reel/DhDG11gR4Gl/"
+       "t": "Ultimo reel · 12-17 15:00",
+       "u": "https://www.instagram.com/reel/DhDZ1FgRtVg/"
       }
      ]
     },
