@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-17T00:23",
+ "generato": "2026-12-17T02:38",
  "eventi": [
   {
    "t": "2026-12-17T00:23",
@@ -270,11 +270,11 @@
    "kpi": [
     {
      "l": "Store attivi",
-     "v": 7
+     "v": 8
     },
     {
      "l": "Video pronti",
-     "v": 95
+     "v": 115
     },
     {
      "l": "Reel 7 gg",
@@ -292,7 +292,7 @@
      "compito": "Briefing alle 08:20 e alle 21:30, assegna i lavori gratis ai piani, richiama chi è fermo",
      "stato": "rosso",
      "righe": [
-      "7 store attivi, 2 in pausa",
+      "8 store attivi, 2 in pausa",
       "In pausa: AfterShift, Raven & Resin by Cole"
      ],
      "link": []
@@ -341,6 +341,7 @@
       "Luce di Fede: Coda quasi vuota: 0 video",
       "PijamaMania: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: 🪦 Verso il kill: Disegna",
+      "Ricciolina: tutto ok",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -353,6 +354,7 @@
       "lucedifede",
       "pijamamania",
       "popdisegno",
+      "ricciolina",
       "cantiere-0"
      ]
     },
@@ -381,7 +383,8 @@
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PijamaMania: 63 video, 6.3 giorni",
-      "PopDisegno: 32 video, 3.2 giorni"
+      "PopDisegno: 32 video, 3.2 giorni",
+      "Ricciolina: 20 video, 3.3 giorni"
      ],
      "link": []
     },
@@ -397,7 +400,8 @@
       "Lanella: 19 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "PijamaMania: 0 reel in 7 giorni",
-      "PopDisegno: 6 reel in 7 giorni"
+      "PopDisegno: 6 reel in 7 giorni",
+      "Ricciolina: 0 reel in 7 giorni"
      ],
      "link": []
     }
@@ -823,7 +827,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 95
+     "v": 115
     },
     {
      "l": "Crediti usati",
@@ -1392,7 +1396,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "0 reel usciti in 7 giorni, 69 turni non andati",
+      "0 reel usciti in 7 giorni, 70 turni non andati",
       "10 turni al giorno",
       "Ultimo errore: permesso Meta mancante",
       "Trial reel alle 09:45, 14:45, 18:00, 22:30"
@@ -1534,6 +1538,71 @@
      "stato": "giallo",
      "righe": [
       "2 profili non leggibili (permesso Meta mancante)"
+     ],
+     "link": []
+    }
+   ]
+  },
+  {
+   "id": "ricciolina",
+   "tipo": "store",
+   "nome": "Ricciolina",
+   "sottotitolo": "ricciolina.store",
+   "stato": "verde",
+   "allarmi": [],
+   "eventi": [],
+   "kpi": [
+    {
+     "l": "In coda",
+     "v": 20
+    },
+    {
+     "l": "Giorni",
+     "v": 3.3
+    },
+    {
+     "l": "Oggi",
+     "v": "0/6"
+    },
+    {
+     "l": "7 giorni",
+     "v": 0
+    }
+   ],
+   "agenti": [
+    {
+     "nome": "Contenuti",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "20 video pronti, 3.3 giorni di copertura",
+      "Prossimo: ricciolina-00001"
+     ]
+    },
+    {
+     "nome": "Pubblicazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "0 reel usciti in 7 giorni, 0 turni non andati",
+      "6 turni al giorno"
+     ],
+     "link": []
+    },
+    {
+     "nome": "Validazione",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "Ancora nessuna valutazione"
+     ]
+    },
+    {
+     "nome": "Competitor",
+     "tipo": "operaio",
+     "stato": "verde",
+     "righe": [
+      "Nessun competitor in scout.yaml"
      ],
      "link": []
     }
