@@ -1,4 +1,4 @@
-# Radar prodotti — giro 77, 18/12 07:06 UTC
+# Radar prodotti — giro 78, 18/12 10:37 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| guardia di finanza | — |
-| francesco bagnaia | — |
-| paolo crepet | — |
-| sofia goggia | — |
-| meteo trento | — |
-| darren van bekkum | — |
-| stray kids skz-replay 2026 pt.2 | — |
-| giornalista | — |
-| un posto al sole | — |
-| paul ince | — |
+| sangue | — |
+| il futuro di luciano spalletti alla juventus è sotto esame prima della partita c | — |
+| giuseppe cruciani | — |
+| ethereum | — |
+| principe | — |
+| serie c | — |
+| esercitazione militare | — |
+| enel | — |
+| congedo parentale 2027 | — |
+| magistratura | — |
