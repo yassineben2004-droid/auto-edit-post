@@ -1,7 +1,7 @@
 # Reel DfsqxFko-Mw
 - link: https://www.instagram.com/reel/DfsqxFko-Mw/
 - autore: Freely  ·  data: 20261113
-- views: -  ·  like: 8.955  ·  commenti: 724
+- views: -  ·  like: 9.025  ·  commenti: 738
 - durata: 10.0s  ·  scene: 5  ·  durata media scena: 2.0s
 - audio: -
 - drop audio (salto di volume più forte): 6.8s (+7.8 LU)

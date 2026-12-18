@@ -1,7 +1,7 @@
 # Reel DfqXdhSoITe
 - link: https://www.instagram.com/reel/DfqXdhSoITe/
 - autore: calm_paww  ·  data: 20261113
-- views: -  ·  like: 4.303  ·  commenti: 335
+- views: -  ·  like: 4.314  ·  commenti: 336
 - durata: 11.8s  ·  scene: 6  ·  durata media scena: 2.0s
 - audio: -
 - drop audio (salto di volume più forte): 2.1s (+5.7 LU)

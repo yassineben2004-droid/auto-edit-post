@@ -1,7 +1,7 @@
 # Reel DfqCaM8zuHv
 - link: https://www.instagram.com/reel/DfqCaM8zuHv/
 - autore: Luvia  ·  data: 20261112
-- views: -  ·  like: 16.957  ·  commenti: 840
+- views: -  ·  like: 18.671  ·  commenti: 948
 - durata: 12.1s  ·  scene: 6  ·  durata media scena: 2.0s
 - audio: -
 - drop audio (salto di volume più forte): 3.2s (+5.3 LU)

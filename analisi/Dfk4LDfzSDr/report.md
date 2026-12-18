@@ -1,7 +1,7 @@
 # Reel Dfk4LDfzSDr
 - link: https://www.instagram.com/reel/Dfk4LDfzSDr/
 - autore: Luvia  ·  data: 20261110
-- views: -  ·  like: 18.853  ·  commenti: 338
+- views: -  ·  like: 18.863  ·  commenti: 339
 - durata: 12.0s  ·  scene: 4  ·  durata media scena: 3.0s
 - audio: -
 - drop audio (salto di volume più forte): 2.6s (+5.1 LU)

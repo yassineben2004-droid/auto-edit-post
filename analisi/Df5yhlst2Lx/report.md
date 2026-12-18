@@ -1,7 +1,7 @@
 # Reel Df5yhlst2Lx
 - link: https://www.instagram.com/reel/Df5yhlst2Lx/
 - autore: Salón en Casa  ·  data: 20261119
-- views: -  ·  like: 6.206  ·  commenti: 66
+- views: -  ·  like: 6.214  ·  commenti: 68
 - durata: 12.1s  ·  scene: 7  ·  durata media scena: 1.7s
 - audio: -
 - drop audio (salto di volume più forte): 7.0s (+4.5 LU)
