@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-18T22:09",
+ "generato": "2026-12-18T23:45",
  "eventi": [
   {
    "t": "2026-12-18T22:08",
@@ -281,8 +281,7 @@
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Luce di Fede: 🪦 Verso il kill: Amen",
-    "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda per 1.3 giorni"
+    "PopDisegno: 🪦 Verso il kill: Disegna"
    ],
    "kpi": [
     {
@@ -291,7 +290,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 90
+     "v": 110
     },
     {
      "l": "Reel 7 gg",
@@ -299,7 +298,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 6
+     "v": 5
     }
    ],
    "agenti": [
@@ -357,7 +356,7 @@
       "Lanella: tutto ok",
       "Luce di Fede: 🪦 Verso il kill: Amen",
       "PopDisegno: 🪦 Verso il kill: Disegna",
-      "Ricciolina: Coda per 1.3 giorni",
+      "Ricciolina: tutto ok",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -398,7 +397,7 @@
       "Lanella: 18 video, 4.5 giorni",
       "Luce di Fede: 22 video, 5.5 giorni",
       "PopDisegno: 42 video, 4.2 giorni",
-      "Ricciolina: 8 video, 1.3 giorni"
+      "Ricciolina: 28 video, 4.7 giorni"
      ],
      "link": []
     },
@@ -793,7 +792,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 90
+     "v": 110
     },
     {
      "l": "Crediti usati",
@@ -1436,10 +1435,8 @@
    "tipo": "store",
    "nome": "Ricciolina",
    "sottotitolo": "ricciolina.store",
-   "stato": "giallo",
-   "allarmi": [
-    "Coda per 1.3 giorni"
-   ],
+   "stato": "verde",
+   "allarmi": [],
    "eventi": [
     {
      "t": "2026-12-18T22:08",
@@ -1501,11 +1498,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 8
+     "v": 28
     },
     {
      "l": "Giorni",
-     "v": 1.3
+     "v": 4.7
     },
     {
      "l": "Oggi",
@@ -1522,7 +1519,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "8 video pronti, 1.3 giorni di copertura",
+      "28 video pronti, 4.7 giorni di copertura",
       "Prossimo: ricciolina-00013"
      ]
     },
