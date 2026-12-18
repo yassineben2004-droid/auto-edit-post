@@ -1202,3 +1202,421 @@ reel:
   - u_dito 0.5 2.0
   - a_mostra 0.5 2.0
   - p_mostra 0 1.4
+
+
+# ---- 18/12/2026: varianti di copy su clip esistenti (split test copywriting) ----
+- nome: pdv01_nascoste_albero
+  testo: "Le ho nascoste sotto l'albero e ora non le stacca più 🎨🎄"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv02_pensava_normale
+  testo: "Pensava fosse un disegno normale… poi è arrivato il phon 🤯"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_colora 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv03_niente_schermi
+  testo: "Il regalo che li tiene occupati per ore senza schermi 📵🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv04_da1a10
+  testo: "Da 1 a 10 quanto le vorrebbe tua figlia? 👇🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv05_nessuno_phon
+  testo: "Nessuno: — Mia figlia col phon sul disegno 🤯"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_caffe 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv06_provato_io
+  testo: "L'ho provato io prima di regalarlo e non lo mollo più 😭"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdv07_tagga_mamma
+  testo: "Tagga una mamma che non li conosce ancora 👇🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv08_alza_dal_foglio
+  testo: "Il disegno che si alza letteralmente dal foglio 😳🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_colora 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv09_sembra_costoso
+  testo: "Regalo che sembra costoso (e invece costa poco) 🎁✨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv10_capito_ruba
+  testo: "Ho capito perché quest'anno vanno a ruba 🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv11_pov_maestra
+  testo: "POV: la maestra scopre i pennarelli che si gonfiano 🍎🤯"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_caffe 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv12_nipote_piatto
+  testo: "Mia nipote non disegna più niente di piatto 😂🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdv13_momento_3d
+  testo: "Il momento preciso in cui il disegno diventa 3D 😳"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv14_eta_giusta
+  testo: "Se ha tra i 4 e i 10 anni, questo è IL regalo 🎁🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_colora 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv15_cameretta_lab
+  testo: "Un phon e la cameretta diventa un laboratorio 🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv16_gia_tutti
+  testo: "Lei: 'ho già tutti i pennarelli' 🙄 — Lei dopo 😍"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv17_buona_pomeriggio
+  testo: "Il regalo che la tiene buona tutto il pomeriggio 😌🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_caffe 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv18_zie_colpo
+  testo: "Zie, questo è il colpo di Natale 🎁🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdv19_classe_intera
+  testo: "L'ha mostrato a tutta la classe 🍎🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv20_wow_grandi
+  testo: "Il regalo che fa 'wow' anche ai grandi 🤯🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_colora 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv21_non_solito_set
+  testo: "Non è il solito set di pennarelli 👀🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv22_presepe_rilievo
+  testo: "Il presepe di quest'anno è tutto in rilievo 🎄😳"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv23_compagne_vogliono
+  testo: "Dopo averli visti li volevano tutte le compagne 🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_caffe 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv24_sotto_20
+  testo: "Idea regalo sotto i 20€ che spacca davvero 🎁🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4
+- nome: pdv25_faccia_gonfia
+  testo: "Guarda la sua faccia quando il disegno si gonfia 🥹🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv26_unicorno_2
+  testo: "L'unicorno che esce dal foglio: parte 2 🦄🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_colora 0 2.5
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv27_colpo_befana
+  testo: "Pronti per la calza della Befana 🧦🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_super 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv28_concentrata
+  testo: "Non l'avevo mai vista così concentrata su un disegno 🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - u_gonfia 0 2.8
+  - p_colora 0.5 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - u_dito 0.5 2.0
+  - a_mostra 0.5 2.0
+  - p_mostra 0 1.4
+- nome: pdv29_regalo_furbo
+  testo: "Il regalo furbo delle feste quest'anno 🎁✨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - h_caffe 0 2.5
+  - p_regalo 0.3 1.8
+  - p_angelo 0.6 2.0
+  - p_gonfia 1.1 2.9
+  - p_dito 0 1.7
+  - p_mostra 0 1.4
+- nome: pdv30_come_fa
+  testo: "Ma come fa un disegno a diventare in rilievo?! 🤯🎨"
+  posizione: 0.58
+  cta: "Commenta DISEGNA per il link 🎨"
+  cta_posizione: 0.58
+  cta_secondi: 3.0
+  pezzi:
+  - p_gonfia 0 3.0
+  - p_regalo 0.5 1.5
+  - u_gonfia 1.0 2.2
+  - p_angelo 0.8 1.8
+  - p_gonfia 1.5 2.9
+  - u_dito 0.5 1.5
+  - p_dito 0 1.2
+  - a_mostra 0.5 1.5
+  - p_mostra 0 1.4

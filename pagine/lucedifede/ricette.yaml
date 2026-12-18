@@ -1054,3 +1054,283 @@ reel:
       - lf_n2_croce_accesa 0 3.0
       - m2_resurrezione 1 2.5
       - m3_nativita 2 4.04
+
+
+  # ---- 18/12/2026: varianti di copy su clip esistenti (split test copywriting) ----
+  - nome: lfv01_accende_salotto
+    testo: "La luce che accende il salotto a Natale ✝️✨"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfv02_spegni_guarda
+    testo: "Spegni tutto e guarda solo lei 🙏✨"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfv03_madre_voleva
+    testo: "Mia madre la voleva da tempo, gliel'ho messa sotto l'albero 🥹✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfv04_da1a10_casa
+    testo: "Da 1 a 10, quanto starebbe bene da te? 👇✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04
+  - nome: lfv05_nonna_credente
+    testo: "Nonna credente? Questo è IL regalo 🥹✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfv06_click_parete
+    testo: "La parete cambia con un solo click ✨✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfv07_fede_trovato
+    testo: "Regalo di Natale per chi ha fede: trovato ✅🙏"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfv08_tagga_vorrebbe
+    testo: "Tagga chi la vorrebbe in casa 👇✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfv09_sei_scene
+    testo: "Sei scene della fede in una sola croce ✨✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04
+  - nome: lfv10_reazione_accesa
+    testo: "La sua reazione quando l'ha vista accesa 🥹"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfv11_pov_8dicembre
+    testo: "POV: l'8 dicembre a casa tua 🎄✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfv12_giorno_sera_v2
+    testo: "Elegante di giorno, speciale di sera 🤯✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfv13_cresima_comunione
+    testo: "Il pensiero giusto per Cresima e Comunione 🤍✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfv14_non_la_toglie
+    testo: "Non la mette via nemmeno dopo le feste 🥹✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04
+  - nome: lfv15_era_per_lei
+    testo: "Quando le ho detto che era per lei… 🥹✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfv16_casa_fede_figura
+    testo: "In ogni casa di fede farebbe la sua figura 🙏✨"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfv17_vigilia_luce
+    testo: "La Vigilia quest'anno ha una luce in più 🕯️✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfv18_non_vuole_niente
+    testo: "Il regalo per chi dice di non volere niente 🎁✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfv19_dettagli_croce
+    testo: "Guarda i dettagli dentro questa croce 😳✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04
+  - nome: lfv20_spento_altre
+    testo: "Mamma ha spento le altre luci per guardarla ✨"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h9_cloche_countdown 0.3 2.45
+    - r1_croce_distesa 0 1.83
+    - s5_accensione_telecomando 0 3.0
+    - k1_ultima_cena_ferma 0 2.5
+    - k2_resurrezione_ferma 0 2.5
+    - k3_nativita_ferma 0 3.0
+  - nome: lfv21_rosario_sera
+    testo: "Per la nonna che prega il rosario ogni sera 📿✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - s2_buio_accensione 0 3.04
+    - s3_orbita 0 3.04
+    - s4_giorno_notte 0.5 3.04
+    - m1_ultima_cena 0.5 2
+    - m3_nativita 2 4.04
+  - nome: lfv22_presepe_croce
+    testo: "Natività, Ultima Cena e Resurrezione: tutto qui ✨✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c4_appende_divano 0 4.04
+    - s1_telecomando_parete_grigia 0.8 3.3
+    - m2_resurrezione 1 2.5
+    - m3_nativita 2 4.04
+  - nome: lfv23_resta_sempre
+    testo: "Un regalo che resta per sempre 🤍🙏"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h1_lei_cade_scaletta 0 3.9
+    - c3_croce_accesa_casa 0 3.04
+    - s3_orbita 0 2
+    - m3_nativita 2 4.04
+  - nome: lfv24_manda_chi_regala
+    testo: "Manda questo a chi ti fa il regalo 👀✝️"
+    posizione: 0.58
+    cta: "Commenta AMEN per il link ✝️"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h6_supermercato_abbraccio 0 3.04
+    - c4_appende_divano 0 2.5
+    - s1_telecomando_parete_grigia 1 3.5
+    - m3_nativita 2 4.04

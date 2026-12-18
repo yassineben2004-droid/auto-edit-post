@@ -801,3 +801,314 @@ reel:
       - u1c_camino 0 1.45
       - u3d_pecora_tavolo 0 0.95
       - c7_hero_cucina 0 2.6
+
+
+  # ---- 18/12/2026: varianti di copy su clip esistenti (split test copywriting) ----
+  - nome: lnv01_posto_giusto
+    testo: "Il posto giusto per il gomitolo finalmente esiste 🐑🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c1_pov_lui_entra_regalo 0 2.4
+    - c2_apre_scatola 0.3 2.1
+    - c3_alza_pecora 0.5 2.3
+    - c4_tavolo_verde 0.5 2.1
+    - c5_divano_senape 0.5 2.1
+    - c6_berretto_rosso 0.3 2.1
+    - c7_hero_cucina 0 2.8
+  - nome: lnv02_lavora_maglia
+    testo: "Chi lavora a maglia lo capisce al volo 🧶👀"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c7_hero_cucina 0 2.4
+    - c4_tavolo_verde 0.5 2.3
+    - c5_divano_senape 0.5 2.1
+    - c3_alza_pecora 0.5 2.3
+    - c6_berretto_rosso 0.3 2.1
+    - c7_hero_cucina 1.2 3.0
+  - nome: lnv03_non_mi_serve
+    testo: "Lei: 'non mi serve un porta-gomitolo' — Lei dopo 🥹"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c2_apre_scatola 0 2.2
+    - c3_alza_pecora 0.5 2.3
+    - c4_tavolo_verde 0.5 2.1
+    - c6_berretto_rosso 0.3 2.1
+    - c5_divano_senape 0.5 2.1
+    - c7_hero_cucina 0 2.8
+  - nome: lnv04_usera_ogni_sera
+    testo: "Il regalo che non ti aspetti ma userà ogni sera 🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h2_caffe_cade_supermercato 0 4.5
+    - h2b_prendono_scatole 0.3 2.3
+    - b1_milano_azzurro 0.5 2.1
+    - c4_tavolo_verde 0.5 2.1
+    - c7_hero_cucina 0 2.6
+  - nome: lnv05_da1a10_tavolo
+    testo: "Da 1 a 10 quanto è carina sul tavolo? 👇🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h3_telo_reveal 0 1.9
+    - c3_alza_pecora 0.5 2.3
+    - b1_milano_azzurro 0.5 2.1
+    - c5_divano_senape 0.5 2.1
+    - c7_hero_cucina 0 2.6
+  - nome: lnv06_non_rincorro
+    testo: "Ho smesso di rincorrere il gomitolo per casa 😮‍💨🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h4_gomitolo_scappa 0 2.0
+    - c7_hero_cucina 0 2.0
+    - b1_milano_azzurro 0.5 2.1
+    - b2_campagna_rosa 0.5 2.1
+    - c4_tavolo_verde 0.5 2.1
+    - c3_alza_pecora 0.5 2.3
+  - nome: lnv07_dettaglio_salotto
+    testo: "Il dettaglio crochet che mancava al salotto 🐑🏡"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c1_pov_lui_entra_regalo 0 2.4
+    - c2_apre_scatola 0.3 2.1
+    - c3_alza_pecora 0.5 2.3
+    - c4_tavolo_verde 0.5 2.1
+    - c5_divano_senape 0.5 2.1
+    - c6_berretto_rosso 0.3 2.1
+    - c7_hero_cucina 0 2.8
+  - nome: lnv08_crea_mano
+    testo: "Regalo per chi crea a mano: trovato ✅🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c7_hero_cucina 0 2.4
+    - c4_tavolo_verde 0.5 2.3
+    - c5_divano_senape 0.5 2.1
+    - c3_alza_pecora 0.5 2.3
+    - c6_berretto_rosso 0.3 2.1
+    - c7_hero_cucina 1.2 3.0
+  - nome: lnv09_tagga_gruppo
+    testo: "Tagga l'amica del gruppo uncinetto 👇🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c2_apre_scatola 0 2.2
+    - c3_alza_pecora 0.5 2.3
+    - c4_tavolo_verde 0.5 2.1
+    - c6_berretto_rosso 0.3 2.1
+    - c5_divano_senape 0.5 2.1
+    - c7_hero_cucina 0 2.8
+  - nome: lnv10_postazione_ordine
+    testo: "La pecorella che tiene in ordine la mia postazione 🐑🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h2_caffe_cade_supermercato 0 4.5
+    - h2b_prendono_scatole 0.3 2.3
+    - b1_milano_azzurro 0.5 2.1
+    - c4_tavolo_verde 0.5 2.1
+    - c7_hero_cucina 0 2.6
+  - nome: lnv11_pov_scarti
+    testo: "POV: scarti il regalo e dentro c'è lei 🎁🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h3_telo_reveal 0 1.9
+    - c3_alza_pecora 0.5 2.3
+    - b1_milano_azzurro 0.5 2.1
+    - c5_divano_senape 0.5 2.1
+    - c7_hero_cucina 0 2.6
+  - nome: lnv12_mamma_non_sposta
+    testo: "Mia mamma non la sposta più dal tavolo 🥹🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h4_gomitolo_scappa 0 2.0
+    - c7_hero_cucina 0 2.0
+    - b1_milano_azzurro 0.5 2.1
+    - b2_campagna_rosa 0.5 2.1
+    - c4_tavolo_verde 0.5 2.1
+    - c3_alza_pecora 0.5 2.3
+  - nome: lnv13_resta_qui
+    testo: "Il gomitolo resta qui, non sotto il divano 🙅‍♀️🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c1_pov_lui_entra_regalo 0 2.4
+    - c2_apre_scatola 0.3 2.1
+    - c3_alza_pecora 0.5 2.3
+    - c4_tavolo_verde 0.5 2.1
+    - c5_divano_senape 0.5 2.1
+    - c6_berretto_rosso 0.3 2.1
+    - c7_hero_cucina 0 2.8
+  - nome: lnv14_amante_lana
+    testo: "Ogni amante della lana la vorrebbe 🧶✨"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c7_hero_cucina 0 2.4
+    - c4_tavolo_verde 0.5 2.3
+    - c5_divano_senape 0.5 2.1
+    - c3_alza_pecora 0.5 2.3
+    - c6_berretto_rosso 0.3 2.1
+    - c7_hero_cucina 1.2 3.0
+  - nome: lnv15_pensato_a_lei
+    testo: "Natale si avvicina: hai pensato a chi fa l'uncinetto? 🎄"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c2_apre_scatola 0 2.2
+    - c3_alza_pecora 0.5 2.3
+    - c4_tavolo_verde 0.5 2.1
+    - c6_berretto_rosso 0.3 2.1
+    - c5_divano_senape 0.5 2.1
+    - c7_hero_cucina 0 2.8
+  - nome: lnv16_piu_carina_casa
+    testo: "La cosa più carina che ho messo in casa quest'anno 🐑"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h2_caffe_cade_supermercato 0 4.5
+    - h2b_prendono_scatole 0.3 2.3
+    - b1_milano_azzurro 0.5 2.1
+    - c4_tavolo_verde 0.5 2.1
+    - c7_hero_cucina 0 2.6
+  - nome: lnv17_ohhh_apri
+    testo: "Il regalo che fa 'ohhh' appena lo apri 🥹🎁"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h3_telo_reveal 0 1.9
+    - c3_alza_pecora 0.5 2.3
+    - b1_milano_azzurro 0.5 2.1
+    - c5_divano_senape 0.5 2.1
+    - c7_hero_cucina 0 2.6
+  - nome: lnv18_serate_pace
+    testo: "Serate di lana + questa pecorella = pace 🧶☕"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h4_gomitolo_scappa 0 2.0
+    - c7_hero_cucina 0 2.0
+    - b1_milano_azzurro 0.5 2.1
+    - b2_campagna_rosa 0.5 2.1
+    - c4_tavolo_verde 0.5 2.1
+    - c3_alza_pecora 0.5 2.3
+  - nome: lnv19_quale_colore_salotto
+    testo: "Quale colore sceglieresti per il salotto? 💙💚💛"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c1_pov_lui_entra_regalo 0 2.4
+    - c2_apre_scatola 0.3 2.1
+    - c3_alza_pecora 0.5 2.3
+    - c4_tavolo_verde 0.5 2.1
+    - c5_divano_senape 0.5 2.1
+    - c6_berretto_rosso 0.3 2.1
+    - c7_hero_cucina 0 2.8
+  - nome: lnv20_gatto_ci_prova
+    testo: "Il gatto ci ha provato ma il gomitolo è salvo 😼🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c7_hero_cucina 0 2.4
+    - c4_tavolo_verde 0.5 2.3
+    - c5_divano_senape 0.5 2.1
+    - c3_alza_pecora 0.5 2.3
+    - c6_berretto_rosso 0.3 2.1
+    - c7_hero_cucina 1.2 3.0
+  - nome: lnv21_zia_maglia
+    testo: "Idea regalo per la zia che fa la maglia 🧶🎁"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - c2_apre_scatola 0 2.2
+    - c3_alza_pecora 0.5 2.3
+    - c4_tavolo_verde 0.5 2.1
+    - c6_berretto_rosso 0.3 2.1
+    - c5_divano_senape 0.5 2.1
+    - c7_hero_cucina 0 2.8
+  - nome: lnv22_carina_utile
+    testo: "Non è solo carina, è anche utilissima 🐑🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h2_caffe_cade_supermercato 0 4.5
+    - h2b_prendono_scatole 0.3 2.3
+    - b1_milano_azzurro 0.5 2.1
+    - c4_tavolo_verde 0.5 2.1
+    - c7_hero_cucina 0 2.6
+  - nome: lnv23_nonna_crochet
+    testo: "Il pensiero perfetto per la nonna crochet 🥹🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h3_telo_reveal 0 1.9
+    - c3_alza_pecora 0.5 2.3
+    - b1_milano_azzurro 0.5 2.1
+    - c5_divano_senape 0.5 2.1
+    - c7_hero_cucina 0 2.6
+  - nome: lnv24_postazione_completa_v2
+    testo: "La mia postazione uncinetto ora è completa ✨🧶"
+    posizione: 0.58
+    cta: "Commenta PECORA per il link 🐑"
+    cta_posizione: 0.58
+    cta_secondi: 3.0
+    pezzi:
+    - h4_gomitolo_scappa 0 2.0
+    - c7_hero_cucina 0 2.0
+    - b1_milano_azzurro 0.5 2.1
+    - b2_campagna_rosa 0.5 2.1
+    - c4_tavolo_verde 0.5 2.1
+    - c3_alza_pecora 0.5 2.3
