@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 18/12/2026 15:42
+Aggiornato: 18/12/2026 16:04
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Aggiornato: 18/12/2026 15:42
 | Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 0 | 0.0 gg | ven 18:00 | 12-18 13:30 ⚠ coda_vuota | 13 pubblicati, 15 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 18:30 | 12-18 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 56 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 17 | 1.7 gg | ven 16:00 | 12-18 14:30 ✅ | 21 pubblicati, 49 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 16 | 1.6 gg | ven 17:30 | 12-18 16:00 ✅ | 22 pubblicati, 48 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 11 | 1.8 gg | ven 18:00 | 12-18 15:00 ✅ | 9 pubblicati |
 
@@ -23,12 +23,13 @@ Aggiornato: 18/12/2026 15:42
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **PopDisegno**: coda quasi finita (17 video ≈ 1.7 giorni)
+- **PopDisegno**: coda quasi finita (16 video ≈ 1.6 giorni)
 - **Ricciolina**: coda quasi finita (11 video ≈ 1.8 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-18 16:00 | PopDisegno | inserito: DgdDYgmoUIU.m4a | https://www.instagram.com/reel/DhGB_NXNUHr/ · FB: https://www.facebook.com/reel/2243984813191533 |
 | 2026-12-18 15:00 | Ricciolina | inserito: tt_7366328334118096133_barsong.m4a | https://www.instagram.com/reel/DhF-LL0hmp1/ · FB: https://www.facebook.com/reel/1432862045585454 |
 | 2026-12-18 14:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhF6HI7hfCj/ · FB: https://www.facebook.com/reel/1058656317285024 |
 | 2026-12-18 13:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhFtfPRvYL8/ · FB: https://www.facebook.com/reel/1174476121998054 |
@@ -48,4 +49,3 @@ Aggiornato: 18/12/2026 15:42
 | 2026-12-17 15:00 | Ricciolina | inserito: DfVk91wsXyg.m4a | https://www.instagram.com/reel/DhDZ1FgRtVg/ · FB: https://www.facebook.com/reel/1157745283562557 |
 | 2026-12-17 14:30 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/DhDStDnqg7E/ · FB: https://www.facebook.com/reel/2062273727794986 |
 | 2026-12-17 13:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhDIoUno2es/ · FB: https://www.facebook.com/reel/1957628861890531 |
-| 2026-12-17 12:30 | Ricciolina | inserito: DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DhDG11gR4Gl/ · FB: https://www.facebook.com/reel/2472495646827005 |
