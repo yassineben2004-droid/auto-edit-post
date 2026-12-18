@@ -1,4 +1,4 @@
-# Radar prodotti — giro 76, 18/12 01:01 UTC
+# Radar prodotti — giro 77, 18/12 07:06 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| sixers - mavericks | — |
-| dune | — |
-| secret wars film | — |
-| windows update | — |
-| michele di gregorio | — |
-| le iene | — |
-| scene post credit avengers doomsday | — |
-| avengers secret war | — |
-| scena post credit doomsday | — |
-| endrick | — |
+| guardia di finanza | — |
+| francesco bagnaia | — |
+| paolo crepet | — |
+| sofia goggia | — |
+| meteo trento | — |
+| darren van bekkum | — |
+| stray kids skz-replay 2026 pt.2 | — |
+| giornalista | — |
+| un posto al sole | — |
+| paul ince | — |
