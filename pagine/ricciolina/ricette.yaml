@@ -1,3 +1,127 @@
-# Ricette dei reel Ricciolina — si montano con: python monta.py ricciolina
-# (ancora vuote: mancano le clip in clip_originali/ricciolina/ e i reel prodotto)
-reel: []
+# Ricette reel Ricciolina (blocco 3) — clip competitor sourced in clip_originali/ricciolina/.
+# Si montano con: python monta.py ricciolina   (in locale, senza EMOJI_IOS: overlay a riquadro, niente emoji)
+# Clip rifilate per togliere intro con scatola brandizzata (Luvia / Salon en Casa / airchioma) e CTA del competitor.
+# Il testo-hook copre (riquadro evidenziato) la scritta competitor via clip_originali/ricciolina/sgranature.yaml.
+# Audio: NON originale del competitor — lo assegna `metti-audio` dalla libreria pagina (audio_comuni escluso).
+reel:
+  # --- reel_Df4Hc2Jx6Zz (parte in uso pulita, nessun testo competitor) ---
+  - nome: rc3_01_mentre_fai_altro
+    testo: "La cuffia che asciuga i ricci mentre fai altro"
+    posizione: 0.58
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_Df4Hc2Jx6Zz 8.2 13.8
+  - nome: rc3_02_phon_in_mano
+    testo: "Il phon in mano non ti serve piu"
+    posizione: 0.58
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_Df4Hc2Jx6Zz 8.2 13.8
+
+  # --- reel_Df5yhlst2Lx (ore -> prova) ---
+  - nome: rc3_03_un_ora_col_phon
+    testo: "Prima perdevo un'ora col phon, ora no"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_Df5yhlst2Lx 3.8 9.0
+  - nome: rc3_04_senza_sbattimento
+    testo: "I ricci asciutti senza sbattimento"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_Df5yhlst2Lx 3.8 9.0
+
+  # --- reel_DfiR3S_PWbU (Natale) ---
+  - nome: rc3_05_regalo_ogni_riccia
+    testo: "Il regalo di Natale che ogni riccia vuole"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_DfiR3S_PWbU 2.8 9.5
+  - nome: rc3_06_sotto_albero
+    testo: "Sotto l'albero quest'anno ci va questa"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_DfiR3S_PWbU 2.8 9.5
+
+  # --- reel_Dfk4LDfzSDr (3 ore -> phon) ---
+  - nome: rc3_07_tre_ore_mai_piu
+    testo: "Tre ore per asciugare i ricci? Mai piu"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_Dfk4LDfzSDr 0 9.5
+  - nome: rc3_08_attaccata_al_phon
+    testo: "L'ho attaccata al phon e cambia tutto"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_Dfk4LDfzSDr 0 9.5
+
+  # --- reel_Dfm9PhcoZmS (Natale / mani libere) ---
+  - nome: rc3_09_mentre_ti_prepari
+    testo: "Asciuga i ricci da sola mentre ti prepari"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_Dfm9PhcoZmS 0 9.8
+  - nome: rc3_10_la_trovano_tutte
+    testo: "La trovano tutte sotto l'albero"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_Dfm9PhcoZmS 0 9.8
+
+  # --- reel_DfpjVkfN_lK (mani libere / trucco) ---
+  - nome: rc3_11_mi_preparo
+    testo: "Mi preparo mentre i capelli si asciugano"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_DfpjVkfN_lK 3.9 8.8
+  - nome: rc3_12_zero_mani
+    testo: "Zero mani, piega perfetta"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_DfpjVkfN_lK 3.9 8.8
+
+  # --- reel_DfqCaM8zuHv (Natale) ---
+  - nome: rc3_13_idea_regalo_spopola
+    testo: "L'idea regalo che spopola questo Natale"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_DfqCaM8zuHv 2.8 9.5
+  - nome: rc3_14_la_vuole_per_feste
+    testo: "Ogni riccia la vuole per le feste"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_DfqCaM8zuHv 2.8 9.5
+
+  # --- reel_DfqXdhSoITe (Natale) ---
+  - nome: rc3_15_la_vogliono_tutte
+    testo: "A Natale la vogliono tutte quelle coi ricci"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_DfqXdhSoITe 0 9.5
+  - nome: rc3_16_pensiero_giusto
+    testo: "Il pensiero giusto per chi ha i ricci"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_DfqXdhSoITe 0 9.5
+
+  # --- reel_Dfsgh1CIpAO (POV stanca) ---
+  - nome: rc3_17_pov_stanca
+    testo: "POV: sei stanca del phon che non asciuga"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_Dfsgh1CIpAO 0 12.0
+  - nome: rc3_18_si_asciugano_da_soli
+    testo: "Finalmente i ricci si asciugano da soli"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_Dfsgh1CIpAO 0 12.0
+
+  # --- reel_DgQggw2scrh (tutorial step) ---
+  - nome: rc3_19_metti_collega_prepara
+    testo: "La metti, la colleghi al phon e ti prepari"
+    cta: "Commenta RICCI per il link"
+    pezzi:
+      - reel_DgQggw2scrh 6.6 12.5
+  - nome: rc3_20_mentre_fai_altro
+    testo: "Asciuga i capelli mentre fai altro"
+    cta: "Commenta RICCI e te la mando"
+    pezzi:
+      - reel_DgQggw2scrh 6.6 12.5

@@ -1,0 +1,24 @@
+# Zona del testo-hook del competitor da coprire (clip sourced, cuffia asciugacapelli).
+# monta.py mette la nostra scritta EVIDENZIATA (riquadro bianco, testo nero) sopra questa zona.
+# y = centro (frazione altezza), altezza/larghezza = frazioni, forte:true = riquadro pieno.
+# Le clip sono rifilate nelle ricette per togliere intro con scatola brandizzata e CTA finale del competitor.
+# reel_Df4Hc2Jx6Zz: rifilata 8.2-13.8 = parte in uso senza testo competitor → nessuna zona (testo nostro normale).
+
+reel_Df5yhlst2Lx:
+  - {y: 0.18, altezza: 0.15, larghezza: 0.93, forte: true}
+reel_DfiR3S_PWbU:
+  - {y: 0.20, altezza: 0.21, larghezza: 0.93, forte: true}
+reel_Dfk4LDfzSDr:
+  - {y: 0.19, altezza: 0.16, larghezza: 0.93, forte: true}
+reel_Dfm9PhcoZmS:
+  - {y: 0.20, altezza: 0.21, larghezza: 0.93, forte: true}
+reel_DfpjVkfN_lK:
+  - {y: 0.15, altezza: 0.12, larghezza: 0.93, forte: true}
+reel_DfqCaM8zuHv:
+  - {y: 0.20, altezza: 0.21, larghezza: 0.93, forte: true}
+reel_DfqXdhSoITe:
+  - {y: 0.20, altezza: 0.24, larghezza: 0.93, forte: true}
+reel_Dfsgh1CIpAO:
+  - {y: 0.20, altezza: 0.19, larghezza: 0.93, forte: true}
+reel_DgQggw2scrh:
+  - {y: 0.22, altezza: 0.15, larghezza: 0.93, forte: true}
