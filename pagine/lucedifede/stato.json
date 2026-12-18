@@ -1239,6 +1239,17 @@
       "audio_id": null,
       "audio_file": "",
       "ora": "2026-12-18T19:06+01:00"
+    },
+    "2026-12-18 21:00": {
+      "esito": "pubblicato",
+      "id": "lucedifede-00102",
+      "file": "lucedifede-00102.mp4",
+      "media_id": "18174715489473704",
+      "link": "https://www.instagram.com/reel/DhGqEMVh98z/",
+      "audio": "inserito: DfsqxFko-Mw.m4a",
+      "audio_id": null,
+      "audio_file": "DfsqxFko-Mw.m4a",
+      "ora": "2026-12-18T21:54+01:00"
     }
   },
   "usati": [
@@ -1342,7 +1353,8 @@
     "lucedifede-00098",
     "lucedifede-00099",
     "lucedifede-00100",
-    "lucedifede-00101"
+    "lucedifede-00101",
+    "lucedifede-00102"
   ],
   "scartati": {},
   "errori": {},
@@ -1407,6 +1419,12 @@
     },
     "18001455876022998": {
       "esito": "ignorato"
+    },
+    "18116310797261790": {
+      "esito": "inviato",
+      "parola": "AMEN",
+      "quando": "2026-12-18T20:56+00:00",
+      "piattaforma": "ig"
     }
   }
 }

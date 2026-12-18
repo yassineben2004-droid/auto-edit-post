@@ -1,31 +1,36 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 18/12/2026 20:49
+Aggiornato: 18/12/2026 21:56
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 21:00 | 12-18 18:30 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | ven 21:00 | 12-18 18:30 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | ven 21:00 | 12-18 18:30 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | sab 08:15 | 12-18 21:00 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | ven 22:15 | 12-18 21:00 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | ven 22:15 | 12-18 21:00 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | ven 22:30 | 12-18 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 19 | 4.8 gg | ven 21:00 | 12-18 18:00 ⚠ coda_vuota | 12 pubblicati, 16 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 23 | 5.8 gg | ven 21:00 | 12-18 18:30 ✅ | 1 pubblicati, 27 saltati |
-| PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 53 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 44 | 4.4 gg | ven 22:00 | 12-18 19:00 ✅ | 24 pubblicati, 45 saltati |
+| Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 18 | 4.5 gg | sab 09:00 | 12-18 21:00 ✅ | 12 pubblicati, 16 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 22 | 5.5 gg | sab 08:15 | 12-18 21:00 ✅ | 2 pubblicati, 26 saltati |
+| PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 52 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 43 | 4.3 gg | ven 22:00 | 12-18 20:30 ✅ | 25 pubblicati, 45 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 10 | 1.7 gg | ven 22:00 | 12-18 18:00 ✅ | 10 pubblicati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 9 | 1.5 gg | ven 22:00 | 12-18 20:30 ✅ | 11 pubblicati |
 
 ## ⚠ Da guardare
 - **BottiZero**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Soleo**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Ricciolina**: coda quasi finita (10 video ≈ 1.7 giorni)
+- **PopDisegno** turno 2026-12-18 20:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1642563313756230' does not exist, cannot be loaded due to missing permission
+- **Ricciolina**: coda quasi finita (9 video ≈ 1.5 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-18 21:00 | Luce di Fede | inserito: DfsqxFko-Mw.m4a | https://www.instagram.com/reel/DhGqEMVh98z/ |
+| 2026-12-18 21:00 | Lanella | inserito: Dfsgh1CIpAO.m4a | https://www.instagram.com/reel/DhGqAUphIgH/ |
+| 2026-12-18 20:30 | Ricciolina | inserito: DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DhGqNmZh5zh/ · FB: https://www.facebook.com/reel/1706384837604242 |
+| 2026-12-18 20:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhGqIgEhDsR/ |
 | 2026-12-18 19:00 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhGW6sIN8xz/ · FB: https://www.facebook.com/reel/2500377687435614 |
 | 2026-12-18 18:30 | Luce di Fede | - | https://www.instagram.com/reel/DhGW27BNWIQ/ |
 | 2026-12-18 18:00 | Ricciolina | inserito: DfblOSux_I5.m4a | https://www.instagram.com/reel/DhGQwmEPtT1/ · FB: https://www.facebook.com/reel/1699238821668198 |
@@ -42,7 +47,3 @@ Aggiornato: 18/12/2026 20:49
 | 2026-12-17 22:00 | Ricciolina | inserito: De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DhEGvhWOCxn/ · FB: https://www.facebook.com/reel/1478452877816528 |
 | 2026-12-17 22:00 | PopDisegno | inserito: Dgc-EQGSnkS.m4a | https://www.instagram.com/reel/DhEGotWM7-m/ · FB: https://www.facebook.com/reel/1033166526522615 |
 | 2026-12-17 20:30 | Ricciolina | inserito: De9mXGYxfUc.m4a | https://www.instagram.com/reel/DhEAPA1Ok73/ · FB: https://www.facebook.com/reel/1603651734860178 |
-| 2026-12-17 20:30 | PopDisegno | inserito: DgdDYgmoUIU.m4a | https://www.instagram.com/reel/DhEAI7wuTQ9/ · FB: https://www.facebook.com/reel/2673149853114655 |
-| 2026-12-17 19:00 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhDx4iCwuqo/ · FB: https://www.facebook.com/reel/1990507571908579 |
-| 2026-12-17 18:00 | Ricciolina | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DhDrEQ4NbKV/ · FB: https://www.facebook.com/reel/1521567526840785 |
-| 2026-12-17 17:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhDq9T5NTS1/ · FB: https://www.facebook.com/reel/1186649644301042 |
