@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-18T13:05",
+ "generato": "2026-12-18T14:05",
  "eventi": [
   {
    "t": "2026-12-18T13:04",
@@ -288,7 +288,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 43
+     "v": 42
     },
     {
      "l": "Allarmi",
@@ -404,7 +404,7 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 14 reel in 7 giorni",
+      "Lanella: 13 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "PopDisegno: 20 reel in 7 giorni",
       "Ricciolina: 8 reel in 7 giorni"
@@ -1173,7 +1173,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 14
+     "v": 13
     }
    ],
    "agenti": [
@@ -1190,7 +1190,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 reel usciti in 7 giorni, 14 turni non andati",
+      "13 reel usciti in 7 giorni, 15 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
