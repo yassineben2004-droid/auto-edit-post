@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-18T13:56+00:00",
- "giro": 79,
+ "aggiornato": "2026-12-18T17:14+00:00",
+ "giro": 80,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mycozysharkblanket: 25 video",
    "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video"
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,46 +18,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 546,
+   "ieri": 411,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 546,
+   "ieri": 411,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 546,
+   "ieri": 411,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 546,
+   "ieri": 411,
+   "crescita": 33,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "giappone",
+   "keyword": "spoofing",
    "traffico": null
   },
   {
-   "keyword": "claudio domenicali",
+   "keyword": "frosinone vs lazio",
    "traffico": null
   },
   {
-   "keyword": "imprenditore",
+   "keyword": "anadolu efes - olimpia milano",
    "traffico": null
   },
   {
-   "keyword": "lusso",
+   "keyword": "l.r. vicenza",
    "traffico": null
   },
   {
-   "keyword": "frecce tricolori",
+   "keyword": "semirimorchio",
    "traffico": null
   },
   {
-   "keyword": "tributo",
+   "keyword": "frosinone - lazio",
    "traffico": null
   },
   {
-   "keyword": "michael durrell",
+   "keyword": "frattesi",
    "traffico": null
   },
   {
-   "keyword": "poliziotto",
+   "keyword": "nico paz",
    "traffico": null
   },
   {
-   "keyword": "windows 11",
+   "keyword": "de bruyne",
    "traffico": null
   },
   {
-   "keyword": "reddito di restanza",
+   "keyword": "davide tardozzi",
    "traffico": null
   }
  ],
