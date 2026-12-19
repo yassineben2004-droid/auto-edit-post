@@ -182,6 +182,18 @@
       "ora": "2026-12-19T12:39+01:00",
       "fb_link": "https://www.facebook.com/reel/1525326469502805",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-19 15:00": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00015",
+      "file": "ricciolina-00015.mp4",
+      "media_id": "18154059718604621",
+      "link": "https://www.instagram.com/reel/DhIfictiY_m/",
+      "audio": "inserito: De9-6_5vUNU.m4a",
+      "audio_id": null,
+      "audio_file": "De9-6_5vUNU.m4a",
+      "ora": "2026-12-19T15:00+01:00",
+      "fb_errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '1211101424815988' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
     }
   },
   "usati": [
@@ -198,7 +210,8 @@
     "ricciolina-00011",
     "ricciolina-00012",
     "ricciolina-00013",
-    "ricciolina-00014"
+    "ricciolina-00014",
+    "ricciolina-00015"
   ],
   "scartati": {},
   "errori": {},

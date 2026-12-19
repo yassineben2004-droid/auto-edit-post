@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 19/12/2026 14:44
+Aggiornato: 19/12/2026 15:01
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -11,10 +11,10 @@ Aggiornato: 19/12/2026 14:44
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | sab 15:30 | 12-18 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 16 | 4.0 gg | sab 18:00 | 12-19 13:30 ✅ | 12 pubblicati, 16 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 20 | 5.0 gg | sab 18:30 | 12-19 12:45 ✅ | 4 pubblicati, 24 saltati |
-| PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 47 saltati |
+| PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 46 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 38 | 3.8 gg | sab 16:00 | 12-19 14:30 ✅ | 30 pubblicati, 40 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 26 | 4.3 gg | sab 15:00 | 12-19 12:30 ✅ | 14 pubblicati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 25 | 4.2 gg | sab 18:00 | 12-19 15:00 ✅ | 15 pubblicati |
 
 ## ⚠ Da guardare
 - **BottiZero**: coda quasi finita (0 video ≈ 0.0 giorni)
@@ -22,10 +22,12 @@ Aggiornato: 19/12/2026 14:44
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PopDisegno** turno 2026-12-18 20:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1642563313756230' does not exist, cannot be loaded due to missing permission
+- **Ricciolina** turno 2026-12-19 15:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1211101424815988' does not exist, cannot be loaded due to missing permission
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-19 15:00 | Ricciolina | inserito: De9-6_5vUNU.m4a | https://www.instagram.com/reel/DhIfictiY_m/ |
 | 2026-12-19 14:30 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhIdjA3KW9_/ · FB: https://www.facebook.com/reel/2992832764412384 |
 | 2026-12-19 13:30 | Lanella | inserito: Dgw_3EwuisU.m4a | https://www.instagram.com/reel/DhIWFcvhCdQ/ |
 | 2026-12-19 13:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhISehHgM2Q/ · FB: https://www.facebook.com/reel/1158988763715880 |
@@ -45,4 +47,3 @@ Aggiornato: 19/12/2026 14:44
 | 2026-12-18 19:00 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhGW6sIN8xz/ · FB: https://www.facebook.com/reel/2500377687435614 |
 | 2026-12-18 18:30 | Luce di Fede | - | https://www.instagram.com/reel/DhGW27BNWIQ/ |
 | 2026-12-18 18:00 | Ricciolina | inserito: DfblOSux_I5.m4a | https://www.instagram.com/reel/DhGQwmEPtT1/ · FB: https://www.facebook.com/reel/1699238821668198 |
-| 2026-12-18 17:30 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/DhGQoxkh3dz/ · FB: https://www.facebook.com/reel/1180844214311837 |
