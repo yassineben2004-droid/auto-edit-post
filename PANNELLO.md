@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 19/12/2026 11:44
+Aggiornato: 19/12/2026 12:40
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Aggiornato: 19/12/2026 11:44
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 48 saltati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 40 | 4.0 gg | sab 13:00 | 12-19 11:30 ✅ | 28 pubblicati, 42 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 27 | 4.5 gg | sab 12:30 | 12-19 09:30 ✅ | 13 pubblicati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 26 | 4.3 gg | sab 15:00 | 12-19 12:30 ✅ | 14 pubblicati |
 
 ## ⚠ Da guardare
 - **BottiZero**: coda quasi finita (0 video ≈ 0.0 giorni)
@@ -26,6 +26,7 @@ Aggiornato: 19/12/2026 11:44
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-19 12:30 | Ricciolina | inserito: DfdTxVtAxLK.m4a | https://www.instagram.com/reel/DhIPbvWhUsk/ · FB: https://www.facebook.com/reel/1525326469502805 |
 | 2026-12-19 11:30 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhII-TiIwT6/ · FB: https://www.facebook.com/reel/2951126425268803 |
 | 2026-12-19 10:00 | PopDisegno | inserito: DgcwugmxyJM.m4a | https://www.instagram.com/reel/DhH9V8wu5x1/ · FB: https://www.facebook.com/reel/1930709744753828 |
 | 2026-12-19 09:30 | Ricciolina | inserito: DfN_bzwinf5.m4a | https://www.instagram.com/reel/DhH9czKuQsl/ · FB: https://www.facebook.com/reel/1817552702692095 |
@@ -45,4 +46,3 @@ Aggiornato: 19/12/2026 11:44
 | 2026-12-18 15:00 | Ricciolina | inserito: tt_7366328334118096133_barsong.m4a | https://www.instagram.com/reel/DhF-LL0hmp1/ · FB: https://www.facebook.com/reel/1432862045585454 |
 | 2026-12-18 14:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhF6HI7hfCj/ · FB: https://www.facebook.com/reel/1058656317285024 |
 | 2026-12-18 13:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhFtfPRvYL8/ · FB: https://www.facebook.com/reel/1174476121998054 |
-| 2026-12-18 12:30 | Ricciolina | inserito: De2eB4GxCRg.m4a | https://www.instagram.com/reel/DhFrlzSB_xR/ · FB: https://www.facebook.com/reel/29592762640339982 |
