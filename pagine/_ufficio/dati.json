@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-19T00:08",
+ "generato": "2026-12-19T01:59",
  "eventi": [
+  {
+   "t": "2026-12-19T01:59",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 82: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-18T22:08",
    "tipo": "reel",
@@ -18,15 +27,6 @@
    "link": "https://www.instagram.com/reel/DhGrnqZBp2x/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-18T21:56",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 81: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-18T21:55",
@@ -573,7 +573,7 @@
     },
     {
      "l": "Trend",
-     "v": 4
+     "v": 0
     },
     {
      "l": "Errori",
@@ -597,9 +597,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -619,10 +619,7 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · +66% · nicchia",
-      "#couplegoalsc · +66% · nicchia",
-      "#trendingv · +66% · nicchia",
-      "#cozysharkfyp · +66% · nicchia"
+      "Servono almeno 2 giorni di dati per vedere la crescita"
      ],
      "link": []
     },
@@ -684,12 +681,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-18T21:56",
+     "t": "2026-12-19T01:59",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 81: 75 video letti, 0 caldi",
+     "testo": "Radar giro 82: 75 video letti, 0 caldi",
      "link": null
     },
     {
