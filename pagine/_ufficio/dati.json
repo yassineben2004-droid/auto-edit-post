@@ -1,6 +1,24 @@
 {
- "generato": "2026-12-19T18:09",
+ "generato": "2026-12-19T19:03",
  "eventi": [
+  {
+   "t": "2026-12-19T19:02",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00084)",
+   "link": "https://www.instagram.com/reel/DhI7KsGicXj/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-19T19:01",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lucedifede-00105)",
+   "link": "https://www.instagram.com/reel/DhI7GJcC89T/",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-19T18:08",
    "tipo": "reel",
@@ -206,15 +224,6 @@
    "nome_piano": "Luce di Fede"
   },
   {
-   "t": "2026-12-18T21:54",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00076)",
-   "link": "https://www.instagram.com/reel/DhGqIgEhDsR/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
-  },
-  {
    "t": "2026-12-18T21:53",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -308,11 +317,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 95
+     "v": 93
     },
     {
      "l": "Reel 7 gg",
-     "v": 64
+     "v": 66
     },
     {
      "l": "Allarmi",
@@ -413,8 +422,8 @@
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 15 video, 3.8 giorni",
-      "Luce di Fede: 20 video, 5.0 giorni",
-      "PopDisegno: 36 video, 3.6 giorni",
+      "Luce di Fede: 19 video, 4.8 giorni",
+      "PopDisegno: 35 video, 3.5 giorni",
       "Ricciolina: 24 video, 4.0 giorni"
      ],
      "link": []
@@ -429,8 +438,8 @@
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 12 reel in 7 giorni",
-      "Luce di Fede: 4 reel in 7 giorni",
-      "PopDisegno: 32 reel in 7 giorni",
+      "Luce di Fede: 5 reel in 7 giorni",
+      "PopDisegno: 33 reel in 7 giorni",
       "Ricciolina: 16 reel in 7 giorni"
      ],
      "link": []
@@ -810,7 +819,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 95
+     "v": 93
     },
     {
      "l": "Crediti usati",
@@ -1238,6 +1247,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-19T19:01",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lucedifede-00105)",
+     "link": "https://www.instagram.com/reel/DhI7GJcC89T/"
+    },
+    {
      "t": "2026-12-19T12:50",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1269,19 +1285,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 20
+     "v": 19
     },
     {
      "l": "Giorni",
-     "v": 5.0
+     "v": 4.8
     },
     {
      "l": "Oggi",
-     "v": "2/4"
+     "v": "3/4"
     },
     {
      "l": "7 giorni",
-     "v": 4
+     "v": 5
     }
    ],
    "agenti": [
@@ -1290,8 +1306,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 video pronti, 5.0 giorni di copertura",
-      "Prossimo: lfv21_rosario_sera"
+      "19 video pronti, 4.8 giorni di copertura",
+      "Prossimo: lfv01_accende_salotto"
      ]
     },
     {
@@ -1299,13 +1315,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "4 reel usciti in 7 giorni, 24 turni non andati",
+      "5 reel usciti in 7 giorni, 23 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-19 12:45",
-       "u": "https://www.instagram.com/reel/DhIQq_wglO9/"
+       "t": "Ultimo reel · 12-19 18:30",
+       "u": "https://www.instagram.com/reel/DhI7GJcC89T/"
       }
      ]
     },
@@ -1338,6 +1354,13 @@
     "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
+    {
+     "t": "2026-12-19T19:02",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00084)",
+     "link": "https://www.instagram.com/reel/DhI7KsGicXj/"
+    },
     {
      "t": "2026-12-19T17:43",
      "tipo": "reel",
@@ -1386,31 +1409,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00077)",
      "link": "https://www.instagram.com/reel/DhGrnqZBp2x/"
-    },
-    {
-     "t": "2026-12-18T21:54",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00076)",
-     "link": "https://www.instagram.com/reel/DhGqIgEhDsR/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 36
+     "v": 35
     },
     {
      "l": "Giorni",
-     "v": 3.6
+     "v": 3.5
     },
     {
      "l": "Oggi",
-     "v": "6/10"
+     "v": "7/10"
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 33
     }
    ],
    "agenti": [
@@ -1419,8 +1435,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "36 video pronti, 3.6 giorni di copertura",
-      "Prossimo: pdx13"
+      "35 video pronti, 3.5 giorni di copertura",
+      "Prossimo: pdx21"
      ]
     },
     {
@@ -1428,13 +1444,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 38 turni non andati",
+      "33 reel usciti in 7 giorni, 37 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-19 17:30",
-       "u": "https://www.instagram.com/reel/DhIyImixVK7/"
+       "t": "Ultimo reel · 12-19 19:00",
+       "u": "https://www.instagram.com/reel/DhI7KsGicXj/"
       }
      ]
     },
