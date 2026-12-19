@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-19T13:44+00:00",
- "giro": 85,
+ "aggiornato": "2026-12-19T16:44+00:00",
+ "giro": 86,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,46 +18,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 544,
+   "ieri": 682,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 544,
+   "ieri": 682,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 544,
+   "ieri": 682,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 544,
+   "ieri": 682,
+   "crescita": -20,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "arresto",
+   "keyword": "milan vs como",
    "traffico": null
   },
   {
-   "keyword": "carrarese - avellino",
+   "keyword": "vado - pineto",
    "traffico": null
   },
   {
-   "keyword": "lr vicenza - südtirol",
+   "keyword": "riccardo trevisani",
    "traffico": null
   },
   {
-   "keyword": "juve stabia - mantova",
+   "keyword": "terremoto avezzano oggi",
    "traffico": null
   },
   {
-   "keyword": "sara casasola",
+   "keyword": "alessandro siani",
    "traffico": null
   },
   {
-   "keyword": "ralf schumacher",
+   "keyword": "battlestar galactica",
    "traffico": null
   },
   {
-   "keyword": "benevento - pisa",
+   "keyword": "classifica di lr vicenza - südtirol",
    "traffico": null
   },
   {
-   "keyword": "sorrento - potenza",
+   "keyword": "campobasso - reggiana",
    "traffico": null
   },
   {
-   "keyword": "michael schumacher",
+   "keyword": "livorno - gubbio",
    "traffico": null
   },
   {
-   "keyword": "sassuolo - parma",
+   "keyword": "milan - como",
    "traffico": null
   }
  ],

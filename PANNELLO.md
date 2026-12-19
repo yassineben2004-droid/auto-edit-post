@@ -1,18 +1,18 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 19/12/2026 16:42
+Aggiornato: 19/12/2026 17:44
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | sab 18:30 | 12-19 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | sab 17:15 | 12-19 15:30 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | sab 17:15 | 12-19 15:30 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | sab 18:30 | 12-19 17:15 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | sab 18:30 | 12-19 17:15 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | sab 22:30 | 12-19 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 09:00, 13:30, 18:00, 21:00 | 4 | 16 | 4.0 gg | sab 18:00 | 12-19 13:30 ✅ | 12 pubblicati, 16 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 20 | 5.0 gg | sab 18:30 | 12-19 12:45 ✅ | 4 pubblicati, 24 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 45 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 37 | 3.7 gg | sab 17:30 | 12-19 16:00 ✅ | 31 pubblicati, 39 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 36 | 3.6 gg | sab 19:00 | 12-19 17:30 ✅ | 32 pubblicati, 38 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 25 | 4.2 gg | sab 18:00 | 12-19 15:00 ✅ | 15 pubblicati |
 
@@ -27,6 +27,7 @@ Aggiornato: 19/12/2026 16:42
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-19 17:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhIyImixVK7/ · FB: https://www.facebook.com/reel/1021843450472637 |
 | 2026-12-19 16:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhInY34z-c9/ · FB: https://www.facebook.com/reel/1188518384124915 |
 | 2026-12-19 15:00 | Ricciolina | inserito: De9-6_5vUNU.m4a | https://www.instagram.com/reel/DhIfictiY_m/ |
 | 2026-12-19 14:30 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhIdjA3KW9_/ · FB: https://www.facebook.com/reel/2992832764412384 |
@@ -46,4 +47,3 @@ Aggiornato: 19/12/2026 16:42
 | 2026-12-18 20:30 | Ricciolina | inserito: DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DhGqNmZh5zh/ · FB: https://www.facebook.com/reel/1706384837604242 |
 | 2026-12-18 20:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhGqIgEhDsR/ |
 | 2026-12-18 19:00 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhGW6sIN8xz/ · FB: https://www.facebook.com/reel/2500377687435614 |
-| 2026-12-18 18:30 | Luce di Fede | - | https://www.instagram.com/reel/DhGW27BNWIQ/ |
