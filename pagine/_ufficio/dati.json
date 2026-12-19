@@ -1,14 +1,38 @@
 {
- "generato": "2026-12-19T01:59",
+ "generato": "2026-12-19T08:11",
  "eventi": [
   {
-   "t": "2026-12-19T01:59",
+   "t": "2026-12-19T08:09",
    "tipo": "analisi",
    "agente": "Radar",
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 82: 75 video letti, 0 caldi",
+   "testo": "Radar giro 83: 75 video letti, 0 caldi",
    "link": null
+  },
+  {
+   "t": "2026-12-19T08:06",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 7 video sopra la media, 10 profili non letti"
+  },
+  {
+   "t": "2026-12-19T07:07",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 14 prodotti: 2 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-19T07:07",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-18T22:08",
@@ -63,14 +87,6 @@
    "link": "https://www.instagram.com/reel/DhGqAUphIgH/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-18T20:19",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 14 prodotti: 2 verso il kill, 0 store, 0 scala"
   },
   {
    "t": "2026-12-18T19:06",
@@ -170,22 +186,6 @@
    "link": "https://www.instagram.com/reel/DhFX3z0tx8p/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-18T08:03",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 10 video sopra la media, 10 profili non letti"
-  },
-  {
-   "t": "2026-12-18T07:04",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-17T22:07",
@@ -420,7 +420,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-18T07:04",
+     "t": "2026-12-19T07:07",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -597,9 +597,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -639,32 +639,32 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "donidinatale: @merrylux.shop ×42.9",
-      "ciabattepazze: @alldaylegs.co ×27.0",
-      "ciabattepazze: @alldaylegs.co ×13.0",
-      "ciabattepazze: @alldaylegs.co ×6.4",
-      "donidinatale: @merrylux.shop ×6.0"
+      "donidinatale: @merrylux.shop ×43.5",
+      "ciabattepazze: @alldaylegs.co ×27.4",
+      "ciabattepazze: @alldaylegs.co ×13.2",
+      "ciabattepazze: @alldaylegs.co ×6.5",
+      "ciabattepazze: @alldaylegs.co ×3.4"
      ],
      "link": [
       {
-       "t": "@merrylux.shop ×42.9",
+       "t": "@merrylux.shop ×43.5",
        "u": "https://www.instagram.com/reel/Dg7-r4dt1m8/"
       },
       {
-       "t": "@alldaylegs.co ×27.0",
+       "t": "@alldaylegs.co ×27.4",
        "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
       },
       {
-       "t": "@alldaylegs.co ×13.0",
+       "t": "@alldaylegs.co ×13.2",
        "u": "https://www.instagram.com/reel/Dg79njntfYt/"
       },
       {
-       "t": "@alldaylegs.co ×6.4",
+       "t": "@alldaylegs.co ×6.5",
        "u": "https://www.instagram.com/reel/Dg786J5t62j/"
       },
       {
-       "t": "@merrylux.shop ×6.0",
-       "u": "https://www.instagram.com/reel/Dg0Lwv3KZUQ/"
+       "t": "@alldaylegs.co ×3.4",
+       "u": "https://www.instagram.com/reel/Dg9zfFbTVBd/"
       }
      ]
     },
@@ -681,24 +681,24 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-19T01:59",
+     "t": "2026-12-19T08:09",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 82: 75 video letti, 0 caldi",
+     "testo": "Radar giro 83: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-18T08:03",
+     "t": "2026-12-19T08:06",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Giro dello scout: 10 video sopra la media, 10 profili non letti"
+     "testo": "Giro dello scout: 7 video sopra la media, 10 profili non letti"
     },
     {
-     "t": "2026-12-18T07:04",
+     "t": "2026-12-19T07:07",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -743,13 +743,13 @@
      "righe": [
       "🪦 Luce di Fede · Amen · 18 reel",
       "🪦 PopDisegno · Disegna · 60 reel",
-      "🧪 Soleo · Piedi · 8 reel",
       "🧪 Soleo · Turno · 5 reel",
+      "🧪 Soleo · Piedi · 6 reel",
       "🧪 Soleo · Ciabatte · 3 reel",
       "🧪 Soleo · Calde · 1 reel",
-      "🧪 Doni di Natale · Stampa · 7 reel",
-      "🧪 Doni di Natale · Fuoco · 7 reel",
+      "🧪 Doni di Natale · Fuoco · 6 reel",
       "🧪 Doni di Natale · Natale · 8 reel",
+      "🧪 Doni di Natale · Stampa · 6 reel",
       "🧪 Doni di Natale · Babbo · 5 reel",
       "🧪 Insegnia · 12_ · 1 reel",
       "🧪 Lanella · Pecora · 44 reel"
@@ -762,7 +762,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-18 20:19",
+      "Aggiornate 2026-12-19 07:07",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -770,7 +770,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-18T20:19",
+     "t": "2026-12-19T07:07",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
@@ -958,8 +958,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Piedi: In test · 8 reel, 0 outlier, 0 commenti-parola",
       "Turno: In test · 5 reel, 0 outlier, 0 commenti-parola",
+      "Piedi: In test · 6 reel, 0 outlier, 0 commenti-parola",
       "Ciabatte: In test · 3 reel, 0 outlier, 0 commenti-parola",
       "Calde: In test · 1 reel, 0 outlier, 0 commenti-parola"
      ]
@@ -969,26 +969,26 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "@alldaylegs.co ×27.0",
-      "@alldaylegs.co ×13.0",
-      "@alldaylegs.co ×6.4",
-      "@alldaylegs.co ×3.2"
+      "@alldaylegs.co ×27.4",
+      "@alldaylegs.co ×13.2",
+      "@alldaylegs.co ×6.5",
+      "@alldaylegs.co ×3.4"
      ],
      "link": [
       {
-       "t": "@alldaylegs.co ×27.0",
+       "t": "@alldaylegs.co ×27.4",
        "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
       },
       {
-       "t": "@alldaylegs.co ×13.0",
+       "t": "@alldaylegs.co ×13.2",
        "u": "https://www.instagram.com/reel/Dg79njntfYt/"
       },
       {
-       "t": "@alldaylegs.co ×6.4",
+       "t": "@alldaylegs.co ×6.5",
        "u": "https://www.instagram.com/reel/Dg786J5t62j/"
       },
       {
-       "t": "@alldaylegs.co ×3.2",
+       "t": "@alldaylegs.co ×3.4",
        "u": "https://www.instagram.com/reel/Dg9zfFbTVBd/"
       }
      ]
@@ -1047,9 +1047,9 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Stampa: In test · 7 reel, 0 outlier, 0 commenti-parola",
-      "Fuoco: In test · 7 reel, 0 outlier, 0 commenti-parola",
+      "Fuoco: In test · 6 reel, 0 outlier, 0 commenti-parola",
       "Natale: In test · 8 reel, 0 outlier, 0 commenti-parola",
+      "Stampa: In test · 6 reel, 0 outlier, 0 commenti-parola",
       "Babbo: In test · 5 reel, 0 outlier, 1 commenti-parola"
      ]
     },
@@ -1058,27 +1058,22 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "@merrylux.shop ×42.9",
-      "@merrylux.shop ×6.0",
-      "@merrylux.shop ×3.1",
-      "@merrylux.shop ×2.6"
+      "@merrylux.shop ×43.5",
+      "@merrylux.shop ×3.2",
+      "@merrylux.shop ×1.7"
      ],
      "link": [
       {
-       "t": "@merrylux.shop ×42.9",
+       "t": "@merrylux.shop ×43.5",
        "u": "https://www.instagram.com/reel/Dg7-r4dt1m8/"
       },
       {
-       "t": "@merrylux.shop ×6.0",
-       "u": "https://www.instagram.com/reel/Dg0Lwv3KZUQ/"
-      },
-      {
-       "t": "@merrylux.shop ×3.1",
+       "t": "@merrylux.shop ×3.2",
        "u": "https://www.instagram.com/reel/DhBHoC6N7A4/"
       },
       {
-       "t": "@merrylux.shop ×2.6",
-       "u": "https://www.instagram.com/reel/Dg0Yp9nq37V/"
+       "t": "@merrylux.shop ×1.7",
+       "u": "https://www.instagram.com/reel/Dg28qggtHLe/"
       }
      ]
     }
@@ -1540,7 +1535,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Ricci: In test · 10 reel, 0 outlier, 0 commenti-parola"
+      "Ricci: In test · 12 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {

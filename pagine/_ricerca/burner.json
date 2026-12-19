@@ -1,7 +1,25 @@
 {
- "aggiornato": "2026-12-18T17:14+00:00",
+ "aggiornato": "2026-12-19T07:10+00:00",
  "ok": true,
- "letti": 27,
- "prodotti": 0,
- "caldi": []
+ "letti": 33,
+ "prodotti": 1,
+ "caldi": [
+  {
+   "id": "ig:DhBHaChBxGU",
+   "piattaforma": "Instagram",
+   "fonte": "Burner Esplora",
+   "link": "https://www.instagram.com/reel/DhBHaChBxGU/",
+   "autore": "bavarianblueprint",
+   "testo": "2 Doors or 4 Doors? Pick your poison! 🚨Go test your car knowledge and visit horsepowerhunt.com and see how you rank on the leaderboard!! 🔗link in bio #bmw #bimmer #bmwinsta",
+   "views": 0,
+   "like": 3710,
+   "commenti": 48,
+   "condivisioni": 0,
+   "ts": 1797442538,
+   "follower": null,
+   "x_profilo": null,
+   "punti": 40,
+   "views_ora": 0
+  }
+ ]
 }
