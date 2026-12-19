@@ -1,4 +1,4 @@
-# Radar prodotti — giro 86, 19/12 16:44 UTC
+# Radar prodotti — giro 87, 19/12 20:11 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -16,13 +16,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| milan vs como | — |
-| vado - pineto | — |
-| riccardo trevisani | — |
-| terremoto avezzano oggi | — |
-| alessandro siani | — |
-| battlestar galactica | — |
-| classifica di lr vicenza - südtirol | — |
-| campobasso - reggiana | — |
-| livorno - gubbio | — |
-| milan - como | — |
+| fratoianni | — |
+| ravanelli | — |
+| villa albani torlonia | — |
+| meteo di domani | — |
+| weather tomorrow | — |
+| погода завтра | — |
+| الطقس غدًا | — |
+| devasini tether | — |
+| tiempo mañana | — |
+| yildiz | — |
