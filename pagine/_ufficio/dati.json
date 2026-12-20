@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-21T00:06",
+ "generato": "2026-12-21T00:54",
  "eventi": [
+  {
+   "t": "2026-12-21T00:54",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 94: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-20T22:08",
    "tipo": "reel",
@@ -18,15 +27,6 @@
    "link": "https://www.instagram.com/reel/DhL1NcWh1Nt/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-20T21:10",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 93: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-20T21:09",
@@ -652,9 +652,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -674,10 +674,10 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · -21% · nicchia",
-      "#couplegoalsc · -21% · nicchia",
-      "#trendingv · -21% · nicchia",
-      "#cozysharkfyp · -21% · nicchia"
+      "#viralc · -1% · nicchia",
+      "#couplegoalsc · -1% · nicchia",
+      "#trendingv · -1% · nicchia",
+      "#cozysharkfyp · -1% · nicchia"
      ],
      "link": []
     },
@@ -739,12 +739,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-20T21:10",
+     "t": "2026-12-21T00:54",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 93: 75 video letti, 0 caldi",
+     "testo": "Radar giro 94: 75 video letti, 0 caldi",
      "link": null
     },
     {

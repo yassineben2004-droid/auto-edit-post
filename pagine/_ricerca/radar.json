@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-20T20:10+00:00",
- "giro": 93,
+ "aggiornato": "2026-12-20T23:54+00:00",
+ "giro": 94,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -21,72 +21,72 @@
  "trend": [
   {
    "tag": "viralc",
-   "oggi": 540,
+   "oggi": 675,
    "ieri": 680,
-   "crescita": -21,
+   "crescita": -1,
    "tipo": "nicchia"
   },
   {
    "tag": "couplegoalsc",
-   "oggi": 540,
+   "oggi": 675,
    "ieri": 680,
-   "crescita": -21,
+   "crescita": -1,
    "tipo": "nicchia"
   },
   {
    "tag": "trendingv",
-   "oggi": 540,
+   "oggi": 675,
    "ieri": 680,
-   "crescita": -21,
+   "crescita": -1,
    "tipo": "nicchia"
   },
   {
    "tag": "cozysharkfyp",
-   "oggi": 540,
+   "oggi": 675,
    "ieri": 680,
-   "crescita": -21,
+   "crescita": -1,
    "tipo": "nicchia"
   }
  ],
  "google_trends": [
   {
-   "keyword": "weather tomorrow",
+   "keyword": "scene post credit doomsday",
    "traffico": null
   },
   {
-   "keyword": "liberia",
+   "keyword": "gta online",
    "traffico": null
   },
   {
-   "keyword": "погода завтра",
+   "keyword": "atalanta - società sportiva calcio napoli",
    "traffico": null
   },
   {
-   "keyword": "programmi tv 20 dicembre 2026",
+   "keyword": "ozempic",
    "traffico": null
   },
   {
-   "keyword": "vremea de mâine",
+   "keyword": "883 serie tv rai",
    "traffico": null
   },
   {
-   "keyword": "avellino - libertas livorno",
+   "keyword": "pugilato",
    "traffico": null
   },
   {
-   "keyword": "cucurella",
+   "keyword": "classement deportivo – real madrid",
    "traffico": null
   },
   {
-   "keyword": "investing.com",
+   "keyword": "florence pugh",
    "traffico": null
   },
   {
-   "keyword": "psv",
+   "keyword": "stadio",
    "traffico": null
   },
   {
-   "keyword": "meteo di domani",
+   "keyword": "behrami",
    "traffico": null
   }
  ],
