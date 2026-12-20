@@ -311,8 +311,19 @@
     "ricciolina-00021",
     "ricciolina-00022"
   ],
-  "scartati": {},
-  "errori": {},
+  "scartati": {
+    "ricciolina-00023": "HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuthException\", \"error_subcode\": 2207027, \"is_transient\": false, \"error_user_msg\": \"Il contenuto multimediale non è pronto per la pubblicazione, attendi un momento\", \"error_user_title\": \"Impossibile pubblicare\", \"fbtrace_id\":"
+  },
+  "errori": {
+    "2026-12-20 20:30": [
+      {
+        "quando": "2026-12-20T20:39+01:00",
+        "video": "ricciolina-00023",
+        "errore": "HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuthException\", \"error_subcode\": 2207027, \"is_transient\": false, \"error_user_msg\": \"Il contenuto multimediale non è pronto per la pubblicazione, attendi un momento\", \"error_user_title\": \"Impossibile pubblicare\", \"fbtrace_id\": \"A4NiLB0lFFA-j4DCton1xHV\"}",
+        "temporaneo": false
+      }
+    ]
+  },
   "audio_usati": [],
   "risposte": {}
 }

@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-20T19:05",
+ "generato": "2026-12-20T20:39",
  "eventi": [
+  {
+   "t": "2026-12-20T20:39",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 20:30 non uscito: HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuth…",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-20T20:38",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00095)",
+   "link": "https://www.instagram.com/reel/DhLq_JIyH5S/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
   {
    "t": "2026-12-20T19:04",
    "tipo": "reel",
@@ -153,15 +170,6 @@
    "link": "https://www.instagram.com/reel/DhKhnPQz6vU/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-20T09:57",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00087)",
-   "link": "https://www.instagram.com/reel/DhKhrbjvd_r/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   },
   {
    "t": "2026-12-20T08:23",
@@ -336,7 +344,8 @@
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: 🪦 Verso il kill: Amen",
-    "PopDisegno: 🪦 Verso il kill: Disegna"
+    "PopDisegno: 🪦 Verso il kill: Disegna",
+    "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuth…"
    ],
    "kpi": [
     {
@@ -345,15 +354,15 @@
     },
     {
      "l": "Video pronti",
-     "v": 69
+     "v": 67
     },
     {
      "l": "Reel 7 gg",
-     "v": 87
+     "v": 88
     },
     {
      "l": "Allarmi",
-     "v": 6
+     "v": 7
     }
    ],
    "agenti": [
@@ -411,7 +420,7 @@
       "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: 🪦 Verso il kill: Amen",
       "PopDisegno: 🪦 Verso il kill: Disegna",
-      "Ricciolina: tutto ok",
+      "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuth…",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -451,8 +460,8 @@
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 11 video, 2.8 giorni",
       "Luce di Fede: 15 video, 3.8 giorni",
-      "PopDisegno: 25 video, 2.5 giorni",
-      "Ricciolina: 18 video, 3.0 giorni"
+      "PopDisegno: 24 video, 2.4 giorni",
+      "Ricciolina: 17 video, 2.8 giorni"
      ],
      "link": []
     },
@@ -467,13 +476,21 @@
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 13 reel in 7 giorni",
       "Luce di Fede: 9 reel in 7 giorni",
-      "PopDisegno: 43 reel in 7 giorni",
+      "PopDisegno: 44 reel in 7 giorni",
       "Ricciolina: 22 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-20T20:39",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 20:30 non uscito: HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuth…",
+     "piano": "ricciolina",
+     "nome_piano": "Ricciolina"
+    },
     {
      "t": "2026-12-20T07:06",
      "tipo": "errore",
@@ -844,7 +861,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 69
+     "v": 67
     },
     {
      "l": "Crediti usati",
@@ -1396,6 +1413,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-20T20:38",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00095)",
+     "link": "https://www.instagram.com/reel/DhLq_JIyH5S/"
+    },
+    {
      "t": "2026-12-20T19:04",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1443,31 +1467,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00088)",
      "link": "https://www.instagram.com/reel/DhKn5w-sGA5/"
-    },
-    {
-     "t": "2026-12-20T09:57",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00087)",
-     "link": "https://www.instagram.com/reel/DhKhrbjvd_r/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 25
+     "v": 24
     },
     {
      "l": "Giorni",
-     "v": 2.5
+     "v": 2.4
     },
     {
      "l": "Oggi",
-     "v": "8/10"
+     "v": "9/10"
     },
     {
      "l": "7 giorni",
-     "v": 43
+     "v": 44
     }
    ],
    "agenti": [
@@ -1476,8 +1493,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "25 video pronti, 2.5 giorni di copertura",
-      "Prossimo: pdv29_regalo_furbo"
+      "24 video pronti, 2.4 giorni di copertura",
+      "Prossimo: pdv16_gia_tutti"
      ]
     },
     {
@@ -1485,13 +1502,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "43 reel usciti in 7 giorni, 27 turni non andati",
+      "44 reel usciti in 7 giorni, 26 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-20 19:00",
-       "u": "https://www.instagram.com/reel/DhLgMcNP1Lp/"
+       "t": "Ultimo reel · 12-20 20:30",
+       "u": "https://www.instagram.com/reel/DhLq_JIyH5S/"
       }
      ]
     },
@@ -1519,9 +1536,17 @@
    "tipo": "store",
    "nome": "Ricciolina",
    "sottotitolo": "ricciolina.store",
-   "stato": "verde",
-   "allarmi": [],
+   "stato": "rosso",
+   "allarmi": [
+    "Pubblicazione bloccata: HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuth…"
+   ],
    "eventi": [
+    {
+     "t": "2026-12-20T20:39",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 20:30 non uscito: HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuth…"
+    },
     {
      "t": "2026-12-20T18:02",
      "tipo": "reel",
@@ -1582,11 +1607,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 18
+     "v": 17
     },
     {
      "l": "Giorni",
-     "v": 3.0
+     "v": 2.8
     },
     {
      "l": "Oggi",
@@ -1603,17 +1628,18 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "18 video pronti, 3.0 giorni di copertura",
-      "Prossimo: rc3_07_tre_ore_mai_piu"
+      "17 video pronti, 2.8 giorni di copertura",
+      "Prossimo: rc3_04_senza_sbattimento"
      ]
     },
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
       "22 reel usciti in 7 giorni, 0 turni non andati",
-      "6 turni al giorno"
+      "6 turni al giorno",
+      "Ultimo errore: HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuth…"
      ],
      "link": [
       {
