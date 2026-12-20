@@ -1,4 +1,4 @@
-# Radar prodotti — giro 89, 20/12 07:08 UTC
+# Radar prodotti — giro 90, 20/12 10:40 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| jamie lee curtis | — |
-| covid | — |
-| markus krösche | — |
-| livorno | — |
-| meteo rimini | — |
-| nicola gratteri | — |
-| 天气 | — |
-| nfl | — |
-| hund | — |
-| matthew dellavedova | — |
+| romatoday | — |
+| global combat air programme | — |
+| gonçalo ramos | — |
+| banconota | — |
+| virtus pallacanestro bologna | — |
+| capodanno | — |
+| manovra 2027 | — |
+| john stones | — |
+| tevez | — |
+| pompa di calore | — |
