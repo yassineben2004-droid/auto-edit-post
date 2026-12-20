@@ -1509,5 +1509,9 @@
   "scartati": {},
   "errori": {},
   "audio_usati": [],
-  "risposte": {}
+  "risposte": {
+    "18140447564506392": {
+      "esito": "ignorato"
+    }
+  }
 }

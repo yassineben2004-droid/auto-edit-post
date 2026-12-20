@@ -246,6 +246,19 @@
       "ora": "2026-12-20T09:59+01:00",
       "fb_link": "https://www.facebook.com/reel/2575947976258432",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-20 12:30": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00020",
+      "file": "ricciolina-00020.mp4",
+      "media_id": "18106231433060738",
+      "link": "https://www.instagram.com/reel/DhK1M9euNhx/",
+      "audio": "inserito: DfoYCD4hnZI.m4a",
+      "audio_id": null,
+      "audio_file": "DfoYCD4hnZI.m4a",
+      "ora": "2026-12-20T12:48+01:00",
+      "fb_link": "https://www.facebook.com/reel/2128973857786102",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -267,7 +280,8 @@
     "ricciolina-00016",
     "ricciolina-00017",
     "ricciolina-00018",
-    "ricciolina-00019"
+    "ricciolina-00019",
+    "ricciolina-00020"
   ],
   "scartati": {},
   "errori": {},
