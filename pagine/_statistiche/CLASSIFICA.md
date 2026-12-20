@@ -1,12 +1,12 @@
-# Classifica — 19/12/2026 07:09
+# Classifica — 20/12/2026 07:08
 
-## BottiZero — 14 reel online da almeno 48h (su 14)
+## BottiZero — 10 reel online da almeno 48h (su 10)
 Misura: punti interazione (views non disponibili). Media pagina: 0.0
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| BOTTI | 14 | 0.0 | 0.0 |
+| BOTTI | 10 | 0.0 | 0.0 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
@@ -15,40 +15,34 @@ Misura: punti interazione (views non disponibili). Media pagina: 0.0
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 12:45 | 4 | 0.0 | 0.0 |
-| 08:15 | 4 | 0.0 | 0.0 |
-| 21:00 | 3 | 0.0 | 0.0 |
-| 18:30 | 3 | 0.0 | 0.0 |
+| 12:45 | 3 | 0.0 | 0.0 |
+| 08:15 | 3 | 0.0 | 0.0 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
-| bzx14_lui_l_anno.mp4 | 0 | DelynysP4YQ.m4a | https://www.facebook.com/reel/2861631487571567 |
-| bzx23_quando_tuo_cane.mp4 | 0 | De4UoomsP0B.m4a | https://www.facebook.com/reel/1695699015331497 |
-| bzx06_chi_ha_cane.mp4 | 0 | De9mXGYxfUc.m4a | https://www.facebook.com/reel/1999279434790491 |
-| bzx20_regalo_tuo_cane.mp4 | 0 | Dezk9XiP4Nf.m4a | https://www.facebook.com/reel/1134488512646810 |
 | bzx13_concerto_sotto_casa.mp4 | 0 | DeHqy9oRpiE.m4a | https://www.facebook.com/reel/1720082459509772 |
 | bzx25_feste_paese_fuochi.mp4 | 0 | Dfv1Hs6umL4.m4a | https://www.facebook.com/reel/1889507585620060 |
 | bzn05_squadra.mp4 | 0 | De2eB4GxCRg.m4a | https://www.facebook.com/reel/3369673869890084 |
 | bzx04_momenti_dimostrano_sei.mp4 | 0 | DfVk91wsXyg.m4a | https://www.facebook.com/reel/938521459346528 |
 | bzx19_anno_stessa_storia.mp4 | 0 | DfblOSux_I5.m4a | https://www.facebook.com/reel/2046972285993667 |
 | bzx09_mancano_30_giorni.mp4 | 0 | DfeoQ4DAUuf.m4a | https://www.facebook.com/reel/2062658857746736 |
+| bzx22_golden_pauroso_dei.mp4 | 0 | Dfs2ZdTMnGw.m4a | https://www.facebook.com/reel/1703909821122900 |
+| bzx21_nonna_povero_cane.mp4 | 0 | tt_7366328334118096133_barsong.m4a | https://www.facebook.com/reel/2439533966854727 |
+| bzn02_giudica.mp4 | 0 | DfxfzLtKSwL.m4a | https://www.facebook.com/reel/2039930270303777 |
+| bzx28_temporale_nascondeva_bagno.mp4 | 0 | DfblaVNxHsY.m4a | https://www.facebook.com/reel/1142064751950976 |
 
-## Soleo — 15 reel online da almeno 48h (su 15)
-Misura: views. Media pagina: 723.1
+## Soleo — 5 reel online da almeno 48h (su 5)
+Misura: views. Media pagina: 1118.2
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| PIEDI | 6 | 899.5 | 1021.3 |
-| CIABATTE | 3 | 263.0 | 573.0 |
-| TURNO | 5 | 169.0 | 168.0 |
+| CIABATTE | 3 | 266.0 | 575.3 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| DemuZChuX50.m4a | 4 | 1379.5 | 1349.5 |
-| De-DMbQPfLZ.m4a | 5 | 207.0 | 644.8 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
@@ -57,102 +51,88 @@ Misura: views. Media pagina: 723.1
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
-| crv01_prese_per_me.mp4 | 2160 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgmyMNGOWas/ |
-| msx08_cosa_regalare_mamma.mp4 | 1898 | DemuZChuX50.m4a | https://www.instagram.com/reel/Dgj5mjjB5j5/ |
-| msv01_non_dirlo_mamma.mp4 | 1701 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgmkftJxoKC/ |
-| cpx05_sembrano_vere_troppo.mp4 | 1309 | De9mXGYxfUc.m4a | https://www.instagram.com/reel/Dgmd2aaBrXS/ |
-| msx07_tutti_chiedono_dove.mp4 | 1058 | DemuZChuX50.m4a | https://www.instagram.com/reel/DglO-5DN96B/ |
-| msx05_zio_addormentato_nuovo.mp4 | 741 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgkiCU3NDYW/ |
-| msx06_lei_pensava_fossero.mp4 | 523 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/Dgk0xD8BSDV/ |
-| cp45_ordinate_di_notte.mp4 | 263 | Dfsgh1CIpAO.m4a | https://www.instagram.com/reel/Dgz82vhzloy/ |
-| msx04_nonna_voleva_venire.mp4 | 207 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgkODaoBZVI/ |
-| itx19_tagga_chi_sta.mp4 | 187 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgkXFlHBmqP/ |
+| crv01_prese_per_me.mp4 | 2162 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgmyMNGOWas/ |
+| msv01_non_dirlo_mamma.mp4 | 1703 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgmkftJxoKC/ |
+| cpx05_sembrano_vere_troppo.mp4 | 1312 | De9mXGYxfUc.m4a | https://www.instagram.com/reel/Dgmd2aaBrXS/ |
+| cp45_ordinate_di_notte.mp4 | 266 | Dfsgh1CIpAO.m4a | https://www.instagram.com/reel/Dgz82vhzloy/ |
+| cpx04_mia_reputazione_famiglia.mp4 | 148 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DgmT0-dNxJk/ |
 
-## Doni di Natale — 25 reel online da almeno 48h (su 25)
-Misura: views. Media pagina: 197.7
+## Doni di Natale — 15 reel online da almeno 48h (su 15)
+Misura: views. Media pagina: 186.7
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| FUOCO | 6 | 201.0 | 339.0 |
-| NATALE | 8 | 148.5 | 191.9 |
-| BABBO | 5 | 143.0 | 151.8 |
-| STAMPA | 6 | 125.0 | 102.5 |
+| FUOCO | 4 | 196.5 | 355.8 |
+| BABBO | 5 | 144.0 | 152.4 |
+| STAMPA | 6 | 125.0 | 102.7 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| embermist_natale.m4a | 6 | 201.0 | 339.0 |
-| De-DMbQPfLZ.m4a | 3 | 145.0 | 140.7 |
-| DfxwXrQpgSh.m4a | 4 | 137.0 | 122.2 |
-| stampa_voce_A.m4a | 3 | 133.0 | 130.3 |
-| DfN_bzwinf5.m4a | 3 | 127.0 | 229.3 |
+| embermist_natale.m4a | 4 | 196.5 | 355.8 |
+| stampa_voce_A.m4a | 3 | 133.0 | 130.7 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 08:15 | 3 | 170.0 | 167.0 |
-| 10:45 | 3 | 158.0 | 169.3 |
-| 12:45 | 3 | 149.0 | 160.0 |
-| 09:45 | 3 | 143.0 | 391.0 |
-| 14:00 | 3 | 140.0 | 136.7 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
 | emz03_camino.mp4 | 896 | embermist_natale.m4a | https://www.instagram.com/reel/Dgmd879hHqt/ |
-| dnz06_mamma.mp4 | 505 | DfN_bzwinf5.m4a | https://www.instagram.com/reel/DgktJPYgiX3/ |
-| emz01_freddo.mp4 | 432 | embermist_natale.m4a | https://www.instagram.com/reel/DglPFnstb9f/ |
 | emz04_marito.mp4 | 223 | embermist_natale.m4a | https://www.instagram.com/reel/DgmkmfkhtSA/ |
 | ribz04_vicini.mp4 | 197 | Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DgpXVLpOiA4/ |
-| emx04_chi_ama_natale.mp4 | 179 | embermist_natale.m4a | https://www.instagram.com/reel/DgjvzT6Je0k/ |
-| dnz08_vigilia.mp4 | 172 | DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DglGV2yKxTn/ |
 | emz02_top3.mp4 | 170 | embermist_natale.m4a | https://www.instagram.com/reel/DgmT7goNGyx/ |
-| dnz02_pensano.mp4 | 158 | DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgkBIblt-li/ |
-| ribz01_ribelle.mp4 | 152 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/Dgo414wqB3C/ |
+| ribz01_ribelle.mp4 | 154 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/Dgo414wqB3C/ |
+| ribz02_madre.mp4 | 144 | DemuZChuX50.m4a | https://www.instagram.com/reel/DgpCqwCvJhS/ |
+| ribz05_deciso.mp4 | 140 | DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DgplSetNOmN/ |
+| emz05_rispondo.mp4 | 134 | embermist_natale.m4a | https://www.instagram.com/reel/DgmySf1uW4H/ |
+| stampz03_telefono.mp4 | 134 | stampa_voce_A.m4a | https://www.instagram.com/reel/DgnTjgyz72p/ |
+| stampz05_pianto.mp4 | 133 | stampa_voce_A.m4a | https://www.instagram.com/reel/DgnrOL9s54R/ |
 
-## Lanella — 43 reel online da almeno 48h (su 44)
-Misura: views. Media pagina: 758.3
+## Lanella — 35 reel online da almeno 48h (su 40)
+Misura: views. Media pagina: 673.9
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| PECORA | 43 | 183.0 | 758.3 |
+| PECORA | 35 | 183.0 | 673.9 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| - | 24 | 161.0 | 188.5 |
+| - | 24 | 162.5 | 189.6 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 21:00 | 9 | 192.0 | 282.8 |
-| 13:30 | 5 | 183.0 | 620.6 |
-| 09:00 | 9 | 162.0 | 184.6 |
-| 18:00 | 8 | 156.5 | 222.6 |
+| 21:00 | 8 | 187.0 | 214.5 |
+| 13:30 | 5 | 183.0 | 621.6 |
+| 09:00 | 8 | 172.0 | 189.6 |
+| 18:00 | 7 | 154.0 | 233.0 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
 | ln32_dolore_v2.mp4 | 5267 | DelhYk8vORs.m4a | https://www.instagram.com/reel/DgmktbFuK9a/ |
-| ln30_negozio_v2.mp4 | 4679 | DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DgmOOLSsUou/ |
-| ln22_amiche_la_vogliono.mp4 | 3945 | DeWAYKMIsHe.m4a | https://www.instagram.com/reel/Dgj-5WqNk0a/ |
-| ln28_trend_natale.mp4 | 2447 | Dfc14MBxfoy.m4a | https://www.instagram.com/reel/Dgk8mv3BuaD/ |
-| ln34_unboxing.mp4 | 2278 | DeQ30juIto-.m4a | https://www.instagram.com/reel/DgnAbTqzlPI/ |
+| ln30_negozio_v2.mp4 | 4680 | DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DgmOOLSsUou/ |
+| ln34_unboxing.mp4 | 2281 | DeQ30juIto-.m4a | https://www.instagram.com/reel/DgnAbTqzlPI/ |
 | ln35_cosa_regalarle_v2.mp4 | 1851 | Dfs2ZdTMnGw.m4a | https://www.instagram.com/reel/DgnFThKh5dQ/ |
 | ln38_pov_ragazzo_v2.mp4 | 1312 | Det5jkoxU4q.m4a | https://www.instagram.com/reel/Dgng3BDx9gd/ |
 | ln33_nonna_v2.mp4 | 1274 | DfblaVNxHsY.m4a | https://www.instagram.com/reel/DgmyZMwuAOE/ |
-| ln23_non_sono_unica.mp4 | 1237 | tt_7324039866268912902_mitski.m4a | https://www.instagram.com/reel/DgkOQWEhYoV/ |
-| ln29_regalo_non_esiste_v2.mp4 | 837 | DfdTxVtAxLK.m4a | https://www.instagram.com/reel/DglGczEqq9A/ |
+| ln36_ogni_stanza.mp4 | 758 | DfxfzLtKSwL.m4a | https://www.instagram.com/reel/DgnMXjZh8Vd/ |
+| ln40_amiche_v2.mp4 | 474 | DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgo2YUuJmqN/ |
+| ln55_senza_impazzire.mp4 | 470 | - | https://www.instagram.com/reel/Dg5XngYwsOM/ |
+| ln37_gatto.mp4 | 429 | tt_7268720844577262894_comfyshark.m4a | https://www.instagram.com/reel/DgnWQSQgz9H/ |
 
-## Luce di Fede — 16 reel online da almeno 48h (su 18)
-Misura: views. Media pagina: 807.9
+## Luce di Fede — 12 reel online da almeno 48h (su 18)
+Misura: views. Media pagina: 656.8
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| AMEN | 16 | 701.0 | 807.9 |
+| AMEN | 12 | 384.0 | 656.8 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
@@ -161,66 +141,90 @@ Misura: views. Media pagina: 807.9
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 08:15 | 4 | 1260.5 | 1120.5 |
-| 21:00 | 4 | 809.0 | 851.5 |
-| 18:30 | 4 | 633.5 | 726.8 |
-| 12:45 | 4 | 385.5 | 532.8 |
+| 08:15 | 3 | 957.0 | 973.3 |
+| 12:45 | 3 | 446.0 | 602.0 |
+| 21:00 | 3 | 322.0 | 586.0 |
+| 18:30 | 3 | 144.0 | 466.0 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
-| lfx04_cosa_farebbe_tua.mp4 | 1798 | DfblaVNxHsY.m4a | https://www.instagram.com/reel/DgmUDzmtVJI/ |
-| lfx11_dalla_nativita_resurrezione.mp4 | 1650 | DfjoCIMhKuO.m4a | https://www.instagram.com/reel/DglGg7XKovX/ |
-| lfx12_regalo_dimentica.mp4 | 1564 | DetkbnLv9bW.m4a | https://www.instagram.com/reel/Dgjv6iHJNbu/ |
-| lfx18_tagga_chi_riceverla.mp4 | 1510 | Dezk9XiP4Nf.m4a | https://www.instagram.com/reel/Dgk0-lAhWxK/ |
-| lfx10_lei_valeva_anche.mp4 | 1297 | DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DgqPvNZzL58/ |
+| lfx04_cosa_farebbe_tua.mp4 | 1800 | DfblaVNxHsY.m4a | https://www.instagram.com/reel/DgmUDzmtVJI/ |
+| lfx10_lei_valeva_anche.mp4 | 1298 | DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DgqPvNZzL58/ |
 | lfx09_spegne_luce_succede.mp4 | 1232 | Df29cLNtRov.m4a | https://www.instagram.com/reel/Dgmyc11unxA/ |
-| lfk05_regalo.mp4 | 1123 | DfVk91wsXyg.m4a | https://www.instagram.com/reel/Dgsm1BniVwI/ |
+| lfk05_regalo.mp4 | 1124 | DfVk91wsXyg.m4a | https://www.instagram.com/reel/Dgsm1BniVwI/ |
 | lfx29_sera_natale_solo.mp4 | 957 | Dezk9XiP4Nf.m4a | https://www.instagram.com/reel/DgrdizKMTOl/ |
-| lfx06_quando_ho_detto.mp4 | 445 | DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgr7xO5hp4G/ |
-| lfk03_reazione.mp4 | 326 | DeZxXLPiEUV.m4a | https://www.instagram.com/reel/DgkOUXrhF41/ |
+| lfx06_quando_ho_detto.mp4 | 446 | DfxwXrQpgSh.m4a | https://www.instagram.com/reel/Dgr7xO5hp4G/ |
+| lfk06_momento_luce.mp4 | 322 | De9mXGYxfUc.m4a | https://www.instagram.com/reel/Dgs1skECQSM/ |
+| lfx19_presepe_quest_anno.mp4 | 163 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/Dgo49V1K8aT/ |
+| lfx13_regalo_cresima_resta.mp4 | 144 | De2eB4GxCRg.m4a | https://www.instagram.com/reel/DgndTLttY0a/ |
+| lfx14_nonna_serviva_niente.mp4 | 138 | DfdTxVtAxLK.m4a | https://www.instagram.com/reel/DgnrYFahc9Z/ |
 
-## PopDisegno — 40 reel online da almeno 48h (su 60)
-Misura: views. Media pagina: 118.8
+## PopDisegno — 40 reel online da almeno 48h (su 59)
+Misura: views. Media pagina: 115.5
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| DISEGNA | 40 | 122.0 | 118.8 |
+| DISEGNA | 40 | 119.0 | 115.5 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| DgcwugmxyJM.m4a | 11 | 124.0 | 120.5 |
-| Dgb90LHhBXO.m4a | 19 | 121.0 | 120.1 |
-| DgVc1TWpjHc.m4a | 9 | 121.0 | 112.7 |
+| DgcwugmxyJM.m4a | 9 | 121.0 | 119.2 |
+| Dgb90LHhBXO.m4a | 19 | 118.0 | 116.5 |
+| DgVc1TWpjHc.m4a | 10 | 115.5 | 107.7 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 11:30 | 4 | 134.0 | 134.0 |
-| 10:00 | 4 | 128.0 | 127.5 |
-| 20:30 | 4 | 126.0 | 104.5 |
+| 22:00 | 4 | 132.5 | 130.0 |
 | 13:00 | 4 | 124.5 | 123.5 |
-| 14:30 | 4 | 124.0 | 123.8 |
-| 22:00 | 4 | 123.0 | 125.2 |
-| 16:00 | 4 | 119.0 | 110.0 |
-| 08:30 | 4 | 118.5 | 119.8 |
-| 17:30 | 4 | 117.0 | 110.5 |
-| 19:00 | 4 | 115.0 | 109.0 |
+| 10:00 | 4 | 122.5 | 122.0 |
+| 14:30 | 4 | 122.0 | 122.2 |
+| 11:30 | 4 | 120.5 | 124.2 |
+| 20:30 | 4 | 120.5 | 100.0 |
+| 16:00 | 4 | 118.0 | 109.5 |
+| 19:00 | 4 | 115.0 | 108.5 |
+| 08:30 | 4 | 113.0 | 108.0 |
+| 17:30 | 4 | 110.0 | 107.0 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
-| pdn04_gonfia.mp4 | 159 | DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DgkFlZmMfFb/ |
 | pd29_colora_pres.mp4 | 147 | Dgb90LHhBXO.m4a | https://www.instagram.com/reel/Dgrzg_WtBPo/ |
 | pd31_colora_mix.mp4 | 142 | DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DgqWlOoCZit/ |
+| pdx02.mp4 | 140 | Dgc-EQGSnkS.m4a | https://www.instagram.com/reel/DhEGotWM7-m/ |
 | pd24_diretto_mix.mp4 | 137 | DgcwugmxyJM.m4a | https://www.instagram.com/reel/DgptdvoyuQV/ |
 | pd35_colora_veloce.mp4 | 136 | DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DgpJW81uzm4/ |
-| pd41_unic_mix.mp4 | 134 | Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DglCskPKqbT/ |
-| pd22_diretto_mix.mp4 | 130 | DgdDYgmoUIU.m4a | https://www.instagram.com/reel/DgkQNQag8mv/ |
 | pd43_unic_veloce.mp4 | 130 | DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DgrnaL6AfY9/ |
-| pd28_colora_pres.mp4 | 129 | DgcwugmxyJM.m4a | https://www.instagram.com/reel/Dgj7nD1TQGJ/ |
+| pdx27.mp4 | 130 | Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhDIoUno2es/ |
 | pd33_colora_mix.mp4 | 127 | Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DgmkwrUBZcR/ |
+| pd26_diretto_veloce.mp4 | 127 | Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DgnAemZzhvK/ |
+| pd16_caffe_veloce.mp4 | 127 | DgcwugmxyJM.m4a | https://www.instagram.com/reel/DgqPyVbPxz0/ |
 
-## Ricciolina — 0 reel online da almeno 48h (su 12)
+## Ricciolina — 6 reel online da almeno 48h (su 18)
+Misura: views. Media pagina: 138.2
+
+### Prodotto (almeno 3 reel)
+| prodotto | reel | mediana | media |
+|---|---|---|---|
+| RICCI | 6 | 141.0 | 138.2 |
+
+### Audio (almeno 3 reel)
+| audio | reel | mediana | media |
+|---|---|---|---|
+
+### Orario (almeno 3 reel)
+| orario | reel | mediana | media |
+|---|---|---|---|
+
+### Migliori 10 reel
+| reel | valore | audio | link |
+|---|---|---|---|
+| ricciolina-00002.mp4 | 145 | DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DhDG11gR4Gl/ |
+| ricciolina-00004.mp4 | 145 | DeQ30juIto-.m4a | https://www.instagram.com/reel/DhDrEQ4NbKV/ |
+| ricciolina-00005.mp4 | 141 | De9mXGYxfUc.m4a | https://www.instagram.com/reel/DhEAPA1Ok73/ |
+| ricciolina-00006.mp4 | 141 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DhEGvhWOCxn/ |
+| ricciolina-00001.mp4 | 136 | Det5jkoxU4q.m4a | https://www.instagram.com/reel/DhCzP_BpPA7/ |
+| ricciolina-00003.mp4 | 121 | DfVk91wsXyg.m4a | https://www.instagram.com/reel/DhDZ1FgRtVg/ |

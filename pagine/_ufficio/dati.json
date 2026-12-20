@@ -1,14 +1,38 @@
 {
- "generato": "2026-12-20T00:32",
+ "generato": "2026-12-20T08:10",
  "eventi": [
   {
-   "t": "2026-12-20T00:32",
+   "t": "2026-12-20T08:08",
    "tipo": "analisi",
    "agente": "Radar",
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 88: 75 video letti, 0 caldi",
+   "testo": "Radar giro 89: 75 video letti, 0 caldi",
    "link": null
+  },
+  {
+   "t": "2026-12-20T08:06",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 6 video sopra la media, 10 profili non letti"
+  },
+  {
+   "t": "2026-12-20T07:06",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 12 prodotti: 3 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-20T07:06",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-19T22:10",
@@ -209,30 +233,6 @@
    "nome_piano": "Luce di Fede"
   },
   {
-   "t": "2026-12-19T08:06",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 7 video sopra la media, 10 profili non letti"
-  },
-  {
-   "t": "2026-12-19T07:07",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 14 prodotti: 2 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-19T07:07",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
    "t": "2026-12-18T22:08",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -316,6 +316,7 @@
     "BottiZero: Coda quasi vuota: 0 video",
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
+    "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: 🪦 Verso il kill: Amen",
     "PopDisegno: 🪦 Verso il kill: Disegna"
    ],
@@ -334,7 +335,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 5
+     "v": 6
     }
    ],
    "agenti": [
@@ -389,7 +390,7 @@
       "BottiZero: Coda quasi vuota: 0 video",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
-      "Lanella: tutto ok",
+      "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: 🪦 Verso il kill: Amen",
       "PopDisegno: 🪦 Verso il kill: Disegna",
       "Ricciolina: tutto ok",
@@ -456,7 +457,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-19T07:07",
+     "t": "2026-12-20T07:06",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -609,7 +610,7 @@
     },
     {
      "l": "Trend",
-     "v": 4
+     "v": 0
     },
     {
      "l": "Errori",
@@ -633,9 +634,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video"
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -655,10 +656,7 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · +0% · nicchia",
-      "#couplegoalsc · +0% · nicchia",
-      "#trendingv · +0% · nicchia",
-      "#cozysharkfyp · +0% · nicchia"
+      "Servono almeno 2 giorni di dati per vedere la crescita"
      ],
      "link": []
     },
@@ -678,31 +676,31 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "donidinatale: @merrylux.shop ×43.5",
-      "ciabattepazze: @alldaylegs.co ×27.4",
-      "ciabattepazze: @alldaylegs.co ×13.2",
-      "ciabattepazze: @alldaylegs.co ×6.5",
-      "ciabattepazze: @alldaylegs.co ×3.4"
+      "donidinatale: @merrylux.shop ×42.0",
+      "ciabattepazze: @alldaylegs.co ×40.9",
+      "ciabattepazze: @alldaylegs.co ×19.5",
+      "ciabattepazze: @alldaylegs.co ×9.6",
+      "ciabattepazze: @alldaylegs.co ×5.2"
      ],
      "link": [
       {
-       "t": "@merrylux.shop ×43.5",
+       "t": "@merrylux.shop ×42.0",
        "u": "https://www.instagram.com/reel/Dg7-r4dt1m8/"
       },
       {
-       "t": "@alldaylegs.co ×27.4",
+       "t": "@alldaylegs.co ×40.9",
        "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
       },
       {
-       "t": "@alldaylegs.co ×13.2",
+       "t": "@alldaylegs.co ×19.5",
        "u": "https://www.instagram.com/reel/Dg79njntfYt/"
       },
       {
-       "t": "@alldaylegs.co ×6.5",
+       "t": "@alldaylegs.co ×9.6",
        "u": "https://www.instagram.com/reel/Dg786J5t62j/"
       },
       {
-       "t": "@alldaylegs.co ×3.4",
+       "t": "@alldaylegs.co ×5.2",
        "u": "https://www.instagram.com/reel/Dg9zfFbTVBd/"
       }
      ]
@@ -720,24 +718,24 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-20T00:32",
+     "t": "2026-12-20T08:08",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 88: 75 video letti, 0 caldi",
+     "testo": "Radar giro 89: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-19T08:06",
+     "t": "2026-12-20T08:06",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Giro dello scout: 7 video sopra la media, 10 profili non letti"
+     "testo": "Giro dello scout: 6 video sopra la media, 10 profili non letti"
     },
     {
-     "t": "2026-12-19T07:07",
+     "t": "2026-12-20T07:06",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -758,11 +756,11 @@
    "kpi": [
     {
      "l": "Prodotti",
-     "v": 14
+     "v": 12
     },
     {
      "l": "Kill",
-     "v": 2
+     "v": 3
     },
     {
      "l": "Store",
@@ -780,18 +778,18 @@
      "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
      "stato": "giallo",
      "righe": [
+      "🪦 Lanella · Pecora · 40 reel",
       "🪦 Luce di Fede · Amen · 18 reel",
-      "🪦 PopDisegno · Disegna · 60 reel",
-      "🧪 Soleo · Turno · 5 reel",
-      "🧪 Soleo · Piedi · 6 reel",
+      "🪦 PopDisegno · Disegna · 59 reel",
       "🧪 Soleo · Ciabatte · 3 reel",
+      "🧪 Soleo · Piedi · 1 reel",
       "🧪 Soleo · Calde · 1 reel",
-      "🧪 Doni di Natale · Fuoco · 6 reel",
-      "🧪 Doni di Natale · Natale · 8 reel",
+      "🧪 Doni di Natale · Fuoco · 4 reel",
       "🧪 Doni di Natale · Stampa · 6 reel",
       "🧪 Doni di Natale · Babbo · 5 reel",
       "🧪 Insegnia · 12_ · 1 reel",
-      "🧪 Lanella · Pecora · 44 reel"
+      "🧪 Ricciolina · Ricci · 18 reel",
+      "⚠️ Insegnia · 13_ · 1 reel"
      ],
      "link": []
     },
@@ -801,7 +799,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-19 07:07",
+      "Aggiornate 2026-12-20 07:06",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -809,12 +807,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-19T07:07",
+     "t": "2026-12-20T07:06",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
      "nome_piano": "Validazione",
-     "testo": "Valutati 14 prodotti: 2 verso il kill, 0 store, 0 scala"
+     "testo": "Valutati 12 prodotti: 3 verso il kill, 0 store, 0 scala"
     }
    ]
   },
@@ -997,9 +995,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Turno: In test · 5 reel, 0 outlier, 0 commenti-parola",
-      "Piedi: In test · 6 reel, 0 outlier, 0 commenti-parola",
       "Ciabatte: In test · 3 reel, 0 outlier, 0 commenti-parola",
+      "Piedi: In test · 1 reel, 0 outlier, 0 commenti-parola",
       "Calde: In test · 1 reel, 0 outlier, 0 commenti-parola"
      ]
     },
@@ -1008,26 +1005,26 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "@alldaylegs.co ×27.4",
-      "@alldaylegs.co ×13.2",
-      "@alldaylegs.co ×6.5",
-      "@alldaylegs.co ×3.4"
+      "@alldaylegs.co ×40.9",
+      "@alldaylegs.co ×19.5",
+      "@alldaylegs.co ×9.6",
+      "@alldaylegs.co ×5.2"
      ],
      "link": [
       {
-       "t": "@alldaylegs.co ×27.4",
+       "t": "@alldaylegs.co ×40.9",
        "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
       },
       {
-       "t": "@alldaylegs.co ×13.2",
+       "t": "@alldaylegs.co ×19.5",
        "u": "https://www.instagram.com/reel/Dg79njntfYt/"
       },
       {
-       "t": "@alldaylegs.co ×6.5",
+       "t": "@alldaylegs.co ×9.6",
        "u": "https://www.instagram.com/reel/Dg786J5t62j/"
       },
       {
-       "t": "@alldaylegs.co ×3.4",
+       "t": "@alldaylegs.co ×5.2",
        "u": "https://www.instagram.com/reel/Dg9zfFbTVBd/"
       }
      ]
@@ -1086,8 +1083,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Fuoco: In test · 6 reel, 0 outlier, 0 commenti-parola",
-      "Natale: In test · 8 reel, 0 outlier, 0 commenti-parola",
+      "Fuoco: In test · 4 reel, 0 outlier, 0 commenti-parola",
       "Stampa: In test · 6 reel, 0 outlier, 0 commenti-parola",
       "Babbo: In test · 5 reel, 0 outlier, 1 commenti-parola"
      ]
@@ -1097,22 +1093,17 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "@merrylux.shop ×43.5",
-      "@merrylux.shop ×3.2",
-      "@merrylux.shop ×1.7"
+      "@merrylux.shop ×42.0",
+      "@merrylux.shop ×3.2"
      ],
      "link": [
       {
-       "t": "@merrylux.shop ×43.5",
+       "t": "@merrylux.shop ×42.0",
        "u": "https://www.instagram.com/reel/Dg7-r4dt1m8/"
       },
       {
        "t": "@merrylux.shop ×3.2",
        "u": "https://www.instagram.com/reel/DhBHoC6N7A4/"
-      },
-      {
-       "t": "@merrylux.shop ×1.7",
-       "u": "https://www.instagram.com/reel/Dg28qggtHLe/"
       }
      ]
     }
@@ -1123,8 +1114,10 @@
    "tipo": "store",
    "nome": "Lanella",
    "sottotitolo": "lanella.art",
-   "stato": "verde",
-   "allarmi": [],
+   "stato": "giallo",
+   "allarmi": [
+    "🪦 Verso il kill: Pecora"
+   ],
    "eventi": [
     {
      "t": "2026-12-19T21:07",
@@ -1229,9 +1222,9 @@
     {
      "nome": "Validazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "giallo",
      "righe": [
-      "Pecora: In test · 44 reel, 0 outlier, 15 commenti-parola"
+      "Pecora: Kill · 40 reel, 0 outlier, 8 commenti-parola"
      ]
     },
     {
@@ -1346,7 +1339,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Amen: Kill · 18 reel, 0 outlier, 3 commenti-parola"
+      "Amen: Kill · 18 reel, 0 outlier, 1 commenti-parola"
      ]
     },
     {
@@ -1475,7 +1468,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Disegna: Kill · 60 reel, 0 outlier, 1 commenti-parola"
+      "Disegna: Kill · 59 reel, 0 outlier, 1 commenti-parola"
      ]
     },
     {
@@ -1602,7 +1595,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Ricci: In test · 12 reel, 0 outlier, 0 commenti-parola"
+      "Ricci: In test · 18 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {

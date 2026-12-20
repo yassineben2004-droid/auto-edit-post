@@ -1,4 +1,4 @@
-# Scout virale — 19/12/2026 08:06
+# Scout virale — 20/12/2026 08:06
 Post video degli ultimi 7 giorni che rendono molto più del solito per quel profilo (x = quante volte la mediana: like + 3 × commenti su Instagram, views su TikTok). Per farne varianti: dì a Claude «approva N».
 
 ## pijamamania
@@ -12,9 +12,8 @@ Profili non letti:
 ## donidinatale
 | N | profilo | x | like | commenti | data | caption | link |
 |---|---|---|---|---|---|---|---|
-| 1 | @merrylux.shop | 43.5 | 1847 | 51 | 14/12 | Comment “Xmas” if you want this🎄 #xmasdecor #giftideas #christmas #xmaslights | https://www.instagram.com/reel/Dg7-r4dt1m8/ |
-| 2 | @merrylux.shop | 3.2 | 126 | 7 | 16/12 | Comment “Santa” if you want one❄️ #christmas #xmasdecor #xmaslights | https://www.instagram.com/reel/DhBHoC6N7A4/ |
-| 3 | @merrylux.shop | 1.7 | 54 | 8 | 12/12 | Comment “Snow” if you need this✨ #christmas #xmaslights #xmasgift | https://www.instagram.com/reel/Dg28qggtHLe/ |
+| 1 | @merrylux.shop | 42.0 | 1858 | 52 | 14/12 | Comment “Xmas” if you want this🎄 #xmasdecor #giftideas #christmas #xmaslights | https://www.instagram.com/reel/Dg7-r4dt1m8/ |
+| 2 | @merrylux.shop | 3.2 | 129 | 8 | 16/12 | Comment “Santa” if you want one❄️ #christmas #xmasdecor #xmaslights | https://www.instagram.com/reel/DhBHoC6N7A4/ |
 
 Profili non letti:
 - @hohoveil: HTTP 400: {"message": "Invalid user id", "code": 110, "type": "OAuthException", "error_subcode": 2207013, "is_transient": false, "error_user_msg": "Im
@@ -24,10 +23,10 @@ Profili non letti:
 ## ciabattepazze
 | N | profilo | x | like | commenti | data | caption | link |
 |---|---|---|---|---|---|---|---|
-| 4 | @alldaylegs.co | 27.4 | 951 | 58 | 14/12 | Every American line cook already owns the knives, the clogs and three hoodies. What he doe | https://www.instagram.com/reel/Dg78ui7t4Gw/ |
-| 5 | @alldaylegs.co | 13.2 | 403 | 46 | 14/12 | Hardest person on the list? The one who stands through every rush and never says a word ab | https://www.instagram.com/reel/Dg79njntfYt/ |
-| 6 | @alldaylegs.co | 6.5 | 215 | 17 | 14/12 | If your husband works the line and swears he doesn’t need anything, his feet after a 12-ho | https://www.instagram.com/reel/Dg786J5t62j/ |
-| 7 | @alldaylegs.co | 3.4 | 109 | 10 | 15/12 | Snow piling up on a Chicago street outside, a full rail inside, and the grill cook hasn’t  | https://www.instagram.com/reel/Dg9zfFbTVBd/ |
+| 3 | @alldaylegs.co | 40.9 | 967 | 59 | 14/12 | Every American line cook already owns the knives, the clogs and three hoodies. What he doe | https://www.instagram.com/reel/Dg78ui7t4Gw/ |
+| 4 | @alldaylegs.co | 19.5 | 408 | 46 | 14/12 | Hardest person on the list? The one who stands through every rush and never says a word ab | https://www.instagram.com/reel/Dg79njntfYt/ |
+| 5 | @alldaylegs.co | 9.6 | 216 | 18 | 14/12 | If your husband works the line and swears he doesn’t need anything, his feet after a 12-ho | https://www.instagram.com/reel/Dg786J5t62j/ |
+| 6 | @alldaylegs.co | 5.2 | 113 | 11 | 15/12 | Snow piling up on a Chicago street outside, a full rail inside, and the grill cook hasn’t  | https://www.instagram.com/reel/Dg9zfFbTVBd/ |
 
 Profili non letti:
 - @plushwalk: HTTP 400: {"message": "Invalid user id", "code": 110, "type": "OAuthException", "error_subcode": 2207013, "is_transient": false, "error_user_msg": "Im

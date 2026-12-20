@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-19T23:32+00:00",
- "giro": 88,
+ "aggiornato": "2026-12-20T07:08+00:00",
+ "giro": 89,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mrcomfyshark: 25 video",
    "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,75 +18,46 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 680,
-   "ieri": 682,
-   "crescita": 0,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 680,
-   "ieri": 682,
-   "crescita": 0,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 680,
-   "ieri": 682,
-   "crescita": 0,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 680,
-   "ieri": 682,
-   "crescita": 0,
-   "tipo": "nicchia"
-  }
- ],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "noemi bocchi",
+   "keyword": "jamie lee curtis",
    "traffico": null
   },
   {
-   "keyword": "ilary blasi",
+   "keyword": "covid",
    "traffico": null
   },
   {
-   "keyword": "paolo rossi",
+   "keyword": "markus krösche",
    "traffico": null
   },
   {
-   "keyword": "hornets - trail blazers",
+   "keyword": "livorno",
    "traffico": null
   },
   {
-   "keyword": "claudio bisio",
+   "keyword": "meteo rimini",
    "traffico": null
   },
   {
-   "keyword": "tom holland",
+   "keyword": "nicola gratteri",
    "traffico": null
   },
   {
-   "keyword": "totti",
+   "keyword": "天气",
    "traffico": null
   },
   {
-   "keyword": "underdog",
+   "keyword": "nfl",
    "traffico": null
   },
   {
-   "keyword": "thor",
+   "keyword": "hund",
    "traffico": null
   },
   {
-   "keyword": "timothée chalamet",
+   "keyword": "matthew dellavedova",
    "traffico": null
   }
  ],
