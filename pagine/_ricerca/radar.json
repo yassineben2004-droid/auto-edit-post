@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-20T17:03+00:00",
- "giro": 92,
+ "aggiornato": "2026-12-20T20:10+00:00",
+ "giro": 93,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mrcomfyshark: 25 video",
    "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,46 +18,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 540,
+   "ieri": 680,
+   "crescita": -21,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 540,
+   "ieri": 680,
+   "crescita": -21,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 540,
+   "ieri": 680,
+   "crescita": -21,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 540,
+   "ieri": 680,
+   "crescita": -21,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "classifica di nottingham forest - everton",
+   "keyword": "weather tomorrow",
    "traffico": null
   },
   {
-   "keyword": "allerta meteo napoli",
+   "keyword": "liberia",
    "traffico": null
   },
   {
-   "keyword": "paolo del debbio",
+   "keyword": "погода завтра",
    "traffico": null
   },
   {
-   "keyword": "fotbal club uta arad - u cluj",
+   "keyword": "programmi tv 20 dicembre 2026",
    "traffico": null
   },
   {
-   "keyword": "radioterapia",
+   "keyword": "vremea de mâine",
    "traffico": null
   },
   {
-   "keyword": "emanuela fanelli",
+   "keyword": "avellino - libertas livorno",
    "traffico": null
   },
   {
-   "keyword": "federica panicucci",
+   "keyword": "cucurella",
    "traffico": null
   },
   {
-   "keyword": "lecco - renate",
+   "keyword": "investing.com",
    "traffico": null
   },
   {
-   "keyword": "giochi gratis natale epic games",
+   "keyword": "psv",
    "traffico": null
   },
   {
-   "keyword": "genoa - udinese",
+   "keyword": "meteo di domani",
    "traffico": null
   }
  ],
