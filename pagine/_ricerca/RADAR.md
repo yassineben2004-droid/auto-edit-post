@@ -1,4 +1,4 @@
-# Radar prodotti — giro 90, 20/12 10:40 UTC
+# Radar prodotti — giro 91, 20/12 13:56 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| romatoday | — |
-| global combat air programme | — |
-| gonçalo ramos | — |
-| banconota | — |
-| virtus pallacanestro bologna | — |
-| capodanno | — |
-| manovra 2027 | — |
-| john stones | — |
-| tevez | — |
-| pompa di calore | — |
+| mario caucci | — |
+| pro vercelli - albinoleffe | — |
+| catanzaro - arezzo | — |
+| volkswagen | — |
+| nottingham forest - everton | — |
+| antti niemi | — |
+| perugia - atalanta u-23 | — |
+| sunderland - crystal palace | — |
+| jens odgaard | — |
+| torino - cagliari | — |
