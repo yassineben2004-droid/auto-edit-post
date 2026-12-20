@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-20T21:10",
+ "generato": "2026-12-20T21:33",
  "eventi": [
   {
    "t": "2026-12-20T21:10",
@@ -334,6 +334,7 @@
     "BottiZero: Coda quasi vuota: 0 video",
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
+    "Lanella: Coda per 1.9 giorni",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: 🪦 Verso il kill: Amen",
     "PopDisegno: 🪦 Verso il kill: Disegna"
@@ -345,7 +346,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 64
+     "v": 67
     },
     {
      "l": "Reel 7 gg",
@@ -353,7 +354,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 6
+     "v": 7
     }
    ],
    "agenti": [
@@ -408,7 +409,7 @@
       "BottiZero: Coda quasi vuota: 0 video",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
-      "Lanella: 🪦 Verso il kill: Pecora",
+      "Lanella: Coda per 1.9 giorni",
       "Luce di Fede: 🪦 Verso il kill: Amen",
       "PopDisegno: 🪦 Verso il kill: Disegna",
       "Ricciolina: tutto ok",
@@ -449,7 +450,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 10 video, 2.5 giorni",
+      "Lanella: 13 video, 1.9 giorni",
       "Luce di Fede: 14 video, 3.5 giorni",
       "PopDisegno: 24 video, 2.4 giorni",
       "Ricciolina: 16 video, 2.7 giorni"
@@ -847,7 +848,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 64
+     "v": 67
     },
     {
      "l": "Crediti usati",
@@ -1137,6 +1138,7 @@
    "sottotitolo": "lanella.art",
    "stato": "giallo",
    "allarmi": [
+    "Coda per 1.9 giorni",
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
@@ -1200,15 +1202,15 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 10
+     "v": 13
     },
     {
      "l": "Giorni",
-     "v": 2.5
+     "v": 1.9
     },
     {
      "l": "Oggi",
-     "v": "4/4"
+     "v": "4/7"
     },
     {
      "l": "7 giorni",
@@ -1221,8 +1223,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "10 video pronti, 2.5 giorni di copertura",
-      "Prossimo: lnv07_dettaglio_salotto"
+      "13 video pronti, 1.9 giorni di copertura",
+      "Prossimo: ln65_negozio_galleria_milano_gia"
      ]
     },
     {
@@ -1230,8 +1232,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "13 reel usciti in 7 giorni, 15 turni non andati",
-      "4 turni al giorno"
+      "13 reel usciti in 7 giorni, 21 turni non andati",
+      "7 turni al giorno"
      ],
      "link": [
       {
