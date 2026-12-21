@@ -1,4 +1,4 @@
-# Radar prodotti — giro 96, 21/12 10:41 UTC
+# Radar prodotti — giro 97, 21/12 13:59 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| neanderthal cannibali | — |
-| tadej pogačar | — |
-| sci alpino slalom femminile | — |
-| guado di murlis | — |
-| condono edilizio | — |
-| doc celebration show | — |
-| made in italy | — |
-| nubifragio | — |
-| frankie valli morto | — |
-| vieri | — |
+| tangenziale | — |
+| cisl fp | — |
+| angelo montenovo | — |
+| bollo auto 2027 chi non paga | — |
+| l'arena | — |
+| mbda | — |
+| benzina | — |
+| banca centrale | — |
+| uomini e donne oggi | — |
+| mitsubishi pajero | — |
