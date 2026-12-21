@@ -1,4 +1,4 @@
-# Radar prodotti — giro 95, 21/12 07:08 UTC
+# Radar prodotti — giro 96, 21/12 10:41 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| furto | — |
-| parlamento | — |
-| haftar | — |
-| gta 6 online | — |
-| meteo cagliari | — |
-| rottamazione | — |
-| infocilento | — |
-| sandro sabatini | — |
-| starship | — |
-| meteo catania | — |
+| neanderthal cannibali | — |
+| tadej pogačar | — |
+| sci alpino slalom femminile | — |
+| guado di murlis | — |
+| condono edilizio | — |
+| doc celebration show | — |
+| made in italy | — |
+| nubifragio | — |
+| frankie valli morto | — |
+| vieri | — |
