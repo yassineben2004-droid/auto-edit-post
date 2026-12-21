@@ -1,6 +1,33 @@
 {
- "generato": "2026-12-21T08:19",
+ "generato": "2026-12-21T09:59",
  "eventi": [
+  {
+   "t": "2026-12-21T09:58",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00026)",
+   "link": "https://www.instagram.com/reel/DhNGjkwspL-/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-21T09:57",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00074)",
+   "link": "https://www.instagram.com/reel/DhNGZJJsq7m/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-21T09:57",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00097)",
+   "link": "https://www.instagram.com/reel/DhNGc3VMxCK/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
   {
    "t": "2026-12-21T08:18",
    "tipo": "reel",
@@ -215,15 +242,6 @@
    "nome_piano": "Luce di Fede"
   },
   {
-   "t": "2026-12-20T11:39",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00089)",
-   "link": "https://www.instagram.com/reel/DhKtTOStU5n/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
-  },
-  {
    "t": "2026-12-20T09:59",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -256,15 +274,6 @@
    "agente": "Pubblicazione",
    "testo": "Reel pubblicato (ricciolina-00018)",
    "link": "https://www.instagram.com/reel/DhJQr6MTlBr/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-19T21:10",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00017)",
-   "link": "https://www.instagram.com/reel/DhJJ0dwI2dZ/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
   },
@@ -305,15 +314,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-19T13:38",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00067)",
-   "link": "https://www.instagram.com/reel/DhIWFcvhCdQ/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-19T12:50",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -345,11 +345,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 80
+     "v": 77
     },
     {
      "l": "Reel 7 gg",
-     "v": 94
+     "v": 96
     },
     {
      "l": "Allarmi",
@@ -449,10 +449,10 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 29 video, 4.1 giorni",
+      "Lanella: 28 video, 4.0 giorni",
       "Luce di Fede: 13 video, 3.2 giorni",
-      "PopDisegno: 23 video, 2.3 giorni",
-      "Ricciolina: 15 video, 2.5 giorni"
+      "PopDisegno: 22 video, 2.2 giorni",
+      "Ricciolina: 14 video, 2.3 giorni"
      ],
      "link": []
     },
@@ -467,8 +467,8 @@
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 14 reel in 7 giorni",
       "Luce di Fede: 11 reel in 7 giorni",
-      "PopDisegno: 45 reel in 7 giorni",
-      "Ricciolina: 24 reel in 7 giorni"
+      "PopDisegno: 46 reel in 7 giorni",
+      "Ricciolina: 25 reel in 7 giorni"
      ],
      "link": []
     }
@@ -840,7 +840,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 80
+     "v": 77
     },
     {
      "l": "Crediti usati",
@@ -1130,6 +1130,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-21T09:57",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00074)",
+     "link": "https://www.instagram.com/reel/DhNGZJJsq7m/"
+    },
+    {
      "t": "2026-12-21T08:06",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1177,27 +1184,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00068)",
      "link": "https://www.instagram.com/reel/DhI081TNMZ7/"
-    },
-    {
-     "t": "2026-12-19T13:38",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00067)",
-     "link": "https://www.instagram.com/reel/DhIWFcvhCdQ/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 29
+     "v": 28
     },
     {
      "l": "Giorni",
-     "v": 4.1
+     "v": 4.0
     },
     {
      "l": "Oggi",
-     "v": "1/7"
+     "v": "2/7"
     },
     {
      "l": "7 giorni",
@@ -1210,8 +1210,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "29 video pronti, 4.1 giorni di copertura",
-      "Prossimo: lnv07_dettaglio_salotto"
+      "28 video pronti, 4.0 giorni di copertura",
+      "Prossimo: ln65_negozio_galleria_milano_livia"
      ]
     },
     {
@@ -1224,8 +1224,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-21 07:45",
-       "u": "https://www.instagram.com/reel/DhM5vwIA4PA/"
+       "t": "Ultimo reel · 12-21 09:00",
+       "u": "https://www.instagram.com/reel/DhNGZJJsq7m/"
       }
      ]
     },
@@ -1388,6 +1388,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-21T09:57",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00097)",
+     "link": "https://www.instagram.com/reel/DhNGc3VMxCK/"
+    },
+    {
      "t": "2026-12-20T22:07",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1435,31 +1442,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00090)",
      "link": "https://www.instagram.com/reel/DhK3QfXxyo0/"
-    },
-    {
-     "t": "2026-12-20T11:39",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00089)",
-     "link": "https://www.instagram.com/reel/DhKtTOStU5n/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 23
+     "v": 22
     },
     {
      "l": "Giorni",
-     "v": 2.3
+     "v": 2.2
     },
     {
      "l": "Oggi",
-     "v": "0/10"
+     "v": "1/10"
     },
     {
      "l": "7 giorni",
-     "v": 45
+     "v": 46
     }
    ],
    "agenti": [
@@ -1468,8 +1468,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "23 video pronti, 2.3 giorni di copertura",
-      "Prossimo: pdv04_da1a10"
+      "22 video pronti, 2.2 giorni di copertura",
+      "Prossimo: pdv12_nipote_piatto"
      ]
     },
     {
@@ -1477,13 +1477,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "45 reel usciti in 7 giorni, 25 turni non andati",
+      "46 reel usciti in 7 giorni, 24 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-20 22:00",
-       "u": "https://www.instagram.com/reel/DhL1NcWh1Nt/"
+       "t": "Ultimo reel · 12-21 08:30",
+       "u": "https://www.instagram.com/reel/DhNGc3VMxCK/"
       }
      ]
     },
@@ -1514,6 +1514,13 @@
    "stato": "verde",
    "allarmi": [],
    "eventi": [
+    {
+     "t": "2026-12-21T09:58",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00026)",
+     "link": "https://www.instagram.com/reel/DhNGjkwspL-/"
+    },
     {
      "t": "2026-12-20T22:08",
      "tipo": "reel",
@@ -1562,31 +1569,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00018)",
      "link": "https://www.instagram.com/reel/DhJQr6MTlBr/"
-    },
-    {
-     "t": "2026-12-19T21:10",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00017)",
-     "link": "https://www.instagram.com/reel/DhJJ0dwI2dZ/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 15
+     "v": 14
     },
     {
      "l": "Giorni",
-     "v": 2.5
+     "v": 2.3
     },
     {
      "l": "Oggi",
-     "v": "0/6"
+     "v": "1/6"
     },
     {
      "l": "7 giorni",
-     "v": 24
+     "v": 25
     }
    ],
    "agenti": [
@@ -1595,8 +1595,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "15 video pronti, 2.5 giorni di copertura",
-      "Prossimo: rc3_17_pov_stanca"
+      "14 video pronti, 2.3 giorni di copertura",
+      "Prossimo: rc3_08_attaccata_al_phon"
      ]
     },
     {
@@ -1604,13 +1604,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "24 reel usciti in 7 giorni, 0 turni non andati",
+      "25 reel usciti in 7 giorni, 0 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-20 22:00",
-       "u": "https://www.instagram.com/reel/DhL1S7ABo7Y/"
+       "t": "Ultimo reel · 12-21 09:30",
+       "u": "https://www.instagram.com/reel/DhNGjkwspL-/"
       }
      ]
     },
