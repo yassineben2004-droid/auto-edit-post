@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-21T18:17",
+ "generato": "2026-12-21T18:38",
  "eventi": [
+  {
+   "t": "2026-12-21T18:37",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lucedifede-00113)",
+   "link": "https://www.instagram.com/reel/DhOB939gPme/",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-21T18:16",
    "tipo": "analisi",
@@ -312,15 +321,6 @@
    "link": "https://www.instagram.com/reel/DhJJoUTIsbK/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-19T19:01",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00105)",
-   "link": "https://www.instagram.com/reel/DhI7GJcC89T/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   }
  ],
  "piani": [
@@ -347,11 +347,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 63
+     "v": 62
     },
     {
      "l": "Reel 7 gg",
-     "v": 109
+     "v": 110
     },
     {
      "l": "Allarmi",
@@ -452,7 +452,7 @@
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 24 video, 3.4 giorni",
-      "Luce di Fede: 12 video, 3.0 giorni",
+      "Luce di Fede: 11 video, 2.8 giorni",
       "PopDisegno: 16 video, 1.6 giorni",
       "Ricciolina: 11 video, 1.8 giorni"
      ],
@@ -468,7 +468,7 @@
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 17 reel in 7 giorni",
-      "Luce di Fede: 12 reel in 7 giorni",
+      "Luce di Fede: 13 reel in 7 giorni",
       "PopDisegno: 52 reel in 7 giorni",
       "Ricciolina: 28 reel in 7 giorni"
      ],
@@ -842,7 +842,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 63
+     "v": 62
     },
     {
      "l": "Crediti usati",
@@ -1261,6 +1261,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-21T18:37",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lucedifede-00113)",
+     "link": "https://www.instagram.com/reel/DhOB939gPme/"
+    },
+    {
      "t": "2026-12-21T12:51",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1308,31 +1315,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00106)",
      "link": "https://www.instagram.com/reel/DhJJoUTIsbK/"
-    },
-    {
-     "t": "2026-12-19T19:01",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lucedifede-00105)",
-     "link": "https://www.instagram.com/reel/DhI7GJcC89T/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 12
+     "v": 11
     },
     {
      "l": "Giorni",
-     "v": 3.0
+     "v": 2.8
     },
     {
      "l": "Oggi",
-     "v": "2/4"
+     "v": "3/4"
     },
     {
      "l": "7 giorni",
-     "v": 12
+     "v": 13
     }
    ],
    "agenti": [
@@ -1341,8 +1341,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 video pronti, 3.0 giorni di copertura",
-      "Prossimo: lfv07_fede_trovato"
+      "11 video pronti, 2.8 giorni di copertura",
+      "Prossimo: lfv03_madre_voleva"
      ]
     },
     {
@@ -1350,13 +1350,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 reel usciti in 7 giorni, 16 turni non andati",
+      "13 reel usciti in 7 giorni, 15 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-21 12:45",
-       "u": "https://www.instagram.com/reel/DhNaRfqqlvf/"
+       "t": "Ultimo reel · 12-21 18:30",
+       "u": "https://www.instagram.com/reel/DhOB939gPme/"
       }
      ]
     },
