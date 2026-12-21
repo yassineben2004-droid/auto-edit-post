@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-20T23:54+00:00",
- "giro": 94,
+ "aggiornato": "2026-12-21T07:08+00:00",
+ "giro": 95,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sharkblankieshop: 25 video",
    "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video"
+   "@mrcomfyshark: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,75 +18,46 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 675,
-   "ieri": 680,
-   "crescita": -1,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 675,
-   "ieri": 680,
-   "crescita": -1,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 675,
-   "ieri": 680,
-   "crescita": -1,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 675,
-   "ieri": 680,
-   "crescita": -1,
-   "tipo": "nicchia"
-  }
- ],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "scene post credit doomsday",
+   "keyword": "furto",
    "traffico": null
   },
   {
-   "keyword": "gta online",
+   "keyword": "parlamento",
    "traffico": null
   },
   {
-   "keyword": "atalanta - società sportiva calcio napoli",
+   "keyword": "haftar",
    "traffico": null
   },
   {
-   "keyword": "ozempic",
+   "keyword": "gta 6 online",
    "traffico": null
   },
   {
-   "keyword": "883 serie tv rai",
+   "keyword": "meteo cagliari",
    "traffico": null
   },
   {
-   "keyword": "pugilato",
+   "keyword": "rottamazione",
    "traffico": null
   },
   {
-   "keyword": "classement deportivo – real madrid",
+   "keyword": "infocilento",
    "traffico": null
   },
   {
-   "keyword": "florence pugh",
+   "keyword": "sandro sabatini",
    "traffico": null
   },
   {
-   "keyword": "stadio",
+   "keyword": "starship",
    "traffico": null
   },
   {
-   "keyword": "behrami",
+   "keyword": "meteo catania",
    "traffico": null
   }
  ],
