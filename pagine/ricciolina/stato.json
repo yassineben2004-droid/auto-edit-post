@@ -363,6 +363,19 @@
       "ora": "2026-12-21T18:15+01:00",
       "fb_link": "https://www.facebook.com/reel/1361027789483587",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-21 20:30": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00030",
+      "file": "ricciolina-00030.mp4",
+      "media_id": "18021589133750356",
+      "link": "https://www.instagram.com/reel/DhOPBEbN41m/",
+      "audio": "inserito: DetkbnLv9bW.m4a",
+      "audio_id": null,
+      "audio_file": "DetkbnLv9bW.m4a",
+      "ora": "2026-12-21T20:31+01:00",
+      "fb_link": "https://www.facebook.com/reel/1210731938291099",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -393,7 +406,8 @@
     "ricciolina-00026",
     "ricciolina-00027",
     "ricciolina-00028",
-    "ricciolina-00029"
+    "ricciolina-00029",
+    "ricciolina-00030"
   ],
   "scartati": {
     "ricciolina-00023": "HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuthException\", \"error_subcode\": 2207027, \"is_transient\": false, \"error_user_msg\": \"Il contenuto multimediale non è pronto per la pubblicazione, attendi un momento\", \"error_user_title\": \"Impossibile pubblicare\", \"fbtrace_id\":"
