@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 21/12/2026 15:40
+Aggiornato: 21/12/2026 16:08
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,10 +9,10 @@ Aggiornato: 21/12/2026 15:40
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 17:15 | 12-21 15:30 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | lun 17:15 | 12-21 15:30 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 22:30 | 12-21 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 26 | 3.7 gg | lun 16:00 | 12-21 13:30 ✅ | 16 pubblicati, 20 saltati |
+| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 25 | 3.6 gg | lun 18:00 | 12-21 16:00 ✅ | 17 pubblicati, 20 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 12 | 3.0 gg | lun 18:30 | 12-21 12:45 ✅ | 12 pubblicati, 16 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 26 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 18 | 1.8 gg | lun 16:00 | 12-21 14:30 ✅ | 50 pubblicati, 20 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 17 | 1.7 gg | lun 17:30 | 12-21 16:00 ✅ | 51 pubblicati, 19 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 12 | 2.0 gg | lun 18:00 | 12-21 15:00 ✅ | 27 pubblicati |
 
@@ -21,11 +21,13 @@ Aggiornato: 21/12/2026 15:40
 - **Soleo**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **PopDisegno**: coda quasi finita (18 video ≈ 1.8 giorni)
+- **PopDisegno**: coda quasi finita (17 video ≈ 1.7 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-21 16:00 | PopDisegno | inserito: DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhNwzSrB_92/ · FB: https://www.facebook.com/reel/1504666448275787 |
+| 2026-12-21 16:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhNwvayBIX0/ |
 | 2026-12-21 15:00 | Ricciolina | inserito: DeuSp1UAWbb.m4a | https://www.instagram.com/reel/DhNspvSBaE_/ · FB: https://www.facebook.com/reel/4710530642551779 |
 | 2026-12-21 14:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhNo3fPRrEz/ · FB: https://www.facebook.com/reel/1694441258798833 |
 | 2026-12-21 13:30 | Lanella | inserito: DfdTxVtAxLK.m4a | https://www.instagram.com/reel/DhNo0JkxgL3/ |
@@ -44,5 +46,3 @@ Aggiornato: 21/12/2026 15:40
 | 2026-12-20 22:00 | PopDisegno | inserito: DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhL1NcWh1Nt/ · FB: https://www.facebook.com/reel/4558191187786751 |
 | 2026-12-20 21:00 | Luce di Fede | inserito: Dfm9PhcoZmS.m4a | https://www.instagram.com/reel/DhLubNoOGdj/ |
 | 2026-12-20 21:00 | Lanella | inserito: DfqXdhSoITe.m4a | https://www.instagram.com/reel/DhLuXd7uUBE/ |
-| 2026-12-20 20:30 | Ricciolina | inserito: DelynysP4YQ.m4a | https://www.instagram.com/reel/DhLufR0OvgQ/ · FB: https://www.facebook.com/reel/2565198553889200 |
-| 2026-12-20 20:30 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhLq_JIyH5S/ · FB: https://www.facebook.com/reel/28703499279325552 |
