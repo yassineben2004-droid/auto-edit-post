@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-21T18:38",
+ "generato": "2026-12-21T19:07",
  "eventi": [
+  {
+   "t": "2026-12-21T19:06",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00104)",
+   "link": "https://www.instagram.com/reel/DhOFQXwTZuv/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
   {
    "t": "2026-12-21T18:37",
    "tipo": "reel",
@@ -224,15 +233,6 @@
    "nome_piano": "Ricciolina"
   },
   {
-   "t": "2026-12-20T22:07",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00096)",
-   "link": "https://www.instagram.com/reel/DhL1NcWh1Nt/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
-  },
-  {
    "t": "2026-12-20T21:09",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -336,7 +336,7 @@
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: 🪦 Verso il kill: Amen",
-    "PopDisegno: Coda per 1.6 giorni",
+    "PopDisegno: Coda per 1.5 giorni",
     "PopDisegno: 🪦 Verso il kill: Disegna",
     "Ricciolina: Coda per 1.8 giorni"
    ],
@@ -347,11 +347,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 62
+     "v": 61
     },
     {
      "l": "Reel 7 gg",
-     "v": 110
+     "v": 111
     },
     {
      "l": "Allarmi",
@@ -412,7 +412,7 @@
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: 🪦 Verso il kill: Amen",
-      "PopDisegno: Coda per 1.6 giorni",
+      "PopDisegno: Coda per 1.5 giorni",
       "Ricciolina: Coda per 1.8 giorni",
       "Customer care: tutto ok"
      ],
@@ -453,7 +453,7 @@
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 24 video, 3.4 giorni",
       "Luce di Fede: 11 video, 2.8 giorni",
-      "PopDisegno: 16 video, 1.6 giorni",
+      "PopDisegno: 15 video, 1.5 giorni",
       "Ricciolina: 11 video, 1.8 giorni"
      ],
      "link": []
@@ -469,7 +469,7 @@
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 17 reel in 7 giorni",
       "Luce di Fede: 13 reel in 7 giorni",
-      "PopDisegno: 52 reel in 7 giorni",
+      "PopDisegno: 53 reel in 7 giorni",
       "Ricciolina: 28 reel in 7 giorni"
      ],
      "link": []
@@ -842,7 +842,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 62
+     "v": 61
     },
     {
      "l": "Crediti usati",
@@ -1386,10 +1386,17 @@
    "sottotitolo": "popdisegno.art",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.6 giorni",
+    "Coda per 1.5 giorni",
     "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
+    {
+     "t": "2026-12-21T19:06",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00104)",
+     "link": "https://www.instagram.com/reel/DhOFQXwTZuv/"
+    },
     {
      "t": "2026-12-21T18:14",
      "tipo": "reel",
@@ -1438,31 +1445,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00097)",
      "link": "https://www.instagram.com/reel/DhNGc3VMxCK/"
-    },
-    {
-     "t": "2026-12-20T22:07",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00096)",
-     "link": "https://www.instagram.com/reel/DhL1NcWh1Nt/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 16
+     "v": 15
     },
     {
      "l": "Giorni",
-     "v": 1.6
+     "v": 1.5
     },
     {
      "l": "Oggi",
-     "v": "7/10"
+     "v": "8/10"
     },
     {
      "l": "7 giorni",
-     "v": 52
+     "v": 53
     }
    ],
    "agenti": [
@@ -1471,8 +1471,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 video pronti, 1.6 giorni di copertura",
-      "Prossimo: pdv27_colpo_befana"
+      "15 video pronti, 1.5 giorni di copertura",
+      "Prossimo: pdv25_faccia_gonfia"
      ]
     },
     {
@@ -1480,13 +1480,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "52 reel usciti in 7 giorni, 18 turni non andati",
+      "53 reel usciti in 7 giorni, 17 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-21 17:30",
-       "u": "https://www.instagram.com/reel/DhN_VHvvElT/"
+       "t": "Ultimo reel · 12-21 19:00",
+       "u": "https://www.instagram.com/reel/DhOFQXwTZuv/"
       }
      ]
     },
