@@ -1,6 +1,24 @@
 {
- "generato": "2026-12-22T21:19",
+ "generato": "2026-12-22T22:09",
  "eventi": [
+  {
+   "t": "2026-12-22T22:08",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00037)",
+   "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-22T22:07",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00115)",
+   "link": "https://www.instagram.com/reel/DhQ-v-KsMdh/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
   {
    "t": "2026-12-22T21:19",
    "tipo": "analisi",
@@ -200,15 +218,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-22T10:01",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00107)",
-   "link": "https://www.instagram.com/reel/DhPrtypqb5B/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
-  },
-  {
    "t": "2026-12-22T08:20",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -296,15 +305,6 @@
    "nome_piano": "Luce di Fede"
   },
   {
-   "t": "2026-12-21T18:15",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00029)",
-   "link": "https://www.instagram.com/reel/DhN_cKdMVs9/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
    "t": "2026-12-21T12:51",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -337,7 +337,7 @@
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Coda per 1.5 giorni",
     "Luce di Fede: 🪦 Verso il kill: Amen",
-    "PopDisegno: Coda quasi vuota: 5 video",
+    "PopDisegno: Coda quasi vuota: 4 video",
     "PopDisegno: 🪦 Verso il kill: Disegna"
    ],
    "kpi": [
@@ -347,11 +347,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 31
+     "v": 29
     },
     {
      "l": "Reel 7 gg",
-     "v": 139
+     "v": 141
     },
     {
      "l": "Allarmi",
@@ -412,8 +412,8 @@
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: Coda per 1.5 giorni",
-      "PopDisegno: Coda quasi vuota: 5 video",
-      "Ricciolina: Coda quasi vuota: 4 video",
+      "PopDisegno: Coda quasi vuota: 4 video",
+      "Ricciolina: Coda quasi vuota: 3 video",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -453,8 +453,8 @@
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 16 video, 2.3 giorni",
       "Luce di Fede: 6 video, 1.5 giorni",
-      "PopDisegno: 5 video, 0.5 giorni",
-      "Ricciolina: 4 video, 0.7 giorni"
+      "PopDisegno: 4 video, 0.4 giorni",
+      "Ricciolina: 3 video, 0.5 giorni"
      ],
      "link": []
     },
@@ -469,8 +469,8 @@
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 23 reel in 7 giorni",
       "Luce di Fede: 18 reel in 7 giorni",
-      "PopDisegno: 63 reel in 7 giorni",
-      "Ricciolina: 35 reel in 7 giorni"
+      "PopDisegno: 64 reel in 7 giorni",
+      "Ricciolina: 36 reel in 7 giorni"
      ],
      "link": []
     }
@@ -830,7 +830,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 31
+     "v": 29
     },
     {
      "l": "Crediti usati",
@@ -1355,10 +1355,17 @@
    "sottotitolo": "popdisegno.art",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 5 video",
+    "Coda quasi vuota: 4 video",
     "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
+    {
+     "t": "2026-12-22T22:07",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00115)",
+     "link": "https://www.instagram.com/reel/DhQ-v-KsMdh/"
+    },
     {
      "t": "2026-12-22T21:17",
      "tipo": "reel",
@@ -1407,31 +1414,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00108)",
      "link": "https://www.instagram.com/reel/DhP2yOoMr6Z/"
-    },
-    {
-     "t": "2026-12-22T10:01",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00107)",
-     "link": "https://www.instagram.com/reel/DhPrtypqb5B/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 5
+     "v": 4
     },
     {
      "l": "Giorni",
-     "v": 0.5
+     "v": 0.4
     },
     {
      "l": "Oggi",
-     "v": "8/10"
+     "v": "9/10"
     },
     {
      "l": "7 giorni",
-     "v": 63
+     "v": 64
     }
    ],
    "agenti": [
@@ -1440,8 +1440,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "5 video pronti, 0.5 giorni di copertura",
-      "Prossimo: pdv15_cameretta_lab"
+      "4 video pronti, 0.4 giorni di copertura",
+      "Prossimo: pdv14_eta_giusta"
      ]
     },
     {
@@ -1449,13 +1449,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "63 reel usciti in 7 giorni, 7 turni non andati",
+      "64 reel usciti in 7 giorni, 6 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-22 20:30",
-       "u": "https://www.instagram.com/reel/DhQ5AFVNpjb/"
+       "t": "Ultimo reel · 12-22 22:00",
+       "u": "https://www.instagram.com/reel/DhQ-v-KsMdh/"
       }
      ]
     },
@@ -1485,10 +1485,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 4 video",
+    "Coda quasi vuota: 3 video",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-22T22:08",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00037)",
+     "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/"
+    },
     {
      "t": "2026-12-22T21:18",
      "tipo": "reel",
@@ -1537,31 +1544,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00030)",
      "link": "https://www.instagram.com/reel/DhOPBEbN41m/"
-    },
-    {
-     "t": "2026-12-21T18:15",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00029)",
-     "link": "https://www.instagram.com/reel/DhN_cKdMVs9/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Giorni",
-     "v": 0.7
+     "v": 0.5
     },
     {
      "l": "Oggi",
-     "v": "5/6"
+     "v": "6/6"
     },
     {
      "l": "7 giorni",
-     "v": 35
+     "v": 36
     }
    ],
    "agenti": [
@@ -1570,8 +1570,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "4 video pronti, 0.7 giorni di copertura",
-      "Prossimo: rc3_19_metti_collega_prepara"
+      "3 video pronti, 0.5 giorni di copertura",
+      "Prossimo: rc3_14_la_vuole_per_feste"
      ]
     },
     {
@@ -1579,13 +1579,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "35 reel usciti in 7 giorni, 0 turni non andati",
+      "36 reel usciti in 7 giorni, 0 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-22 20:30",
-       "u": "https://www.instagram.com/reel/DhQ5IwlthIP/"
+       "t": "Ultimo reel · 12-22 22:00",
+       "u": "https://www.instagram.com/reel/DhQ-2kPg1Jh/"
       }
      ]
     },
