@@ -1,21 +1,16 @@
 {
- "aggiornato": "2026-12-21T07:07",
+ "aggiornato": "2026-12-22T07:07",
  "prodotti": [
   {
    "pagina": "lanella",
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 35,
+   "reel": 41,
    "metrica": "views",
    "mediana": 156,
    "outlier": 0,
    "migliori": [
-    {
-     "reel": "ln40_amiche_v2.mp4",
-     "link": "https://www.instagram.com/reel/Dgo2YUuJmqN/",
-     "valore": 474
-    },
     {
      "reel": "ln55_senza_impazzire.mp4",
      "link": "https://www.instagram.com/reel/Dg5XngYwsOM/",
@@ -25,12 +20,17 @@
      "reel": "ln51_se_ami_uncinetto_segno.mp4",
      "link": "https://www.instagram.com/reel/Dgz4sJ7AbPT/",
      "valore": 405
+    },
+    {
+     "reel": "ln65_negozio_galleria_milano_gia.mp4",
+     "link": "https://www.instagram.com/reel/DhM5vwIA4PA/",
+     "valore": 253
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 1948,
-   "views_max": 474,
+   "views_7g": 2631,
+   "views_max": 470,
    "prefissi": [
     "ln",
     "lnv"
@@ -50,25 +50,25 @@
    "outlier": 0,
    "migliori": [
     {
-     "reel": "lfx10_lei_valeva_anche.mp4",
-     "link": "https://www.instagram.com/reel/DgqPvNZzL58/",
-     "valore": 1298
-    },
-    {
      "reel": "lfv23_resta_sempre.mp4",
      "link": "https://www.instagram.com/reel/DhK1IolO5FG/",
-     "valore": 1231
+     "valore": 1233
     },
     {
      "reel": "lfk05_regalo.mp4",
      "link": "https://www.instagram.com/reel/Dgsm1BniVwI/",
      "valore": 1124
+    },
+    {
+     "reel": "lfx29_sera_natale_solo.mp4",
+     "link": "https://www.instagram.com/reel/DgrdizKMTOl/",
+     "valore": 957
     }
    ],
    "cta": 1,
    "cta_7g": 1,
-   "views_7g": 3574,
-   "views_max": 1298,
+   "views_7g": 4318,
+   "views_max": 1233,
    "prefissi": [
     "lfk",
     "lfv",
@@ -91,23 +91,23 @@
     {
      "reel": "pdx16.mp4",
      "link": "https://www.instagram.com/reel/DhGW6sIN8xz/",
-     "valore": 274
+     "valore": 275
     },
     {
      "reel": "pdx04.mp4",
      "link": "https://www.instagram.com/reel/DhISehHgM2Q/",
-     "valore": 172
+     "valore": 173
     },
     {
      "reel": "pdx01.mp4",
      "link": "https://www.instagram.com/reel/DhKhrbjvd_r/",
-     "valore": 160
+     "valore": 165
     }
    ],
    "cta": 1,
    "cta_7g": 0,
-   "views_7g": 5487,
-   "views_max": 274,
+   "views_7g": 6754,
+   "views_max": 275,
    "prefissi": [
     "pd",
     "pdv",
@@ -115,6 +115,44 @@
    ],
    "verdetto": "kill",
    "giorni_test": 13,
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "ricciolina",
+   "nome_pagina": "Ricciolina",
+   "prodotto": "RICCI",
+   "sito": "ricciolina.store",
+   "reel": 30,
+   "metrica": "views",
+   "mediana": 135,
+   "outlier": 0,
+   "migliori": [
+    {
+     "reel": "ricciolina-00008.mp4",
+     "link": "https://www.instagram.com/reel/DhFrlzSB_xR/",
+     "valore": 174
+    },
+    {
+     "reel": "rc3_04_senza_sbattimento.mp4",
+     "link": "https://www.instagram.com/reel/DhLufR0OvgQ/",
+     "valore": 162
+    },
+    {
+     "reel": "ricciolina-00007.mp4",
+     "link": "https://www.instagram.com/reel/DhFX3z0tx8p/",
+     "valore": 159
+    }
+   ],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 3941,
+   "views_max": 174,
+   "prefissi": [
+    "rc",
+    "ricciolina"
+   ],
+   "verdetto": "kill",
+   "giorni_test": 4,
    "mancano_al_kill": 0
   },
   {
@@ -141,7 +179,7 @@
     "cp"
    ],
    "verdetto": "continua",
-   "giorni_test": 9,
+   "giorni_test": 10,
    "mancano_al_kill": 14
   },
   {
@@ -178,7 +216,7 @@
     "ribz"
    ],
    "verdetto": "continua",
-   "giorni_test": 13,
+   "giorni_test": 14,
    "mancano_al_kill": 10
   },
   {
@@ -205,46 +243,8 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 29,
+   "giorni_test": 30,
    "mancano_al_kill": 14
-  },
-  {
-   "pagina": "ricciolina",
-   "nome_pagina": "Ricciolina",
-   "prodotto": "RICCI",
-   "sito": "ricciolina.store",
-   "reel": 24,
-   "metrica": "views",
-   "mediana": 136,
-   "outlier": 0,
-   "migliori": [
-    {
-     "reel": "ricciolina-00008.mp4",
-     "link": "https://www.instagram.com/reel/DhFrlzSB_xR/",
-     "valore": 174
-    },
-    {
-     "reel": "rc3_04_senza_sbattimento.mp4",
-     "link": "https://www.instagram.com/reel/DhLufR0OvgQ/",
-     "valore": 160
-    },
-    {
-     "reel": "ricciolina-00007.mp4",
-     "link": "https://www.instagram.com/reel/DhFX3z0tx8p/",
-     "valore": 159
-    }
-   ],
-   "cta": 0,
-   "cta_7g": 0,
-   "views_7g": 3300,
-   "views_max": 174,
-   "prefissi": [
-    "rc",
-    "ricciolina"
-   ],
-   "verdetto": "continua",
-   "giorni_test": 3,
-   "mancano_al_kill": 0
   },
   {
    "pagina": "insegnia",

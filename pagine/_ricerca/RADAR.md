@@ -1,4 +1,4 @@
-# Radar prodotti — giro 100, 22/12 02:29 UTC
+# Radar prodotti — giro 101, 22/12 07:09 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| hornets - sixers | — |
-| vanessa kirby | — |
-| elly schlein | — |
-| esenzione bollo auto | — |
-| classifica di famalicão - f.c. porto | — |
-| roberto fernandez | — |
-| emanuele rao | — |
-| flight | — |
-| flight film | — |
-| porto fc | — |
+| commerzbank | — |
+| aggressione | — |
+| lotteria | — |
+| congresso degli stati uniti | — |
+| lucas pinheiro braathen | — |
+| campo largo | — |
+| kevin durant | — |
+| val di cembra | — |
+| meteo oggi | — |
+| gli orsi polari | — |
