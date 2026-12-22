@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-22T14:42",
+ "generato": "2026-12-22T15:30",
  "eventi": [
+  {
+   "t": "2026-12-22T15:29",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00034)",
+   "link": "https://www.instagram.com/reel/DhQROA-ubH3/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-22T14:42",
    "tipo": "analisi",
@@ -287,15 +296,6 @@
    "nome_piano": "Ricciolina"
   },
   {
-   "t": "2026-12-21T09:58",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00026)",
-   "link": "https://www.instagram.com/reel/DhNGjkwspL-/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
    "t": "2026-12-21T08:18",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -338,7 +338,7 @@
     "Luce di Fede: 🪦 Verso il kill: Amen",
     "PopDisegno: Coda quasi vuota: 9 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda per 1.2 giorni"
+    "Ricciolina: Coda per 1.0 giorni"
    ],
    "kpi": [
     {
@@ -347,11 +347,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 43
+     "v": 42
     },
     {
      "l": "Reel 7 gg",
-     "v": 127
+     "v": 128
     },
     {
      "l": "Allarmi",
@@ -413,7 +413,7 @@
       "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: 🪦 Verso il kill: Amen",
       "PopDisegno: Coda quasi vuota: 9 video",
-      "Ricciolina: Coda per 1.2 giorni",
+      "Ricciolina: Coda per 1.0 giorni",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -454,7 +454,7 @@
       "Lanella: 19 video, 2.7 giorni",
       "Luce di Fede: 8 video, 2.0 giorni",
       "PopDisegno: 9 video, 0.9 giorni",
-      "Ricciolina: 7 video, 1.2 giorni"
+      "Ricciolina: 6 video, 1.0 giorni"
      ],
      "link": []
     },
@@ -470,7 +470,7 @@
       "Lanella: 20 reel in 7 giorni",
       "Luce di Fede: 16 reel in 7 giorni",
       "PopDisegno: 59 reel in 7 giorni",
-      "Ricciolina: 32 reel in 7 giorni"
+      "Ricciolina: 33 reel in 7 giorni"
      ],
      "link": []
     }
@@ -827,7 +827,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 43
+     "v": 42
     },
     {
      "l": "Crediti usati",
@@ -1481,10 +1481,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.2 giorni",
+    "Coda per 1.0 giorni",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-22T15:29",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00034)",
+     "link": "https://www.instagram.com/reel/DhQROA-ubH3/"
+    },
     {
      "t": "2026-12-22T12:51",
      "tipo": "reel",
@@ -1533,31 +1540,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00027)",
      "link": "https://www.instagram.com/reel/DhNaWW_KBxg/"
-    },
-    {
-     "t": "2026-12-21T09:58",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00026)",
-     "link": "https://www.instagram.com/reel/DhNGjkwspL-/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 7
+     "v": 6
     },
     {
      "l": "Giorni",
-     "v": 1.2
+     "v": 1.0
     },
     {
      "l": "Oggi",
-     "v": "2/6"
+     "v": "3/6"
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 33
     }
    ],
    "agenti": [
@@ -1566,8 +1566,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "7 video pronti, 1.2 giorni di copertura",
-      "Prossimo: rc3_16_pensiero_giusto"
+      "6 video pronti, 1.0 giorni di copertura",
+      "Prossimo: rc3_11_mi_preparo"
      ]
     },
     {
@@ -1575,13 +1575,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 0 turni non andati",
+      "33 reel usciti in 7 giorni, 0 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-22 12:30",
-       "u": "https://www.instagram.com/reel/DhP_FCFyITo/"
+       "t": "Ultimo reel · 12-22 15:00",
+       "u": "https://www.instagram.com/reel/DhQROA-ubH3/"
       }
      ]
     },
