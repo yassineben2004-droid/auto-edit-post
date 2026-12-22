@@ -1,4 +1,4 @@
-# Classifica — 22/12/2026 07:08
+# Classifica — 22/12/2026 08:08
 
 ## BottiZero — 2 reel online da almeno 48h (su 2)
 Misura: punti interazione (views non disponibili). Media pagina: 0.0
@@ -76,7 +76,7 @@ Misura: views. Media pagina: 181.5
 | ln57_coccola_serate.mp4 | 180 | - | https://www.instagram.com/reel/DgzWHwSAbZ3/ |
 | ln62_hai_pensato_a_lei.mp4 | 180 | - | https://www.instagram.com/reel/Dg0i6fsh5US/ |
 
-## Luce di Fede — 10 reel online da almeno 48h (su 18)
+## Luce di Fede — 10 reel online da almeno 48h (su 19)
 Misura: views. Media pagina: 477.1
 
 ### Prodotto (almeno 3 reel)
@@ -170,7 +170,7 @@ Misura: views. Media pagina: 138.7
 | 18:00 | 3 | 145.0 | 135.3 |
 | 20:30 | 3 | 141.0 | 139.0 |
 | 15:00 | 3 | 140.0 | 134.7 |
-| 22:00 | 3 | 137.0 | 136.3 |
+| 22:00 | 3 | 137.0 | 136.7 |
 | 09:30 | 3 | 136.0 | 139.3 |
 
 ### Migliori 10 reel
@@ -180,9 +180,9 @@ Misura: views. Media pagina: 138.7
 | ricciolina-00007.mp4 | 159 | tt_7268720844577262894_comfyshark.m4a | https://www.instagram.com/reel/DhFX3z0tx8p/ |
 | ricciolina-00010.mp4 | 150 | DfblOSux_I5.m4a | https://www.instagram.com/reel/DhGQwmEPtT1/ |
 | ricciolina-00011.mp4 | 147 | DeHqy9oRpiE.m4a | https://www.instagram.com/reel/DhGqNmZh5zh/ |
+| ricciolina-00006.mp4 | 146 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DhEGvhWOCxn/ |
 | ricciolina-00002.mp4 | 145 | DfXJfGTRPnC.m4a | https://www.instagram.com/reel/DhDG11gR4Gl/ |
 | ricciolina-00004.mp4 | 145 | DeQ30juIto-.m4a | https://www.instagram.com/reel/DhDrEQ4NbKV/ |
-| ricciolina-00006.mp4 | 145 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DhEGvhWOCxn/ |
 | ricciolina-00015.mp4 | 143 | De9-6_5vUNU.m4a | https://www.instagram.com/reel/DhIfictiY_m/ |
 | ricciolina-00005.mp4 | 141 | De9mXGYxfUc.m4a | https://www.instagram.com/reel/DhEAPA1Ok73/ |
 | ricciolina-00009.mp4 | 140 | tt_7366328334118096133_barsong.m4a | https://www.instagram.com/reel/DhF-LL0hmp1/ |

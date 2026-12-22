@@ -1,10 +1,10 @@
-# Validazione — 22/12/2026 07:07
+# Validazione — 22/12/2026 08:07
 Regole Mani + TTPAnt: kill a 15 reel senza outlier (25 se c'è un outlier), store a 20 commenti-parola o 80k views, scala con sito e 50 commenti-parola/7gg, 3 outlier o 300k views/7gg. Outlier = 3× la mediana del prodotto.
 
 | pagina | prodotto | reel | metrica | mediana | outlier | commenti parola (7gg) | verdetto |
 |---|---|---|---|---|---|---|---|
 | Lanella | PECORA | 41 | views | 156 | 0 | 0 (0) | 🪦 KILL |
-| Luce di Fede | AMEN | 18 | views | 250 | 0 | 1 (1) | 🪦 KILL |
+| Luce di Fede | AMEN | 19 | views | 239 | 0 | 1 (1) | 🪦 KILL |
 | PopDisegno | DISEGNA | 59 | views | 121 | 0 | 1 (0) | 🪦 KILL |
 | Ricciolina | RICCI | 30 | views | 135 | 0 | 0 (0) | 🪦 KILL |
 | Soleo | CIABATTE | 1 | like | 2 | 0 | 0 (0) | 🧪 continua |
