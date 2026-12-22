@@ -1,4 +1,4 @@
-# Radar prodotti — giro 101, 22/12 07:09 UTC
+# Radar prodotti — giro 102, 22/12 10:39 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| commerzbank | — |
-| aggressione | — |
-| lotteria | — |
-| congresso degli stati uniti | — |
-| lucas pinheiro braathen | — |
-| campo largo | — |
-| kevin durant | — |
-| val di cembra | — |
-| meteo oggi | — |
-| gli orsi polari | — |
+| l' a stampa | — |
+| rivalutazione | — |
+| motosprint | — |
+| bebe vio | — |
+| ponte di crimea | — |
+| simona tomatis | — |
+| consiglio dell'ordine degli avvocati di napoli | — |
+| taranto | — |
+| guerra ucraina russia | — |
+| hawaii | — |

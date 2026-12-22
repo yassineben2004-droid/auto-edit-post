@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 22/12/2026 11:06
+Aggiornato: 22/12/2026 11:39
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,10 +9,10 @@ Aggiornato: 22/12/2026 11:06
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | mar 12:45 | 12-22 10:45 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | mar 12:45 | 12-22 10:45 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | mar 15:30 | 12-21 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 21 | 3.0 gg | mar 11:30 | 12-22 09:00 ✅ | 18 pubblicati, 20 saltati |
+| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 20 | 2.9 gg | mar 13:30 | 12-22 11:30 ✅ | 19 pubblicati, 20 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 9 | 2.2 gg | mar 12:45 | 12-22 08:15 ✅ | 15 pubblicati, 13 saltati |
-| PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 19 saltati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 12 | 1.2 gg | mar 11:30 | 12-22 10:00 ✅ | 56 pubblicati, 14 saltati |
+| PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati, 18 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 11 | 1.1 gg | mar 13:00 | 12-22 11:30 ✅ | 57 pubblicati, 13 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 8 | 1.3 gg | mar 12:30 | 12-22 09:30 ✅ | 31 pubblicati |
 
@@ -21,12 +21,14 @@ Aggiornato: 22/12/2026 11:06
 - **Soleo**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **PopDisegno**: coda quasi finita (12 video ≈ 1.2 giorni)
+- **PopDisegno**: coda quasi finita (11 video ≈ 1.1 giorni)
 - **Ricciolina**: coda quasi finita (8 video ≈ 1.3 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-22 11:30 | PopDisegno | inserito: DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhP2yOoMr6Z/ · FB: https://www.facebook.com/reel/1979515643012620 |
+| 2026-12-22 11:30 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhP2uPxsP5y/ |
 | 2026-12-22 10:00 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhPrtypqb5B/ · FB: https://www.facebook.com/reel/1717200420068957 |
 | 2026-12-22 09:30 | Ricciolina | inserito: Dgw_3EwuisU.m4a | https://www.instagram.com/reel/DhPr1XMqnZp/ · FB: https://www.facebook.com/reel/1716341763411051 |
 | 2026-12-22 09:00 | Lanella | inserito: De2HYYvqdNK.m4a | https://www.instagram.com/reel/DhPrpSpqPJ0/ |
@@ -45,5 +47,3 @@ Aggiornato: 22/12/2026 11:06
 | 2026-12-21 17:30 | PopDisegno | inserito: Dgb90LHhBXO.m4a | https://www.instagram.com/reel/DhN_VHvvElT/ · FB: https://www.facebook.com/reel/1694139212122407 |
 | 2026-12-21 16:00 | PopDisegno | inserito: DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhNwzSrB_92/ · FB: https://www.facebook.com/reel/1504666448275787 |
 | 2026-12-21 16:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhNwvayBIX0/ |
-| 2026-12-21 15:00 | Ricciolina | inserito: DeuSp1UAWbb.m4a | https://www.instagram.com/reel/DhNspvSBaE_/ · FB: https://www.facebook.com/reel/4710530642551779 |
-| 2026-12-21 14:30 | PopDisegno | inserito: DgVc1TWpjHc.m4a | https://www.instagram.com/reel/DhNo3fPRrEz/ · FB: https://www.facebook.com/reel/1694441258798833 |
