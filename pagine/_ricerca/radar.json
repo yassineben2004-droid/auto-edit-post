@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-22T13:42+00:00",
- "giro": 103,
+ "aggiornato": "2026-12-22T17:10+00:00",
+ "giro": 104,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mycozysharkblanket: 25 video",
    "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video"
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,46 +18,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 537,
+   "ieri": 405,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 537,
+   "ieri": 405,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 537,
+   "ieri": 405,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 537,
+   "ieri": 405,
+   "crescita": 33,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "superenalotto",
+   "keyword": "meteorologia",
    "traffico": null
   },
   {
-   "keyword": "anna ascani",
+   "keyword": "strada",
    "traffico": null
   },
   {
-   "keyword": "william, principe del galles",
+   "keyword": "le normand",
    "traffico": null
   },
   {
-   "keyword": "valon behrami",
+   "keyword": "giuseppe bergomi",
    "traffico": null
   },
   {
-   "keyword": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "keyword": "amministratore",
    "traffico": null
   },
   {
-   "keyword": "antonella elia",
+   "keyword": "pagamento adi dicembre 2026",
    "traffico": null
   },
   {
-   "keyword": "bolletta",
+   "keyword": "maradona",
    "traffico": null
   },
   {
-   "keyword": "fabio paratici",
+   "keyword": "corpo nazionale dei vigili del fuoco",
    "traffico": null
   },
   {
-   "keyword": "espérance - zarzis",
+   "keyword": "tutto per la mia famiglia",
    "traffico": null
   },
   {
-   "keyword": "tiago gabriel",
+   "keyword": "motociclismo",
    "traffico": null
   }
  ],
