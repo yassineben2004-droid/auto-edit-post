@@ -1,4 +1,4 @@
-# Radar prodotti — giro 102, 22/12 10:39 UTC
+# Radar prodotti — giro 103, 22/12 13:42 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| l' a stampa | — |
-| rivalutazione | — |
-| motosprint | — |
-| bebe vio | — |
-| ponte di crimea | — |
-| simona tomatis | — |
-| consiglio dell'ordine degli avvocati di napoli | — |
-| taranto | — |
-| guerra ucraina russia | — |
-| hawaii | — |
+| superenalotto | — |
+| anna ascani | — |
+| william, principe del galles | — |
+| valon behrami | — |
+| sri lanka national cricket team vs india national cricket team match scorecard | — |
+| antonella elia | — |
+| bolletta | — |
+| fabio paratici | — |
+| espérance - zarzis | — |
+| tiago gabriel | — |

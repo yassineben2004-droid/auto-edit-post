@@ -1,6 +1,33 @@
 {
- "generato": "2026-12-22T13:08",
+ "generato": "2026-12-22T14:42",
  "eventi": [
+  {
+   "t": "2026-12-22T14:42",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 103: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-22T14:40",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00077)",
+   "link": "https://www.instagram.com/reel/DhQLm3FBFMQ/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-22T14:40",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00110)",
+   "link": "https://www.instagram.com/reel/DhQLqpnBjT8/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
   {
    "t": "2026-12-22T13:07",
    "tipo": "reel",
@@ -27,15 +54,6 @@
    "link": "https://www.instagram.com/reel/DhP_A29OEvY/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-22T11:39",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 102: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-22T11:38",
@@ -233,15 +251,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-21T16:07",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00102)",
-   "link": "https://www.instagram.com/reel/DhNwzSrB_92/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
-  },
-  {
    "t": "2026-12-21T15:31",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -276,15 +285,6 @@
    "link": "https://www.instagram.com/reel/DhNaWW_KBxg/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-21T11:39",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00085)",
-   "link": "https://www.instagram.com/reel/DhNSJ1ZAuYP/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
   },
   {
    "t": "2026-12-21T09:58",
@@ -336,7 +336,7 @@
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: 🪦 Verso il kill: Amen",
-    "PopDisegno: Coda per 1.0 giorni",
+    "PopDisegno: Coda quasi vuota: 9 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
     "Ricciolina: Coda per 1.2 giorni"
    ],
@@ -347,11 +347,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 43
     },
     {
      "l": "Reel 7 gg",
-     "v": 125
+     "v": 127
     },
     {
      "l": "Allarmi",
@@ -412,7 +412,7 @@
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: 🪦 Verso il kill: Amen",
-      "PopDisegno: Coda per 1.0 giorni",
+      "PopDisegno: Coda quasi vuota: 9 video",
       "Ricciolina: Coda per 1.2 giorni",
       "Customer care: tutto ok"
      ],
@@ -451,9 +451,9 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 20 video, 2.9 giorni",
+      "Lanella: 19 video, 2.7 giorni",
       "Luce di Fede: 8 video, 2.0 giorni",
-      "PopDisegno: 10 video, 1.0 giorni",
+      "PopDisegno: 9 video, 0.9 giorni",
       "Ricciolina: 7 video, 1.2 giorni"
      ],
      "link": []
@@ -467,9 +467,9 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 19 reel in 7 giorni",
+      "Lanella: 20 reel in 7 giorni",
       "Luce di Fede: 16 reel in 7 giorni",
-      "PopDisegno: 58 reel in 7 giorni",
+      "PopDisegno: 59 reel in 7 giorni",
       "Ricciolina: 32 reel in 7 giorni"
      ],
      "link": []
@@ -654,9 +654,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -723,12 +723,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-22T11:39",
+     "t": "2026-12-22T14:42",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 102: 75 video letti, 0 caldi",
+     "testo": "Radar giro 103: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -827,7 +827,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 43
     },
     {
      "l": "Crediti usati",
@@ -1097,6 +1097,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-22T14:40",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00077)",
+     "link": "https://www.instagram.com/reel/DhQLm3FBFMQ/"
+    },
+    {
      "t": "2026-12-22T11:38",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1144,31 +1151,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00075)",
      "link": "https://www.instagram.com/reel/DhNo0JkxgL3/"
-    },
-    {
-     "t": "2026-12-21T11:39",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00085)",
-     "link": "https://www.instagram.com/reel/DhNSJ1ZAuYP/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 20
+     "v": 19
     },
     {
      "l": "Giorni",
-     "v": 2.9
+     "v": 2.7
     },
     {
      "l": "Oggi",
-     "v": "3/7"
+     "v": "4/7"
     },
     {
      "l": "7 giorni",
-     "v": 19
+     "v": 20
     }
    ],
    "agenti": [
@@ -1177,8 +1177,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 video pronti, 2.9 giorni di copertura",
-      "Prossimo: lnv09_tagga_gruppo"
+      "19 video pronti, 2.7 giorni di copertura",
+      "Prossimo: ln68_galleria_milano_gia_it"
      ]
     },
     {
@@ -1186,13 +1186,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "19 reel usciti in 7 giorni, 20 turni non andati",
+      "20 reel usciti in 7 giorni, 19 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-22 11:30",
-       "u": "https://www.instagram.com/reel/DhP2uPxsP5y/"
+       "t": "Ultimo reel · 12-22 13:30",
+       "u": "https://www.instagram.com/reel/DhQLm3FBFMQ/"
       }
      ]
     },
@@ -1349,12 +1349,19 @@
    "tipo": "store",
    "nome": "PopDisegno",
    "sottotitolo": "popdisegno.art",
-   "stato": "giallo",
+   "stato": "rosso",
    "allarmi": [
-    "Coda per 1.0 giorni",
+    "Coda quasi vuota: 9 video",
     "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
+    {
+     "t": "2026-12-22T14:40",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00110)",
+     "link": "https://www.instagram.com/reel/DhQLqpnBjT8/"
+    },
     {
      "t": "2026-12-22T13:07",
      "tipo": "reel",
@@ -1403,41 +1410,34 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00103)",
      "link": "https://www.instagram.com/reel/DhN_VHvvElT/"
-    },
-    {
-     "t": "2026-12-21T16:07",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00102)",
-     "link": "https://www.instagram.com/reel/DhNwzSrB_92/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 10
+     "v": 9
     },
     {
      "l": "Giorni",
-     "v": 1.0
+     "v": 0.9
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 58
+     "v": 59
     }
    ],
    "agenti": [
     {
      "nome": "Contenuti",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "10 video pronti, 1.0 giorni di copertura",
-      "Prossimo: pdv13_momento_3d"
+      "9 video pronti, 0.9 giorni di copertura",
+      "Prossimo: pdv03_niente_schermi"
      ]
     },
     {
@@ -1445,13 +1445,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "58 reel usciti in 7 giorni, 12 turni non andati",
+      "59 reel usciti in 7 giorni, 11 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-22 13:00",
-       "u": "https://www.instagram.com/reel/DhQA6vfA9Qn/"
+       "t": "Ultimo reel · 12-22 14:30",
+       "u": "https://www.instagram.com/reel/DhQLqpnBjT8/"
       }
      ]
     },
