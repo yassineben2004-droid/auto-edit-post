@@ -1426,6 +1426,17 @@
       "audio_id": null,
       "audio_file": "Dfk4LDfzSDr.m4a",
       "ora": "2026-12-22T21:16+01:00"
+    },
+    "2026-12-23 08:15": {
+      "esito": "pubblicato",
+      "id": "lucedifede-00119",
+      "file": "lucedifede-00119.mp4",
+      "media_id": "18122837354019562",
+      "link": "https://www.instagram.com/reel/DhSE7QQAfKL/",
+      "audio": "inserito: Df5yhlst2Lx.m4a",
+      "audio_id": null,
+      "audio_file": "Df5yhlst2Lx.m4a",
+      "ora": "2026-12-23T08:20+01:00"
     }
   },
   "usati": [
@@ -1546,7 +1557,8 @@
     "lucedifede-00115",
     "lucedifede-00116",
     "lucedifede-00117",
-    "lucedifede-00118"
+    "lucedifede-00118",
+    "lucedifede-00119"
   ],
   "scartati": {},
   "errori": {},
