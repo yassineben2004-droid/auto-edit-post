@@ -1,4 +1,4 @@
-# Radar prodotti — giro 107, 23/12 10:40 UTC
+# Radar prodotti — giro 108, 23/12 13:57 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| squadra mobile | — |
-| le nuove disavventure di cliff booth | — |
-| tiago gabriel | — |
-| bonus ristrutturazione 2027 | — |
-| adin ličina | — |
-| nikita pelizon | — |
-| compensazione | — |
-| tg la7 | — |
-| figlia | — |
-| leao | — |
+| fatma ruffini | — |
+| campionato mondiale di formula 1 2027 | — |
+| kevin feige | — |
+| polizia stradale | — |
+| miniserie | — |
+| centro commerciale campania | — |
+| peter burling | — |
+| legge caregiver | — |
+| fattura | — |
+| uccelli | — |
