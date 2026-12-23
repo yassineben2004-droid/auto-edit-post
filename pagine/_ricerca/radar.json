@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-23T16:57+00:00",
- "giro": 109,
+ "aggiornato": "2026-12-23T20:10+00:00",
+ "giro": 110,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,46 +18,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 536,
+   "ieri": 671,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 536,
+   "ieri": 671,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 536,
+   "ieri": 671,
+   "crescita": -20,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 536,
+   "ieri": 671,
+   "crescita": -20,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "supercoppa dell'arabia saudita",
+   "keyword": "meryl streep",
    "traffico": null
   },
   {
-   "keyword": "румунія",
+   "keyword": "wetter morgen",
    "traffico": null
   },
   {
-   "keyword": "legge caregiver familiare",
+   "keyword": "una giornata particolare puntata di oggi",
    "traffico": null
   },
   {
-   "keyword": "uae team emirates xrg",
+   "keyword": "carlo iii",
    "traffico": null
   },
   {
-   "keyword": "roberto fernández jaén",
+   "keyword": "jumanji open world",
    "traffico": null
   },
   {
-   "keyword": "cisl fp funzione pubblica - nazionale",
+   "keyword": "mentana",
    "traffico": null
   },
   {
-   "keyword": "alanyaspor - 1461 trabzon fk",
+   "keyword": "brindisi - ruvo di puglia basket",
    "traffico": null
   },
   {
-   "keyword": "gabriela gattuso",
+   "keyword": "libertas livorno - vl pesaro",
    "traffico": null
   },
   {
-   "keyword": "corriere del veneto",
+   "keyword": "mastantuono",
    "traffico": null
   },
   {
-   "keyword": "al nassr",
+   "keyword": "seconda manche sci oggi",
    "traffico": null
   }
  ],
