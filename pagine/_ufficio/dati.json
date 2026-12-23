@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-23T14:57",
+ "generato": "2026-12-23T15:08",
  "eventi": [
+  {
+   "t": "2026-12-23T15:07",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00040)",
+   "link": "https://www.instagram.com/reel/DhSzh3_zOeC/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-23T14:57",
    "tipo": "analisi",
@@ -287,15 +296,6 @@
    "nome_piano": "Luce di Fede"
   },
   {
-   "t": "2026-12-22T10:02",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00032)",
-   "link": "https://www.instagram.com/reel/DhPr1XMqnZp/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
    "t": "2026-12-22T08:20",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -347,11 +347,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 26
+     "v": 25
     },
     {
      "l": "Reel 7 gg",
-     "v": 152
+     "v": 153
     },
     {
      "l": "Allarmi",
@@ -413,7 +413,7 @@
       "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: Coda per 1.0 giorni",
       "PopDisegno: Coda quasi vuota: 0 video",
-      "Ricciolina: Coda quasi vuota: 1 video",
+      "Ricciolina: Coda quasi vuota: 0 video",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -454,7 +454,7 @@
       "Lanella: 21 video, 3.0 giorni",
       "Luce di Fede: 4 video, 1.0 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
-      "Ricciolina: 1 video, 0.2 giorni"
+      "Ricciolina: 0 video, 0.0 giorni"
      ],
      "link": []
     },
@@ -470,7 +470,7 @@
       "Lanella: 27 reel in 7 giorni",
       "Luce di Fede: 20 reel in 7 giorni",
       "PopDisegno: 67 reel in 7 giorni",
-      "Ricciolina: 38 reel in 7 giorni"
+      "Ricciolina: 39 reel in 7 giorni"
      ],
      "link": []
     }
@@ -822,7 +822,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 26
+     "v": 25
     },
     {
      "l": "Crediti usati",
@@ -1471,10 +1471,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 1 video",
+    "Coda quasi vuota: 0 video",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-23T15:07",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00040)",
+     "link": "https://www.instagram.com/reel/DhSzh3_zOeC/"
+    },
     {
      "t": "2026-12-23T12:53",
      "tipo": "reel",
@@ -1523,31 +1530,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00033)",
      "link": "https://www.instagram.com/reel/DhP_FCFyITo/"
-    },
-    {
-     "t": "2026-12-22T10:02",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00032)",
-     "link": "https://www.instagram.com/reel/DhPr1XMqnZp/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 1
+     "v": 0
     },
     {
      "l": "Giorni",
-     "v": 0.2
+     "v": 0.0
     },
     {
      "l": "Oggi",
-     "v": "2/6"
+     "v": "3/6"
     },
     {
      "l": "7 giorni",
-     "v": 38
+     "v": 39
     }
    ],
    "agenti": [
@@ -1556,8 +1556,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "1 video pronti, 0.2 giorni di copertura",
-      "Prossimo: rc3_09_mentre_ti_prepari"
+      "0 video pronti, 0.0 giorni di copertura"
      ]
     },
     {
@@ -1565,13 +1564,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "38 reel usciti in 7 giorni, 0 turni non andati",
+      "39 reel usciti in 7 giorni, 0 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-23 12:30",
-       "u": "https://www.instagram.com/reel/DhSkH2lJcjo/"
+       "t": "Ultimo reel · 12-23 15:00",
+       "u": "https://www.instagram.com/reel/DhSzh3_zOeC/"
       }
      ]
     },
