@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T07:08",
+ "aggiornato": "2026-12-23T07:58",
  "prodotti": [
   {
    "pagina": "lanella",
@@ -29,7 +29,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 3490,
+   "views_7g": 3597,
    "views_max": 471,
    "prefissi": [
     "ln",
@@ -44,9 +44,9 @@
    "nome_pagina": "Luce di Fede",
    "prodotto": "AMEN",
    "sito": "lucedifede.it",
-   "reel": 18,
+   "reel": 19,
    "metrica": "views",
-   "mediana": 188,
+   "mediana": 169,
    "outlier": 0,
    "migliori": [
     {
@@ -67,7 +67,7 @@
    ],
    "cta": 2,
    "cta_7g": 2,
-   "views_7g": 5232,
+   "views_7g": 5329,
    "views_max": 1237,
    "prefissi": [
     "lfv"
@@ -104,7 +104,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 7895,
+   "views_7g": 7903,
    "views_max": 275,
    "prefissi": [
     "pd",
@@ -143,7 +143,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 4681,
+   "views_7g": 4692,
    "views_max": 175,
    "prefissi": [
     "rc",

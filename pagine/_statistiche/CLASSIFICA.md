@@ -1,4 +1,4 @@
-# Classifica — 23/12/2026 07:10
+# Classifica — 23/12/2026 07:59
 
 ## Soleo — 1 reel online da almeno 48h (su 1)
 Misura: views. Media pagina: 274.0
@@ -20,13 +20,13 @@ Misura: views. Media pagina: 274.0
 |---|---|---|---|
 | cp45_ordinate_di_notte.mp4 | 274 | Dfsgh1CIpAO.m4a | https://www.instagram.com/reel/Dgz82vhzloy/ |
 
-## Lanella — 32 reel online da almeno 48h (su 47)
-Misura: views. Media pagina: 179.2
+## Lanella — 33 reel online da almeno 48h (su 47)
+Misura: views. Media pagina: 181.5
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| PECORA | 32 | 158.5 | 179.2 |
+| PECORA | 33 | 161.0 | 181.5 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
@@ -46,6 +46,7 @@ Misura: views. Media pagina: 179.2
 |---|---|---|---|
 | ln55_senza_impazzire.mp4 | 471 | - | https://www.instagram.com/reel/Dg5XngYwsOM/ |
 | ln51_se_ami_uncinetto_segno.mp4 | 405 | - | https://www.instagram.com/reel/Dgz4sJ7AbPT/ |
+| ln65_negozio_galleria_milano_gia.mp4 | 254 | DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhM5vwIA4PA/ |
 | ln43_odio_gomitolo_rotola.mp4 | 252 | - | https://www.instagram.com/reel/Dgx-cWJBjWz/ |
 | ln58_lo_capisce_al_volo.mp4 | 249 | - | https://www.instagram.com/reel/DgwxDLAquuT/ |
 | ln45_sai_gia_cosa_regalarle.mp4 | 241 | - | https://www.instagram.com/reel/DgvZqW3PLVN/ |
@@ -53,9 +54,8 @@ Misura: views. Media pagina: 179.2
 | lnv14_amante_lana.mp4 | 189 | Df5yhlst2Lx.m4a | https://www.instagram.com/reel/DhKhnPQz6vU/ |
 | ln42_ancora_non_ce_lhai.mp4 | 183 | - | https://www.instagram.com/reel/DguMUiIhPqM/ |
 | ln48_nessuno_meme.mp4 | 183 | - | https://www.instagram.com/reel/Dguu5skSvoG/ |
-| ln57_coccola_serate.mp4 | 180 | - | https://www.instagram.com/reel/DgzWHwSAbZ3/ |
 
-## Luce di Fede — 10 reel online da almeno 48h (su 18)
+## Luce di Fede — 10 reel online da almeno 48h (su 19)
 Misura: views. Media pagina: 358.7
 
 ### Prodotto (almeno 3 reel)

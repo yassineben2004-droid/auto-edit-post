@@ -1,4 +1,4 @@
-# Statistiche reel — 23/12/2026 07:08 (ultimi 14 giorni)
+# Statistiche reel — 23/12/2026 07:58 (ultimi 14 giorni)
 
 
 ## Soleo — 1 reel (parola CTA: quella di ogni caption)
@@ -43,12 +43,12 @@
 | lnv03_non_mi_serve.mp4 | 12-19 13:30 | 144 | 1 | 0 | 0 | 0 | Dgw_3EwuisU.m4a |
 | ln54_reazione_mamma.mp4 | 12-11 18:00 | 138 | 1 | 0 | 0 | 0 | - |
 | lnv19_quale_colore_salotto.mp4 | 12-19 09:00 | 137 | 0 | 0 | 0 | 0 | Df4Hc2Jx6Zz.m4a |
-| lnv16_piu_carina_casa.mp4 | 12-22 09:00 | 136 | 0 | 0 | 0 | 0 | De2HYYvqdNK.m4a |
+| lnv16_piu_carina_casa.mp4 | 12-22 09:00 | 137 | 0 | 0 | 0 | 0 | De2HYYvqdNK.m4a |
 | ln64_dettaglio_ogni_angolo.mp4 | 12-09 18:00 | 134 | 0 | 0 | 0 | 0 | - |
 | lnv15_pensato_a_lei.mp4 | 12-18 21:00 | 131 | 0 | 0 | 0 | 0 | Dfsgh1CIpAO.m4a |
 | ln68_galleria_milano_gia_it.mp4 | 12-22 16:00 | 131 | 0 | 0 | 0 | 0 | DgQnkhVhiD2.m4a |
 | ln50_pov_scartato_regalo.mp4 | 12-12 18:00 | 129 | 0 | 0 | 0 | 0 | - |
-| ln69_stand_duomo_gia_it.mp4 | 12-22 21:00 | 125 | 0 | 0 | 0 | 1 | DgQnkhVhiD2.m4a |
+| ln69_stand_duomo_gia_it.mp4 | 12-22 21:00 | 126 | 0 | 0 | 0 | 1 | DgQnkhVhiD2.m4a |
 | lnv06_non_rincorro.mp4 | 12-22 18:00 | 122 | 1 | 0 | 0 | 0 | Dfm9PhcoZmS.m4a |
 | ln53_tre_motivi.mp4 | 12-10 13:30 | 120 | 1 | 0 | 0 | 0 | - |
 | ln52_ti_serviva_da_sempre.mp4 | 12-12 13:30 | 119 | 0 | 0 | 0 | 0 | - |
@@ -56,10 +56,10 @@
 | lnv08_crea_mano.mp4 | 12-19 18:00 | 119 | 1 | 0 | 0 | 0 | Dfk4LDfzSDr.m4a |
 | lnv11_pov_scarti.mp4 | 12-20 18:00 | 119 | 0 | 0 | 0 | 0 | DfiR3S_PWbU.m4a |
 | lnv07_dettaglio_salotto.mp4 | 12-21 09:00 | 114 | 1 | 0 | 0 | 0 | Dfc14MBxfoy.m4a |
-| lnv09_tagga_gruppo.mp4 | 12-22 13:30 | 83 | 0 | 0 | 0 | 0 | DfpjVkfN_lK.m4a |
-| lnv04_usera_ogni_sera.mp4 | 12-23 07:45 | 0 | 0 | 0 | 0 | 0 | DfcePltxWpz.m4a |
+| lnv04_usera_ogni_sera.mp4 | 12-23 07:45 | 103 | 0 | 0 | 0 | 0 | DfcePltxWpz.m4a |
+| lnv09_tagga_gruppo.mp4 | 12-22 13:30 | 85 | 0 | 0 | 0 | 0 | DfpjVkfN_lK.m4a |
 
-## Luce di Fede — 18 reel (parola CTA: quella di ogni caption)
+## Luce di Fede — 19 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
@@ -67,11 +67,11 @@
 | lfv16_casa_fede_figura.mp4 | 12-19 12:45 | 627 | 40 | 0 | 0 | 0 | DfpjVkfN_lK.m4a |
 | lfv24_manda_chi_regala.mp4 | 12-19 08:15 | 515 | 8 | 0 | 0 | 1 | Df4Hc2Jx6Zz.m4a |
 | lfv03_madre_voleva.mp4 | 12-21 21:00 | 391 | 3 | 2 | 1 | 0 | Dfk4LDfzSDr.m4a |
-| lfv19_dettagli_croce.mp4 | 12-22 08:15 | 298 | 5 | 0 | 0 | 1 | Df5yhlst2Lx.m4a |
+| lfv19_dettagli_croce.mp4 | 12-22 08:15 | 299 | 5 | 0 | 0 | 1 | Df5yhlst2Lx.m4a |
 | lfv04_da1a10_casa.mp4 | 12-18 18:30 | 260 | 7 | 2 | 1 | 0 | - |
 | lfv22_presepe_croce.mp4 | 12-18 21:00 | 239 | 3 | 0 | 0 | 0 | DfsqxFko-Mw.m4a |
 | lfv08_tagga_vorrebbe.mp4 | 12-22 18:30 | 223 | 1 | 0 | 0 | 0 | DfqXdhSoITe.m4a |
-| lfv17_vigilia_luce.mp4 | 12-22 21:00 | 208 | 3 | 0 | 0 | 0 | Dfk4LDfzSDr.m4a |
+| lfv17_vigilia_luce.mp4 | 12-22 21:00 | 211 | 3 | 0 | 0 | 0 | Dfk4LDfzSDr.m4a |
 | lfv14_non_la_toglie.mp4 | 12-20 21:00 | 169 | 0 | 0 | 0 | 2 | Dfm9PhcoZmS.m4a |
 | lfv07_fede_trovato.mp4 | 12-21 18:30 | 167 | 5 | 0 | 0 | 0 | DgQggw2scrh.m4a |
 | lfv21_rosario_sera.mp4 | 12-19 18:30 | 145 | 8 | 0 | 0 | 0 | Dfsgh1CIpAO.m4a |
@@ -81,6 +81,7 @@
 | lfv15_era_per_lei.mp4 | 12-20 08:15 | 124 | 1 | 0 | 0 | 0 | Dfsgh1CIpAO.m4a |
 | lfv11_pov_8dicembre.mp4 | 12-22 12:45 | 118 | 6 | 0 | 0 | 1 | DfiR3S_PWbU.m4a |
 | lfv05_nonna_credente.mp4 | 12-21 12:45 | 113 | 1 | 0 | 0 | 0 | Dfsgh1CIpAO.m4a |
+| lfv13_cresima_comunione.mp4 | 12-23 08:15 | 93 | 1 | 0 | 0 | 0 | Df5yhlst2Lx.m4a |
 
 ## PopDisegno — 64 reel (parola CTA: quella di ogni caption)
 
@@ -119,6 +120,7 @@
 | pdv28_concentrata.mp4 | 12-20 13:00 | 122 | 0 | 0 | 0 | 0 | DgcwugmxyJM_senzavoci.m4 |
 | pdx25.mp4 | 12-17 16:00 | 121 | 0 | 0 | 0 | 0 | DgcwugmxyJM.m4a |
 | pdx06.mp4 | 12-18 14:30 | 121 | 0 | 0 | 0 | 1 | DgVc1TWpjHc.m4a |
+| pdv03_niente_schermi.mp4 | 12-22 16:00 | 121 | 0 | 0 | 0 | 3 | Dgb90LHhBXO.m4a |
 | pdx20.mp4 | 12-17 11:30 | 120 | 0 | 0 | 0 | 0 | Dgb90LHhBXO.m4a |
 | pdx24.mp4 | 12-18 13:00 | 120 | 0 | 0 | 0 | 0 | Dgb90LHhBXO.m4a |
 | pdx07.mp4 | 12-19 14:30 | 120 | 0 | 0 | 0 | 0 | Dgb90LHhBXO.m4a |
@@ -139,7 +141,6 @@
 | pd_c06 | 12-16 22:00 | 113 | 1 | 0 | 0 | 0 | DgcwugmxyJM.m4a |
 | pdx14.mp4 | 12-19 11:30 | 113 | 0 | 0 | 0 | 0 | Dgb90LHhBXO.m4a |
 | pdv07_tagga_mamma.mp4 | 12-22 10:00 | 113 | 0 | 0 | 0 | 0 | Dgb90LHhBXO.m4a |
-| pdv03_niente_schermi.mp4 | 12-22 16:00 | 113 | 0 | 0 | 0 | 3 | Dgb90LHhBXO.m4a |
 | pdv15_cameretta_lab.mp4 | 12-22 22:00 | 113 | 0 | 0 | 0 | 0 | Dgb90LHhBXO.m4a |
 | pdv10_capito_ruba.mp4 | 12-20 17:30 | 110 | 0 | 0 | 0 | 0 | DgVc1TWpjHc.m4a |
 | pdv19_classe_intera.mp4 | 12-21 17:30 | 110 | 0 | 0 | 0 | 0 | Dgb90LHhBXO.m4a |
@@ -184,10 +185,10 @@
 | rc3_13_idea_regalo_spopola.mp4 | 12-22 09:30 | 125 | 0 | 0 | 0 | 0 | Dgw_3EwuisU.m4a |
 | ricciolina-00013.mp4 | 12-19 09:30 | 123 | 0 | 0 | 0 | 0 | DfN_bzwinf5.m4a |
 | ricciolina-00014.mp4 | 12-19 12:30 | 123 | 0 | 0 | 0 | 0 | DfdTxVtAxLK.m4a |
+| rc3_15_la_vogliono_tutte.mp4 | 12-22 20:30 | 122 | 0 | 0 | 0 | 0 | Dfs2ZdTMnGw.m4a |
 | ricciolina-00003.mp4 | 12-17 15:00 | 121 | 0 | 0 | 0 | 0 | DfVk91wsXyg.m4a |
-| rc3_15_la_vogliono_tutte.mp4 | 12-22 20:30 | 121 | 0 | 0 | 0 | 0 | Dfs2ZdTMnGw.m4a |
 | rc3_16_pensiero_giusto.mp4 | 12-22 15:00 | 114 | 0 | 0 | 0 | 0 | DfxfzLtKSwL.m4a |
 | ricciolina-00016.mp4 | 12-19 18:00 | 111 | 0 | 0 | 0 | 0 | De2HYYvqdNK.m4a |
 | rc3_06_sotto_albero.mp4 | 12-21 20:30 | 77 | 0 | 0 | 0 | 0 | DetkbnLv9bW.m4a |
 | rc3_12_zero_mani.mp4 | 12-21 22:00 | 49 | 0 | 0 | 0 | 0 | Dfn9wfYR-6A.m4a |
-| rc3_11_mi_preparo.mp4 | 12-22 18:00 | 13 | 0 | 0 | 0 | 0 | tt_7256508873501183278_c |
+| rc3_11_mi_preparo.mp4 | 12-22 18:00 | 23 | 0 | 0 | 0 | 0 | tt_7256508873501183278_c |
