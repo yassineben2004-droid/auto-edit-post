@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-23T18:08",
+ "generato": "2026-12-23T19:08",
  "eventi": [
+  {
+   "t": "2026-12-23T19:07",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lucedifede-00121)",
+   "link": "https://www.instagram.com/reel/DhTO62tB6Om/",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-23T18:06",
    "tipo": "reel",
@@ -312,15 +321,6 @@
    "link": "https://www.instagram.com/reel/DhOTVQYzx2_/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-21T18:37",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00113)",
-   "link": "https://www.instagram.com/reel/DhOB939gPme/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   }
  ],
  "piani": [
@@ -335,7 +335,7 @@
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Lanella: 🪦 Verso il kill: Pecora",
-    "Luce di Fede: Coda per 1.0 giorni",
+    "Luce di Fede: Coda quasi vuota: 3 video",
     "Luce di Fede: 🪦 Verso il kill: Amen",
     "PopDisegno: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna"
@@ -347,7 +347,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 23
+     "v": 22
     },
     {
      "l": "Reel 7 gg",
@@ -411,7 +411,7 @@
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: 🪦 Verso il kill: Pecora",
-      "Luce di Fede: Coda per 1.0 giorni",
+      "Luce di Fede: Coda quasi vuota: 3 video",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Ricciolina: Coda quasi vuota: 0 video",
       "Customer care: tutto ok"
@@ -452,7 +452,7 @@
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 19 video, 2.7 giorni",
-      "Luce di Fede: 4 video, 1.0 giorni",
+      "Luce di Fede: 3 video, 0.8 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
      ],
@@ -468,8 +468,8 @@
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 29 reel in 7 giorni",
-      "Luce di Fede: 20 reel in 7 giorni",
-      "PopDisegno: 65 reel in 7 giorni",
+      "Luce di Fede: 21 reel in 7 giorni",
+      "PopDisegno: 64 reel in 7 giorni",
       "Ricciolina: 39 reel in 7 giorni"
      ],
      "link": []
@@ -822,7 +822,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 23
+     "v": 22
     },
     {
      "l": "Crediti usati",
@@ -1210,12 +1210,19 @@
    "tipo": "store",
    "nome": "Luce di Fede",
    "sottotitolo": "lucedifede.it",
-   "stato": "giallo",
+   "stato": "rosso",
    "allarmi": [
-    "Coda per 1.0 giorni",
+    "Coda quasi vuota: 3 video",
     "🪦 Verso il kill: Amen"
    ],
    "eventi": [
+    {
+     "t": "2026-12-23T19:07",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lucedifede-00121)",
+     "link": "https://www.instagram.com/reel/DhTO62tB6Om/"
+    },
     {
      "t": "2026-12-23T12:52",
      "tipo": "reel",
@@ -1264,41 +1271,34 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00114)",
      "link": "https://www.instagram.com/reel/DhOTVQYzx2_/"
-    },
-    {
-     "t": "2026-12-21T18:37",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lucedifede-00113)",
-     "link": "https://www.instagram.com/reel/DhOB939gPme/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Giorni",
-     "v": 1.0
+     "v": 0.8
     },
     {
      "l": "Oggi",
-     "v": "2/4"
+     "v": "3/4"
     },
     {
      "l": "7 giorni",
-     "v": 20
+     "v": 21
     }
    ],
    "agenti": [
     {
      "nome": "Contenuti",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "4 video pronti, 1.0 giorni di copertura",
-      "Prossimo: lfv09_sei_scene"
+      "3 video pronti, 0.8 giorni di copertura",
+      "Prossimo: lfv20_spento_altre"
      ]
     },
     {
@@ -1306,13 +1306,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 reel usciti in 7 giorni, 8 turni non andati",
+      "21 reel usciti in 7 giorni, 7 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-23 12:45",
-       "u": "https://www.instagram.com/reel/DhSkEYdpwuS/"
+       "t": "Ultimo reel · 12-23 18:30",
+       "u": "https://www.instagram.com/reel/DhTO62tB6Om/"
       }
      ]
     },
@@ -1418,7 +1418,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 65
+     "v": 64
     }
    ],
    "agenti": [
@@ -1435,7 +1435,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "65 reel usciti in 7 giorni, 5 turni non andati",
+      "64 reel usciti in 7 giorni, 6 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
