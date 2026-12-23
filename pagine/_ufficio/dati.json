@@ -1,6 +1,48 @@
 {
- "generato": "2026-12-23T00:08",
+ "generato": "2026-12-23T08:11",
  "eventi": [
+  {
+   "t": "2026-12-23T08:10",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 106: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-23T08:08",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 1 video sopra la media, 10 profili non letti"
+  },
+  {
+   "t": "2026-12-23T08:06",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00079)",
+   "link": "https://www.instagram.com/reel/DhSDX-ZB5w8/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-23T07:08",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 8 prodotti: 4 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-23T07:08",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
+  },
   {
    "t": "2026-12-22T22:08",
    "tipo": "reel",
@@ -18,15 +60,6 @@
    "link": "https://www.instagram.com/reel/DhQ-v-KsMdh/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-22T21:19",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 105: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-22T21:18",
@@ -236,30 +269,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-22T08:07",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 8 prodotti: 4 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-22T08:07",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 2 video sopra la media, 10 profili non letti"
-  },
-  {
-   "t": "2026-12-22T07:54",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
    "t": "2026-12-21T22:07",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -276,15 +285,6 @@
    "link": "https://www.instagram.com/reel/DhOTVQYzx2_/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-21T21:08",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00087)",
-   "link": "https://www.instagram.com/reel/DhOTRIITdXw/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
   },
   {
    "t": "2026-12-21T20:31",
@@ -347,11 +347,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 29
+     "v": 37
     },
     {
      "l": "Reel 7 gg",
-     "v": 141
+     "v": 142
     },
     {
      "l": "Allarmi",
@@ -451,7 +451,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 16 video, 2.3 giorni",
+      "Lanella: 24 video, 3.4 giorni",
       "Luce di Fede: 6 video, 1.5 giorni",
       "PopDisegno: 4 video, 0.4 giorni",
       "Ricciolina: 3 video, 0.5 giorni"
@@ -467,7 +467,7 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 23 reel in 7 giorni",
+      "Lanella: 24 reel in 7 giorni",
       "Luce di Fede: 18 reel in 7 giorni",
       "PopDisegno: 64 reel in 7 giorni",
       "Ricciolina: 36 reel in 7 giorni"
@@ -477,7 +477,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-22T07:54",
+     "t": "2026-12-23T07:08",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -630,7 +630,7 @@
     },
     {
      "l": "Trend",
-     "v": 4
+     "v": 0
     },
     {
      "l": "Errori",
@@ -654,9 +654,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -676,10 +676,7 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · +66% · nicchia",
-      "#couplegoalsc · +66% · nicchia",
-      "#trendingv · +66% · nicchia",
-      "#cozysharkfyp · +66% · nicchia"
+      "Servono almeno 2 giorni di dati per vedere la crescita"
      ],
      "link": []
     },
@@ -699,16 +696,11 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "ciabattepazze: @alldaylegs.co ×4.0",
-      "donidinatale: @merrylux.shop ×3.4"
+      "donidinatale: @merrylux.shop ×3.6"
      ],
      "link": [
       {
-       "t": "@alldaylegs.co ×4.0",
-       "u": "https://www.instagram.com/reel/Dg9zfFbTVBd/"
-      },
-      {
-       "t": "@merrylux.shop ×3.4",
+       "t": "@merrylux.shop ×3.6",
        "u": "https://www.instagram.com/reel/DhBHoC6N7A4/"
       }
      ]
@@ -726,24 +718,24 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-22T21:19",
+     "t": "2026-12-23T08:10",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 105: 75 video letti, 0 caldi",
+     "testo": "Radar giro 106: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-22T08:07",
+     "t": "2026-12-23T08:08",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Giro dello scout: 2 video sopra la media, 10 profili non letti"
+     "testo": "Giro dello scout: 1 video sopra la media, 10 profili non letti"
     },
     {
-     "t": "2026-12-22T07:54",
+     "t": "2026-12-23T07:08",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -786,10 +778,10 @@
      "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
      "stato": "giallo",
      "righe": [
-      "🪦 Lanella · Pecora · 41 reel",
-      "🪦 Luce di Fede · Amen · 19 reel",
-      "🪦 PopDisegno · Disegna · 59 reel",
-      "🪦 Ricciolina · Ricci · 30 reel",
+      "🪦 Lanella · Pecora · 47 reel",
+      "🪦 Luce di Fede · Amen · 18 reel",
+      "🪦 PopDisegno · Disegna · 64 reel",
+      "🪦 Ricciolina · Ricci · 36 reel",
       "🧪 Soleo · Ciabatte · 1 reel",
       "🧪 Doni di Natale · Babbo · 5 reel",
       "🧪 Insegnia · 12_ · 1 reel",
@@ -803,7 +795,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-22 08:07",
+      "Aggiornate 2026-12-23 07:08",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -811,7 +803,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-22T08:07",
+     "t": "2026-12-23T07:08",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
@@ -830,7 +822,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 29
+     "v": 37
     },
     {
      "l": "Crediti usati",
@@ -1007,14 +999,9 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "@alldaylegs.co ×4.0"
+      "1 profili non leggibili (@plushwalk: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAut…)"
      ],
-     "link": [
-      {
-       "t": "@alldaylegs.co ×4.0",
-       "u": "https://www.instagram.com/reel/Dg9zfFbTVBd/"
-      }
-     ]
+     "link": []
     }
    ]
   },
@@ -1078,11 +1065,11 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "@merrylux.shop ×3.4"
+      "@merrylux.shop ×3.6"
      ],
      "link": [
       {
-       "t": "@merrylux.shop ×3.4",
+       "t": "@merrylux.shop ×3.6",
        "u": "https://www.instagram.com/reel/DhBHoC6N7A4/"
       }
      ]
@@ -1099,6 +1086,13 @@
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
+    {
+     "t": "2026-12-23T08:06",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00079)",
+     "link": "https://www.instagram.com/reel/DhSDX-ZB5w8/"
+    },
     {
      "t": "2026-12-22T21:16",
      "tipo": "reel",
@@ -1147,31 +1141,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00095)",
      "link": "https://www.instagram.com/reel/DhPekujgDRF/"
-    },
-    {
-     "t": "2026-12-21T21:08",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00087)",
-     "link": "https://www.instagram.com/reel/DhOTRIITdXw/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 16
+     "v": 24
     },
     {
      "l": "Giorni",
-     "v": 2.3
+     "v": 3.4
     },
     {
      "l": "Oggi",
-     "v": "0/7"
+     "v": "1/7"
     },
     {
      "l": "7 giorni",
-     "v": 23
+     "v": 24
     }
    ],
    "agenti": [
@@ -1180,8 +1167,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 video pronti, 2.3 giorni di copertura",
-      "Prossimo: lnv04_usera_ogni_sera"
+      "24 video pronti, 3.4 giorni di copertura",
+      "Prossimo: ln83_napoli_trovi_di_tutto_folla"
      ]
     },
     {
@@ -1189,13 +1176,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "23 reel usciti in 7 giorni, 17 turni non andati",
+      "24 reel usciti in 7 giorni, 17 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-22 21:00",
-       "u": "https://www.instagram.com/reel/DhQ44y1N12B/"
+       "t": "Ultimo reel · 12-23 07:45",
+       "u": "https://www.instagram.com/reel/DhSDX-ZB5w8/"
       }
      ]
     },
@@ -1204,7 +1191,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Pecora: Kill · 41 reel, 0 outlier, 0 commenti-parola"
+      "Pecora: Kill · 47 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {
@@ -1334,7 +1321,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Amen: Kill · 19 reel, 0 outlier, 1 commenti-parola"
+      "Amen: Kill · 18 reel, 0 outlier, 2 commenti-parola"
      ]
     },
     {
@@ -1464,7 +1451,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Disegna: Kill · 59 reel, 0 outlier, 1 commenti-parola"
+      "Disegna: Kill · 64 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {
@@ -1594,7 +1581,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Ricci: Kill · 30 reel, 0 outlier, 0 commenti-parola"
+      "Ricci: Kill · 36 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {

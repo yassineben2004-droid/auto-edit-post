@@ -1,4 +1,4 @@
-# Scout virale — 22/12/2026 08:07
+# Scout virale — 23/12/2026 08:08
 Post video degli ultimi 7 giorni che rendono molto più del solito per quel profilo (x = quante volte la mediana: like + 3 × commenti su Instagram, views su TikTok). Per farne varianti: dì a Claude «approva N».
 
 ## pijamamania
@@ -12,7 +12,7 @@ Profili non letti:
 ## donidinatale
 | N | profilo | x | like | commenti | data | caption | link |
 |---|---|---|---|---|---|---|---|
-| 1 | @merrylux.shop | 3.4 | 135 | 10 | 16/12 | Comment “Santa” if you want one❄️ #christmas #xmasdecor #xmaslights | https://www.instagram.com/reel/DhBHoC6N7A4/ |
+| 1 | @merrylux.shop | 3.6 | 138 | 12 | 16/12 | Comment “Santa” if you want one❄️ #christmas #xmasdecor #xmaslights | https://www.instagram.com/reel/DhBHoC6N7A4/ |
 
 Profili non letti:
 - @hohoveil: HTTP 400: {"message": "Invalid user id", "code": 110, "type": "OAuthException", "error_subcode": 2207013, "is_transient": false, "error_user_msg": "Im
@@ -20,9 +20,7 @@ Profili non letti:
 - @eternafee: HTTP 400: {"message": "Invalid user id", "code": 110, "type": "OAuthException", "error_subcode": 2207013, "is_transient": false, "error_user_msg": "Im
 
 ## ciabattepazze
-| N | profilo | x | like | commenti | data | caption | link |
-|---|---|---|---|---|---|---|---|
-| 2 | @alldaylegs.co | 4.0 | 115 | 11 | 15/12 | Snow piling up on a Chicago street outside, a full rail inside, and the grill cook hasn’t  | https://www.instagram.com/reel/Dg9zfFbTVBd/ |
+Niente sopra la media questa settimana.
 
 Profili non letti:
 - @plushwalk: HTTP 400: {"message": "Invalid user id", "code": 110, "type": "OAuthException", "error_subcode": 2207013, "is_transient": false, "error_user_msg": "Im

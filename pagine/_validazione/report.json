@@ -1,20 +1,20 @@
 {
- "aggiornato": "2026-12-22T08:07",
+ "aggiornato": "2026-12-23T07:08",
  "prodotti": [
   {
    "pagina": "lanella",
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 41,
+   "reel": 47,
    "metrica": "views",
-   "mediana": 156,
+   "mediana": 155,
    "outlier": 0,
    "migliori": [
     {
      "reel": "ln55_senza_impazzire.mp4",
      "link": "https://www.instagram.com/reel/Dg5XngYwsOM/",
-     "valore": 470
+     "valore": 471
     },
     {
      "reel": "ln51_se_ami_uncinetto_segno.mp4",
@@ -24,13 +24,13 @@
     {
      "reel": "ln65_negozio_galleria_milano_gia.mp4",
      "link": "https://www.instagram.com/reel/DhM5vwIA4PA/",
-     "valore": 253
+     "valore": 254
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 2742,
-   "views_max": 470,
+   "views_7g": 3490,
+   "views_max": 471,
    "prefissi": [
     "ln",
     "lnv"
@@ -44,38 +44,36 @@
    "nome_pagina": "Luce di Fede",
    "prodotto": "AMEN",
    "sito": "lucedifede.it",
-   "reel": 19,
+   "reel": 18,
    "metrica": "views",
-   "mediana": 239,
+   "mediana": 188,
    "outlier": 0,
    "migliori": [
     {
      "reel": "lfv23_resta_sempre.mp4",
      "link": "https://www.instagram.com/reel/DhK1IolO5FG/",
-     "valore": 1233
+     "valore": 1237
     },
     {
-     "reel": "lfk05_regalo.mp4",
-     "link": "https://www.instagram.com/reel/Dgsm1BniVwI/",
-     "valore": 1124
+     "reel": "lfv16_casa_fede_figura.mp4",
+     "link": "https://www.instagram.com/reel/DhIQq_wglO9/",
+     "valore": 627
     },
     {
-     "reel": "lfx29_sera_natale_solo.mp4",
-     "link": "https://www.instagram.com/reel/DgrdizKMTOl/",
-     "valore": 957
+     "reel": "lfv24_manda_chi_regala.mp4",
+     "link": "https://www.instagram.com/reel/DhHxtAwzxs2/",
+     "valore": 515
     }
    ],
-   "cta": 1,
-   "cta_7g": 1,
-   "views_7g": 4484,
-   "views_max": 1233,
+   "cta": 2,
+   "cta_7g": 2,
+   "views_7g": 5232,
+   "views_max": 1237,
    "prefissi": [
-    "lfk",
-    "lfv",
-    "lfx"
+    "lfv"
    ],
    "verdetto": "kill",
-   "giorni_test": 13,
+   "giorni_test": 4,
    "mancano_al_kill": 0
   },
   {
@@ -83,7 +81,7 @@
    "nome_pagina": "PopDisegno",
    "prodotto": "DISEGNA",
    "sito": "popdisegno.art",
-   "reel": 59,
+   "reel": 64,
    "metrica": "views",
    "mediana": 121,
    "outlier": 0,
@@ -104,9 +102,9 @@
      "valore": 165
     }
    ],
-   "cta": 1,
+   "cta": 0,
    "cta_7g": 0,
-   "views_7g": 6790,
+   "views_7g": 7895,
    "views_max": 275,
    "prefissi": [
     "pd",
@@ -114,7 +112,7 @@
     "pdx"
    ],
    "verdetto": "kill",
-   "giorni_test": 13,
+   "giorni_test": 6,
    "mancano_al_kill": 0
   },
   {
@@ -122,37 +120,37 @@
    "nome_pagina": "Ricciolina",
    "prodotto": "RICCI",
    "sito": "ricciolina.store",
-   "reel": 30,
+   "reel": 36,
    "metrica": "views",
-   "mediana": 135,
+   "mediana": 133,
    "outlier": 0,
    "migliori": [
     {
      "reel": "ricciolina-00008.mp4",
      "link": "https://www.instagram.com/reel/DhFrlzSB_xR/",
-     "valore": 174
+     "valore": 175
+    },
+    {
+     "reel": "rc3_19_metti_collega_prepara.mp4",
+     "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/",
+     "valore": 168
     },
     {
      "reel": "rc3_04_senza_sbattimento.mp4",
      "link": "https://www.instagram.com/reel/DhLufR0OvgQ/",
-     "valore": 162
-    },
-    {
-     "reel": "ricciolina-00007.mp4",
-     "link": "https://www.instagram.com/reel/DhFX3z0tx8p/",
-     "valore": 159
+     "valore": 163
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 3942,
-   "views_max": 174,
+   "views_7g": 4681,
+   "views_max": 175,
    "prefissi": [
     "rc",
     "ricciolina"
    ],
    "verdetto": "kill",
-   "giorni_test": 4,
+   "giorni_test": 5,
    "mancano_al_kill": 0
   },
   {
@@ -179,7 +177,7 @@
     "cp"
    ],
    "verdetto": "continua",
-   "giorni_test": 10,
+   "giorni_test": 11,
    "mancano_al_kill": 14
   },
   {
@@ -216,7 +214,7 @@
     "ribz"
    ],
    "verdetto": "continua",
-   "giorni_test": 14,
+   "giorni_test": 15,
    "mancano_al_kill": 10
   },
   {
@@ -243,7 +241,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 30,
+   "giorni_test": 31,
    "mancano_al_kill": 14
   },
   {

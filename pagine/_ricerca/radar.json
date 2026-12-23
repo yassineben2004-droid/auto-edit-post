@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-22T20:19+00:00",
- "giro": 105,
+ "aggiornato": "2026-12-23T07:10+00:00",
+ "giro": 106,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,75 +18,46 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 671,
-   "ieri": 405,
-   "crescita": 66,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 671,
-   "ieri": 405,
-   "crescita": 66,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 671,
-   "ieri": 405,
-   "crescita": 66,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 671,
-   "ieri": 405,
-   "crescita": 66,
-   "tipo": "nicchia"
-  }
- ],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "mediaset infinity",
+   "keyword": "idroelettrico",
    "traffico": null
   },
   {
-   "keyword": "lampedusa",
+   "keyword": "xqc",
    "traffico": null
   },
   {
-   "keyword": "floriani mussolini",
+   "keyword": "guido castelli",
    "traffico": null
   },
   {
-   "keyword": "sporting - estoril praia",
+   "keyword": "pierluigi diaco",
    "traffico": null
   },
   {
-   "keyword": "raffaele sollecito",
+   "keyword": "decreto milleproroghe",
    "traffico": null
   },
   {
-   "keyword": "anna trocker",
+   "keyword": "tomaso montanari",
    "traffico": null
   },
   {
-   "keyword": "mandragora",
+   "keyword": "curva fiesole",
    "traffico": null
   },
   {
-   "keyword": "oliver provstgaard",
+   "keyword": "legge",
    "traffico": null
   },
   {
-   "keyword": "mediaset",
+   "keyword": "open",
    "traffico": null
   },
   {
-   "keyword": "lulic",
+   "keyword": "arena",
    "traffico": null
   }
  ],
