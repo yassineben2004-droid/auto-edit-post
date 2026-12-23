@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-23T15:08",
+ "generato": "2026-12-23T16:07",
  "eventi": [
+  {
+   "t": "2026-12-23T16:06",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00080)",
+   "link": "https://www.instagram.com/reel/DhS6RI5Bqho/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2026-12-23T15:07",
    "tipo": "reel",
@@ -269,15 +278,6 @@
    "nome_piano": "Ricciolina"
   },
   {
-   "t": "2026-12-22T14:40",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00077)",
-   "link": "https://www.instagram.com/reel/DhQLm3FBFMQ/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-22T12:51",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -347,7 +347,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 25
+     "v": 24
     },
     {
      "l": "Reel 7 gg",
@@ -451,7 +451,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 21 video, 3.0 giorni",
+      "Lanella: 20 video, 2.9 giorni",
       "Luce di Fede: 4 video, 1.0 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -467,9 +467,9 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 27 reel in 7 giorni",
+      "Lanella: 28 reel in 7 giorni",
       "Luce di Fede: 20 reel in 7 giorni",
-      "PopDisegno: 67 reel in 7 giorni",
+      "PopDisegno: 66 reel in 7 giorni",
       "Ricciolina: 39 reel in 7 giorni"
      ],
      "link": []
@@ -822,7 +822,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 25
+     "v": 24
     },
     {
      "l": "Crediti usati",
@@ -1087,6 +1087,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-23T16:06",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00080)",
+     "link": "https://www.instagram.com/reel/DhS6RI5Bqho/"
+    },
+    {
      "t": "2026-12-23T14:17",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1134,31 +1141,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00089)",
      "link": "https://www.instagram.com/reel/DhQVvjTKA5e/"
-    },
-    {
-     "t": "2026-12-22T14:40",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00077)",
-     "link": "https://www.instagram.com/reel/DhQLm3FBFMQ/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 21
+     "v": 20
     },
     {
      "l": "Giorni",
-     "v": 3.0
+     "v": 2.9
     },
     {
      "l": "Oggi",
-     "v": "4/7"
+     "v": "5/7"
     },
     {
      "l": "7 giorni",
-     "v": 27
+     "v": 28
     }
    ],
    "agenti": [
@@ -1167,8 +1167,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "21 video pronti, 3.0 giorni di copertura",
-      "Prossimo: lnv10_postazione_ordine"
+      "20 video pronti, 2.9 giorni di copertura",
+      "Prossimo: ln85_galleria_milano_livia_it_folla"
      ]
     },
     {
@@ -1176,13 +1176,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "27 reel usciti in 7 giorni, 15 turni non andati",
+      "28 reel usciti in 7 giorni, 15 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-23 13:30",
-       "u": "https://www.instagram.com/reel/DhStxmrhTYJ/"
+       "t": "Ultimo reel · 12-23 16:00",
+       "u": "https://www.instagram.com/reel/DhS6RI5Bqho/"
       }
      ]
     },
@@ -1418,7 +1418,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 67
+     "v": 66
     }
    ],
    "agenti": [
@@ -1435,7 +1435,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "67 reel usciti in 7 giorni, 3 turni non andati",
+      "66 reel usciti in 7 giorni, 4 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
