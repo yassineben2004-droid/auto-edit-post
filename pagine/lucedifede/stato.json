@@ -1470,6 +1470,10 @@
       "audio_id": null,
       "audio_file": "Df4Hc2Jx6Zz.m4a",
       "ora": "2026-12-23T21:09+01:00"
+    },
+    "2026-12-24 08:15": {
+      "esito": "mancato",
+      "motivo": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\""
     }
   },
   "usati": [
