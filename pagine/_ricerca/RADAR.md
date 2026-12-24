@@ -1,4 +1,4 @@
-# Radar prodotti — giro 112, 24/12 10:08 UTC
+# Radar prodotti — giro 113, 24/12 13:26 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| sprint e sport | — |
-| yahoo down | — |
-| glicemia | — |
-| essilorluxottica | — |
-| rivalutazione | — |
-| sci oggi in tv | — |
-| doncic | — |
-| simakan | — |
-| canada | — |
-| bernard bosquier | — |
+| india vs sri lanka | — |
+| programmi tv oggi | — |
+| alex sandro | — |
+| emanuele rao | — |
+| jannik sinner | — |
+| mika | — |
+| pesce | — |
+| curtis jones | — |
+| tempo | — |
+| animale | — |

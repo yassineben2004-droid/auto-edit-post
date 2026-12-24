@@ -1,15 +1,15 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 24/12/2026 13:17
+Aggiornato: 24/12/2026 14:26
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | gio 18:30 | 12-24 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | gio 14:00 | 12-24 12:45 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | gio 14:00 | 12-24 12:45 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | gio 15:30 | 12-24 14:00 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | gio 15:30 | 12-24 14:00 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | gio 15:30 | 12-23 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 15 | 2.1 gg | gio 13:30 | 12-24 11:30 ✅ | 33 pubblicati, 12 saltati |
+| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 14 | 2.0 gg | gio 16:00 | 12-24 13:30 ✅ | 34 pubblicati, 11 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 2 | 0.5 gg | gio 18:30 | 12-24 08:15 ⚠ mancato | 22 pubblicati, 5 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | gio 14:30 | 12-24 13:00 ⚠ coda_vuota | 58 pubblicati, 12 saltati |
@@ -22,13 +22,14 @@ Aggiornato: 24/12/2026 13:17
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (2 video ≈ 0.5 giorni)
-- **Luce di Fede** turno 2026-12-24 12:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "ASE
+- **Luce di Fede** turno 2026-12-24 12:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AGB
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Ricciolina**: coda quasi finita (0 video ≈ 0.0 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-24 13:30 | Lanella | inserito: DeuSp1UAWbb.m4a | https://www.instagram.com/reel/DhVTfpXqspV/ |
 | 2026-12-24 11:30 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhVAQJnhXel/ |
 | 2026-12-24 09:00 | Lanella | inserito: DgQnkhVhiD2_folla.m4a | https://www.instagram.com/reel/DhU0yMOAlQL/ |
 | 2026-12-24 07:45 | Lanella | inserito: DelynysP4YQ.m4a | https://www.instagram.com/reel/DhUoCRDugeS/ |
@@ -48,4 +49,3 @@ Aggiornato: 24/12/2026 13:17
 | 2026-12-23 09:30 | Ricciolina | inserito: tt_7324039866268912902_mitski.m4a | https://www.instagram.com/reel/DhSQIckTXJ_/ · FB: https://www.facebook.com/reel/1491190199025112 |
 | 2026-12-23 09:00 | Lanella | inserito: DgQnkhVhiD2_folla.m4a | https://www.instagram.com/reel/DhSP91ezXzg/ |
 | 2026-12-23 08:30 | PopDisegno | inserito: DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhSQBqgz-Ef/ · FB: https://www.facebook.com/reel/1931045174922810 |
-| 2026-12-23 08:15 | Luce di Fede | inserito: Df5yhlst2Lx.m4a | https://www.instagram.com/reel/DhSE7QQAfKL/ |
