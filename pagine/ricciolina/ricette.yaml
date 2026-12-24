@@ -125,3 +125,25 @@ reel:
     cta: "Commenta RICCI e te la mando"
     pezzi:
       - reel_DgQggw2scrh 6.6 12.5
+
+  # --- Reel AI nostri (Higgsfield, 23/12/2026) — nessuna parte da coprire, audio scelto sul drop ---
+  - nome: rc4_01_mercato_caffe
+    testo: "Quando al mercato trovi QUESTA 😱"
+    posizione: 0.62
+    cta: "Commenta \"RICCI\" per ordinarla subito!"
+    cta_posizione: 0.62
+    cta_secondi: 3.0
+    stile: tiktok
+    audio: "De2eB4GxCRg.m4a"      # drop a 9.7s = reveal. In coda c'è anche la voce dell'hook sopra la musica
+    pezzi:
+      - ai_mercato_caffe 0 12.7
+  - nome: rc4_02_pov_sera
+    testo: "POV: a tua figlia non va di asciugarsi i capelli la sera"
+    posizione: 0.62
+    cta: "Commenta \"RICCI\" per ordinarla subito!"
+    cta_posizione: 0.62
+    cta_secondi: 2.5
+    stile: tiktok
+    audio: "Dfc14MBxfoy.m4a"      # drop a 6.3s = cuffia in testa
+    pezzi:
+      - ai_pov_sera 0 10.9
