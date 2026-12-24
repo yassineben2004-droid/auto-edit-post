@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-24T10:50",
+ "generato": "2026-12-24T11:09",
  "eventi": [
+  {
+   "t": "2026-12-24T11:08",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 112: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-24T09:57",
    "tipo": "reel",
@@ -17,15 +26,6 @@
    "testo": "Turno 08:15 non uscito: permesso Meta mancante",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-24T08:08",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 111: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-24T08:06",
@@ -670,9 +670,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mycozysharkblanket: 25 video",
       "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -729,12 +729,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-24T08:08",
+     "t": "2026-12-24T11:08",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 111: 75 video letti, 0 caldi",
+     "testo": "Radar giro 112: 75 video letti, 0 caldi",
      "link": null
     },
     {
