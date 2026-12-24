@@ -1,4 +1,4 @@
-# Radar prodotti — giro 114, 24/12 16:54 UTC
+# Radar prodotti — giro 115, 24/12 20:15 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| cessalto | — |
-| naufragio | — |
-| denaro | — |
-| trabzonspor - sebat gençlikspor | — |
-| fuga di gas | — |
-| luna 24 dicembre 2026 | — |
-| giulia de lellis | — |
-| maxton hall finale | — |
-| simon oroscopo | — |
-| ondata di freddo | — |
+| bentornati al sud | — |
+| benvenuti al sud | — |
+| hbo | — |
+| wetter morgen | — |
+| jumanji open world | — |
+| masterchef stasera | — |
+| pizzaballa | — |
+| coronavirus | — |
+| mamma ho riperso l'aereo | — |
+| jasmine paolini | — |

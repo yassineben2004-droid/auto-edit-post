@@ -1478,6 +1478,10 @@
     "2026-12-24 12:45": {
       "esito": "mancato",
       "motivo": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\""
+    },
+    "2026-12-24 18:30": {
+      "esito": "mancato",
+      "motivo": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\""
     }
   },
   "usati": [
@@ -1657,6 +1661,14 @@
         "quando": "2026-12-24T19:44+01:00",
         "video": "lucedifede-00123",
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ApbSjjVeixfwmeudkGf12ht\"}",
+        "temporaneo": true
+      }
+    ],
+    "2026-12-24 21:00": [
+      {
+        "quando": "2026-12-24T21:13+01:00",
+        "video": "lucedifede-00123",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"ADvlb4xr3UrqjjGclJJxL-J\"}",
         "temporaneo": true
       }
     ]
