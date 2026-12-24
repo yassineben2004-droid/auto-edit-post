@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-24T08:10",
+ "generato": "2026-12-24T08:18",
  "eventi": [
+  {
+   "t": "2026-12-24T08:17",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 08:15 non uscito: permesso Meta mancante",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-24T08:08",
    "tipo": "analisi",
@@ -335,10 +343,10 @@
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Lanella: 🪦 Verso il kill: Pecora",
+    "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
     "Luce di Fede: Coda quasi vuota: 2 video",
     "PopDisegno: Coda quasi vuota: 0 video",
-    "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda quasi vuota: 0 video"
+    "PopDisegno: 🪦 Verso il kill: Disegna"
    ],
    "kpi": [
     {
@@ -355,7 +363,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 9
+     "v": 10
     }
    ],
    "agenti": [
@@ -411,7 +419,7 @@
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: 🪦 Verso il kill: Pecora",
-      "Luce di Fede: Coda quasi vuota: 2 video",
+      "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Ricciolina: Coda quasi vuota: 0 video",
       "Customer care: tutto ok"
@@ -476,6 +484,14 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-24T08:17",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:15 non uscito: permesso Meta mancante",
+     "piano": "lucedifede",
+     "nome_piano": "Luce di Fede"
+    },
     {
      "t": "2026-12-24T07:07",
      "tipo": "errore",
@@ -1202,9 +1218,16 @@
    "sottotitolo": "lucedifede.it",
    "stato": "rosso",
    "allarmi": [
+    "Pubblicazione bloccata: permesso Meta mancante",
     "Coda quasi vuota: 2 video"
    ],
    "eventi": [
+    {
+     "t": "2026-12-24T08:17",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 08:15 non uscito: permesso Meta mancante"
+    },
     {
      "t": "2026-12-23T21:09",
      "tipo": "reel",
@@ -1293,10 +1316,11 @@
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "22 reel usciti in 7 giorni, 6 turni non andati",
-      "4 turni al giorno"
+      "22 reel usciti in 7 giorni, 5 turni non andati",
+      "4 turni al giorno",
+      "Ultimo errore: permesso Meta mancante"
      ],
      "link": [
       {

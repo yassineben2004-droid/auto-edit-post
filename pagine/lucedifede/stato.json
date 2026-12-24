@@ -1597,7 +1597,16 @@
     "lucedifede-00122"
   ],
   "scartati": {},
-  "errori": {},
+  "errori": {
+    "2026-12-24 08:15": [
+      {
+        "quando": "2026-12-24T08:17+01:00",
+        "video": "lucedifede-00123",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AIDwYjOTFflCqpDmmm-m67n\"}",
+        "temporaneo": true
+      }
+    ]
+  },
   "audio_usati": [],
   "risposte": {
     "18197569099407874": {
