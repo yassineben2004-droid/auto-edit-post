@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-24T11:38",
+ "generato": "2026-12-24T12:51",
  "eventi": [
+  {
+   "t": "2026-12-24T12:50",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 12:45 non uscito: permesso Meta mancante",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-24T11:37",
    "tipo": "reel",
@@ -359,7 +367,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 152
+     "v": 151
     },
     {
      "l": "Allarmi",
@@ -478,12 +486,20 @@
       "Lanella: 33 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
       "PopDisegno: 59 reel in 7 giorni",
-      "Ricciolina: 38 reel in 7 giorni"
+      "Ricciolina: 37 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-24T12:50",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: permesso Meta mancante",
+     "piano": "lucedifede",
+     "nome_piano": "Luce di Fede"
+    },
     {
      "t": "2026-12-24T09:57",
      "tipo": "errore",
@@ -1223,6 +1239,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-24T12:50",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-24T09:57",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1318,7 +1340,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "22 reel usciti in 7 giorni, 6 turni non andati",
+      "22 reel usciti in 7 giorni, 5 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: permesso Meta mancante"
      ],
@@ -1560,7 +1582,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 38
+     "v": 37
     }
    ],
    "agenti": [
@@ -1577,7 +1599,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "38 reel usciti in 7 giorni, 4 turni non andati",
+      "37 reel usciti in 7 giorni, 5 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
