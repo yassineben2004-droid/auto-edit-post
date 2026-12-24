@@ -1,8 +1,17 @@
 {
- "generato": "2026-12-24T08:18",
+ "generato": "2026-12-24T09:57",
  "eventi": [
   {
-   "t": "2026-12-24T08:17",
+   "t": "2026-12-24T09:57",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00107)",
+   "link": "https://www.instagram.com/reel/DhU0yMOAlQL/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-24T09:57",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 08:15 non uscito: permesso Meta mancante",
@@ -205,15 +214,6 @@
    "nome_piano": "Luce di Fede"
   },
   {
-   "t": "2026-12-23T08:06",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00079)",
-   "link": "https://www.instagram.com/reel/DhSDX-ZB5w8/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-22T22:08",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -355,11 +355,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 19
+     "v": 18
     },
     {
      "l": "Reel 7 gg",
-     "v": 154
+     "v": 153
     },
     {
      "l": "Allarmi",
@@ -459,7 +459,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 17 video, 2.4 giorni",
+      "Lanella: 16 video, 2.3 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -475,17 +475,17 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 31 reel in 7 giorni",
+      "Lanella: 32 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PopDisegno: 62 reel in 7 giorni",
-      "Ricciolina: 39 reel in 7 giorni"
+      "PopDisegno: 61 reel in 7 giorni",
+      "Ricciolina: 38 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
     {
-     "t": "2026-12-24T08:17",
+     "t": "2026-12-24T09:57",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:15 non uscito: permesso Meta mancante",
@@ -833,7 +833,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 19
+     "v": 18
     },
     {
      "l": "Crediti usati",
@@ -1093,6 +1093,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-24T09:57",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00107)",
+     "link": "https://www.instagram.com/reel/DhU0yMOAlQL/"
+    },
+    {
      "t": "2026-12-24T08:05",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1140,31 +1147,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00104)",
      "link": "https://www.instagram.com/reel/DhSP91ezXzg/"
-    },
-    {
-     "t": "2026-12-23T08:06",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00079)",
-     "link": "https://www.instagram.com/reel/DhSDX-ZB5w8/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 17
+     "v": 16
     },
     {
      "l": "Giorni",
-     "v": 2.4
+     "v": 2.3
     },
     {
      "l": "Oggi",
-     "v": "1/7"
+     "v": "2/7"
     },
     {
      "l": "7 giorni",
-     "v": 31
+     "v": 32
     }
    ],
    "agenti": [
@@ -1173,8 +1173,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 video pronti, 2.4 giorni di copertura",
-      "Prossimo: ln86_stand_nonne_in_fila_folla"
+      "16 video pronti, 2.3 giorni di copertura",
+      "Prossimo: ln77_galleria_fila"
      ]
     },
     {
@@ -1182,13 +1182,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "31 reel usciti in 7 giorni, 13 turni non andati",
+      "32 reel usciti in 7 giorni, 12 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-24 07:45",
-       "u": "https://www.instagram.com/reel/DhUoCRDugeS/"
+       "t": "Ultimo reel · 12-24 09:00",
+       "u": "https://www.instagram.com/reel/DhU0yMOAlQL/"
       }
      ]
     },
@@ -1223,7 +1223,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-24T08:17",
+     "t": "2026-12-24T09:57",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:15 non uscito: permesso Meta mancante"
@@ -1431,7 +1431,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 62
+     "v": 61
     }
    ],
    "agenti": [
@@ -1448,7 +1448,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "62 reel usciti in 7 giorni, 8 turni non andati",
+      "61 reel usciti in 7 giorni, 9 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1560,7 +1560,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 39
+     "v": 38
     }
    ],
    "agenti": [
@@ -1577,7 +1577,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "39 reel usciti in 7 giorni, 3 turni non andati",
+      "38 reel usciti in 7 giorni, 4 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
