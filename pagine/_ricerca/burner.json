@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-23T07:11+00:00",
+ "aggiornato": "2026-12-24T07:09+00:00",
  "ok": true,
- "letti": 38,
- "prodotti": 2,
+ "letti": 39,
+ "prodotti": 1,
  "caldi": [
   {
    "id": "ig:DgXauBax1bd",
@@ -12,30 +12,13 @@
    "autore": "pupmoto.us",
    "testo": "Someone watched the whole unboxing",
    "views": 0,
-   "like": 22854,
-   "commenti": 344,
+   "like": 23075,
+   "commenti": 347,
    "condivisioni": 0,
    "ts": 1796042307.0,
    "follower": null,
    "x_profilo": null,
    "punti": 30,
-   "views_ora": 0
-  },
-  {
-   "id": "ig:Dg6Gmc4tWID",
-   "piattaforma": "Instagram",
-   "fonte": "Burner Esplora",
-   "link": "https://www.instagram.com/reel/Dg6Gmc4tWID/",
-   "autore": "cozettecrochet",
-   "testo": "Comment “LIGHT” if you need one 🧶 #crochet #crochettools #crochetersofinstagram #crochetaddict #yarnlove",
-   "views": 0,
-   "like": 818,
-   "commenti": 359,
-   "condivisioni": 0,
-   "ts": 1797205993.0,
-   "follower": null,
-   "x_profilo": null,
-   "punti": 20,
    "views_ora": 0
   }
  ]

@@ -1,14 +1,14 @@
 {
- "aggiornato": "2026-12-23T07:58",
+ "aggiornato": "2026-12-24T07:07",
  "prodotti": [
   {
    "pagina": "lanella",
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 47,
+   "reel": 50,
    "metrica": "views",
-   "mediana": 155,
+   "mediana": 148,
    "outlier": 0,
    "migliori": [
     {
@@ -29,7 +29,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 3597,
+   "views_7g": 4525,
    "views_max": 471,
    "prefissi": [
     "ln",
@@ -40,48 +40,11 @@
    "mancano_al_kill": 0
   },
   {
-   "pagina": "lucedifede",
-   "nome_pagina": "Luce di Fede",
-   "prodotto": "AMEN",
-   "sito": "lucedifede.it",
-   "reel": 19,
-   "metrica": "views",
-   "mediana": 169,
-   "outlier": 0,
-   "migliori": [
-    {
-     "reel": "lfv23_resta_sempre.mp4",
-     "link": "https://www.instagram.com/reel/DhK1IolO5FG/",
-     "valore": 1237
-    },
-    {
-     "reel": "lfv16_casa_fede_figura.mp4",
-     "link": "https://www.instagram.com/reel/DhIQq_wglO9/",
-     "valore": 627
-    },
-    {
-     "reel": "lfv24_manda_chi_regala.mp4",
-     "link": "https://www.instagram.com/reel/DhHxtAwzxs2/",
-     "valore": 515
-    }
-   ],
-   "cta": 2,
-   "cta_7g": 2,
-   "views_7g": 5329,
-   "views_max": 1237,
-   "prefissi": [
-    "lfv"
-   ],
-   "verdetto": "kill",
-   "giorni_test": 4,
-   "mancano_al_kill": 0
-  },
-  {
    "pagina": "popdisegno",
    "nome_pagina": "PopDisegno",
    "prodotto": "DISEGNA",
    "sito": "popdisegno.art",
-   "reel": 64,
+   "reel": 68,
    "metrica": "views",
    "mediana": 121,
    "outlier": 0,
@@ -104,7 +67,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 7903,
+   "views_7g": 7881,
    "views_max": 275,
    "prefissi": [
     "pd",
@@ -112,7 +75,7 @@
     "pdx"
    ],
    "verdetto": "kill",
-   "giorni_test": 6,
+   "giorni_test": 7,
    "mancano_al_kill": 0
   },
   {
@@ -120,9 +83,9 @@
    "nome_pagina": "Ricciolina",
    "prodotto": "RICCI",
    "sito": "ricciolina.store",
-   "reel": 36,
+   "reel": 39,
    "metrica": "views",
-   "mediana": 133,
+   "mediana": 132,
    "outlier": 0,
    "migliori": [
     {
@@ -136,21 +99,21 @@
      "valore": 168
     },
     {
-     "reel": "rc3_04_senza_sbattimento.mp4",
-     "link": "https://www.instagram.com/reel/DhLufR0OvgQ/",
-     "valore": 163
+     "reel": "rc3_01_mentre_fai_altro.mp4",
+     "link": "https://www.instagram.com/reel/DhSkH2lJcjo/",
+     "valore": 165
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 4692,
+   "views_7g": 5170,
    "views_max": 175,
    "prefissi": [
     "rc",
     "ricciolina"
    ],
    "verdetto": "kill",
-   "giorni_test": 5,
+   "giorni_test": 6,
    "mancano_al_kill": 0
   },
   {
@@ -177,7 +140,7 @@
     "cp"
    ],
    "verdetto": "continua",
-   "giorni_test": 11,
+   "giorni_test": 12,
    "mancano_al_kill": 14
   },
   {
@@ -214,7 +177,7 @@
     "ribz"
    ],
    "verdetto": "continua",
-   "giorni_test": 15,
+   "giorni_test": 16,
    "mancano_al_kill": 10
   },
   {
@@ -241,7 +204,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 31,
+   "giorni_test": 32,
    "mancano_al_kill": 14
   },
   {
@@ -250,6 +213,24 @@
    "prodotto": "13_",
    "sito": "",
    "reel": 1,
+   "metrica": "—",
+   "mediana": 0,
+   "outlier": 0,
+   "migliori": [],
+   "cta": 0,
+   "cta_7g": 0,
+   "views_7g": 0,
+   "views_max": 0,
+   "prefissi": [],
+   "verdetto": "dati_mancanti",
+   "mancano_al_kill": 0
+  },
+  {
+   "pagina": "lucedifede",
+   "nome_pagina": "Luce di Fede",
+   "prodotto": "AMEN",
+   "sito": "lucedifede.it",
+   "reel": 22,
    "metrica": "—",
    "mediana": 0,
    "outlier": 0,

@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-23T20:10+00:00",
- "giro": 110,
+ "aggiornato": "2026-12-24T07:08+00:00",
+ "giro": 111,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sharkblankieshop: 25 video",
    "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video"
+   "@mrcomfyshark: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,75 +18,46 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 536,
-   "ieri": 671,
-   "crescita": -20,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 536,
-   "ieri": 671,
-   "crescita": -20,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 536,
-   "ieri": 671,
-   "crescita": -20,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 536,
-   "ieri": 671,
-   "crescita": -20,
-   "tipo": "nicchia"
-  }
- ],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "meryl streep",
+   "keyword": "buon 24 dicembre 2026",
    "traffico": null
   },
   {
-   "keyword": "wetter morgen",
+   "keyword": "inflazione",
    "traffico": null
   },
   {
-   "keyword": "una giornata particolare puntata di oggi",
+   "keyword": "succederà questa notte",
    "traffico": null
   },
   {
-   "keyword": "carlo iii",
+   "keyword": "ristorante la cantinella",
    "traffico": null
   },
   {
-   "keyword": "jumanji open world",
+   "keyword": "giulio ciccone",
    "traffico": null
   },
   {
-   "keyword": "mentana",
+   "keyword": "piazza degli affari",
    "traffico": null
   },
   {
-   "keyword": "brindisi - ruvo di puglia basket",
+   "keyword": "ucraina",
    "traffico": null
   },
   {
-   "keyword": "libertas livorno - vl pesaro",
+   "keyword": "cucciolo",
    "traffico": null
   },
   {
-   "keyword": "mastantuono",
+   "keyword": "luftwaffe",
    "traffico": null
   },
   {
-   "keyword": "seconda manche sci oggi",
+   "keyword": "guardia di finanza",
    "traffico": null
   }
  ],
