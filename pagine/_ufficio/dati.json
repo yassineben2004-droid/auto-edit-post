@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-24T16:08",
+ "generato": "2026-12-24T17:54",
  "eventi": [
+  {
+   "t": "2026-12-24T17:54",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 114: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-24T16:07",
    "tipo": "reel",
@@ -9,15 +18,6 @@
    "link": "https://www.instagram.com/reel/DhVfJsLqRd4/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-24T14:26",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 113: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-24T14:25",
@@ -367,7 +367,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 149
+     "v": 148
     },
     {
      "l": "Allarmi",
@@ -485,7 +485,7 @@
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 35 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PopDisegno: 56 reel in 7 giorni",
+      "PopDisegno: 55 reel in 7 giorni",
       "Ricciolina: 36 reel in 7 giorni"
      ],
      "link": []
@@ -686,9 +686,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -745,12 +745,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-24T14:26",
+     "t": "2026-12-24T17:54",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 113: 75 video letti, 0 caldi",
+     "testo": "Radar giro 114: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1454,7 +1454,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 56
+     "v": 55
     }
    ],
    "agenti": [
@@ -1471,7 +1471,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "56 reel usciti in 7 giorni, 14 turni non andati",
+      "55 reel usciti in 7 giorni, 15 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
