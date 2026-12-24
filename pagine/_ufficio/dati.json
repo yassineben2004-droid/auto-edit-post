@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-24T14:26",
+ "generato": "2026-12-24T14:57",
  "eventi": [
   {
    "t": "2026-12-24T14:26",
@@ -367,7 +367,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 151
+     "v": 150
     },
     {
      "l": "Allarmi",
@@ -485,7 +485,7 @@
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 34 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PopDisegno: 58 reel in 7 giorni",
+      "PopDisegno: 57 reel in 7 giorni",
       "Ricciolina: 37 reel in 7 giorni"
      ],
      "link": []
@@ -1340,7 +1340,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "22 reel usciti in 7 giorni, 5 turni non andati",
+      "22 reel usciti in 7 giorni, 6 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: permesso Meta mancante"
      ],
@@ -1453,7 +1453,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 58
+     "v": 57
     }
    ],
    "agenti": [
@@ -1470,7 +1470,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "58 reel usciti in 7 giorni, 12 turni non andati",
+      "57 reel usciti in 7 giorni, 13 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
