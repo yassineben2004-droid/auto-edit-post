@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-24T11:09",
+ "generato": "2026-12-24T11:38",
  "eventi": [
+  {
+   "t": "2026-12-24T11:37",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00098)",
+   "link": "https://www.instagram.com/reel/DhVAQJnhXel/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2026-12-24T11:08",
    "tipo": "analisi",
@@ -190,15 +199,6 @@
    "t": "2026-12-23T09:57",
    "tipo": "reel",
    "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00104)",
-   "link": "https://www.instagram.com/reel/DhSP91ezXzg/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-23T09:57",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
    "testo": "Reel pubblicato (popdisegno-00116)",
    "link": "https://www.instagram.com/reel/DhSQBqgz-Ef/",
    "piano": "popdisegno",
@@ -355,7 +355,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 18
+     "v": 17
     },
     {
      "l": "Reel 7 gg",
@@ -459,7 +459,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 16 video, 2.3 giorni",
+      "Lanella: 15 video, 2.1 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -475,9 +475,9 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 0 reel in 7 giorni",
-      "Lanella: 32 reel in 7 giorni",
+      "Lanella: 33 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PopDisegno: 60 reel in 7 giorni",
+      "PopDisegno: 59 reel in 7 giorni",
       "Ricciolina: 38 reel in 7 giorni"
      ],
      "link": []
@@ -833,7 +833,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 18
+     "v": 17
     },
     {
      "l": "Crediti usati",
@@ -1093,6 +1093,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-24T11:37",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00098)",
+     "link": "https://www.instagram.com/reel/DhVAQJnhXel/"
+    },
+    {
      "t": "2026-12-24T09:57",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1140,31 +1147,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00096)",
      "link": "https://www.instagram.com/reel/DhSbkgFJpZH/"
-    },
-    {
-     "t": "2026-12-23T09:57",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00104)",
-     "link": "https://www.instagram.com/reel/DhSP91ezXzg/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 16
+     "v": 15
     },
     {
      "l": "Giorni",
-     "v": 2.3
+     "v": 2.1
     },
     {
      "l": "Oggi",
-     "v": "2/7"
+     "v": "3/7"
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 33
     }
    ],
    "agenti": [
@@ -1173,8 +1173,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 video pronti, 2.3 giorni di copertura",
-      "Prossimo: ln77_galleria_fila"
+      "15 video pronti, 2.1 giorni di copertura",
+      "Prossimo: lnv18_serate_pace"
      ]
     },
     {
@@ -1182,13 +1182,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 12 turni non andati",
+      "33 reel usciti in 7 giorni, 12 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-24 09:00",
-       "u": "https://www.instagram.com/reel/DhU0yMOAlQL/"
+       "t": "Ultimo reel · 12-24 11:30",
+       "u": "https://www.instagram.com/reel/DhVAQJnhXel/"
       }
      ]
     },
@@ -1431,7 +1431,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 60
+     "v": 59
     }
    ],
    "agenti": [
@@ -1448,7 +1448,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "60 reel usciti in 7 giorni, 10 turni non andati",
+      "59 reel usciti in 7 giorni, 11 turni non andati",
       "10 turni al giorno"
      ],
      "link": [

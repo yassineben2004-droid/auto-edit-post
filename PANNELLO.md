@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 24/12/2026 11:09
+Aggiornato: 24/12/2026 11:38
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,10 +9,10 @@ Aggiornato: 24/12/2026 11:09
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | gio 12:45 | 12-24 10:45 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | gio 12:45 | 12-24 10:45 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | gio 15:30 | 12-23 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 16 | 2.3 gg | gio 11:30 | 12-24 09:00 ✅ | 32 pubblicati, 12 saltati |
+| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 15 | 2.1 gg | gio 13:30 | 12-24 11:30 ✅ | 33 pubblicati, 12 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 2 | 0.5 gg | gio 12:45 | 12-24 08:15 ⚠ mancato | 22 pubblicati, 6 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | gio 11:30 | 12-24 10:00 ⚠ coda_vuota | 60 pubblicati, 10 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | gio 13:00 | 12-24 11:30 ⚠ coda_vuota | 59 pubblicati, 11 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 0 | 0.0 gg | gio 12:30 | 12-24 09:30 ⚠ coda_vuota | 38 pubblicati, 4 saltati |
 
@@ -28,6 +28,7 @@ Aggiornato: 24/12/2026 11:09
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-24 11:30 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhVAQJnhXel/ |
 | 2026-12-24 09:00 | Lanella | inserito: DgQnkhVhiD2_folla.m4a | https://www.instagram.com/reel/DhU0yMOAlQL/ |
 | 2026-12-24 07:45 | Lanella | inserito: DelynysP4YQ.m4a | https://www.instagram.com/reel/DhUoCRDugeS/ |
 | 2026-12-23 21:00 | Luce di Fede | inserito: Df4Hc2Jx6Zz.m4a | https://www.instagram.com/reel/DhTc-i3v2Gk/ |
@@ -47,4 +48,3 @@ Aggiornato: 24/12/2026 11:09
 | 2026-12-23 09:00 | Lanella | inserito: DgQnkhVhiD2_folla.m4a | https://www.instagram.com/reel/DhSP91ezXzg/ |
 | 2026-12-23 08:30 | PopDisegno | inserito: DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhSQBqgz-Ef/ · FB: https://www.facebook.com/reel/1931045174922810 |
 | 2026-12-23 08:15 | Luce di Fede | inserito: Df5yhlst2Lx.m4a | https://www.instagram.com/reel/DhSE7QQAfKL/ |
-| 2026-12-23 07:45 | Lanella | inserito: DfcePltxWpz.m4a | https://www.instagram.com/reel/DhSDX-ZB5w8/ |
