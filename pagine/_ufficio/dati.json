@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-24T18:08",
+ "generato": "2026-12-24T19:05",
  "eventi": [
+  {
+   "t": "2026-12-24T19:05",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:30 non uscito: permesso Meta mancante",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-24T18:07",
    "tipo": "reel",
@@ -328,15 +336,6 @@
    "link": "https://www.instagram.com/reel/DhP_A29OEvY/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-22T08:20",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00115)",
-   "link": "https://www.instagram.com/reel/DhPgH3NiC87/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   }
  ],
  "piani": [
@@ -367,7 +366,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 148
+     "v": 147
     },
     {
      "l": "Allarmi",
@@ -485,13 +484,21 @@
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 36 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PopDisegno: 55 reel in 7 giorni",
+      "PopDisegno: 54 reel in 7 giorni",
       "Ricciolina: 35 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-24T19:05",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:30 non uscito: permesso Meta mancante",
+     "piano": "lucedifede",
+     "nome_piano": "Luce di Fede"
+    },
     {
      "t": "2026-12-24T14:25",
      "tipo": "errore",
@@ -1240,6 +1247,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-24T19:05",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:30 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-24T14:25",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1299,13 +1312,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00116)",
      "link": "https://www.instagram.com/reel/DhP_A29OEvY/"
-    },
-    {
-     "t": "2026-12-22T08:20",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lucedifede-00115)",
-     "link": "https://www.instagram.com/reel/DhPgH3NiC87/"
     }
    ],
    "kpi": [
@@ -1341,7 +1347,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "22 reel usciti in 7 giorni, 6 turni non andati",
+      "22 reel usciti in 7 giorni, 5 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: permesso Meta mancante"
      ],
@@ -1454,7 +1460,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 55
+     "v": 54
     }
    ],
    "agenti": [
@@ -1471,7 +1477,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "55 reel usciti in 7 giorni, 15 turni non andati",
+      "54 reel usciti in 7 giorni, 16 turni non andati",
       "10 turni al giorno"
      ],
      "link": [

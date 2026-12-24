@@ -1645,6 +1645,14 @@
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AGBcdBW99fnqE6m7wnLGT1S\"}",
         "temporaneo": true
       }
+    ],
+    "2026-12-24 18:30": [
+      {
+        "quando": "2026-12-24T19:05+01:00",
+        "video": "lucedifede-00123",
+        "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AbFDdUZNhVJ-aupr48Ml69l\"}",
+        "temporaneo": true
+      }
     ]
   },
   "audio_usati": [],
