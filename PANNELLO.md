@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 24/12/2026 19:05
+Aggiornato: 24/12/2026 19:45
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Aggiornato: 24/12/2026 19:05
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (12 video ≈ 1.7 giorni)
 - **Luce di Fede**: coda quasi finita (2 video ≈ 0.5 giorni)
-- **Luce di Fede** turno 2026-12-24 18:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "AbF
+- **Luce di Fede** turno 2026-12-24 18:30: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Apb
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Ricciolina**: coda quasi finita (0 video ≈ 0.0 giorni)
 
