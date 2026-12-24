@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-24T21:15",
+ "generato": "2026-12-24T22:06",
  "eventi": [
+  {
+   "t": "2026-12-24T22:05",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
+  {
+   "t": "2026-12-24T22:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00042)",
+   "link": "https://www.instagram.com/reel/DhWIKztqmTj/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-24T21:15",
    "tipo": "analisi",
@@ -18,14 +35,6 @@
    "link": "https://www.instagram.com/reel/DhWCJ0sM5sr/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-24T21:13",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   },
   {
    "t": "2026-12-24T21:13",
@@ -326,15 +335,6 @@
    "link": "https://www.instagram.com/reel/DhQjWX6hA10/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-22T15:29",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00034)",
-   "link": "https://www.instagram.com/reel/DhQROA-ubH3/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
   }
  ],
  "piani": [
@@ -361,11 +361,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 19
+     "v": 18
     },
     {
      "l": "Reel 7 gg",
-     "v": 147
+     "v": 146
     },
     {
      "l": "Allarmi",
@@ -427,7 +427,7 @@
       "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
-      "Ricciolina: Coda quasi vuota: 1 video",
+      "Ricciolina: Coda quasi vuota: 0 video",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -468,7 +468,7 @@
       "Lanella: 16 video, 2.3 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
-      "Ricciolina: 1 video, 0.2 giorni"
+      "Ricciolina: 0 video, 0.0 giorni"
      ],
      "link": []
     },
@@ -483,7 +483,7 @@
       "Doni di Natale: 0 reel in 7 giorni",
       "Lanella: 37 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PopDisegno: 53 reel in 7 giorni",
+      "PopDisegno: 52 reel in 7 giorni",
       "Ricciolina: 35 reel in 7 giorni"
      ],
      "link": []
@@ -491,7 +491,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-24T21:13",
+     "t": "2026-12-24T22:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -863,7 +863,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 19
+     "v": 18
     },
     {
      "l": "Crediti usati",
@@ -1253,7 +1253,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-24T21:13",
+     "t": "2026-12-24T22:05",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
@@ -1465,7 +1465,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 53
+     "v": 52
     }
    ],
    "agenti": [
@@ -1482,7 +1482,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "53 reel usciti in 7 giorni, 17 turni non andati",
+      "52 reel usciti in 7 giorni, 18 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1518,10 +1518,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 1 video",
+    "Coda quasi vuota: 0 video",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-24T22:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00042)",
+     "link": "https://www.instagram.com/reel/DhWIKztqmTj/"
+    },
     {
      "t": "2026-12-24T21:13",
      "tipo": "reel",
@@ -1570,27 +1577,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00035)",
      "link": "https://www.instagram.com/reel/DhQjc_5PKKm/"
-    },
-    {
-     "t": "2026-12-22T15:29",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00034)",
-     "link": "https://www.instagram.com/reel/DhQROA-ubH3/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 1
+     "v": 0
     },
     {
      "l": "Giorni",
-     "v": 0.2
+     "v": 0.0
     },
     {
      "l": "Oggi",
-     "v": "1/6"
+     "v": "2/6"
     },
     {
      "l": "7 giorni",
@@ -1603,8 +1603,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "1 video pronti, 0.2 giorni di copertura",
-      "Prossimo: rc4_02_pov_sera"
+      "0 video pronti, 0.0 giorni di copertura"
      ]
     },
     {
@@ -1617,8 +1616,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-24 20:30",
-       "u": "https://www.instagram.com/reel/DhWCN_jx7md/"
+       "t": "Ultimo reel · 12-24 22:00",
+       "u": "https://www.instagram.com/reel/DhWIKztqmTj/"
       }
      ]
     },
