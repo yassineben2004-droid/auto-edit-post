@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-24T22:38",
+ "generato": "2026-12-24T23:14",
  "eventi": [
   {
    "t": "2026-12-24T22:37",
@@ -1352,7 +1352,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "22 reel usciti in 7 giorni, 5 turni non andati",
+      "22 reel usciti in 7 giorni, 6 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: permesso Meta mancante"
      ],
