@@ -1,9 +1,10 @@
-# Radar prodotti — giro 115, 24/12 20:15 UTC
-75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 116, 25/12 07:08 UTC
+75 video letti, 1 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
+| 13 | 1,211 | 0 | @sheldonandgeorgie | Automatic Parcel Opener #goldenretriever #dogsoftiktok #dogtok #golde. | https://www.tiktok.com/@sheldonandgeorgie/video/7550742680196730130 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
@@ -12,13 +13,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| bentornati al sud | — |
-| benvenuti al sud | — |
-| hbo | — |
-| wetter morgen | — |
-| jumanji open world | — |
-| masterchef stasera | — |
-| pizzaballa | — |
-| coronavirus | — |
-| mamma ho riperso l'aereo | — |
-| jasmine paolini | — |
+| edilizia | — |
+| benjamin thomas | — |
+| lorenzo musetti | — |
+| torino | — |
+| землетрясение | — |
+| grand theft auto vi | — |
+| adnkronos | — |
+| il giornale di vicenza | — |
+| un posto al sole | — |
+| famiglia | — |

@@ -1,14 +1,14 @@
 {
- "aggiornato": "2026-12-24T07:07",
+ "aggiornato": "2026-12-25T07:06",
  "prodotti": [
   {
    "pagina": "lanella",
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 50,
+   "reel": 53,
    "metrica": "views",
-   "mediana": 148,
+   "mediana": 147,
    "outlier": 0,
    "migliori": [
     {
@@ -24,12 +24,12 @@
     {
      "reel": "ln65_negozio_galleria_milano_gia.mp4",
      "link": "https://www.instagram.com/reel/DhM5vwIA4PA/",
-     "valore": 254
+     "valore": 256
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 4525,
+   "views_7g": 5550,
    "views_max": 471,
    "prefissi": [
     "ln",
@@ -46,7 +46,7 @@
    "sito": "popdisegno.art",
    "reel": 68,
    "metrica": "views",
-   "mediana": 121,
+   "mediana": 122,
    "outlier": 0,
    "migliori": [
     {
@@ -67,7 +67,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 7881,
+   "views_7g": 6740,
    "views_max": 275,
    "prefissi": [
     "pd",
@@ -75,7 +75,7 @@
     "pdx"
    ],
    "verdetto": "kill",
-   "giorni_test": 7,
+   "giorni_test": 8,
    "mancano_al_kill": 0
   },
   {
@@ -83,9 +83,9 @@
    "nome_pagina": "Ricciolina",
    "prodotto": "RICCI",
    "sito": "ricciolina.store",
-   "reel": 39,
+   "reel": 41,
    "metrica": "views",
-   "mediana": 132,
+   "mediana": 134,
    "outlier": 0,
    "migliori": [
     {
@@ -106,14 +106,14 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 5170,
+   "views_7g": 4640,
    "views_max": 175,
    "prefissi": [
     "rc",
     "ricciolina"
    ],
    "verdetto": "kill",
-   "giorni_test": 6,
+   "giorni_test": 7,
    "mancano_al_kill": 0
   },
   {
@@ -140,7 +140,7 @@
     "cp"
    ],
    "verdetto": "continua",
-   "giorni_test": 12,
+   "giorni_test": 13,
    "mancano_al_kill": 14
   },
   {
@@ -177,7 +177,7 @@
     "ribz"
    ],
    "verdetto": "continua",
-   "giorni_test": 16,
+   "giorni_test": 17,
    "mancano_al_kill": 10
   },
   {
@@ -204,7 +204,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 32,
+   "giorni_test": 33,
    "mancano_al_kill": 14
   },
   {

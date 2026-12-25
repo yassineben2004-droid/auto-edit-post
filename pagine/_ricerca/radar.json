@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-24T20:15+00:00",
- "giro": 115,
+ "aggiornato": "2026-12-25T07:08+00:00",
+ "giro": 116,
  "video_letti": 75,
- "nuovi": 0,
+ "nuovi": 1,
  "squadre": {
   "Radar TikTok profili": [
+   "@mycozysharkblanket: 25 video",
    "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video"
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -17,47 +17,65 @@
   ]
  },
  "errori": [],
- "caldi": [],
+ "caldi": [
+  {
+   "id": "tt:7550742680196730130",
+   "piattaforma": "TikTok",
+   "fonte": "@sheldonandgeorgie",
+   "link": "https://www.tiktok.com/@sheldonandgeorgie/video/7550742680196730130",
+   "autore": "sheldonandgeorgie",
+   "testo": "Automatic Parcel Opener #goldenretriever #dogsoftiktok #dogtok #golde...",
+   "views": 1211,
+   "like": 60,
+   "commenti": 3,
+   "condivisioni": 2,
+   "ts": 1758044284,
+   "follower": null,
+   "x_profilo": 1.0,
+   "punti": 13,
+   "views_ora": 0
+  }
+ ],
  "trend": [],
  "google_trends": [
   {
-   "keyword": "bentornati al sud",
+   "keyword": "edilizia",
    "traffico": null
   },
   {
-   "keyword": "benvenuti al sud",
+   "keyword": "benjamin thomas",
    "traffico": null
   },
   {
-   "keyword": "hbo",
+   "keyword": "lorenzo musetti",
    "traffico": null
   },
   {
-   "keyword": "wetter morgen",
+   "keyword": "torino",
    "traffico": null
   },
   {
-   "keyword": "jumanji open world",
+   "keyword": "землетрясение",
    "traffico": null
   },
   {
-   "keyword": "masterchef stasera",
+   "keyword": "grand theft auto vi",
    "traffico": null
   },
   {
-   "keyword": "pizzaballa",
+   "keyword": "adnkronos",
    "traffico": null
   },
   {
-   "keyword": "coronavirus",
+   "keyword": "il giornale di vicenza",
    "traffico": null
   },
   {
-   "keyword": "mamma ho riperso l'aereo",
+   "keyword": "un posto al sole",
    "traffico": null
   },
   {
-   "keyword": "jasmine paolini",
+   "keyword": "famiglia",
    "traffico": null
   }
  ],
