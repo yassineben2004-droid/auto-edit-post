@@ -1,13 +1,31 @@
 {
- "generato": "2026-12-25T13:19",
+ "generato": "2026-12-25T14:16",
  "eventi": [
   {
-   "t": "2026-12-25T13:18",
+   "t": "2026-12-25T14:15",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00097)",
+   "link": "https://www.instagram.com/reel/DhX3G3nBVXV/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-25T14:15",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 12:45 non uscito: permesso Meta mancante",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
+  },
+  {
+   "t": "2026-12-25T14:14",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (donidinatale-00129)",
+   "link": "https://www.instagram.com/reel/DhX3ATCsWoW/",
+   "piano": "donidinatale",
+   "nome_piano": "Doni di Natale"
   },
   {
    "t": "2026-12-25T12:52",
@@ -192,15 +210,6 @@
    "nome_piano": "Luce di Fede"
   },
   {
-   "t": "2026-12-24T11:37",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00098)",
-   "link": "https://www.instagram.com/reel/DhVAQJnhXel/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-23T21:09",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -343,15 +352,6 @@
    "link": "https://www.instagram.com/reel/DhQ48cEtL_c/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-22T19:08",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00113)",
-   "link": "https://www.instagram.com/reel/DhQqT6dtG8Y/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -363,8 +363,8 @@
    "stato": "rosso",
    "allarmi": [
     "Soleo: Coda quasi vuota: 0 video",
-    "Doni di Natale: Coda quasi vuota: 3 video",
-    "Lanella: Coda per 1.9 giorni",
+    "Doni di Natale: Coda quasi vuota: 2 video",
+    "Lanella: Coda per 1.7 giorni",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
     "Luce di Fede: Coda quasi vuota: 2 video",
@@ -378,11 +378,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 41
+     "v": 39
     },
     {
      "l": "Reel 7 gg",
-     "v": 147
+     "v": 149
     },
     {
      "l": "Allarmi",
@@ -440,8 +440,8 @@
       "Brand e sito: tutto ok",
       "BottiZero: tutto ok",
       "Soleo: Coda quasi vuota: 0 video",
-      "Doni di Natale: Coda quasi vuota: 3 video",
-      "Lanella: Coda per 1.9 giorni",
+      "Doni di Natale: Coda quasi vuota: 2 video",
+      "Lanella: Coda per 1.7 giorni",
       "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Ricciolina: Coda quasi vuota: 0 video",
@@ -481,8 +481,8 @@
      "righe": [
       "BottiZero: 23 video, 5.8 giorni",
       "Soleo: 0 video, 0.0 giorni",
-      "Doni di Natale: 3 video, 0.3 giorni",
-      "Lanella: 13 video, 1.9 giorni",
+      "Doni di Natale: 2 video, 0.2 giorni",
+      "Lanella: 12 video, 1.7 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -497,8 +497,8 @@
      "righe": [
       "BottiZero: 1 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
-      "Doni di Natale: 3 reel in 7 giorni",
-      "Lanella: 40 reel in 7 giorni",
+      "Doni di Natale: 4 reel in 7 giorni",
+      "Lanella: 41 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
       "PopDisegno: 48 reel in 7 giorni",
       "Ricciolina: 33 reel in 7 giorni"
@@ -508,7 +508,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T13:18",
+     "t": "2026-12-25T14:15",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 12:45 non uscito: permesso Meta mancante",
@@ -888,7 +888,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 41
+     "v": 39
     },
     {
      "l": "Crediti usati",
@@ -1090,9 +1090,16 @@
    "sottotitolo": "donidinatale.it",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 3 video"
+    "Coda quasi vuota: 2 video"
    ],
    "eventi": [
+    {
+     "t": "2026-12-25T14:14",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (donidinatale-00129)",
+     "link": "https://www.instagram.com/reel/DhX3ATCsWoW/"
+    },
     {
      "t": "2026-12-25T12:52",
      "tipo": "reel",
@@ -1118,19 +1125,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 3
+     "v": 2
     },
     {
      "l": "Giorni",
-     "v": 0.3
+     "v": 0.2
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 3
+     "v": 4
     }
    ],
    "agenti": [
@@ -1139,8 +1146,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "3 video pronti, 0.3 giorni di copertura",
-      "Prossimo: stamp02b_mamma"
+      "2 video pronti, 0.2 giorni di copertura",
+      "Prossimo: stamp02e_pov"
      ]
     },
     {
@@ -1148,13 +1155,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "3 reel usciti in 7 giorni, 67 turni non andati",
+      "4 reel usciti in 7 giorni, 66 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-25 12:45",
-       "u": "https://www.instagram.com/reel/DhXtlcfBSdn/"
+       "t": "Ultimo reel · 12-25 14:00",
+       "u": "https://www.instagram.com/reel/DhX3ATCsWoW/"
       }
      ]
     },
@@ -1184,10 +1191,17 @@
    "sottotitolo": "lanella.art",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.9 giorni",
+    "Coda per 1.7 giorni",
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
+    {
+     "t": "2026-12-25T14:15",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00097)",
+     "link": "https://www.instagram.com/reel/DhX3G3nBVXV/"
+    },
     {
      "t": "2026-12-25T11:50",
      "tipo": "reel",
@@ -1236,31 +1250,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00082)",
      "link": "https://www.instagram.com/reel/DhVTfpXqspV/"
-    },
-    {
-     "t": "2026-12-24T11:37",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00098)",
-     "link": "https://www.instagram.com/reel/DhVAQJnhXel/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 13
+     "v": 12
     },
     {
      "l": "Giorni",
-     "v": 1.9
+     "v": 1.7
     },
     {
      "l": "Oggi",
-     "v": "3/7"
+     "v": "4/7"
     },
     {
      "l": "7 giorni",
-     "v": 40
+     "v": 41
     }
    ],
    "agenti": [
@@ -1269,8 +1276,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "13 video pronti, 1.9 giorni di copertura",
-      "Prossimo: ln76_pecora_vera_50anni"
+      "12 video pronti, 1.7 giorni di copertura",
+      "Prossimo: ln94_groviglio"
      ]
     },
     {
@@ -1278,13 +1285,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 8 turni non andati",
+      "41 reel usciti in 7 giorni, 7 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-25 11:30",
-       "u": "https://www.instagram.com/reel/DhXmmcMsfXQ/"
+       "t": "Ultimo reel · 12-25 13:30",
+       "u": "https://www.instagram.com/reel/DhX3G3nBVXV/"
       }
      ]
     },
@@ -1319,7 +1326,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T13:18",
+     "t": "2026-12-25T14:15",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 12:45 non uscito: permesso Meta mancante"
