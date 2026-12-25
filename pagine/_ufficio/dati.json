@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-25T19:07",
+ "generato": "2026-12-25T19:38",
  "eventi": [
+  {
+   "t": "2026-12-25T19:37",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:30 non uscito: permesso Meta mancante",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-25T19:07",
    "tipo": "reel",
@@ -9,14 +17,6 @@
    "link": "https://www.facebook.com/reel/1172092832389396",
    "piano": "bottizero",
    "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-25T19:07",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:30 non uscito: permesso Meta mancante",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   },
   {
    "t": "2026-12-25T18:07",
@@ -508,7 +508,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T19:07",
+     "t": "2026-12-25T19:37",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:30 non uscito: permesso Meta mancante",
@@ -1346,7 +1346,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T19:07",
+     "t": "2026-12-25T19:37",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:30 non uscito: permesso Meta mancante"
