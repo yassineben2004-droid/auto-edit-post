@@ -52,3 +52,4 @@
 - [Dg0S13rNziR](Dg0S13rNziR/report.md) — autore: bookdoor.us  ·  data: 20261211 · views: -  ·  like: 30.766  ·  commenti: 2.279
 - [Dg5oqPPqAVp](Dg5oqPPqAVp/report.md) — autore: Airchioma  ·  data: 20261213 · views: -  ·  like: 1.107  ·  commenti: 106
 - [DhQDFVMB5Nm](DhQDFVMB5Nm/report.md) — autore: lanella.it  ·  data: 20261222 · views: -  ·  like: 458  ·  commenti: 37
+- [Dg9qsStiIzY](Dg9qsStiIzY/report.md) — autore: Biswash Budhathoki  ·  data: 20261215 · views: -  ·  like: 5.791  ·  commenti: 4.900
