@@ -1,4 +1,4 @@
-# Radar prodotti — giro 119, 25/12 17:07 UTC
+# Radar prodotti — giro 120, 25/12 20:11 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -8,17 +8,21 @@
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #viralc | 532 | 33% | nicchia |
+| #couplegoalsc | 532 | 33% | nicchia |
+| #trendingv | 532 | 33% | nicchia |
+| #cozysharkfyp | 532 | 33% | nicchia |
 
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| compagnia aerea | — |
-| a2a | — |
-| knicks - spurs | — |
-| vortice polare | — |
-| famiglia reale britannica | — |
-| libia | — |
-| amsterdamsche football club ajax | — |
-| dennis johnsen | — |
-| soffocamento | — |
-| lotteria | — |
+| bomba | — |
+| film stasera in tv | — |
+| fidel castro | — |
+| camille rast | — |
+| putin | — |
+| celtics - heat | — |
+| ski alpin | — |
+| legge di bilancio | — |
+| calciomercato roma | — |
+| bears - packers | — |

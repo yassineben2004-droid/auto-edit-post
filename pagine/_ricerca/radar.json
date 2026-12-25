@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-25T17:07+00:00",
- "giro": 119,
+ "aggiornato": "2026-12-25T20:11+00:00",
+ "giro": 120,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mycozysharkblanket: 25 video",
    "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video"
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,46 +18,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 532,
+   "ieri": 399,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 532,
+   "ieri": 399,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 532,
+   "ieri": 399,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 532,
+   "ieri": 399,
+   "crescita": 33,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "compagnia aerea",
+   "keyword": "bomba",
    "traffico": null
   },
   {
-   "keyword": "a2a",
+   "keyword": "film stasera in tv",
    "traffico": null
   },
   {
-   "keyword": "knicks - spurs",
+   "keyword": "fidel castro",
    "traffico": null
   },
   {
-   "keyword": "vortice polare",
+   "keyword": "camille rast",
    "traffico": null
   },
   {
-   "keyword": "famiglia reale britannica",
+   "keyword": "putin",
    "traffico": null
   },
   {
-   "keyword": "libia",
+   "keyword": "celtics - heat",
    "traffico": null
   },
   {
-   "keyword": "amsterdamsche football club ajax",
+   "keyword": "ski alpin",
    "traffico": null
   },
   {
-   "keyword": "dennis johnsen",
+   "keyword": "legge di bilancio",
    "traffico": null
   },
   {
-   "keyword": "soffocamento",
+   "keyword": "calciomercato roma",
    "traffico": null
   },
   {
-   "keyword": "lotteria",
+   "keyword": "bears - packers",
    "traffico": null
   }
  ],
