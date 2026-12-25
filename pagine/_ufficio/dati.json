@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-25T14:57",
+ "generato": "2026-12-25T15:08",
  "eventi": [
   {
    "t": "2026-12-25T14:57",
@@ -383,7 +383,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 148
+     "v": 147
     },
     {
      "l": "Allarmi",
@@ -502,7 +502,7 @@
       "Lanella: 41 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
       "PopDisegno: 47 reel in 7 giorni",
-      "Ricciolina: 33 reel in 7 giorni"
+      "Ricciolina: 32 reel in 7 giorni"
      ],
      "link": []
     }
@@ -1666,7 +1666,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 33
+     "v": 32
     }
    ],
    "agenti": [
@@ -1683,7 +1683,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "33 reel usciti in 7 giorni, 9 turni non andati",
+      "32 reel usciti in 7 giorni, 10 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
