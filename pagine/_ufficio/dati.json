@@ -1,6 +1,24 @@
 {
- "generato": "2026-12-25T10:51",
+ "generato": "2026-12-25T11:52",
  "eventi": [
+  {
+   "t": "2026-12-25T11:52",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 117: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-25T11:50",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00114)",
+   "link": "https://www.instagram.com/reel/DhXmmcMsfXQ/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2026-12-25T10:50",
    "tipo": "reel",
@@ -35,15 +53,6 @@
    "link": "https://www.instagram.com/reel/DhXZnfMIKEz/",
    "piano": "donidinatale",
    "nome_piano": "Doni di Natale"
-  },
-  {
-   "t": "2026-12-25T08:08",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 116: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-25T08:06",
@@ -162,15 +171,6 @@
    "agente": "Pubblicazione",
    "testo": "Reel pubblicato (lanella-00098)",
    "link": "https://www.instagram.com/reel/DhVAQJnhXel/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-24T09:57",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00107)",
-   "link": "https://www.instagram.com/reel/DhU0yMOAlQL/",
    "piano": "lanella",
    "nome_piano": "Lanella"
   },
@@ -365,12 +365,12 @@
    "allarmi": [
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 4 video",
+    "Lanella: Coda per 1.9 giorni",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
     "Luce di Fede: Coda quasi vuota: 2 video",
     "PopDisegno: Coda quasi vuota: 0 video",
-    "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda quasi vuota: 0 video"
+    "PopDisegno: 🪦 Verso il kill: Disegna"
    ],
    "kpi": [
     {
@@ -379,7 +379,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 44
+     "v": 43
     },
     {
      "l": "Reel 7 gg",
@@ -387,7 +387,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 9
+     "v": 10
     }
    ],
    "agenti": [
@@ -442,7 +442,7 @@
       "BottiZero: tutto ok",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 4 video",
-      "Lanella: 🪦 Verso il kill: Pecora",
+      "Lanella: Coda per 1.9 giorni",
       "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Ricciolina: Coda quasi vuota: 0 video",
@@ -483,7 +483,7 @@
       "BottiZero: 24 video, 6.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 4 video, 0.4 giorni",
-      "Lanella: 14 video, 2.0 giorni",
+      "Lanella: 13 video, 1.9 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -499,9 +499,9 @@
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 2 reel in 7 giorni",
-      "Lanella: 39 reel in 7 giorni",
+      "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PopDisegno: 50 reel in 7 giorni",
+      "PopDisegno: 49 reel in 7 giorni",
       "Ricciolina: 34 reel in 7 giorni"
      ],
      "link": []
@@ -710,12 +710,7 @@
      "righe": [
       "Primo giro entro 3 ore"
      ],
-     "link": [
-      {
-       "t": "13 pt · 1,211",
-       "u": "https://www.tiktok.com/@sheldonandgeorgie/video/7550742680196730130"
-      }
-     ]
+     "link": []
     },
     {
      "nome": "Radar TikTok profili",
@@ -723,10 +718,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "13 pt · @sheldonandgeorgie ×1.0"
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -783,12 +777,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T08:08",
+     "t": "2026-12-25T11:52",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 116: 75 video letti, 0 caldi",
+     "testo": "Radar giro 117: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -887,7 +881,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 44
+     "v": 43
     },
     {
      "l": "Crediti usati",
@@ -1163,9 +1157,17 @@
    "sottotitolo": "lanella.art",
    "stato": "giallo",
    "allarmi": [
+    "Coda per 1.9 giorni",
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
+    {
+     "t": "2026-12-25T11:50",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00114)",
+     "link": "https://www.instagram.com/reel/DhXmmcMsfXQ/"
+    },
     {
      "t": "2026-12-25T09:58",
      "tipo": "reel",
@@ -1214,31 +1216,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00098)",
      "link": "https://www.instagram.com/reel/DhVAQJnhXel/"
-    },
-    {
-     "t": "2026-12-24T09:57",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00107)",
-     "link": "https://www.instagram.com/reel/DhU0yMOAlQL/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 14
+     "v": 13
     },
     {
      "l": "Giorni",
-     "v": 2.0
+     "v": 1.9
     },
     {
      "l": "Oggi",
-     "v": "2/7"
+     "v": "3/7"
     },
     {
      "l": "7 giorni",
-     "v": 39
+     "v": 40
     }
    ],
    "agenti": [
@@ -1247,8 +1242,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 video pronti, 2.0 giorni di copertura",
-      "Prossimo: ln92_frecciarossa"
+      "13 video pronti, 1.9 giorni di copertura",
+      "Prossimo: ln76_pecora_vera_50anni"
      ]
     },
     {
@@ -1256,13 +1251,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "39 reel usciti in 7 giorni, 8 turni non andati",
+      "40 reel usciti in 7 giorni, 8 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-25 09:00",
-       "u": "https://www.instagram.com/reel/DhXZuBRovXy/"
+       "t": "Ultimo reel · 12-25 11:30",
+       "u": "https://www.instagram.com/reel/DhXmmcMsfXQ/"
       }
      ]
     },
@@ -1509,7 +1504,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 50
+     "v": 49
     }
    ],
    "agenti": [
@@ -1526,7 +1521,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "50 reel usciti in 7 giorni, 20 turni non andati",
+      "49 reel usciti in 7 giorni, 21 turni non andati",
       "10 turni al giorno"
      ],
      "link": [

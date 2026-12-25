@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-25T07:08+00:00",
- "giro": 116,
+ "aggiornato": "2026-12-25T10:52+00:00",
+ "giro": 117,
  "video_letti": 75,
- "nuovi": 1,
+ "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mrcomfyshark: 25 video",
    "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -17,65 +17,47 @@
   ]
  },
  "errori": [],
- "caldi": [
-  {
-   "id": "tt:7550742680196730130",
-   "piattaforma": "TikTok",
-   "fonte": "@sheldonandgeorgie",
-   "link": "https://www.tiktok.com/@sheldonandgeorgie/video/7550742680196730130",
-   "autore": "sheldonandgeorgie",
-   "testo": "Automatic Parcel Opener #goldenretriever #dogsoftiktok #dogtok #golde...",
-   "views": 1211,
-   "like": 60,
-   "commenti": 3,
-   "condivisioni": 2,
-   "ts": 1758044284,
-   "follower": null,
-   "x_profilo": 1.0,
-   "punti": 13,
-   "views_ora": 0
-  }
- ],
+ "caldi": [],
  "trend": [],
  "google_trends": [
   {
-   "keyword": "edilizia",
+   "keyword": "play store",
    "traffico": null
   },
   {
-   "keyword": "benjamin thomas",
+   "keyword": "streaming",
    "traffico": null
   },
   {
-   "keyword": "lorenzo musetti",
+   "keyword": "povertà energetica",
    "traffico": null
   },
   {
-   "keyword": "torino",
+   "keyword": "messa del giorno",
    "traffico": null
   },
   {
-   "keyword": "землетрясение",
+   "keyword": "cuba",
    "traffico": null
   },
   {
-   "keyword": "grand theft auto vi",
+   "keyword": "strada",
    "traffico": null
   },
   {
-   "keyword": "adnkronos",
+   "keyword": "vangelo di oggi",
    "traffico": null
   },
   {
-   "keyword": "il giornale di vicenza",
+   "keyword": "tetto al prezzo",
    "traffico": null
   },
   {
-   "keyword": "un posto al sole",
+   "keyword": "iphone 15",
    "traffico": null
   },
   {
-   "keyword": "famiglia",
+   "keyword": "imposta",
    "traffico": null
   }
  ],
