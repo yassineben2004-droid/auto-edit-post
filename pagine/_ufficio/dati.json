@@ -1,8 +1,8 @@
 {
- "generato": "2026-12-25T22:17",
+ "generato": "2026-12-25T22:38",
  "eventi": [
   {
-   "t": "2026-12-25T22:16",
+   "t": "2026-12-25T22:37",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -211,14 +211,6 @@
    "testo": "Ad Library: permesso Meta mancante"
   },
   {
-   "t": "2026-12-24T22:37",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
-  },
-  {
    "t": "2026-12-24T22:05",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -352,6 +344,15 @@
    "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-22T22:07",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00115)",
+   "link": "https://www.instagram.com/reel/DhQ-v-KsMdh/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -508,7 +509,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T22:16",
+     "t": "2026-12-25T22:37",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -546,14 +547,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-24T22:37",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-     "piano": "lucedifede",
-     "nome_piano": "Luce di Fede"
     }
    ]
   },
@@ -1356,7 +1349,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T22:16",
+     "t": "2026-12-25T22:37",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
@@ -1378,12 +1371,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:15 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-24T22:37",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 21:00 non uscito: permesso Meta mancante"
     },
     {
      "t": "2026-12-23T21:09",
@@ -1419,6 +1406,13 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00118)",
      "link": "https://www.instagram.com/reel/DhQ48cEtL_c/"
+    },
+    {
+     "t": "2026-12-22T19:08",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lucedifede-00117)",
+     "link": "https://www.instagram.com/reel/DhQqQDDNKDF/"
     }
    ],
    "kpi": [
