@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-25T21:11",
+ "generato": "2026-12-25T22:08",
  "eventi": [
+  {
+   "t": "2026-12-25T22:07",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-25T21:11",
    "tipo": "analisi",
@@ -18,14 +26,6 @@
    "link": "https://www.instagram.com/reel/DhYmlkGOyZE/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-25T21:10",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   },
   {
    "t": "2026-12-25T21:09",
@@ -382,7 +382,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 145
+     "v": 143
     },
     {
      "l": "Allarmi",
@@ -500,15 +500,15 @@
       "Doni di Natale: 6 reel in 7 giorni",
       "Lanella: 43 reel in 7 giorni",
       "Luce di Fede: 20 reel in 7 giorni",
-      "PopDisegno: 43 reel in 7 giorni",
-      "Ricciolina: 30 reel in 7 giorni"
+      "PopDisegno: 42 reel in 7 giorni",
+      "Ricciolina: 29 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
     {
-     "t": "2026-12-25T21:10",
+     "t": "2026-12-25T22:07",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
@@ -1356,7 +1356,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T21:10",
+     "t": "2026-12-25T22:07",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
@@ -1567,7 +1567,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 43
+     "v": 42
     }
    ],
    "agenti": [
@@ -1584,7 +1584,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "43 reel usciti in 7 giorni, 27 turni non andati",
+      "42 reel usciti in 7 giorni, 28 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1696,7 +1696,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 30
+     "v": 29
     }
    ],
    "agenti": [
@@ -1713,7 +1713,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "30 reel usciti in 7 giorni, 12 turni non andati",
+      "29 reel usciti in 7 giorni, 13 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
