@@ -1,6 +1,32 @@
 {
- "generato": "2026-12-25T11:52",
+ "generato": "2026-12-25T12:53",
  "eventi": [
+  {
+   "t": "2026-12-25T12:52",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (donidinatale-00128)",
+   "link": "https://www.instagram.com/reel/DhXtlcfBSdn/",
+   "piano": "donidinatale",
+   "nome_piano": "Doni di Natale"
+  },
+  {
+   "t": "2026-12-25T12:52",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 12:45 non uscito: permesso Meta mancante",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
+  {
+   "t": "2026-12-25T12:51",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (bottizero-00078)",
+   "link": "https://www.facebook.com/reel/29720189080944099",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
+  },
   {
    "t": "2026-12-25T11:52",
    "tipo": "analisi",
@@ -322,35 +348,8 @@
    "t": "2026-12-22T19:08",
    "tipo": "reel",
    "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00117)",
-   "link": "https://www.instagram.com/reel/DhQqQDDNKDF/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-22T19:08",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
    "testo": "Reel pubblicato (popdisegno-00113)",
    "link": "https://www.instagram.com/reel/DhQqT6dtG8Y/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-22T18:08",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00035)",
-   "link": "https://www.instagram.com/reel/DhQjc_5PKKm/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-22T18:07",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00112)",
-   "link": "https://www.instagram.com/reel/DhQjWX6hA10/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
   }
@@ -364,7 +363,7 @@
    "stato": "rosso",
    "allarmi": [
     "Soleo: Coda quasi vuota: 0 video",
-    "Doni di Natale: Coda quasi vuota: 4 video",
+    "Doni di Natale: Coda quasi vuota: 3 video",
     "Lanella: Coda per 1.9 giorni",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
@@ -379,11 +378,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 43
+     "v": 41
     },
     {
      "l": "Reel 7 gg",
-     "v": 147
+     "v": 148
     },
     {
      "l": "Allarmi",
@@ -441,7 +440,7 @@
       "Brand e sito: tutto ok",
       "BottiZero: tutto ok",
       "Soleo: Coda quasi vuota: 0 video",
-      "Doni di Natale: Coda quasi vuota: 4 video",
+      "Doni di Natale: Coda quasi vuota: 3 video",
       "Lanella: Coda per 1.9 giorni",
       "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
@@ -480,9 +479,9 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 24 video, 6.0 giorni",
+      "BottiZero: 23 video, 5.8 giorni",
       "Soleo: 0 video, 0.0 giorni",
-      "Doni di Natale: 4 video, 0.4 giorni",
+      "Doni di Natale: 3 video, 0.3 giorni",
       "Lanella: 13 video, 1.9 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
@@ -496,18 +495,26 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 0 reel in 7 giorni",
+      "BottiZero: 1 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
-      "Doni di Natale: 2 reel in 7 giorni",
+      "Doni di Natale: 3 reel in 7 giorni",
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
       "PopDisegno: 49 reel in 7 giorni",
-      "Ricciolina: 34 reel in 7 giorni"
+      "Ricciolina: 33 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-25T12:52",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: permesso Meta mancante",
+     "piano": "lucedifede",
+     "nome_piano": "Luce di Fede"
+    },
     {
      "t": "2026-12-25T09:58",
      "tipo": "errore",
@@ -881,7 +888,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 43
+     "v": 41
     },
     {
      "l": "Crediti usati",
@@ -939,23 +946,31 @@
    "sottotitolo": "senza sito",
    "stato": "verde",
    "allarmi": [],
-   "eventi": [],
+   "eventi": [
+    {
+     "t": "2026-12-25T12:51",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (bottizero-00078)",
+     "link": "https://www.facebook.com/reel/29720189080944099"
+    }
+   ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 24
+     "v": 23
     },
     {
      "l": "Giorni",
-     "v": 6.0
+     "v": 5.8
     },
     {
      "l": "Oggi",
-     "v": "0/4"
+     "v": "1/4"
     },
     {
      "l": "7 giorni",
-     "v": 0
+     "v": 1
     }
    ],
    "agenti": [
@@ -964,8 +979,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "24 video pronti, 6.0 giorni di copertura",
-      "Prossimo: bzv22_cane_di_casa"
+      "23 video pronti, 5.8 giorni di copertura",
+      "Prossimo: bzv16_ama_cane"
      ]
     },
     {
@@ -973,10 +988,15 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "0 reel usciti in 7 giorni, 28 turni non andati",
+      "1 reel usciti in 7 giorni, 27 turni non andati",
       "4 turni al giorno"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "Ultimo reel · 12-25 12:45",
+       "u": "https://www.facebook.com/reel/29720189080944099"
+      }
+     ]
     },
     {
      "nome": "Validazione",
@@ -1070,9 +1090,16 @@
    "sottotitolo": "donidinatale.it",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 4 video"
+    "Coda quasi vuota: 3 video"
    ],
    "eventi": [
+    {
+     "t": "2026-12-25T12:52",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (donidinatale-00128)",
+     "link": "https://www.instagram.com/reel/DhXtlcfBSdn/"
+    },
     {
      "t": "2026-12-25T10:50",
      "tipo": "reel",
@@ -1091,19 +1118,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Giorni",
-     "v": 0.4
+     "v": 0.3
     },
     {
      "l": "Oggi",
-     "v": "2/10"
+     "v": "3/10"
     },
     {
      "l": "7 giorni",
-     "v": 2
+     "v": 3
     }
    ],
    "agenti": [
@@ -1112,8 +1139,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "4 video pronti, 0.4 giorni di copertura",
-      "Prossimo: stamp02a_non_esiste"
+      "3 video pronti, 0.3 giorni di copertura",
+      "Prossimo: stamp02b_mamma"
      ]
     },
     {
@@ -1121,13 +1148,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "2 reel usciti in 7 giorni, 68 turni non andati",
+      "3 reel usciti in 7 giorni, 67 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-25 10:45",
-       "u": "https://www.instagram.com/reel/DhXfqO7BKIi/"
+       "t": "Ultimo reel · 12-25 12:45",
+       "u": "https://www.instagram.com/reel/DhXtlcfBSdn/"
       }
      ]
     },
@@ -1292,6 +1319,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-25T12:52",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-25T09:58",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1349,13 +1382,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00118)",
      "link": "https://www.instagram.com/reel/DhQ48cEtL_c/"
-    },
-    {
-     "t": "2026-12-22T19:08",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lucedifede-00117)",
-     "link": "https://www.instagram.com/reel/DhQqQDDNKDF/"
     }
    ],
    "kpi": [
@@ -1391,7 +1417,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "22 reel usciti in 7 giorni, 6 turni non andati",
+      "22 reel usciti in 7 giorni, 5 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: permesso Meta mancante"
      ],
@@ -1633,7 +1659,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 34
+     "v": 33
     }
    ],
    "agenti": [
@@ -1650,7 +1676,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "34 reel usciti in 7 giorni, 8 turni non andati",
+      "33 reel usciti in 7 giorni, 9 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
