@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-25T09:59",
+ "generato": "2026-12-25T10:51",
  "eventi": [
+  {
+   "t": "2026-12-25T10:50",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (donidinatale-00127)",
+   "link": "https://www.instagram.com/reel/DhXfqO7BKIi/",
+   "piano": "donidinatale",
+   "nome_piano": "Doni di Natale"
+  },
   {
    "t": "2026-12-25T09:58",
    "tipo": "reel",
@@ -355,7 +364,7 @@
    "stato": "rosso",
    "allarmi": [
     "Soleo: Coda quasi vuota: 0 video",
-    "Doni di Natale: Coda quasi vuota: 5 video",
+    "Doni di Natale: Coda quasi vuota: 4 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
     "Luce di Fede: Coda quasi vuota: 2 video",
@@ -370,7 +379,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 44
     },
     {
      "l": "Reel 7 gg",
@@ -432,7 +441,7 @@
       "Brand e sito: tutto ok",
       "BottiZero: tutto ok",
       "Soleo: Coda quasi vuota: 0 video",
-      "Doni di Natale: Coda quasi vuota: 5 video",
+      "Doni di Natale: Coda quasi vuota: 4 video",
       "Lanella: 🪦 Verso il kill: Pecora",
       "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
@@ -473,7 +482,7 @@
      "righe": [
       "BottiZero: 24 video, 6.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
-      "Doni di Natale: 5 video, 0.5 giorni",
+      "Doni di Natale: 4 video, 0.4 giorni",
       "Lanella: 14 video, 2.0 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
@@ -489,10 +498,10 @@
      "righe": [
       "BottiZero: 0 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
-      "Doni di Natale: 1 reel in 7 giorni",
+      "Doni di Natale: 2 reel in 7 giorni",
       "Lanella: 39 reel in 7 giorni",
       "Luce di Fede: 22 reel in 7 giorni",
-      "PopDisegno: 51 reel in 7 giorni",
+      "PopDisegno: 50 reel in 7 giorni",
       "Ricciolina: 34 reel in 7 giorni"
      ],
      "link": []
@@ -878,7 +887,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 44
     },
     {
      "l": "Crediti usati",
@@ -1067,9 +1076,16 @@
    "sottotitolo": "donidinatale.it",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 5 video"
+    "Coda quasi vuota: 4 video"
    ],
    "eventi": [
+    {
+     "t": "2026-12-25T10:50",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (donidinatale-00127)",
+     "link": "https://www.instagram.com/reel/DhXfqO7BKIi/"
+    },
     {
      "t": "2026-12-25T09:57",
      "tipo": "reel",
@@ -1081,19 +1097,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 5
+     "v": 4
     },
     {
      "l": "Giorni",
-     "v": 0.5
+     "v": 0.4
     },
     {
      "l": "Oggi",
-     "v": "1/10"
+     "v": "2/10"
     },
     {
      "l": "7 giorni",
-     "v": 1
+     "v": 2
     }
    ],
    "agenti": [
@@ -1102,8 +1118,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "5 video pronti, 0.5 giorni di copertura",
-      "Prossimo: stamp02f_nonni"
+      "4 video pronti, 0.4 giorni di copertura",
+      "Prossimo: stamp02a_non_esiste"
      ]
     },
     {
@@ -1111,13 +1127,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "1 reel usciti in 7 giorni, 69 turni non andati",
+      "2 reel usciti in 7 giorni, 68 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-25 09:45",
-       "u": "https://www.instagram.com/reel/DhXZnfMIKEz/"
+       "t": "Ultimo reel · 12-25 10:45",
+       "u": "https://www.instagram.com/reel/DhXfqO7BKIi/"
       }
      ]
     },
@@ -1380,7 +1396,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "22 reel usciti in 7 giorni, 5 turni non andati",
+      "22 reel usciti in 7 giorni, 6 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: permesso Meta mancante"
      ],
@@ -1493,7 +1509,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 51
+     "v": 50
     }
    ],
    "agenti": [
@@ -1510,7 +1526,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "51 reel usciti in 7 giorni, 19 turni non andati",
+      "50 reel usciti in 7 giorni, 20 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
