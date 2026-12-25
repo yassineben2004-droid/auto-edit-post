@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 25/12/2026 14:16
+Aggiornato: 25/12/2026 14:57
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,9 +10,9 @@ Aggiornato: 25/12/2026 14:16
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 2 | 0.2 gg | ven 15:30 | 12-25 14:00 ✅ | 4 pubblicati, 66 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | ven 15:30 | 12-24 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
 | Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 12 | 1.7 gg | ven 16:00 | 12-25 13:30 ✅ | 41 pubblicati, 7 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 2 | 0.5 gg | ven 18:30 | 12-25 08:15 ⚠ mancato | 22 pubblicati, 5 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 2 | 0.5 gg | ven 18:30 | 12-25 12:45 ⚠ mancato | 22 pubblicati, 6 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | ven 14:30 | 12-25 13:00 ⚠ coda_vuota | 48 pubblicati, 22 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | ven 16:00 | 12-25 14:30 ⚠ coda_vuota | 47 pubblicati, 23 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 0 | 0.0 gg | ven 15:00 | 12-25 12:30 ⚠ coda_vuota | 33 pubblicati, 9 saltati |
 
@@ -22,7 +22,6 @@ Aggiornato: 25/12/2026 14:16
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Lanella**: coda quasi finita (12 video ≈ 1.7 giorni)
 - **Luce di Fede**: coda quasi finita (2 video ≈ 0.5 giorni)
-- **Luce di Fede** turno 2026-12-25 12:45: HTTP 400: {"message": "(#10) Application does not have permission for this action", "code": 10, "type": "OAuthException", "fbtrace_id": "Am-
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Ricciolina**: coda quasi finita (0 video ≈ 0.0 giorni)
 

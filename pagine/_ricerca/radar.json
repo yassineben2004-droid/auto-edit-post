@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-25T10:52+00:00",
- "giro": 117,
+ "aggiornato": "2026-12-25T13:57+00:00",
+ "giro": 118,
  "video_letti": 75,
- "nuovi": 0,
+ "nuovi": 1,
  "squadre": {
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -17,47 +17,65 @@
   ]
  },
  "errori": [],
- "caldi": [],
+ "caldi": [
+  {
+   "id": "tt:7723161464541940998",
+   "piattaforma": "TikTok",
+   "fonte": "@sheldonandgeorgie",
+   "link": "https://www.tiktok.com/@sheldonandgeorgie/video/7723161464541940998",
+   "autore": "sheldonandgeorgie",
+   "testo": "Merry Christmas everyone! #goldenretrieverchristmas #goldenretriever ...",
+   "views": 169,
+   "like": 19,
+   "commenti": 0,
+   "condivisioni": 7,
+   "ts": 1798188665,
+   "follower": null,
+   "x_profilo": 0.2,
+   "punti": 30,
+   "views_ora": 42
+  }
+ ],
  "trend": [],
  "google_trends": [
   {
-   "keyword": "play store",
+   "keyword": "picone",
    "traffico": null
   },
   {
-   "keyword": "streaming",
+   "keyword": "il paradiso delle signore",
    "traffico": null
   },
   {
-   "keyword": "povertà energetica",
+   "keyword": "fortnite",
    "traffico": null
   },
   {
-   "keyword": "messa del giorno",
+   "keyword": "caterina balivo",
    "traffico": null
   },
   {
-   "keyword": "cuba",
+   "keyword": "la volta buona la volta buona",
    "traffico": null
   },
   {
-   "keyword": "strada",
+   "keyword": "carnevale 2027",
    "traffico": null
   },
   {
-   "keyword": "vangelo di oggi",
+   "keyword": "simone inzaghi",
    "traffico": null
   },
   {
-   "keyword": "tetto al prezzo",
+   "keyword": "playstation 5",
    "traffico": null
   },
   {
-   "keyword": "iphone 15",
+   "keyword": "melania trump",
    "traffico": null
   },
   {
-   "keyword": "imposta",
+   "keyword": "lvf serie a1 - pallavolo femminile",
    "traffico": null
   }
  ],
