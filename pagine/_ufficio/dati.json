@@ -1,6 +1,24 @@
 {
- "generato": "2026-12-26T19:38",
+ "generato": "2026-12-26T21:01",
  "eventi": [
+  {
+   "t": "2026-12-26T21:00",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (bottizero-00085)",
+   "link": "https://www.facebook.com/reel/1835473354848203",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
+  },
+  {
+   "t": "2026-12-26T21:00",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00099)",
+   "link": "https://www.instagram.com/reel/DhbKWhqOcfJ/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2026-12-26T19:37",
    "tipo": "errore",
@@ -175,15 +193,6 @@
    "nome_piano": "BottiZero"
   },
   {
-   "t": "2026-12-25T18:07",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00110)",
-   "link": "https://www.instagram.com/reel/DhYRoWwPktX/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-25T17:55",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -344,15 +353,6 @@
    "link": "https://www.instagram.com/reel/DhSQIckTXJ_/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-23T09:57",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00116)",
-   "link": "https://www.instagram.com/reel/DhSQBqgz-Ef/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -365,7 +365,7 @@
    "allarmi": [
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
-    "Lanella: Coda quasi vuota: 3 video",
+    "Lanella: Coda quasi vuota: 2 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
     "Luce di Fede: Coda quasi vuota: 0 video",
@@ -379,11 +379,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 20
+     "v": 18
     },
     {
      "l": "Reel 7 gg",
-     "v": 135
+     "v": 133
     },
     {
      "l": "Allarmi",
@@ -442,7 +442,7 @@
       "BottiZero: tutto ok",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
-      "Lanella: Coda quasi vuota: 3 video",
+      "Lanella: Coda quasi vuota: 2 video",
       "Luce di Fede: Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Ricciolina: Coda quasi vuota: 0 video",
@@ -480,10 +480,10 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 17 video, 4.2 giorni",
+      "BottiZero: 16 video, 4.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 3 video, 0.4 giorni",
+      "Lanella: 2 video, 0.3 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -496,13 +496,13 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 6 reel in 7 giorni",
+      "BottiZero: 7 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
       "Lanella: 46 reel in 7 giorni",
-      "Luce di Fede: 17 reel in 7 giorni",
-      "PopDisegno: 35 reel in 7 giorni",
-      "Ricciolina: 25 reel in 7 giorni"
+      "Luce di Fede: 16 reel in 7 giorni",
+      "PopDisegno: 34 reel in 7 giorni",
+      "Ricciolina: 24 reel in 7 giorni"
      ],
      "link": []
     }
@@ -881,7 +881,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 20
+     "v": 18
     },
     {
      "l": "Crediti usati",
@@ -941,6 +941,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-26T21:00",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (bottizero-00085)",
+     "link": "https://www.facebook.com/reel/1835473354848203"
+    },
+    {
      "t": "2026-12-26T19:05",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -986,19 +993,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 17
+     "v": 16
     },
     {
      "l": "Giorni",
-     "v": 4.2
+     "v": 4.0
     },
     {
      "l": "Oggi",
-     "v": "3/4"
+     "v": "4/4"
     },
     {
      "l": "7 giorni",
-     "v": 6
+     "v": 7
     }
    ],
    "agenti": [
@@ -1007,8 +1014,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 video pronti, 4.2 giorni di copertura",
-      "Prossimo: bzv12_ti_chiederebbe"
+      "16 video pronti, 4.0 giorni di copertura",
+      "Prossimo: bzv01_pronto_capodanno"
      ]
     },
     {
@@ -1016,13 +1023,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "6 reel usciti in 7 giorni, 22 turni non andati",
+      "7 reel usciti in 7 giorni, 21 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-26 18:30",
-       "u": "https://www.facebook.com/reel/2289104138614947"
+       "t": "Ultimo reel · 12-26 21:00",
+       "u": "https://www.facebook.com/reel/1835473354848203"
       }
      ]
     },
@@ -1232,10 +1239,17 @@
    "sottotitolo": "lanella.art",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 3 video",
+    "Coda quasi vuota: 2 video",
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
+    {
+     "t": "2026-12-26T21:00",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00099)",
+     "link": "https://www.instagram.com/reel/DhbKWhqOcfJ/"
+    },
     {
      "t": "2026-12-26T18:06",
      "tipo": "reel",
@@ -1284,27 +1298,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00116)",
      "link": "https://www.instagram.com/reel/DhYmlkGOyZE/"
-    },
-    {
-     "t": "2026-12-25T18:07",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00110)",
-     "link": "https://www.instagram.com/reel/DhYRoWwPktX/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 3
+     "v": 2
     },
     {
      "l": "Giorni",
-     "v": 0.4
+     "v": 0.3
     },
     {
      "l": "Oggi",
-     "v": "6/7"
+     "v": "7/7"
     },
     {
      "l": "7 giorni",
@@ -1317,8 +1324,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "3 video pronti, 0.4 giorni di copertura",
-      "Prossimo: ln78_galleria_mamma_vetrina"
+      "2 video pronti, 0.3 giorni di copertura",
+      "Prossimo: ln91_san_gregorio_gia_it_folla"
      ]
     },
     {
@@ -1331,8 +1338,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-26 18:00",
-       "u": "https://www.instagram.com/reel/Dha2UnkObsz/"
+       "t": "Ultimo reel · 12-26 21:00",
+       "u": "https://www.instagram.com/reel/DhbKWhqOcfJ/"
       }
      ]
     },
@@ -1448,7 +1455,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 17
+     "v": 16
     }
    ],
    "agenti": [
@@ -1465,7 +1472,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "17 reel usciti in 7 giorni, 10 turni non andati",
+      "16 reel usciti in 7 giorni, 12 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…"
      ],
@@ -1578,7 +1585,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 35
+     "v": 34
     }
    ],
    "agenti": [
@@ -1595,7 +1602,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "35 reel usciti in 7 giorni, 35 turni non andati",
+      "34 reel usciti in 7 giorni, 36 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1707,7 +1714,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 25
+     "v": 24
     }
    ],
    "agenti": [
@@ -1724,7 +1731,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "25 reel usciti in 7 giorni, 17 turni non andati",
+      "24 reel usciti in 7 giorni, 18 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
