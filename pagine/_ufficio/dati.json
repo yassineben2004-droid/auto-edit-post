@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-26T15:32",
+ "generato": "2026-12-26T16:06",
  "eventi": [
+  {
+   "t": "2026-12-26T16:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00111)",
+   "link": "https://www.instagram.com/reel/DhaohJ1NU4u/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2026-12-26T14:59",
    "tipo": "analisi",
@@ -184,15 +193,6 @@
    "nome_piano": "Doni di Natale"
   },
   {
-   "t": "2026-12-25T14:15",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00097)",
-   "link": "https://www.instagram.com/reel/DhX3G3nBVXV/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-25T14:14",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -365,7 +365,7 @@
    "allarmi": [
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
-    "Lanella: Coda quasi vuota: 5 video",
+    "Lanella: Coda quasi vuota: 4 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
     "Luce di Fede: Coda quasi vuota: 2 video",
@@ -379,7 +379,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 25
+     "v": 24
     },
     {
      "l": "Reel 7 gg",
@@ -442,7 +442,7 @@
       "BottiZero: tutto ok",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
-      "Lanella: Coda quasi vuota: 5 video",
+      "Lanella: Coda quasi vuota: 4 video",
       "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Ricciolina: Coda quasi vuota: 0 video",
@@ -483,7 +483,7 @@
       "BottiZero: 18 video, 4.5 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 5 video, 0.7 giorni",
+      "Lanella: 4 video, 0.6 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -499,9 +499,9 @@
       "BottiZero: 5 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
-      "Lanella: 45 reel in 7 giorni",
+      "Lanella: 46 reel in 7 giorni",
       "Luce di Fede: 18 reel in 7 giorni",
-      "PopDisegno: 38 reel in 7 giorni",
+      "PopDisegno: 37 reel in 7 giorni",
       "Ricciolina: 26 reel in 7 giorni"
      ],
      "link": []
@@ -881,7 +881,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 25
+     "v": 24
     },
     {
      "l": "Crediti usati",
@@ -1225,10 +1225,17 @@
    "sottotitolo": "lanella.art",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 5 video",
+    "Coda quasi vuota: 4 video",
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
+    {
+     "t": "2026-12-26T16:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00111)",
+     "link": "https://www.instagram.com/reel/DhaohJ1NU4u/"
+    },
     {
      "t": "2026-12-26T13:37",
      "tipo": "reel",
@@ -1277,31 +1284,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00115)",
      "link": "https://www.instagram.com/reel/DhYDw_SvNij/"
-    },
-    {
-     "t": "2026-12-25T14:15",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00097)",
-     "link": "https://www.instagram.com/reel/DhX3G3nBVXV/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 5
+     "v": 4
     },
     {
      "l": "Giorni",
-     "v": 0.7
+     "v": 0.6
     },
     {
      "l": "Oggi",
-     "v": "4/7"
+     "v": "5/7"
     },
     {
      "l": "7 giorni",
-     "v": 45
+     "v": 46
     }
    ],
    "agenti": [
@@ -1310,8 +1310,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "5 video pronti, 0.7 giorni di copertura",
-      "Prossimo: ln90_galleria_fila_folla"
+      "4 video pronti, 0.6 giorni di copertura",
+      "Prossimo: ln82_napoli_trovi_di_tutto"
      ]
     },
     {
@@ -1319,13 +1319,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "45 reel usciti in 7 giorni, 4 turni non andati",
+      "46 reel usciti in 7 giorni, 3 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-26 13:30",
-       "u": "https://www.instagram.com/reel/DhaXhSgPSsR/"
+       "t": "Ultimo reel · 12-26 16:00",
+       "u": "https://www.instagram.com/reel/DhaohJ1NU4u/"
       }
      ]
     },
@@ -1572,7 +1572,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 38
+     "v": 37
     }
    ],
    "agenti": [
@@ -1589,7 +1589,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "38 reel usciti in 7 giorni, 32 turni non andati",
+      "37 reel usciti in 7 giorni, 33 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
