@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-26T20:15+00:00",
- "giro": 125,
+ "aggiornato": "2026-12-26T23:30+00:00",
+ "giro": 126,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -21,72 +21,72 @@
  "trend": [
   {
    "tag": "viralc",
-   "oggi": 529,
+   "oggi": 661,
    "ieri": 532,
-   "crescita": -1,
+   "crescita": 24,
    "tipo": "nicchia"
   },
   {
    "tag": "couplegoalsc",
-   "oggi": 529,
+   "oggi": 661,
    "ieri": 532,
-   "crescita": -1,
+   "crescita": 24,
    "tipo": "nicchia"
   },
   {
    "tag": "trendingv",
-   "oggi": 529,
+   "oggi": 661,
    "ieri": 532,
-   "crescita": -1,
+   "crescita": 24,
    "tipo": "nicchia"
   },
   {
    "tag": "cozysharkfyp",
-   "oggi": 529,
+   "oggi": 661,
    "ieri": 532,
-   "crescita": -1,
+   "crescita": 24,
    "tipo": "nicchia"
   }
  ],
  "google_trends": [
   {
-   "keyword": "bisio",
+   "keyword": "lox pratt",
    "traffico": null
   },
   {
-   "keyword": "alessandro siani",
+   "keyword": "donnarumma",
    "traffico": null
   },
   {
-   "keyword": "gambero rosso",
+   "keyword": "lily collins",
    "traffico": null
   },
   {
-   "keyword": "fidel castro",
+   "keyword": "banca",
    "traffico": null
   },
   {
-   "keyword": "flavio cobolli",
+   "keyword": "jaafar jackson",
    "traffico": null
   },
   {
-   "keyword": "emma watson",
+   "keyword": "alessandro borghi",
    "traffico": null
   },
   {
-   "keyword": "ryan reynolds",
+   "keyword": "jazz - pacers",
    "traffico": null
   },
   {
-   "keyword": "stasera in tv",
+   "keyword": "elizabeth debicki",
    "traffico": null
   },
   {
-   "keyword": "newcastle vs man city",
+   "keyword": "film tv stasera prima serata",
    "traffico": null
   },
   {
-   "keyword": "gianluca scamacca",
+   "keyword": "scamarcio",
    "traffico": null
   }
  ],

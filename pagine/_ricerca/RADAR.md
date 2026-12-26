@@ -1,4 +1,4 @@
-# Radar prodotti — giro 125, 26/12 20:15 UTC
+# Radar prodotti — giro 126, 26/12 23:30 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -8,21 +8,21 @@
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
-| #viralc | 529 | -1% | nicchia |
-| #couplegoalsc | 529 | -1% | nicchia |
-| #trendingv | 529 | -1% | nicchia |
-| #cozysharkfyp | 529 | -1% | nicchia |
+| #viralc | 661 | 24% | nicchia |
+| #couplegoalsc | 661 | 24% | nicchia |
+| #trendingv | 661 | 24% | nicchia |
+| #cozysharkfyp | 661 | 24% | nicchia |
 
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| bisio | — |
-| alessandro siani | — |
-| gambero rosso | — |
-| fidel castro | — |
-| flavio cobolli | — |
-| emma watson | — |
-| ryan reynolds | — |
-| stasera in tv | — |
-| newcastle vs man city | — |
-| gianluca scamacca | — |
+| lox pratt | — |
+| donnarumma | — |
+| lily collins | — |
+| banca | — |
+| jaafar jackson | — |
+| alessandro borghi | — |
+| jazz - pacers | — |
+| elizabeth debicki | — |
+| film tv stasera prima serata | — |
+| scamarcio | — |
