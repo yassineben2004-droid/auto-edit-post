@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 26/12/2026 21:28
+Aggiornato: 26/12/2026 22:07
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -12,9 +12,9 @@ Aggiornato: 26/12/2026 21:28
 | Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 2 | 0.3 gg | dom 07:45 | 12-26 21:00 ✅ | 46 pubblicati, 3 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 08:15 | 12-26 21:00 ⚠ coda_vuota | 16 pubblicati, 12 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | sab 22:00 | 12-26 20:30 ⚠ coda_vuota | 34 pubblicati, 36 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | dom 08:30 | 12-26 22:00 ⚠ coda_vuota | 33 pubblicati, 37 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 0 | 0.0 gg | sab 22:00 | 12-26 20:30 ⚠ coda_vuota | 24 pubblicati, 18 saltati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 0 | 0.0 gg | dom 09:30 | 12-26 22:00 ⚠ coda_vuota | 23 pubblicati, 19 saltati |
 
 ## ⚠ Da guardare
 - **Soleo**: coda quasi finita (0 video ≈ 0.0 giorni)
