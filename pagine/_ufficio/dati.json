@@ -1,6 +1,22 @@
 {
- "generato": "2026-12-26T11:38",
+ "generato": "2026-12-26T12:50",
  "eventi": [
+  {
+   "t": "2026-12-26T12:49",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 12:45 non uscito: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '166077775196306…",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
+  },
+  {
+   "t": "2026-12-26T12:49",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 12:45 non uscito: permesso Meta mancante",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-26T11:38",
    "tipo": "reel",
@@ -335,24 +351,6 @@
    "link": "https://www.instagram.com/reel/DhSQBqgz-Ef/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-23T08:20",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00119)",
-   "link": "https://www.instagram.com/reel/DhSE7QQAfKL/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-22T22:08",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00037)",
-   "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
   }
  ],
  "piani": [
@@ -363,14 +361,14 @@
    "sottotitolo": "Il Boss e i 4 manager",
    "stato": "rosso",
    "allarmi": [
+    "BottiZero: Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '166077775196306…",
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
     "Lanella: Coda quasi vuota: 6 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
     "Luce di Fede: Coda quasi vuota: 2 video",
-    "PopDisegno: Coda quasi vuota: 0 video",
-    "PopDisegno: 🪦 Verso il kill: Disegna"
+    "PopDisegno: Coda quasi vuota: 0 video"
    ],
    "kpi": [
     {
@@ -379,15 +377,15 @@
     },
     {
      "l": "Video pronti",
-     "v": 28
+     "v": 27
     },
     {
      "l": "Reel 7 gg",
-     "v": 142
+     "v": 140
     },
     {
      "l": "Allarmi",
-     "v": 10
+     "v": 11
     }
    ],
    "agenti": [
@@ -439,7 +437,7 @@
      "stato": "rosso",
      "righe": [
       "Brand e sito: tutto ok",
-      "BottiZero: tutto ok",
+      "BottiZero: Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '166077775196306…",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
       "Lanella: Coda quasi vuota: 6 video",
@@ -480,7 +478,7 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 20 video, 5.0 giorni",
+      "BottiZero: 19 video, 4.8 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 6 video, 0.9 giorni",
@@ -500,14 +498,30 @@
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
       "Lanella: 45 reel in 7 giorni",
-      "Luce di Fede: 19 reel in 7 giorni",
+      "Luce di Fede: 18 reel in 7 giorni",
       "PopDisegno: 40 reel in 7 giorni",
-      "Ricciolina: 28 reel in 7 giorni"
+      "Ricciolina: 27 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-26T12:49",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '166077775196306…",
+     "piano": "bottizero",
+     "nome_piano": "BottiZero"
+    },
+    {
+     "t": "2026-12-26T12:49",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: permesso Meta mancante",
+     "piano": "lucedifede",
+     "nome_piano": "Luce di Fede"
+    },
     {
      "t": "2026-12-26T09:57",
      "tipo": "errore",
@@ -881,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 28
+     "v": 27
     },
     {
      "l": "Crediti usati",
@@ -937,9 +951,17 @@
    "tipo": "store",
    "nome": "BottiZero",
    "sottotitolo": "senza sito",
-   "stato": "verde",
-   "allarmi": [],
+   "stato": "rosso",
+   "allarmi": [
+    "Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '166077775196306…"
+   ],
    "eventi": [
+    {
+     "t": "2026-12-26T12:49",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '166077775196306…"
+    },
     {
      "t": "2026-12-26T08:19",
      "tipo": "reel",
@@ -972,11 +994,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 20
+     "v": 19
     },
     {
      "l": "Giorni",
-     "v": 5.0
+     "v": 4.8
     },
     {
      "l": "Oggi",
@@ -993,17 +1015,18 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 video pronti, 5.0 giorni di copertura",
-      "Prossimo: bzv10_valigia_nonni"
+      "19 video pronti, 4.8 giorni di copertura",
+      "Prossimo: bzv06_niente_sotto_letto"
      ]
     },
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "4 reel usciti in 7 giorni, 24 turni non andati",
-      "4 turni al giorno"
+      "4 reel usciti in 7 giorni, 23 turni non andati",
+      "4 turni al giorno",
+      "Ultimo errore: HTTP 400: {\"message\": \"Unsupported get request. Object with ID '166077775196306…"
      ],
      "link": [
       {
@@ -1353,6 +1376,12 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-26T12:49",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 12:45 non uscito: permesso Meta mancante"
+    },
+    {
      "t": "2026-12-26T09:57",
      "tipo": "errore",
      "agente": "Pubblicazione",
@@ -1410,13 +1439,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00118)",
      "link": "https://www.instagram.com/reel/DhQ48cEtL_c/"
-    },
-    {
-     "t": "2026-12-22T19:08",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lucedifede-00117)",
-     "link": "https://www.instagram.com/reel/DhQqQDDNKDF/"
     }
    ],
    "kpi": [
@@ -1434,7 +1456,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 19
+     "v": 18
     }
    ],
    "agenti": [
@@ -1452,7 +1474,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "19 reel usciti in 7 giorni, 9 turni non andati",
+      "18 reel usciti in 7 giorni, 9 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: permesso Meta mancante"
      ],
@@ -1694,7 +1716,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 28
+     "v": 27
     }
    ],
    "agenti": [
@@ -1711,7 +1733,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "28 reel usciti in 7 giorni, 14 turni non andati",
+      "27 reel usciti in 7 giorni, 15 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
