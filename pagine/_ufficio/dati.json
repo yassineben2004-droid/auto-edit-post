@@ -1,8 +1,17 @@
 {
- "generato": "2026-12-26T13:16",
+ "generato": "2026-12-26T13:37",
  "eventi": [
   {
-   "t": "2026-12-26T13:16",
+   "t": "2026-12-26T13:37",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00101)",
+   "link": "https://www.instagram.com/reel/DhaXhSgPSsR/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-26T13:37",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 12:45 non uscito: permesso Meta mancante",
@@ -219,15 +228,6 @@
    "nome_piano": "BottiZero"
   },
   {
-   "t": "2026-12-25T11:50",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00114)",
-   "link": "https://www.instagram.com/reel/DhXmmcMsfXQ/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-25T10:50",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -364,7 +364,7 @@
    "allarmi": [
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
-    "Lanella: Coda quasi vuota: 6 video",
+    "Lanella: Coda quasi vuota: 5 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
     "Luce di Fede: Coda quasi vuota: 2 video",
@@ -378,7 +378,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 26
+     "v": 25
     },
     {
      "l": "Reel 7 gg",
@@ -441,7 +441,7 @@
       "BottiZero: tutto ok",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
-      "Lanella: Coda quasi vuota: 6 video",
+      "Lanella: Coda quasi vuota: 5 video",
       "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Ricciolina: Coda quasi vuota: 0 video",
@@ -482,7 +482,7 @@
       "BottiZero: 18 video, 4.5 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 6 video, 0.9 giorni",
+      "Lanella: 5 video, 0.7 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -508,7 +508,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-26T13:16",
+     "t": "2026-12-26T13:37",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 12:45 non uscito: permesso Meta mancante",
@@ -888,7 +888,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 26
+     "v": 25
     },
     {
      "l": "Crediti usati",
@@ -1232,10 +1232,17 @@
    "sottotitolo": "lanella.art",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 6 video",
+    "Coda quasi vuota: 5 video",
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
+    {
+     "t": "2026-12-26T13:37",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00101)",
+     "link": "https://www.instagram.com/reel/DhaXhSgPSsR/"
+    },
     {
      "t": "2026-12-26T11:38",
      "tipo": "reel",
@@ -1284,27 +1291,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00097)",
      "link": "https://www.instagram.com/reel/DhX3G3nBVXV/"
-    },
-    {
-     "t": "2026-12-25T11:50",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00114)",
-     "link": "https://www.instagram.com/reel/DhXmmcMsfXQ/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 6
+     "v": 5
     },
     {
      "l": "Giorni",
-     "v": 0.9
+     "v": 0.7
     },
     {
      "l": "Oggi",
-     "v": "3/7"
+     "v": "4/7"
     },
     {
      "l": "7 giorni",
@@ -1317,8 +1317,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "6 video pronti, 0.9 giorni di copertura",
-      "Prossimo: ln80_stand_nonne_in_fila"
+      "5 video pronti, 0.7 giorni di copertura",
+      "Prossimo: ln90_galleria_fila_folla"
      ]
     },
     {
@@ -1331,8 +1331,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-26 11:30",
-       "u": "https://www.instagram.com/reel/DhaJ6gZy17b/"
+       "t": "Ultimo reel · 12-26 13:30",
+       "u": "https://www.instagram.com/reel/DhaXhSgPSsR/"
       }
      ]
     },
@@ -1367,7 +1367,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-26T13:16",
+     "t": "2026-12-26T13:37",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 12:45 non uscito: permesso Meta mancante"
