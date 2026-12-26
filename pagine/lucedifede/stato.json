@@ -1636,7 +1636,9 @@
     "lucedifede-00121",
     "lucedifede-00122"
   ],
-  "scartati": {},
+  "scartati": {
+    "lucedifede-00123": "HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"code\": 100, \"type\": \"Graph"
+  },
   "errori": {
     "2026-12-24 08:15": [
       {
@@ -1842,6 +1844,14 @@
         "video": "lucedifede-00123",
         "errore": "HTTP 400: {\"message\": \"(#10) Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"fbtrace_id\": \"AY2oJtqr4OM9GiX-Rub_m-G\"}",
         "temporaneo": true
+      }
+    ],
+    "2026-12-26 18:30": [
+      {
+        "quando": "2026-12-26T19:05+01:00",
+        "video": "lucedifede-00123",
+        "errore": "HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"code\": 100, \"type\": \"GraphMethodException\", \"error_subcode\": 33, \"fbtrace_id\": \"AViFnEPMMQXi2J7zyoYhW9L\"}",
+        "temporaneo": false
       }
     ]
   },
