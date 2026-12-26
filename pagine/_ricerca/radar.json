@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-25T20:11+00:00",
- "giro": 120,
+ "aggiornato": "2026-12-26T07:08+00:00",
+ "giro": 121,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mrcomfyshark: 25 video",
    "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,75 +18,46 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 532,
-   "ieri": 399,
-   "crescita": 33,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 532,
-   "ieri": 399,
-   "crescita": 33,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 532,
-   "ieri": 399,
-   "crescita": 33,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 532,
-   "ieri": 399,
-   "crescita": 33,
-   "tipo": "nicchia"
-  }
- ],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "bomba",
+   "keyword": "vaccino",
    "traffico": null
   },
   {
-   "keyword": "film stasera in tv",
+   "keyword": "matteo politano",
    "traffico": null
   },
   {
-   "keyword": "fidel castro",
+   "keyword": "il corriere della sera",
    "traffico": null
   },
   {
-   "keyword": "camille rast",
+   "keyword": "foggiatoday",
    "traffico": null
   },
   {
-   "keyword": "putin",
+   "keyword": "eurospin",
    "traffico": null
   },
   {
-   "keyword": "celtics - heat",
+   "keyword": "investimento",
    "traffico": null
   },
   {
-   "keyword": "ski alpin",
+   "keyword": "intelligenza artificiale",
    "traffico": null
   },
   {
-   "keyword": "legge di bilancio",
+   "keyword": "padre",
    "traffico": null
   },
   {
-   "keyword": "calciomercato roma",
+   "keyword": "ansa",
    "traffico": null
   },
   {
-   "keyword": "bears - packers",
+   "keyword": "palermotoday",
    "traffico": null
   }
  ],

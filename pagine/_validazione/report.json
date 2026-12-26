@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-25T07:06",
+ "aggiornato": "2026-12-26T07:06",
  "prodotti": [
   {
    "pagina": "lanella",
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 53,
+   "reel": 56,
    "metrica": "views",
-   "mediana": 147,
+   "mediana": 148,
    "outlier": 0,
    "migliori": [
+    {
+     "reel": "ln92_frecciarossa.mp4",
+     "link": "https://www.instagram.com/reel/DhXmmcMsfXQ/",
+     "valore": 511
+    },
     {
      "reel": "ln55_senza_impazzire.mp4",
      "link": "https://www.instagram.com/reel/Dg5XngYwsOM/",
      "valore": 471
     },
     {
-     "reel": "ln51_se_ami_uncinetto_segno.mp4",
-     "link": "https://www.instagram.com/reel/Dgz4sJ7AbPT/",
-     "valore": 405
-    },
-    {
-     "reel": "ln65_negozio_galleria_milano_gia.mp4",
-     "link": "https://www.instagram.com/reel/DhM5vwIA4PA/",
-     "valore": 256
+     "reel": "ln93_gatto.mp4",
+     "link": "https://www.instagram.com/reel/DhYmlkGOyZE/",
+     "valore": 274
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 5550,
-   "views_max": 471,
+   "views_7g": 7045,
+   "views_max": 511,
    "prefissi": [
     "ln",
     "lnv"
@@ -67,7 +67,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 6740,
+   "views_7g": 5331,
    "views_max": 275,
    "prefissi": [
     "pd",
@@ -75,7 +75,7 @@
     "pdx"
    ],
    "verdetto": "kill",
-   "giorni_test": 8,
+   "giorni_test": 9,
    "mancano_al_kill": 0
   },
   {
@@ -101,19 +101,19 @@
     {
      "reel": "rc3_01_mentre_fai_altro.mp4",
      "link": "https://www.instagram.com/reel/DhSkH2lJcjo/",
-     "valore": 165
+     "valore": 166
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 4640,
+   "views_7g": 3722,
    "views_max": 175,
    "prefissi": [
     "rc",
     "ricciolina"
    ],
    "verdetto": "kill",
-   "giorni_test": 7,
+   "giorni_test": 8,
    "mancano_al_kill": 0
   },
   {
@@ -140,45 +140,45 @@
     "cp"
    ],
    "verdetto": "continua",
-   "giorni_test": 13,
+   "giorni_test": 14,
    "mancano_al_kill": 14
   },
   {
    "pagina": "donidinatale",
    "nome_pagina": "Doni di Natale",
-   "prodotto": "BABBO",
+   "prodotto": "STAMPA",
    "sito": "donidinatale.it",
-   "reel": 5,
+   "reel": 6,
    "metrica": "views",
-   "mediana": 144,
+   "mediana": 12,
    "outlier": 0,
    "migliori": [
     {
-     "reel": "ribz04_vicini.mp4",
-     "link": "https://www.instagram.com/reel/DgpXVLpOiA4/",
-     "valore": 200
+     "reel": "stamp02b_mamma.mp4",
+     "link": "https://www.instagram.com/reel/DhX3ATCsWoW/",
+     "valore": 95
     },
     {
-     "reel": "ribz01_ribelle.mp4",
-     "link": "https://www.instagram.com/reel/Dgo414wqB3C/",
-     "valore": 160
+     "reel": "stamp02f_nonni.mp4",
+     "link": "https://www.instagram.com/reel/DhXfqO7BKIi/",
+     "valore": 19
     },
     {
-     "reel": "ribz02_madre.mp4",
-     "link": "https://www.instagram.com/reel/DgpCqwCvJhS/",
-     "valore": 144
+     "reel": "stamp02d_non_esiste_b.mp4",
+     "link": "https://www.instagram.com/reel/DhXZnfMIKEz/",
+     "valore": 13
     }
    ],
-   "cta": 1,
+   "cta": 0,
    "cta_7g": 0,
-   "views_7g": 0,
-   "views_max": 200,
+   "views_7g": 149,
+   "views_max": 95,
    "prefissi": [
-    "ribz"
+    "stamp"
    ],
    "verdetto": "continua",
-   "giorni_test": 17,
-   "mancano_al_kill": 10
+   "giorni_test": 0,
+   "mancano_al_kill": 9
   },
   {
    "pagina": "insegnia",
@@ -204,7 +204,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 33,
+   "giorni_test": 34,
    "mancano_al_kill": 14
   },
   {

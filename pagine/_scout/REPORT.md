@@ -1,4 +1,4 @@
-# Scout virale — 25/12/2026 08:06
+# Scout virale — 26/12/2026 08:06
 Post video degli ultimi 7 giorni che rendono molto più del solito per quel profilo (x = quante volte la mediana: like + 3 × commenti su Instagram, views su TikTok). Per farne varianti: dì a Claude «approva N».
 
 ## pijamamania

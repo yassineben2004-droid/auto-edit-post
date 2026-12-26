@@ -1,6 +1,48 @@
 {
- "generato": "2026-12-26T00:06",
+ "generato": "2026-12-26T08:09",
  "eventi": [
+  {
+   "t": "2026-12-26T08:08",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 121: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-26T08:06",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
+  },
+  {
+   "t": "2026-12-26T08:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00102)",
+   "link": "https://www.instagram.com/reel/DhZxnQsqd1S/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-26T07:06",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 8 prodotti: 3 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-26T07:06",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
+  },
   {
    "t": "2026-12-25T22:37",
    "tipo": "errore",
@@ -8,15 +50,6 @@
    "testo": "Turno 21:00 non uscito: permesso Meta mancante",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-25T21:11",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 120: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-25T21:10",
@@ -178,14 +211,6 @@
    "nome_piano": "Doni di Natale"
   },
   {
-   "t": "2026-12-25T08:06",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
-  },
-  {
    "t": "2026-12-25T08:05",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -195,22 +220,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-25T07:06",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 8 prodotti: 3 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-25T07:06",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
    "t": "2026-12-24T22:05",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -218,15 +227,6 @@
    "link": "https://www.instagram.com/reel/DhWIKztqmTj/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-24T21:13",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00083)",
-   "link": "https://www.instagram.com/reel/DhWCJ0sM5sr/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
   },
   {
    "t": "2026-12-24T21:13",
@@ -365,12 +365,12 @@
    "allarmi": [
     "Soleo: Coda quasi vuota: 0 video",
     "Doni di Natale: Coda quasi vuota: 0 video",
-    "Lanella: Coda per 1.3 giorni",
+    "Lanella: Coda per 1.1 giorni",
     "Lanella: 🪦 Verso il kill: Pecora",
-    "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
     "Luce di Fede: Coda quasi vuota: 2 video",
     "PopDisegno: Coda quasi vuota: 0 video",
-    "PopDisegno: 🪦 Verso il kill: Disegna"
+    "PopDisegno: 🪦 Verso il kill: Disegna",
+    "Ricciolina: Coda quasi vuota: 0 video"
    ],
    "kpi": [
     {
@@ -379,15 +379,15 @@
     },
     {
      "l": "Video pronti",
-     "v": 32
+     "v": 31
     },
     {
      "l": "Reel 7 gg",
-     "v": 143
+     "v": 144
     },
     {
      "l": "Allarmi",
-     "v": 10
+     "v": 9
     }
    ],
    "agenti": [
@@ -442,8 +442,8 @@
       "BottiZero: tutto ok",
       "Soleo: Coda quasi vuota: 0 video",
       "Doni di Natale: Coda quasi vuota: 0 video",
-      "Lanella: Coda per 1.3 giorni",
-      "Luce di Fede: Pubblicazione bloccata: permesso Meta mancante",
+      "Lanella: Coda per 1.1 giorni",
+      "Luce di Fede: Coda quasi vuota: 2 video",
       "PopDisegno: Coda quasi vuota: 0 video",
       "Ricciolina: Coda quasi vuota: 0 video",
       "Customer care: tutto ok"
@@ -483,7 +483,7 @@
       "BottiZero: 21 video, 5.2 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
-      "Lanella: 9 video, 1.3 giorni",
+      "Lanella: 8 video, 1.1 giorni",
       "Luce di Fede: 2 video, 0.5 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
@@ -499,7 +499,7 @@
       "BottiZero: 3 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
-      "Lanella: 43 reel in 7 giorni",
+      "Lanella: 44 reel in 7 giorni",
       "Luce di Fede: 20 reel in 7 giorni",
       "PopDisegno: 42 reel in 7 giorni",
       "Ricciolina: 29 reel in 7 giorni"
@@ -508,6 +508,14 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-26T07:06",
+     "tipo": "errore",
+     "agente": "Agente Ad Library",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Ad Library: permesso Meta mancante"
+    },
     {
      "t": "2026-12-25T22:37",
      "tipo": "errore",
@@ -539,14 +547,6 @@
      "testo": "Turno 08:15 non uscito: permesso Meta mancante",
      "piano": "lucedifede",
      "nome_piano": "Luce di Fede"
-    },
-    {
-     "t": "2026-12-25T07:06",
-     "tipo": "errore",
-     "agente": "Agente Ad Library",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Ad Library: permesso Meta mancante"
     }
    ]
   },
@@ -694,7 +694,7 @@
     },
     {
      "l": "Trend",
-     "v": 4
+     "v": 0
     },
     {
      "l": "Errori",
@@ -718,9 +718,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video"
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -740,10 +740,7 @@
      "compito": "Hashtag che crescono giorno per giorno: nicchia o broad",
      "stato": "verde",
      "righe": [
-      "#viralc · +33% · nicchia",
-      "#couplegoalsc · +33% · nicchia",
-      "#trendingv · +33% · nicchia",
-      "#cozysharkfyp · +33% · nicchia"
+      "Servono almeno 2 giorni di dati per vedere la crescita"
      ],
      "link": []
     },
@@ -763,7 +760,7 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-25 08:06"
+      "Niente sopra la media · aggiornato 2026-12-26 08:06"
      ],
      "link": []
     },
@@ -780,16 +777,16 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T21:11",
+     "t": "2026-12-26T08:08",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 120: 75 video letti, 0 caldi",
+     "testo": "Radar giro 121: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-25T08:06",
+     "t": "2026-12-26T08:06",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
@@ -797,7 +794,7 @@
      "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
     },
     {
-     "t": "2026-12-25T07:06",
+     "t": "2026-12-26T07:06",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -840,11 +837,11 @@
      "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
      "stato": "giallo",
      "righe": [
-      "🪦 Lanella · Pecora · 53 reel",
+      "🪦 Lanella · Pecora · 56 reel",
       "🪦 PopDisegno · Disegna · 68 reel",
       "🪦 Ricciolina · Ricci · 41 reel",
       "🧪 Soleo · Ciabatte · 1 reel",
-      "🧪 Doni di Natale · Babbo · 5 reel",
+      "🧪 Doni di Natale · Stampa · 6 reel",
       "🧪 Insegnia · 12_ · 1 reel",
       "⚠️ Insegnia · 13_ · 1 reel",
       "⚠️ Luce di Fede · Amen · 22 reel"
@@ -857,7 +854,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-25 07:06",
+      "Aggiornate 2026-12-26 07:06",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -865,7 +862,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-25T07:06",
+     "t": "2026-12-26T07:06",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
@@ -884,7 +881,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 32
+     "v": 31
     },
     {
      "l": "Crediti usati",
@@ -1193,7 +1190,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Babbo: In test · 5 reel, 0 outlier, 1 commenti-parola"
+      "Stampa: In test · 6 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {
@@ -1214,10 +1211,17 @@
    "sottotitolo": "lanella.art",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.3 giorni",
+    "Coda per 1.1 giorni",
     "🪦 Verso il kill: Pecora"
    ],
    "eventi": [
+    {
+     "t": "2026-12-26T08:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00102)",
+     "link": "https://www.instagram.com/reel/DhZxnQsqd1S/"
+    },
     {
      "t": "2026-12-25T21:10",
      "tipo": "reel",
@@ -1266,31 +1270,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00113)",
      "link": "https://www.instagram.com/reel/DhXMzBAMPAH/"
-    },
-    {
-     "t": "2026-12-24T21:13",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00083)",
-     "link": "https://www.instagram.com/reel/DhWCJ0sM5sr/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 9
+     "v": 8
     },
     {
      "l": "Giorni",
-     "v": 1.3
+     "v": 1.1
     },
     {
      "l": "Oggi",
-     "v": "0/7"
+     "v": "1/7"
     },
     {
      "l": "7 giorni",
-     "v": 43
+     "v": 44
     }
    ],
    "agenti": [
@@ -1299,8 +1296,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "9 video pronti, 1.3 giorni di copertura",
-      "Prossimo: ln81_napoli_correte"
+      "8 video pronti, 1.1 giorni di copertura",
+      "Prossimo: ln95_cappuccino"
      ]
     },
     {
@@ -1308,13 +1305,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "43 reel usciti in 7 giorni, 6 turni non andati",
+      "44 reel usciti in 7 giorni, 5 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-25 21:00",
-       "u": "https://www.instagram.com/reel/DhYmlkGOyZE/"
+       "t": "Ultimo reel · 12-26 07:45",
+       "u": "https://www.instagram.com/reel/DhZxnQsqd1S/"
       }
      ]
     },
@@ -1323,7 +1320,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Pecora: Kill · 53 reel, 0 outlier, 0 commenti-parola"
+      "Pecora: Kill · 56 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {
@@ -1344,7 +1341,6 @@
    "sottotitolo": "lucedifede.it",
    "stato": "rosso",
    "allarmi": [
-    "Pubblicazione bloccata: permesso Meta mancante",
     "Coda quasi vuota: 2 video"
    ],
    "eventi": [
@@ -1446,11 +1442,10 @@
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "rosso",
+     "stato": "verde",
      "righe": [
       "20 reel usciti in 7 giorni, 8 turni non andati",
-      "4 turni al giorno",
-      "Ultimo errore: permesso Meta mancante"
+      "4 turni al giorno"
      ],
      "link": [
       {
