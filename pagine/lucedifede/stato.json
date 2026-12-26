@@ -1637,7 +1637,8 @@
     "lucedifede-00122"
   ],
   "scartati": {
-    "lucedifede-00123": "HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"code\": 100, \"type\": \"Graph"
+    "lucedifede-00123": "HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"code\": 100, \"type\": \"Graph",
+    "lucedifede-00124": "HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"code\": 100, \"type\": \"Graph"
   },
   "errori": {
     "2026-12-24 08:15": [
@@ -1851,6 +1852,12 @@
         "quando": "2026-12-26T19:05+01:00",
         "video": "lucedifede-00123",
         "errore": "HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"code\": 100, \"type\": \"GraphMethodException\", \"error_subcode\": 33, \"fbtrace_id\": \"AViFnEPMMQXi2J7zyoYhW9L\"}",
+        "temporaneo": false
+      },
+      {
+        "quando": "2026-12-26T19:37+01:00",
+        "video": "lucedifede-00124",
+        "errore": "HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"code\": 100, \"type\": \"GraphMethodException\", \"error_subcode\": 33, \"fbtrace_id\": \"AOdlthFwBpM_7BTUWxJ1jb8\"}",
         "temporaneo": false
       }
     ]

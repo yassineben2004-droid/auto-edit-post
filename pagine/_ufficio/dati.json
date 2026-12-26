@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-26T19:06",
+ "generato": "2026-12-26T19:38",
  "eventi": [
+  {
+   "t": "2026-12-26T19:37",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
+  },
   {
    "t": "2026-12-26T19:05",
    "tipo": "reel",
@@ -9,14 +17,6 @@
    "link": "https://www.facebook.com/reel/2289104138614947",
    "piano": "bottizero",
    "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-26T19:05",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   },
   {
    "t": "2026-12-26T18:06",
@@ -164,14 +164,6 @@
    "link": "https://www.facebook.com/reel/1755746425883520",
    "piano": "bottizero",
    "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-25T19:37",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:30 non uscito: permesso Meta mancante",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   },
   {
    "t": "2026-12-25T19:07",
@@ -352,6 +344,15 @@
    "link": "https://www.instagram.com/reel/DhSQIckTXJ_/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-23T09:57",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00116)",
+   "link": "https://www.instagram.com/reel/DhSQBqgz-Ef/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -367,7 +368,7 @@
     "Lanella: Coda quasi vuota: 3 video",
     "Lanella: 🪦 Verso il kill: Pecora",
     "Luce di Fede: Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
-    "Luce di Fede: Coda quasi vuota: 1 video",
+    "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna"
    ],
@@ -378,7 +379,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 21
+     "v": 20
     },
     {
      "l": "Reel 7 gg",
@@ -483,7 +484,7 @@
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 3 video, 0.4 giorni",
-      "Luce di Fede: 1 video, 0.2 giorni",
+      "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
      ],
@@ -508,7 +509,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-26T19:05",
+     "t": "2026-12-26T19:37",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
@@ -544,14 +545,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante",
-     "piano": "lucedifede",
-     "nome_piano": "Luce di Fede"
-    },
-    {
-     "t": "2026-12-25T19:37",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:30 non uscito: permesso Meta mancante",
      "piano": "lucedifede",
      "nome_piano": "Luce di Fede"
     }
@@ -888,7 +881,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 21
+     "v": 20
     },
     {
      "l": "Crediti usati",
@@ -1370,11 +1363,11 @@
    "stato": "rosso",
    "allarmi": [
     "Pubblicazione bloccata: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
-    "Coda quasi vuota: 1 video"
+    "Coda quasi vuota: 0 video"
    ],
    "eventi": [
     {
-     "t": "2026-12-26T19:05",
+     "t": "2026-12-26T19:37",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…"
@@ -1396,12 +1389,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 21:00 non uscito: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-25T19:37",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:30 non uscito: permesso Meta mancante"
     },
     {
      "t": "2026-12-23T21:09",
@@ -1437,16 +1424,23 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lucedifede-00118)",
      "link": "https://www.instagram.com/reel/DhQ48cEtL_c/"
+    },
+    {
+     "t": "2026-12-22T19:08",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lucedifede-00117)",
+     "link": "https://www.instagram.com/reel/DhQqQDDNKDF/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 1
+     "v": 0
     },
     {
      "l": "Giorni",
-     "v": 0.2
+     "v": 0.0
     },
     {
      "l": "Oggi",
@@ -1463,8 +1457,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "1 video pronti, 0.2 giorni di copertura",
-      "Prossimo: lfv18_non_vuole_niente"
+      "0 video pronti, 0.0 giorni di copertura"
      ]
     },
     {
