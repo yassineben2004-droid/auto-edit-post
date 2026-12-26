@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-26T14:32",
+ "generato": "2026-12-26T14:59",
  "eventi": [
+  {
+   "t": "2026-12-26T14:59",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 123: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-26T14:31",
    "tipo": "errore",
@@ -35,15 +44,6 @@
    "link": "https://www.instagram.com/reel/DhaJ6gZy17b/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-26T11:38",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 122: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-26T09:57",
@@ -718,9 +718,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -777,12 +777,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-26T11:38",
+     "t": "2026-12-26T14:59",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 122: 75 video letti, 0 caldi",
+     "testo": "Radar giro 123: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1459,7 +1459,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "18 reel usciti in 7 giorni, 9 turni non andati",
+      "18 reel usciti in 7 giorni, 10 turni non andati",
       "4 turni al giorno",
       "Ultimo errore: permesso Meta mancante"
      ],
