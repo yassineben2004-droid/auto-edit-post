@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-26T17:06+00:00",
- "giro": 124,
+ "aggiornato": "2026-12-26T20:15+00:00",
+ "giro": 125,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mrcomfyshark: 25 video",
    "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,46 +18,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 529,
+   "ieri": 532,
+   "crescita": -1,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 529,
+   "ieri": 532,
+   "crescita": -1,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 529,
+   "ieri": 532,
+   "crescita": -1,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 529,
+   "ieri": 532,
+   "crescita": -1,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "hull city - liverpool",
+   "keyword": "bisio",
    "traffico": null
   },
   {
-   "keyword": "gabriele targhetta",
+   "keyword": "alessandro siani",
    "traffico": null
   },
   {
-   "keyword": "south africa vs india",
+   "keyword": "gambero rosso",
    "traffico": null
   },
   {
-   "keyword": "cina",
+   "keyword": "fidel castro",
    "traffico": null
   },
   {
-   "keyword": "giovanni allevi",
+   "keyword": "flavio cobolli",
    "traffico": null
   },
   {
-   "keyword": "j. k. rowling",
+   "keyword": "emma watson",
    "traffico": null
   },
   {
-   "keyword": "chanel totti",
+   "keyword": "ryan reynolds",
    "traffico": null
   },
   {
-   "keyword": "romano prodi",
+   "keyword": "stasera in tv",
    "traffico": null
   },
   {
-   "keyword": "italian sea group",
+   "keyword": "newcastle vs man city",
    "traffico": null
   },
   {
-   "keyword": "avellino - juve stabia",
+   "keyword": "gianluca scamacca",
    "traffico": null
   }
  ],

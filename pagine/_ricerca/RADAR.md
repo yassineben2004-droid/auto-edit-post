@@ -1,4 +1,4 @@
-# Radar prodotti — giro 124, 26/12 17:06 UTC
+# Radar prodotti — giro 125, 26/12 20:15 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -8,17 +8,21 @@
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #viralc | 529 | -1% | nicchia |
+| #couplegoalsc | 529 | -1% | nicchia |
+| #trendingv | 529 | -1% | nicchia |
+| #cozysharkfyp | 529 | -1% | nicchia |
 
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| hull city - liverpool | — |
-| gabriele targhetta | — |
-| south africa vs india | — |
-| cina | — |
-| giovanni allevi | — |
-| j. k. rowling | — |
-| chanel totti | — |
-| romano prodi | — |
-| italian sea group | — |
-| avellino - juve stabia | — |
+| bisio | — |
+| alessandro siani | — |
+| gambero rosso | — |
+| fidel castro | — |
+| flavio cobolli | — |
+| emma watson | — |
+| ryan reynolds | — |
+| stasera in tv | — |
+| newcastle vs man city | — |
+| gianluca scamacca | — |
