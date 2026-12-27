@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-27T13:49",
+ "generato": "2026-12-27T14:43",
  "eventi": [
+  {
+   "t": "2026-12-27T14:43",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 129: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-27T12:51",
    "tipo": "reel",
@@ -9,15 +18,6 @@
    "link": "https://www.facebook.com/reel/1858965715335473",
    "piano": "bottizero",
    "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-27T11:37",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 128: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-27T09:56",
@@ -122,14 +122,6 @@
    "link": "https://www.instagram.com/reel/DhaohJ1NU4u/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-26T14:31",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 12:45 non uscito: permesso Meta mancante",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   },
   {
    "t": "2026-12-26T13:37",
@@ -355,6 +347,15 @@
    "link": "https://www.instagram.com/reel/DhSQBqgz-Ef/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-23T08:20",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lucedifede-00119)",
+   "link": "https://www.instagram.com/reel/DhSE7QQAfKL/",
+   "piano": "lucedifede",
+   "nome_piano": "Luce di Fede"
   }
  ],
  "piani": [
@@ -385,7 +386,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 125
+     "v": 124
     },
     {
      "l": "Allarmi",
@@ -503,7 +504,7 @@
       "Doni di Natale: 6 reel in 7 giorni",
       "Lanella: 46 reel in 7 giorni",
       "Luce di Fede: 14 reel in 7 giorni",
-      "PopDisegno: 29 reel in 7 giorni",
+      "PopDisegno: 28 reel in 7 giorni",
       "Ricciolina: 21 reel in 7 giorni"
      ],
      "link": []
@@ -523,14 +524,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
-     "piano": "lucedifede",
-     "nome_piano": "Luce di Fede"
-    },
-    {
-     "t": "2026-12-26T14:31",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 12:45 non uscito: permesso Meta mancante",
      "piano": "lucedifede",
      "nome_piano": "Luce di Fede"
     }
@@ -704,9 +697,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video"
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -763,12 +756,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-27T11:37",
+     "t": "2026-12-27T14:43",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 128: 75 video letti, 0 caldi",
+     "testo": "Radar giro 129: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1371,12 +1364,6 @@
      "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…"
     },
     {
-     "t": "2026-12-26T14:31",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 12:45 non uscito: permesso Meta mancante"
-    },
-    {
      "t": "2026-12-23T21:09",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1577,7 +1564,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 29
+     "v": 28
     }
    ],
    "agenti": [
@@ -1594,7 +1581,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "29 reel usciti in 7 giorni, 41 turni non andati",
+      "28 reel usciti in 7 giorni, 42 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
