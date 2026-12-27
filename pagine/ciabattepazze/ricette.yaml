@@ -1782,119 +1782,6 @@ reel:
 
 
   # ---- 18/12/2026: varianti di copy su clip esistenti (split test copywriting) ----
-  - nome: cpv01_mass_figlio_divano
-    testo: "Il regalo che ha fatto sparire mio figlio dal divano 😂"
-    posizione: 0.58
-    cta: "Ora lo usa solo mamma 🦶"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 3.0
-    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
-    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
-    - ../ciabattepazze_massaggio/06_mamma_caffe_ride 0 3.0
-  - nome: cpv02_mass_non_serve
-    testo: "Mia madre: 'non mi serve niente' 🙄"
-    posizione: 0.58
-    cta: "Poi l'ha provato 🥹🦶"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/03_mamma_apre_pacco 0 3.0
-    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
-    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
-    - ../ciabattepazze_massaggio/04_mamma_relax_divano 0 3.0
-  - nome: cpv03_mass_in_piedi
-    testo: "Il regalo per chi sta in piedi tutto il giorno 🦶🎁"
-    posizione: 0.58
-    cta: "Piedi finalmente felici ✨"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/f1_regalo_unboxing 0 3.0
-    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0 3.0
-    - ../ciabattepazze_massaggio/f3_frontale 0 3.0
-    - ../ciabattepazze_massaggio/f4_laterale 0 1.5
-    - ../ciabattepazze_massaggio/f5_nonna_divano 0 3.0
-  - nome: cpv04_mass_da1a10
-    testo: "Da 1 a 10 quanto lo vorrebbe tua mamma? 👇"
-    posizione: 0.58
-    cta: "Piedi al settimo cielo 🦶"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 3.0
-    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
-    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
-    - ../ciabattepazze_massaggio/06_mamma_caffe_ride 0 3.0
-  - nome: cpv05_mass_relax
-    testo: "POV: regali a mamma il relax che non si concede mai 🥹"
-    posizione: 0.58
-    cta: "Ora non lo molla più 🦶"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/03_mamma_apre_pacco 0 3.0
-    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
-    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
-    - ../ciabattepazze_massaggio/04_mamma_relax_divano 0 3.0
-  - nome: cpv06_mass_zio_dorme
-    testo: "Lo zio si è addormentato dopo 5 minuti 😴"
-    posizione: 0.58
-    cta: "Promosso regalo dell'anno 🎁"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/f1_regalo_unboxing 0 3.0
-    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0 3.0
-    - ../ciabattepazze_massaggio/f3_frontale 0 3.0
-    - ../ciabattepazze_massaggio/f4_laterale 0 1.5
-    - ../ciabattepazze_massaggio/f5_nonna_divano 0 3.0
-  - nome: cpv07_mass_pensiero
-    testo: "Il pensiero perfetto per chi lavora in piedi 🦶🎁"
-    posizione: 0.58
-    cta: "Fidati 🥹"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 3.0
-    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
-    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
-    - ../ciabattepazze_massaggio/06_mamma_caffe_ride 0 3.0
-  - nome: cpv08_mass_giornata
-    testo: "Mamma dopo una giornata in piedi 😮‍💨"
-    posizione: 0.58
-    cta: "Poi questo 🦶"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/03_mamma_apre_pacco 0 3.0
-    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
-    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
-    - ../ciabattepazze_massaggio/04_mamma_relax_divano 0 3.0
-  - nome: cpv09_mass_cosa_regalare
-    testo: "Cosa regalare a chi ha i piedi sempre stanchi 🦶"
-    posizione: 0.58
-    cta: "Ci pensa lui 🎁"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/f1_regalo_unboxing 0 3.0
-    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0 3.0
-    - ../ciabattepazze_massaggio/f3_frontale 0 3.0
-    - ../ciabattepazze_massaggio/f4_laterale 0 1.5
-    - ../ciabattepazze_massaggio/f5_nonna_divano 0 3.0
-  - nome: cpv10_mass_colpo
-    testo: "Il colpo di Natale per la mamma quest'anno 🎁"
-    posizione: 0.58
-    cta: "Piedi riposati 🦶"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 3.0
-    - ../ciabattepazze_massaggio/01_piedi_entrano 0 3.0
-    - ../ciabattepazze_massaggio/02_pulsanti 0 3.0
-    - ../ciabattepazze_massaggio/06_mamma_caffe_ride 0 3.0
   - nome: cpv11_calde_gelati
     testo: "Chi ha sempre i piedi gelati capirà 🥶🦶"
     posizione: 0.58
@@ -2034,87 +1921,339 @@ reel:
     - ../ciabattepazze_snug/s3_infila 0 1.8
     - ../ciabattepazze_snug/s4_bottone 0 1.5
     - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
-  - nome: cpv23_reg_non_voglio
-    testo: "Mio padre: 'non voglio regali' 🎁"
+  - nome: msy01_figlio_divano
+    testo: "Il regalo che ha fatto sparire mio figlio dal divano 😂"
     posizione: 0.58
-    cta: "La sua faccia però 😂"
+    cta: "Ora lo vuole tutta la casa 🦶"
     cta_posizione: 0.58
-    cta_secondi: 3.0
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 5, 6]
     pezzi:
-    - ../ciabattepazze_regalo/v1_regalo 0 3.0
-    - ../ciabattepazze_regalo/v2_prova 0 3.0
-    - ../ciabattepazze_regalo/v3_cucina 0 3.0
-    - ../ciabattepazze_regalo/v4_strada 0 3.0
-  - nome: cpv24_reg_ridere
-    testo: "Il regalo che fa ridere tutta la famiglia 😂🦶"
+    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 2.60
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+  - nome: cpy01_supermercato
+    testo: "Vado un attimo a fare la spesa 🛒"
     posizione: 0.58
-    cta: "Non se le toglie più 🤣"
+    cta: "Perché mi guardano tutti? 😂"
     cta_posizione: 0.58
-    cta_secondi: 3.0
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
     pezzi:
-    - ../ciabattepazze_regalo/v1_regalo 0 3.0
-    - ../ciabattepazze_regalo/v2_prova 0 3.0
-    - ../ciabattepazze_regalo/v3_cucina 0 3.0
-    - ../ciabattepazze_regalo/v4_strada 0 3.0
-  - nome: cpv25_reg_spazzatura
-    testo: "Papà le ha messe pure per buttare la spazzatura 🗑️😂"
+    - r2_supermercato 0 2.60
+    - r3_bar 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r4_posta 0.1 0
+  - nome: msy02_nonna_non_viene
+    testo: "Nonna, è pronto in tavola! 🍝"
     posizione: 0.58
-    cta: "Orgoglioso 🦶"
+    cta: "Lei da qui non si muove 😂"
     cta_posizione: 0.58
-    cta_secondi: 3.0
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
     pezzi:
-    - ../ciabattepazze_regalo/v1_regalo 0 3.0
-    - ../ciabattepazze_regalo/v2_prova 0 3.0
-    - ../ciabattepazze_regalo/v3_cucina 0 3.0
-    - ../ciabattepazze_regalo/v4_strada 0 3.0
-  - nome: cpv26_reg_preferito
-    testo: "Il regalo scemo che diventa il preferito 😂🎁"
+    - ../ciabattepazze_massaggio/07_pranzo_nonna_non_viene 0 2.60
+    - ../ciabattepazze_massaggio/13_prodotto_scatola 0.1 0
+    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0.1 0
+    - ../ciabattepazze_massaggio/08_nonna_primo_piano 0.1 0
+  - nome: cpy02_zia_pranzo
+    testo: "Pranzo dai parenti. Nessuno se lo aspettava 😳"
     posizione: 0.58
-    cta: "Garantito 🦶"
+    cta: "Non mi invitano più 😂"
     cta_posizione: 0.58
-    cta_secondi: 3.0
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
     pezzi:
-    - ../ciabattepazze_regalo/v1_regalo 0 3.0
-    - ../ciabattepazze_regalo/v2_prova 0 3.0
-    - ../ciabattepazze_regalo/v3_cucina 0 3.0
-    - ../ciabattepazze_regalo/v4_strada 0 3.0
-  - nome: cpv27_real_supermercato
-    testo: "Al supermercato quando le ho viste 🤩🦶"
+    - p1_pov_ingresso 0 2.60
+    - p2_nonna_paste 0.1 0
+    - p3_zio_vino 0.1 0
+    - p5_mamma_famiglia 0.1 0
+  - nome: msy03_zio_dorme
+    testo: "Lo zio si è addormentato dopo 5 minuti 😴"
     posizione: 0.58
-    cta: "Mie 😂"
+    cta: "E adesso chi glielo toglie? 😂"
     cta_posizione: 0.58
-    cta_secondi: 3.0
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [4, 4, 4]
     pezzi:
-    - r2_supermercato 0 3.0
-    - r3_bar 0 3.0
-    - r4_posta 0 3.0
-  - nome: cpv28_real_zia_pranzo
-    testo: "La zia a pranzo quando ha guardato in basso 😳"
-    posizione: 0.58
-    cta: "Non ci credeva 😂"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - p1_pov_ingresso 0 3.0
-    - p2_nonna_paste 0 3.0
-    - p5_mamma_famiglia 0 3.0
-  - nome: cpv29_real_posta
-    testo: "Un'ora di fila alla posta e nessuno ha guardato i piedi 👀"
+    - ../ciabattepazze_massaggio/09_zio_dorme 0 2.60
+    - ../ciabattepazze_massaggio/13_prodotto_scatola 0.1 0
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+  - nome: cpy03_posta
+    testo: "Un'ora di fila alla posta così 👀"
     posizione: 0.58
     cta: "Comodità prima di tutto 🦶"
     cta_posizione: 0.58
-    cta_secondi: 3.0
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
     pezzi:
-    - r2_supermercato 0 3.0
-    - r3_bar 0 3.0
-    - r4_posta 0 3.0
-  - nome: cpv30_real_dress_code
+    - r4_posta 0 2.60
+    - r2_supermercato 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r3_bar 0.1 0
+  - nome: msy04_in_piedi
+    testo: "Per chi sta in piedi tutto il giorno 🦶"
+    posizione: 0.58
+    cta: "Piedi finalmente felici ✨"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 2.60
+    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+    - ../ciabattepazze_massaggio/08_nonna_primo_piano 0.1 0
+  - nome: cpy04_cane
+    testo: "Il cane sta ancora cercando di capire 🐶"
+    posizione: 0.58
+    cta: "Neanche io ho capito 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - ../ciabattepazze_nov/n3_cane 0 2.60
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r2_supermercato 0.1 0
+    - r4_posta 0.1 0
+  - nome: msy05_mamma_non_serve
+    testo: "Mia madre: 'non mi serve niente' 🙄"
+    posizione: 0.58
+    cta: "Poi l'ha provato 🥹🦶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 2.60
+    - ../ciabattepazze_massaggio/13_prodotto_scatola 0.1 0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+  - nome: cpy05_spazzatura
+    testo: "Papà le mette pure per buttare la spazzatura 🗑️😂"
+    posizione: 0.58
+    cta: "Orgoglioso 🦶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - ../ciabattepazze_regalo/v4_strada 0 2.60
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - ../ciabattepazze_nov/n3_cane 0.1 0
+    - r3_bar 0.1 0
+  - nome: msy06_da1a10
+    testo: "Da 1 a 10 quanto lo vorresti adesso? 👇"
+    posizione: 0.58
+    cta: "Piedi al settimo cielo 🦶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [4, 4, 4]
+    pezzi:
+    - ../ciabattepazze_massaggio/f3_frontale 0 2.60
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/09_zio_dorme 0.1 0
+  - nome: cpy06_troppo_veri
+    testo: "Aspetta… sono pantofole?! 😳"
+    posizione: 0.58
+    cta: "Sì, e sono comodissime 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_nov/n2_squishy 0 2.60
+    - r2_supermercato 0.1 0
+    - p1_pov_ingresso 0.1 0
+    - ../ciabattepazze_nov/n3_cane 0.1 0
+  - nome: msy07_nonna_relax
+    testo: "POV: regali alla nonna il relax che non si concede mai 🥹"
+    posizione: 0.58
+    cta: "Ora non lo molla più 🦶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_massaggio/08_nonna_primo_piano 0 2.60
+    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0.1 0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/07_pranzo_nonna_non_viene 0.1 0
+  - nome: cpy07_dress_code
     testo: "Dress code elegante. Io: 🦶😂"
     posizione: 0.58
-    cta: "Comode batte tutto 😌"
+    cta: "Comodo batte tutto 😌"
     cta_posizione: 0.58
-    cta_secondi: 3.0
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
     pezzi:
-    - ../ciabattepazze_39anni/v1_corsia 0 3.0
-    - ../ciabattepazze_39anni/v2_scaffale 0 3.0
-    - ../ciabattepazze_39anni/v3_casa 0 3.0
+    - p2_nonna_paste 0 2.60
+    - p5_mamma_famiglia 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - p3_zio_vino 0.1 0
+  - nome: msy08_dopo_lavoro
+    testo: "Io appena torno dal lavoro 😮‍💨"
+    posizione: 0.58
+    cta: "Non cercatemi 🦶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0 2.60
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+    - ../ciabattepazze_massaggio/09_zio_dorme 0.1 0
+  - nome: cpy08_bar
+    testo: "Il barista non sa se dirmi qualcosa 😂"
+    posizione: 0.58
+    cta: "Un caffè e zero domande ☕"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - r3_bar 0 2.60
+    - r4_posta 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r2_supermercato 0.1 0
+  - nome: msy09_pantofole_strane
+    testo: "Pensavo fossero solo pantofole strane 🤨"
+    posizione: 0.58
+    cta: "Invece massaggiano i piedi 🤯"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [4, 4, 4]
+    pezzi:
+    - ../ciabattepazze_massaggio/13_prodotto_scatola 0 2.60
+    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+    - ../ciabattepazze_massaggio/08_nonna_primo_piano 0.1 0
+  - nome: cpy09_vino
+    testo: "Lo zio ha guardato in basso 🍷"
+    posizione: 0.58
+    cta: "Pranzo rovinato 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - p3_zio_vino 0 2.60
+    - p1_pov_ingresso 0.1 0
+    - p2_nonna_paste 0.1 0
+    - p5_mamma_famiglia 0.1 0
+  - nome: msy10_nascosto
+    testo: "Lo nascondo o se lo prende mia madre 🤫"
+    posizione: 0.58
+    cta: "Troppo tardi 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 2.60
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/08_nonna_primo_piano 0.1 0
+  - nome: cpy10_reputazione
+    testo: "La mia reputazione in famiglia dopo queste 📉"
+    posizione: 0.58
+    cta: "Ne è valsa la pena 🦶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - p5_mamma_famiglia 0 2.60
+    - p2_nonna_paste 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - p3_zio_vino 0.1 0
+  - nome: msy11_piedi_stanchi
+    testo: "Tagga chi ha sempre i piedi stanchi 👇"
+    posizione: 0.58
+    cta: "Gli serve questo 🦶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_massaggio/f2_pulsanti_calore 0 2.60
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/13_prodotto_scatola 0.1 0
+    - ../ciabattepazze_massaggio/09_zio_dorme 0.1 0
+  - nome: cpy11_amico
+    testo: "Tagga chi uscirebbe così 👇😂"
+    posizione: 0.58
+    cta: "Lo sappiamo tutti chi è 👀"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - r2_supermercato 0 2.60
+    - ../ciabattepazze_regalo/v4_strada 0.1 0
+    - r4_posta 0.1 0
+    - r3_bar 0.1 0
+  - nome: msy12_litigio
+    testo: "In casa ormai si litiga per chi lo usa 😂"
+    posizione: 0.58
+    cta: "Vince sempre la nonna 👵"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [4, 4, 4]
+    pezzi:
+    - ../ciabattepazze_massaggio/09_zio_dorme 0 2.60
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+    - ../ciabattepazze_massaggio/07_pranzo_nonna_non_viene 0.1 0
+  - nome: cpy12_nonna
+    testo: "La nonna quando mi ha visto entrare 👵"
+    posizione: 0.58
+    cta: "Mi ha offerto i calzini 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - p2_nonna_paste 0 2.60
+    - p1_pov_ingresso 0.1 0
+    - ../ciabattepazze_nov/n3_cane 0.1 0
+    - p5_mamma_famiglia 0.1 0
