@@ -28,3 +28,11 @@ così il testo esce evidenziato). monta.py poi mette il testo lì sopra da solo.
 ## Testi: niente frasi su tempi di ordine/consegna
 Mai più nei testi/cta frasi tipo "Ordinate alle 2 di notte, arrivate oggi" o "arrivate in 24h", "consegna lampo", "ordinato ieri, arrivato oggi":
 niente storie sull'ordine o sulla velocità di spedizione (i competitor virali non le usano mai). Rimossa cp45 il 21/11/2026.
+
+## Standard dei reel nuovi: 60 fps + a tempo di musica (scelto da Yasso il 27/12/2026)
+Ogni ricetta nuova, su tutte le pagine, ha `fps: 60`, `a_tempo: true`, `audio:` e `battute:` (formato spiegato in tempo.py):
+1. `python tempo.py analizza <canzone>` → il drop cade sul taglio hook → prodotto, gli altri tagli sulle battute.
+2. `python sessanta_fps.py <pagina> <clip>` → crea le versioni `_60fps.mp4` (RIFE, gratis). Guardare qualche fotogramma prima di salvarle.
+Uscita sempre 1080x1920: niente 4K (le API di Meta accettano al massimo 1920 px di larghezza).
+Se la canzone è troppo corta o l'hook supera l'intro prima del drop, cambiare canzone o accorciare l'hook.
+I reel già montati e in coda non si rifanno.

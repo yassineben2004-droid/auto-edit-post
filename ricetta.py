@@ -74,7 +74,8 @@ def bozza(pagina, rep, clip, n):
     pezzi = []
     for i, dur in enumerate(scene):
         c = clip[i % len(clip)] if clip else "NOME_CLIP"
-        pezzi.append(f"      - {c} 0 {dur}")
+        # standard: a tempo di musica, quindi dopo l'hook conta solo l'inizio (la fine la danno le battute)
+        pezzi.append(f"      - {c} 0 {dur if i == 0 else 0}")
     spunto = rep["caption"] or "(nessuna caption nel report)"
     note = avviso_vietate(spunto)
     out = []
@@ -88,7 +89,11 @@ def bozza(pagina, rep, clip, n):
     out.append(f"    posizione: {POS_DEFAULT}")
     out.append('    cta: "TODO punchline finale 😂"')
     out.append(f"    cta_posizione: {POS_DEFAULT}")
-    out.append(f"    cta_secondi: {CTA_SECONDI}")
+    out.append("    fps: 60")
+    if len(scene) > 1:
+        out.append('    audio: "TODO.m4a"      # poi: python tempo.py analizza <file>')
+        out.append("    a_tempo: true")
+        out.append(f"    battute: {[max(1, round(x * 2)) for x in scene[1:]]}   # a ~120 bpm; adattale alla canzone")
     out.append("    pezzi:")
     out += pezzi
     return "\n".join(out)
