@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 27/12/2026 01:03
+Aggiornato: 27/12/2026 08:09
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Aggiornato: 27/12/2026 01:03
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 08:15 | 12-26 22:15 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
 | Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 08:15 | 12-26 22:15 ⚠ coda_vuota | 6 pubblicati, 64 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | dom 15:30 | 12-26 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 2 | 0.3 gg | dom 07:45 | 12-26 21:00 ✅ | 46 pubblicati, 3 saltati |
+| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 1 | 0.1 gg | dom 09:00 | 12-27 07:45 ✅ | 47 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 08:15 | 12-26 21:00 ⚠ coda_vuota | 16 pubblicati, 12 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | dom 08:30 | 12-26 22:00 ⚠ coda_vuota | 33 pubblicati, 37 saltati |
@@ -20,7 +20,7 @@ Aggiornato: 27/12/2026 01:03
 - **Soleo**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Lanella**: coda quasi finita (2 video ≈ 0.3 giorni)
+- **Lanella**: coda quasi finita (1 video ≈ 0.1 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Ricciolina**: coda quasi finita (0 video ≈ 0.0 giorni)
@@ -28,6 +28,7 @@ Aggiornato: 27/12/2026 01:03
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-27 07:45 | Lanella | inserito: DgQnkhVhiD2_folla.m4a | https://www.instagram.com/reel/DhcWZ4iMwN7/ |
 | 2026-12-26 21:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhbKWhqOcfJ/ |
 | 2026-12-26 21:00 | BottiZero | inserito: DgQggw2scrh.m4a | https://www.facebook.com/reel/1835473354848203 |
 | 2026-12-26 18:30 | BottiZero | inserito: DfpjVkfN_lK.m4a | https://www.facebook.com/reel/2289104138614947 |
@@ -47,4 +48,3 @@ Aggiornato: 27/12/2026 01:03
 | 2026-12-25 16:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhYDw_SvNij/ |
 | 2026-12-25 15:30 | Doni di Natale | inserito: DfgRouGID1p.m4a | https://www.instagram.com/reel/DhYASPQTxPi/ · FB: https://www.facebook.com/reel/3644874489023610 |
 | 2026-12-25 14:00 | Doni di Natale | inserito: DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DhX3ATCsWoW/ · FB: https://www.facebook.com/reel/2317444248834892 |
-| 2026-12-25 13:30 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhX3G3nBVXV/ |

@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-26T23:30+00:00",
- "giro": 126,
+ "aggiornato": "2026-12-27T07:08+00:00",
+ "giro": 127,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@sharkblankieshop: 25 video",
    "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video"
+   "@mrcomfyshark: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,75 +18,46 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 661,
-   "ieri": 532,
-   "crescita": 24,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 661,
-   "ieri": 532,
-   "crescita": 24,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 661,
-   "ieri": 532,
-   "crescita": 24,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 661,
-   "ieri": 532,
-   "crescita": 24,
-   "tipo": "nicchia"
-  }
- ],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "lox pratt",
+   "keyword": "gianni de gennaro",
    "traffico": null
   },
   {
-   "keyword": "donnarumma",
+   "keyword": "la ruota della fortuna",
    "traffico": null
   },
   {
-   "keyword": "lily collins",
+   "keyword": "busta paga",
    "traffico": null
   },
   {
-   "keyword": "banca",
+   "keyword": "un posto al sole",
    "traffico": null
   },
   {
-   "keyword": "jaafar jackson",
+   "keyword": "ceuta",
    "traffico": null
   },
   {
-   "keyword": "alessandro borghi",
+   "keyword": "calciomercato juventus",
    "traffico": null
   },
   {
-   "keyword": "jazz - pacers",
+   "keyword": "notizie oggi",
    "traffico": null
   },
   {
-   "keyword": "elizabeth debicki",
+   "keyword": "licenziamento",
    "traffico": null
   },
   {
-   "keyword": "film tv stasera prima serata",
+   "keyword": "karate",
    "traffico": null
   },
   {
-   "keyword": "scamarcio",
+   "keyword": "alfredo pedullà",
    "traffico": null
   }
  ],

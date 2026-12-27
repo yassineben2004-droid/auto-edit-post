@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-26T07:06",
+ "aggiornato": "2026-12-27T07:06",
  "prodotti": [
   {
    "pagina": "lanella",
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 56,
+   "reel": 59,
    "metrica": "views",
    "mediana": 148,
    "outlier": 0,
@@ -14,7 +14,7 @@
     {
      "reel": "ln92_frecciarossa.mp4",
      "link": "https://www.instagram.com/reel/DhXmmcMsfXQ/",
-     "valore": 511
+     "valore": 540
     },
     {
      "reel": "ln55_senza_impazzire.mp4",
@@ -24,13 +24,13 @@
     {
      "reel": "ln93_gatto.mp4",
      "link": "https://www.instagram.com/reel/DhYmlkGOyZE/",
-     "valore": 274
+     "valore": 321
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 7045,
-   "views_max": 511,
+   "views_7g": 7490,
+   "views_max": 540,
    "prefissi": [
     "ln",
     "lnv"
@@ -67,7 +67,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 5331,
+   "views_7g": 4173,
    "views_max": 275,
    "prefissi": [
     "pd",
@@ -75,7 +75,7 @@
     "pdx"
    ],
    "verdetto": "kill",
-   "giorni_test": 9,
+   "giorni_test": 10,
    "mancano_al_kill": 0
   },
   {
@@ -106,14 +106,14 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 3722,
+   "views_7g": 2966,
    "views_max": 175,
    "prefissi": [
     "rc",
     "ricciolina"
    ],
    "verdetto": "kill",
-   "giorni_test": 8,
+   "giorni_test": 9,
    "mancano_al_kill": 0
   },
   {
@@ -140,7 +140,7 @@
     "cp"
    ],
    "verdetto": "continua",
-   "giorni_test": 14,
+   "giorni_test": 15,
    "mancano_al_kill": 14
   },
   {
@@ -150,34 +150,34 @@
    "sito": "donidinatale.it",
    "reel": 6,
    "metrica": "views",
-   "mediana": 12,
+   "mediana": 16,
    "outlier": 0,
    "migliori": [
     {
      "reel": "stamp02b_mamma.mp4",
      "link": "https://www.instagram.com/reel/DhX3ATCsWoW/",
-     "valore": 95
+     "valore": 99
     },
     {
      "reel": "stamp02f_nonni.mp4",
      "link": "https://www.instagram.com/reel/DhXfqO7BKIi/",
-     "valore": 19
+     "valore": 26
     },
     {
      "reel": "stamp02d_non_esiste_b.mp4",
      "link": "https://www.instagram.com/reel/DhXZnfMIKEz/",
-     "valore": 13
+     "valore": 17
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 149,
-   "views_max": 95,
+   "views_7g": 176,
+   "views_max": 99,
    "prefissi": [
     "stamp"
    ],
    "verdetto": "continua",
-   "giorni_test": 0,
+   "giorni_test": 1,
    "mancano_al_kill": 9
   },
   {
@@ -204,7 +204,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 34,
+   "giorni_test": 35,
    "mancano_al_kill": 14
   },
   {

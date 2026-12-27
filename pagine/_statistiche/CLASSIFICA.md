@@ -1,33 +1,34 @@
-# Classifica — 26/12/2026 07:08
+# Classifica — 27/12/2026 07:08
 
-## BottiZero — 0 reel online da almeno 48h (su 3)
+## BottiZero — 0 reel online da almeno 48h (su 7)
 
 ## Doni di Natale — 0 reel online da almeno 48h (su 6)
 
-## Lanella — 41 reel online da almeno 48h (su 56)
-Misura: views. Media pagina: 160.2
+## Lanella — 44 reel online da almeno 48h (su 59)
+Misura: views. Media pagina: 159.7
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| PECORA | 41 | 148.0 | 160.2 |
+| PECORA | 44 | 148.0 | 159.7 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
-| - | 11 | 162.0 | 182.0 |
-| DgQnkhVhiD2.m4a | 11 | 162.0 | 172.5 |
+| - | 7 | 165.0 | 206.7 |
+| DgQnkhVhiD2.m4a | 13 | 154.0 | 166.9 |
+| DgQnkhVhiD2_folla.m4a | 3 | 142.0 | 143.7 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 07:45 | 3 | 195.0 | 200.3 |
-| 21:00 | 9 | 162.0 | 166.4 |
-| 11:30 | 3 | 162.0 | 163.3 |
-| 13:30 | 6 | 149.0 | 138.2 |
-| 09:00 | 9 | 146.0 | 146.8 |
-| 18:00 | 8 | 135.0 | 179.1 |
-| 16:00 | 3 | 134.0 | 132.3 |
+| 07:45 | 4 | 189.0 | 196.0 |
+| 21:00 | 9 | 162.0 | 164.1 |
+| 11:30 | 4 | 158.0 | 160.0 |
+| 13:30 | 6 | 149.0 | 142.0 |
+| 09:00 | 9 | 139.0 | 145.7 |
+| 16:00 | 4 | 137.0 | 134.2 |
+| 18:00 | 8 | 134.5 | 178.4 |
 
 ### Migliori 10 reel
 | reel | valore | audio | link |
@@ -38,10 +39,10 @@ Misura: views. Media pagina: 160.2
 | ln74_pecora_vera_pov_natale.mp4 | 195 | DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhPekujgDRF/ |
 | ln47_regalo_spopola.mp4 | 194 | - | https://www.instagram.com/reel/Dg5yzOnM8Ve/ |
 | lnv14_amante_lana.mp4 | 189 | Df5yhlst2Lx.m4a | https://www.instagram.com/reel/DhKhnPQz6vU/ |
+| lnv12_mamma_non_sposta.mp4 | 183 | DelynysP4YQ.m4a | https://www.instagram.com/reel/DhUoCRDugeS/ |
 | ln44_non_perdo_il_filo.mp4 | 179 | - | https://www.instagram.com/reel/Dg78ek3AFwI/ |
 | lnv17_ohhh_apri.mp4 | 176 | DfqCaM8zuHv.m4a | https://www.instagram.com/reel/DhJJkIRocwJ/ |
 | ln65_negozio_galleria_milano_livia.mp4 | 176 | DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhNSJ1ZAuYP/ |
-| lnv13_resta_qui.mp4 | 167 | DfdTxVtAxLK.m4a | https://www.instagram.com/reel/DhNo0JkxgL3/ |
 
 ## Luce di Fede — 22 reel online da almeno 48h (su 22)
 Misura: punti interazione (views non disponibili). Media pagina: 0.0
@@ -92,8 +93,8 @@ Misura: views. Media pagina: 123.7
 |---|---|---|---|
 | Dgc-EQGSnkS.m4a | 4 | 145.5 | 147.2 |
 | DgcwugmxyJM_senzavoci.m4a | 10 | 131.5 | 129.6 |
-| DgcwugmxyJM.m4a | 10 | 120.5 | 119.8 |
-| DgVc1TWpjHc.m4a | 19 | 120.0 | 123.3 |
+| DgcwugmxyJM.m4a | 10 | 120.5 | 120.0 |
+| DgVc1TWpjHc.m4a | 19 | 120.0 | 123.4 |
 | Dgb90LHhBXO.m4a | 23 | 120.0 | 119.6 |
 
 ### Orario (almeno 3 reel)
@@ -103,10 +104,10 @@ Misura: views. Media pagina: 123.7
 | 08:30 | 5 | 125.0 | 125.6 |
 | 10:00 | 7 | 124.0 | 125.0 |
 | 19:00 | 7 | 123.0 | 141.3 |
-| 13:00 | 7 | 122.0 | 129.4 |
+| 13:00 | 7 | 122.0 | 129.7 |
 | 22:00 | 7 | 122.0 | 122.6 |
 | 16:00 | 7 | 122.0 | 118.1 |
-| 11:30 | 7 | 120.0 | 127.1 |
+| 11:30 | 7 | 120.0 | 127.3 |
 | 14:30 | 7 | 120.0 | 121.0 |
 | 17:30 | 7 | 113.0 | 111.4 |
 
@@ -124,13 +125,13 @@ Misura: views. Media pagina: 123.7
 | pdv12_nipote_piatto.mp4 | 141 | DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhNMwVBNoXX/ |
 | pdv27_colpo_befana.mp4 | 141 | DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhOFQXwTZuv/ |
 
-## Ricciolina — 39 reel online da almeno 48h (su 41)
-Misura: views. Media pagina: 132.8
+## Ricciolina — 41 reel online da almeno 48h (su 41)
+Misura: views. Media pagina: 134.0
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| RICCI | 39 | 132.0 | 132.8 |
+| RICCI | 41 | 134.0 | 134.0 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
@@ -139,10 +140,10 @@ Misura: views. Media pagina: 132.8
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
+| 22:00 | 7 | 155.0 | 135.1 |
 | 12:30 | 7 | 145.0 | 146.0 |
-| 22:00 | 6 | 137.5 | 129.0 |
+| 20:30 | 7 | 139.0 | 131.1 |
 | 15:00 | 7 | 136.0 | 134.6 |
-| 20:30 | 6 | 135.0 | 129.8 |
 | 09:30 | 7 | 129.0 | 132.6 |
 | 18:00 | 6 | 128.0 | 122.7 |
 
@@ -152,10 +153,10 @@ Misura: views. Media pagina: 132.8
 | ricciolina-00008.mp4 | 175 | De2eB4GxCRg.m4a | https://www.instagram.com/reel/DhFrlzSB_xR/ |
 | rc3_19_metti_collega_prepara.mp4 | 168 | tt_7462129664396496134_messy.m4a | https://www.instagram.com/reel/DhQ-2kPg1Jh/ |
 | rc3_01_mentre_fai_altro.mp4 | 166 | DfZ_7-fJC7N.m4a | https://www.instagram.com/reel/DhSkH2lJcjo/ |
+| rc4_02_pov_sera.mp4 | 165 | Dfc14MBxfoy.m4a | https://www.instagram.com/reel/DhWIKztqmTj/ |
 | rc3_04_senza_sbattimento.mp4 | 163 | DelynysP4YQ.m4a | https://www.instagram.com/reel/DhLufR0OvgQ/ |
 | ricciolina-00007.mp4 | 160 | tt_7268720844577262894_comfyshark.m4a | https://www.instagram.com/reel/DhFX3z0tx8p/ |
 | rc3_03_un_ora_col_phon.mp4 | 157 | DeuSp1UAWbb.m4a | https://www.instagram.com/reel/DhNspvSBaE_/ |
+| ricciolina-00006.mp4 | 155 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DhEGvhWOCxn/ |
 | ricciolina-00012.mp4 | 155 | DfxwXrQpgSh.m4a | https://www.instagram.com/reel/DhGrubyJ1Hl/ |
 | rc3_02_phon_in_mano.mp4 | 152 | DeWAYKMIsHe.m4a | https://www.instagram.com/reel/DhP_FCFyITo/ |
-| ricciolina-00010.mp4 | 150 | DfblOSux_I5.m4a | https://www.instagram.com/reel/DhGQwmEPtT1/ |
-| ricciolina-00006.mp4 | 148 | De-DMbQPfLZ.m4a | https://www.instagram.com/reel/DhEGvhWOCxn/ |
