@@ -1,4 +1,4 @@
-# Radar prodotti — giro 127, 27/12 07:08 UTC
+# Radar prodotti — giro 128, 27/12 10:37 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| gianni de gennaro | — |
-| la ruota della fortuna | — |
-| busta paga | — |
-| un posto al sole | — |
-| ceuta | — |
-| calciomercato juventus | — |
-| notizie oggi | — |
-| licenziamento | — |
-| karate | — |
-| alfredo pedullà | — |
+| titolo di stato | — |
+| giudice | — |
+| manovra 2027 | — |
+| andrea cambiaso | — |
+| pino strabioli | — |
+| jennifer grey su patrick swayze | — |
+| comozero | — |
+| gta | — |
+| ponte di po | — |
+| dipendente comunale | — |
