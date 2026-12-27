@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-27T19:09",
+ "generato": "2026-12-27T19:38",
  "eventi": [
   {
    "t": "2026-12-27T19:09",
@@ -96,14 +96,6 @@
    "link": "https://www.instagram.com/reel/DhbKWhqOcfJ/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-26T19:37",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   },
   {
    "t": "2026-12-26T19:05",
@@ -356,6 +348,15 @@
    "link": "https://www.instagram.com/reel/DhSE7QQAfKL/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
+  },
+  {
+   "t": "2026-12-22T22:08",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00037)",
+   "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
   }
  ],
  "piani": [
@@ -518,14 +519,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-26T19:37",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…",
-     "piano": "lucedifede",
-     "nome_piano": "Luce di Fede"
     }
    ]
   },
@@ -1357,12 +1350,6 @@
     "Coda quasi vuota: 0 video"
    ],
    "eventi": [
-    {
-     "t": "2026-12-26T19:37",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:30 non uscito: HTTP 400: {\"message\": \"Unsupported post request. Object with ID '17841472291969…"
-    },
     {
      "t": "2026-12-23T21:09",
      "tipo": "reel",
