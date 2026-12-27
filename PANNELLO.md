@@ -1,26 +1,26 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 27/12/2026 08:18
+Aggiornato: 27/12/2026 09:57
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 15 | 3.8 gg | dom 12:45 | 12-27 08:15 ✅ | 8 pubblicati, 20 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 09:45 | 12-27 08:15 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
-| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 09:45 | 12-27 08:15 ⚠ coda_vuota | 6 pubblicati, 64 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 10:45 | 12-27 09:45 ⚠ coda_vuota | 0 pubblicati, 70 saltati |
+| Doni di Natale | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | dom 10:45 | 12-27 09:45 ⚠ coda_vuota | 6 pubblicati, 64 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | dom 15:30 | 12-26 22:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 1 | 0.1 gg | dom 09:00 | 12-27 07:45 ✅ | 47 pubblicati, 2 saltati |
+| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 0 | 0.0 gg | dom 11:30 | 12-27 09:00 ✅ | 47 pubblicati, 2 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | dom 12:45 | 12-27 08:15 ⚠ coda_vuota | 15 pubblicati, 13 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | dom 08:30 | 12-26 22:00 ⚠ coda_vuota | 33 pubblicati, 37 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30, 19:00, 20:30, 22:00 | 10 | 0 | 0.0 gg | dom 10:00 | 12-27 08:30 ⚠ coda_vuota | 32 pubblicati, 38 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 0 | 0.0 gg | dom 09:30 | 12-26 22:00 ⚠ coda_vuota | 23 pubblicati, 19 saltati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 0 | 0.0 gg | dom 12:30 | 12-27 09:30 ⚠ coda_vuota | 22 pubblicati, 20 saltati |
 
 ## ⚠ Da guardare
 - **Soleo**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Doni di Natale**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Lanella**: coda quasi finita (1 video ≈ 0.1 giorni)
+- **Lanella**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Ricciolina**: coda quasi finita (0 video ≈ 0.0 giorni)
@@ -28,6 +28,7 @@ Aggiornato: 27/12/2026 08:18
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-27 09:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhcjGC1NiVc/ |
 | 2026-12-27 08:15 | BottiZero | inserito: Dfm9PhcoZmS.m4a | https://www.facebook.com/reel/1681616073651530 |
 | 2026-12-27 07:45 | Lanella | inserito: DgQnkhVhiD2_folla.m4a | https://www.instagram.com/reel/DhcWZ4iMwN7/ |
 | 2026-12-26 21:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhbKWhqOcfJ/ |
@@ -47,4 +48,3 @@ Aggiornato: 27/12/2026 08:18
 | 2026-12-25 18:00 | Lanella | inserito: DgQnkhVhiD2_voce_folla.m4a | https://www.instagram.com/reel/DhYRoWwPktX/ |
 | 2026-12-25 17:15 | Doni di Natale | inserito: DfgRouGID1p.m4a | https://www.instagram.com/reel/DhYQSE0B_0I/ · FB: https://www.facebook.com/reel/1433755621919019 |
 | 2026-12-25 16:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhYDw_SvNij/ |
-| 2026-12-25 15:30 | Doni di Natale | inserito: DfgRouGID1p.m4a | https://www.instagram.com/reel/DhYASPQTxPi/ · FB: https://www.facebook.com/reel/3644874489023610 |
