@@ -14,6 +14,8 @@ Ricetta (in ricette.yaml):
       - s2_buio_accensione 1.2 3.04 1.0
     testi_scene: ["Hook", "Testo scena 2", ""]       # facoltativo: un testo per ogni pezzo (sostituisce testo/cta)
     stile: tiktok                                    # facoltativo: tiktok | tiktok_regular | classico (se manca: rotazione 60/40)
+    a_tempo: true / battute: [4, 3, 6]               # facoltativo: tagli a tempo di musica, vedi tempo.py
+    fps: 60                                          # facoltativo (30): usa <clip>_60fps.mp4 se esiste
     copri_sgranature: false                          # facoltativo: NON spostare il testo sulle parti sgranate
 Esce in clip_montate/<pagina>/<nome>.mp4, 1080x1920 30fps, senza audio (l'audio lo mette `metti-audio`).
 
@@ -38,6 +40,7 @@ import tempfile
 import unicodedata
 from pathlib import Path
 
+import tempo
 import yaml
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -286,13 +289,37 @@ def _pezzo(riga):
     return p[0], float(p[1]), float(p[2]), float(p[3]) if len(p) > 3 else 1.0
 
 
+def _durata_clip(f):
+    """Durata in secondi letta da ffmpeg (sul Mac dei workflow non c'è ffprobe)."""
+    t = subprocess.run([FFMPEG, "-nostdin", "-i", str(f)], capture_output=True, text=True).stderr
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", t)
+    if not m:
+        sys.exit(f"clip mancante o illeggibile: {f}")
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3])
+
+
 def monta(pagina, r, tmp):
     src_dir = BASE / "clip_originali" / pagina
     out_dir = BASE / "clip_montate" / pagina
     out_dir.mkdir(parents=True, exist_ok=True)
     pezzi = [_pezzo(p) for p in r["pezzi"]]
+    fps = int(r.get("fps", FPS))
+    fotogrammi = None
+    if r.get("a_tempo"):                       # la fine di ogni pezzo la decidono le battute (tempo.py)
+        tg = [round(t * fps) for t in tempo.tagli(r)]
+        fotogrammi = [y - x for x, y in zip(tg, tg[1:])]
+        for i, (clip, a, b, v) in enumerate(pezzi):
+            serve = fotogrammi[i] / fps
+            if i:
+                disp = _durata_clip(src_dir / f"{clip}.mp4") - a
+                v = min(v, disp / serve)
+                if v < tempo.VEL_MIN:
+                    sys.exit(f"{r['nome']}: {clip} troppo corta per {serve:.2f}s (velocità {v:.2f}x)")
+            pezzi[i] = (clip, a, a + serve * v, v)
     durata = sum((b - a) / v for _, a, b, v in pezzi)
-    cta_s = float(r.get("cta_secondi", 2.5))
+    # a tempo: la CTA entra sul taglio dell'ultimo pezzo (o di `cta_pezzo`), mai a metà scena
+    cta_s = (sum(fotogrammi[int(r.get("cta_pezzo", len(pezzi))) - 1:]) / fps if fotogrammi
+             else float(r.get("cta_secondi", 2.5)))
     pos = r.get("posizione", "alto")
     sgr = carica_sgranature(pagina) if r.get("copri_sgranature", True) else {}
 
@@ -301,9 +328,13 @@ def monta(pagina, r, tmp):
         f = src_dir / f"{clip}.mp4"
         if not f.exists():
             sys.exit(f"clip mancante: {f}")
+        if fps > 30 and (src_dir / f"{clip}_60fps.mp4").exists():
+            f = src_dir / f"{clip}_60fps.mp4"
         args += ["-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", str(f)]
         fc.append(f"[{i}:v]setpts=(PTS-STARTPTS)/{v},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
-                  f"crop={W}:{H},unsharp=5:5:0.8:5:5:0.0,setsar=1,fps={FPS}[v{i}]")
+                  f"crop={W}:{H},unsharp=5:5:0.8:5:5:0.0,setsar=1,fps={fps}"
+                  + (f",tpad=stop_mode=clone:stop_duration=1,trim=end_frame={fotogrammi[i]},setpts=PTS-STARTPTS"
+                     if fotogrammi else "") + f"[v{i}]")
     n = len(pezzi)
     fc.append("".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[base]")
 
@@ -345,7 +376,10 @@ def monta(pagina, r, tmp):
             coperte.append(f"y={dif['y']}{' EVIDENZIATO' if dif.get('forte') else ''}")
             r["_evidenziato"] = r.get("_evidenziato") or bool(dif.get("forte"))
         args += ["-i", str(png)]
-        fc.append(f"[{ultimo}][{k}:v]overlay=0:0:enable='between(t,{t0:.3f},{t1:.3f})'[o{j}]")
+        # a tempo: il testo cambia sull'esatto fotogramma del taglio
+        quando = (f"gte(t,{t0 - 0.004:.3f})*lt(t,{t1 - 0.004:.3f})" if fotogrammi
+                  else f"between(t,{t0:.3f},{t1:.3f})")
+        fc.append(f"[{ultimo}][{k}:v]overlay=0:0:enable='{quando}'[o{j}]")
         ultimo, k = f"o{j}", k + 1
 
     dest = out_dir / f"{r['nome']}.mp4"

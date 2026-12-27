@@ -32,6 +32,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 import lib_meta
+import tempo
 from lib_meta import ErroreAPI, Meta, descrivi_audio, scegli_audio
 
 BASE = Path(__file__).parent
@@ -556,6 +557,16 @@ def _durata(p):
     return float(r.stdout.strip())
 
 
+def _fps(src):
+    o = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate",
+                        "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip().strip(",")
+    n, _, d = o.partition("/")
+    try:
+        return float(n) / float(d or 1)
+    except (ValueError, ZeroDivisionError):
+        return 30.0
+
+
 def _comprimi(src, dst, audio_originale=False):
     """Ricomprime per Instagram. Di norma toglie l'audio (lo inserisce poi metti-audio);
     con audio_originale=True (pagine con dialoghi/voce, es. Insegnia) tiene l'audio del video."""
@@ -564,7 +575,7 @@ def _comprimi(src, dst, audio_originale=False):
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(src),
                     *sorgente_audio,
                     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
-                    "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "64k",
+                    "-pix_fmt", "yuv420p", "-r", "60" if _fps(src) > 31 else "30", "-c:a", "aac", "-b:a", "64k",
                     "-movflags", "+faststart", "-map_metadata", "-1", str(dst)], check=True)
 
 
@@ -686,12 +697,14 @@ def metti_audio(nome, rifai=False, rinnova=False):
     peso = {t.name: float(pesi_cfg.get(t.name, pesi_cfg.get(t.stem, 1)) or 1) for t in tracce}
     # audio fissato nella ricetta (ricette.yaml: `audio: "DfxwXrQpgSh.m4a"`) → vince sulla rotazione,
     # così ogni variante montaggio + testo + audio è decisa a mano
-    audio_ricetta = {}
+    audio_ricetta, a_tempo = {}, {}
     pr = PAGINE / nome / "ricette.yaml"
     if pr.exists():
         for ric in (yaml.safe_load(pr.read_text(encoding="utf-8")) or {}).get("reel", []) or []:
             if ric.get("audio"):
                 audio_ricetta[ric["nome"]] = ric["audio"]
+            if ric.get("a_tempo"):
+                a_tempo[ric["nome"]] = tempo.inizio_canzone(ric)      # il drop cade sul primo taglio
     per_nome = {t.name: t for t in tracce} | {t.stem: t for t in tracce}
     coda = leggi_coda(nome)
     uso = {t.name: 0 for t in tracce}
@@ -729,7 +742,11 @@ def metti_audio(nome, rifai=False, rinnova=False):
         tmp = vid.with_suffix(".tmp.mp4")
         loop = ["-stream_loop", "-1"] if durate[t.name] + 0.2 < d else []
         fade = max(d - 0.6, 0)
-        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(vid), *loop, "-i", str(t),
+        nome_reel = Path(r.get("origine", "")).stem
+        ss = []
+        if nome_reel in a_tempo and t is per_nome.get(audio_ricetta.get(nome_reel)):
+            ss = ["-ss", f"{a_tempo[nome_reel]:.3f}"]
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(vid), *loop, *ss, "-i", str(t),
                         "-map", "0:v", "-map", "1:a:0", "-t", f"{d:.3f}",
                         "-af", f"afade=t=in:d=0.05,afade=t=out:st={fade:.3f}:d=0.6,loudnorm=I=-14:TP=-1.5",
                         "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2",
