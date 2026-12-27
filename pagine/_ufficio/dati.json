@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-27T18:05",
+ "generato": "2026-12-27T19:09",
  "eventi": [
+  {
+   "t": "2026-12-27T19:09",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (bottizero-00088)",
+   "link": "https://www.facebook.com/reel/1088733077597045",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
+  },
   {
    "t": "2026-12-27T18:05",
    "tipo": "analisi",
@@ -174,15 +183,6 @@
    "agente": "Pubblicazione",
    "testo": "Reel pubblicato (bottizero-00080)",
    "link": "https://www.facebook.com/reel/1755746425883520",
-   "piano": "bottizero",
-   "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-25T19:07",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (bottizero-00079)",
-   "link": "https://www.facebook.com/reel/1172092832389396",
    "piano": "bottizero",
    "nome_piano": "BottiZero"
   },
@@ -382,11 +382,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 14
+     "v": 13
     },
     {
      "l": "Reel 7 gg",
-     "v": 119
+     "v": 118
     },
     {
      "l": "Allarmi",
@@ -483,7 +483,7 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 14 video, 3.5 giorni",
+      "BottiZero: 13 video, 3.2 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
@@ -499,12 +499,12 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 9 reel in 7 giorni",
+      "BottiZero: 10 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
       "Lanella: 45 reel in 7 giorni",
-      "Luce di Fede: 14 reel in 7 giorni",
-      "PopDisegno: 26 reel in 7 giorni",
+      "Luce di Fede: 13 reel in 7 giorni",
+      "PopDisegno: 25 reel in 7 giorni",
       "Ricciolina: 19 reel in 7 giorni"
      ],
      "link": []
@@ -860,7 +860,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 14
+     "v": 13
     },
     {
      "l": "Crediti usati",
@@ -920,6 +920,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-27T19:09",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (bottizero-00088)",
+     "link": "https://www.facebook.com/reel/1088733077597045"
+    },
+    {
      "t": "2026-12-27T12:51",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -967,31 +974,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (bottizero-00080)",
      "link": "https://www.facebook.com/reel/1755746425883520"
-    },
-    {
-     "t": "2026-12-25T19:07",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00079)",
-     "link": "https://www.facebook.com/reel/1172092832389396"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 14
+     "v": 13
     },
     {
      "l": "Giorni",
-     "v": 3.5
+     "v": 3.2
     },
     {
      "l": "Oggi",
-     "v": "2/4"
+     "v": "3/4"
     },
     {
      "l": "7 giorni",
-     "v": 9
+     "v": 10
     }
    ],
    "agenti": [
@@ -1000,8 +1000,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 video pronti, 3.5 giorni di copertura",
-      "Prossimo: bzv19_manda_pauroso"
+      "13 video pronti, 3.2 giorni di copertura",
+      "Prossimo: bzv11_mi_guarda"
      ]
     },
     {
@@ -1009,13 +1009,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "9 reel usciti in 7 giorni, 19 turni non andati",
+      "10 reel usciti in 7 giorni, 18 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-27 12:45",
-       "u": "https://www.facebook.com/reel/1858965715335473"
+       "t": "Ultimo reel · 12-27 18:30",
+       "u": "https://www.facebook.com/reel/1088733077597045"
       }
      ]
     },
@@ -1435,7 +1435,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 14
+     "v": 13
     }
    ],
    "agenti": [
@@ -1452,7 +1452,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 reel usciti in 7 giorni, 14 turni non andati",
+      "13 reel usciti in 7 giorni, 15 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1564,7 +1564,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 26
+     "v": 25
     }
    ],
    "agenti": [
@@ -1581,7 +1581,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "26 reel usciti in 7 giorni, 44 turni non andati",
+      "25 reel usciti in 7 giorni, 45 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
