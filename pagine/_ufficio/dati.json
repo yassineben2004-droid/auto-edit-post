@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-27T08:09",
+ "generato": "2026-12-27T08:18",
  "eventi": [
+  {
+   "t": "2026-12-27T08:17",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (bottizero-00086)",
+   "link": "https://www.facebook.com/reel/1681616073651530",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
+  },
   {
    "t": "2026-12-27T08:08",
    "tipo": "analisi",
@@ -345,15 +354,6 @@
    "link": "https://www.instagram.com/reel/DhSQIckTXJ_/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-23T09:57",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00116)",
-   "link": "https://www.instagram.com/reel/DhSQBqgz-Ef/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -380,7 +380,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 17
+     "v": 16
     },
     {
      "l": "Reel 7 gg",
@@ -481,7 +481,7 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 16 video, 4.0 giorni",
+      "BottiZero: 15 video, 3.8 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 1 video, 0.1 giorni",
@@ -497,11 +497,11 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 7 reel in 7 giorni",
+      "BottiZero: 8 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
       "Lanella: 47 reel in 7 giorni",
-      "Luce di Fede: 16 reel in 7 giorni",
+      "Luce di Fede: 15 reel in 7 giorni",
       "PopDisegno: 33 reel in 7 giorni",
       "Ricciolina: 23 reel in 7 giorni"
      ],
@@ -874,7 +874,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 17
+     "v": 16
     },
     {
      "l": "Crediti usati",
@@ -934,6 +934,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-27T08:17",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (bottizero-00086)",
+     "link": "https://www.facebook.com/reel/1681616073651530"
+    },
+    {
      "t": "2026-12-26T21:00",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -986,19 +993,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 16
+     "v": 15
     },
     {
      "l": "Giorni",
-     "v": 4.0
+     "v": 3.8
     },
     {
      "l": "Oggi",
-     "v": "0/4"
+     "v": "1/4"
     },
     {
      "l": "7 giorni",
-     "v": 7
+     "v": 8
     }
    ],
    "agenti": [
@@ -1007,8 +1014,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 video pronti, 4.0 giorni di copertura",
-      "Prossimo: bzv01_pronto_capodanno"
+      "15 video pronti, 3.8 giorni di copertura",
+      "Prossimo: bzv20_babbo_natale"
      ]
     },
     {
@@ -1016,13 +1023,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "7 reel usciti in 7 giorni, 21 turni non andati",
+      "8 reel usciti in 7 giorni, 20 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-26 21:00",
-       "u": "https://www.facebook.com/reel/1835473354848203"
+       "t": "Ultimo reel · 12-27 08:15",
+       "u": "https://www.facebook.com/reel/1681616073651530"
       }
      ]
     },
@@ -1448,7 +1455,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 16
+     "v": 15
     }
    ],
    "agenti": [
@@ -1465,7 +1472,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 reel usciti in 7 giorni, 12 turni non andati",
+      "15 reel usciti in 7 giorni, 13 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
