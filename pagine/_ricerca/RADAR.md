@@ -1,4 +1,4 @@
-# Radar prodotti — giro 135, 28/12 16:18 UTC
+# Radar prodotti — giro 136, 28/12 20:20 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -8,17 +8,21 @@
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #viralc | 526 | 33% | nicchia |
+| #couplegoalsc | 526 | 33% | nicchia |
+| #trendingv | 526 | 33% | nicchia |
+| #cozysharkfyp | 526 | 33% | nicchia |
 
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| film tv stasera | — |
-| marco odermatt | — |
-| deulofeu | — |
-| claudio ranieri | — |
-| johnsen infortunio | — |
-| marco rubio | — |
-| p.le baracca | — |
-| endrick | — |
-| calciomercato news | — |
-| denosh bennett | — |
+| don matteo | — |
+| guantanamo | — |
+| ester exposito | — |
+| gil vicente - arouca | — |
+| padre pio | — |
+| lotto | — |
+| beirut | — |
+| giovanni tamburi | — |
+| liverani | — |
+| animale | — |

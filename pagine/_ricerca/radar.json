@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-28T16:18+00:00",
- "giro": 135,
+ "aggiornato": "2026-12-28T20:20+00:00",
+ "giro": 136,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok profili": [
+   "@mycozysharkblanket: 25 video",
    "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video"
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Tetto del mese raggiunto (1524 risultati)"
@@ -18,46 +18,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 526,
+   "ieri": 396,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 526,
+   "ieri": 396,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 526,
+   "ieri": 396,
+   "crescita": 33,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 526,
+   "ieri": 396,
+   "crescita": 33,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "film tv stasera",
+   "keyword": "don matteo",
    "traffico": null
   },
   {
-   "keyword": "marco odermatt",
+   "keyword": "guantanamo",
    "traffico": null
   },
   {
-   "keyword": "deulofeu",
+   "keyword": "ester exposito",
    "traffico": null
   },
   {
-   "keyword": "claudio ranieri",
+   "keyword": "gil vicente - arouca",
    "traffico": null
   },
   {
-   "keyword": "johnsen infortunio",
+   "keyword": "padre pio",
    "traffico": null
   },
   {
-   "keyword": "marco rubio",
+   "keyword": "lotto",
    "traffico": null
   },
   {
-   "keyword": "p.le baracca",
+   "keyword": "beirut",
    "traffico": null
   },
   {
-   "keyword": "endrick",
+   "keyword": "giovanni tamburi",
    "traffico": null
   },
   {
-   "keyword": "calciomercato news",
+   "keyword": "liverani",
    "traffico": null
   },
   {
-   "keyword": "denosh bennett",
+   "keyword": "animale",
    "traffico": null
   }
  ],
