@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-28T09:08",
+ "generato": "2026-12-28T10:02",
  "eventi": [
+  {
+   "t": "2026-12-28T10:01",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00176)",
+   "link": "https://www.instagram.com/reel/DhfId0VRGji/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
+  },
   {
    "t": "2026-12-28T08:32",
    "tipo": "reel",
@@ -348,15 +357,6 @@
    "link": "https://www.instagram.com/reel/DhSQBqgz-Ef/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-23T08:20",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lucedifede-00119)",
-   "link": "https://www.instagram.com/reel/DhSE7QQAfKL/",
-   "piano": "lucedifede",
-   "nome_piano": "Luce di Fede"
   }
  ],
  "piani": [
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 50
+     "v": 49
     },
     {
      "l": "Reel 7 gg",
-     "v": 111
+     "v": 110
     },
     {
      "l": "Allarmi",
@@ -485,7 +485,7 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 11 video, 2.8 giorni",
-      "Soleo: 39 video, 3.9 giorni",
+      "Soleo: 38 video, 3.8 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
@@ -501,12 +501,12 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 12 reel in 7 giorni",
-      "Soleo: 1 reel in 7 giorni",
+      "Soleo: 2 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
       "Lanella: 42 reel in 7 giorni",
       "Luce di Fede: 11 reel in 7 giorni",
-      "PopDisegno: 22 reel in 7 giorni",
-      "Ricciolina: 17 reel in 7 giorni"
+      "PopDisegno: 21 reel in 7 giorni",
+      "Ricciolina: 16 reel in 7 giorni"
      ],
      "link": []
     }
@@ -853,7 +853,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 50
+     "v": 49
     },
     {
      "l": "Crediti usati",
@@ -1040,6 +1040,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-28T10:01",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00176)",
+     "link": "https://www.instagram.com/reel/DhfId0VRGji/"
+    },
+    {
      "t": "2026-12-28T08:32",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1050,19 +1057,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 39
+     "v": 38
     },
     {
      "l": "Giorni",
-     "v": 3.9
+     "v": 3.8
     },
     {
      "l": "Oggi",
-     "v": "1/10"
+     "v": "2/10"
     },
     {
      "l": "7 giorni",
-     "v": 1
+     "v": 2
     }
    ],
    "agenti": [
@@ -1071,8 +1078,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "39 video pronti, 3.9 giorni di copertura",
-      "Prossimo: cpy01_supermercato"
+      "38 video pronti, 3.8 giorni di copertura",
+      "Prossimo: cry01_piedi_gelati"
      ]
     },
     {
@@ -1080,13 +1087,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "1 reel usciti in 7 giorni, 69 turni non andati",
+      "2 reel usciti in 7 giorni, 68 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-28 08:15",
-       "u": "https://www.instagram.com/reel/Dhe-P4Tgkqy/"
+       "t": "Ultimo reel · 12-28 09:45",
+       "u": "https://www.instagram.com/reel/DhfId0VRGji/"
       }
      ]
     },
@@ -1563,7 +1570,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 22
+     "v": 21
     }
    ],
    "agenti": [
@@ -1580,7 +1587,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "22 reel usciti in 7 giorni, 48 turni non andati",
+      "21 reel usciti in 7 giorni, 49 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1692,7 +1699,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 17
+     "v": 16
     }
    ],
    "agenti": [
@@ -1709,7 +1716,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 25 turni non andati",
+      "16 reel usciti in 7 giorni, 26 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
