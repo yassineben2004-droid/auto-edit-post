@@ -24,7 +24,7 @@ Comandi:
   python piattaforma.py rispondi [pagina...] [--prova]   DM col link a chi commenta la parola chiave (gira anche dentro esegui)
   python piattaforma.py metti-audio <pagina> --rinnova   rifà i video in coda dai reel rimontati (stesso audio)
 """
-import argparse, csv, json, os, random, re, subprocess, sys
+import argparse, csv, json, os, random, re, subprocess, sys, time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -270,6 +270,51 @@ def anche_su_facebook(meta, pag, r, k, ris):
         print(f"   ⚠ Facebook non riuscito (Instagram ok): {e}")
 
 
+def _git(*a):
+    return subprocess.run(["git", *a], cwd=BASE, capture_output=True, text=True)
+
+
+def salva_pubblicazioni(tentativi=10):
+    """Dentro GitHub Actions salva subito stato e video tolti, ripartendo ogni volta dall'ultima main.
+    Il passo "Salva stato" del workflow fa un git pull --rebase lento: se intanto qualcun altro caricava sul repo
+    il push veniva rifiutato, lo stato andava perso e il bot ripubblicava gli stessi reel (28/12/2026)."""
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    try:
+        righe = _git("status", "--porcelain", "-z", "--untracked-files=all", "--", "pagine", "clip_montate").stdout.split("\0")
+        # coda.csv la cambiano solo le sessioni: mai riscriverla da qui, si perderebbero i reel appena aggiunti
+        file = [r[3:] for r in righe if r and not r.endswith("coda.csv")]
+        if not file:
+            return
+        _git("config", "user.name", "auto-edit-post")
+        _git("config", "user.email", "auto-edit-post@users.noreply.github.com")
+        for i in range(tentativi):
+            if _git("fetch", "-q", "--depth=1", "origin", "main").returncode:
+                time.sleep(3)
+                continue
+            _git("reset", "-q", "--mixed", "FETCH_HEAD")      # i file cambiati qui restano su disco
+            tracciati = set(_git("ls-files", "-z").stdout.split("\0"))
+            vivi = [f for f in file if f in tracciati or (BASE / f).exists()]
+            _git("add", "-A", "-f", "--", *vivi)
+            if _git("diff", "--cached", "--quiet").returncode == 0:
+                return
+            _git("commit", "-q", "-m", f"pubblicazioni {datetime.now(ZoneInfo('UTC')):%Y-%m-%d %H:%M}")
+            p = _git("push", "-q", "origin", "HEAD:main")
+            if p.returncode == 0:
+                _git("reset", "-q", "--hard", "HEAD")         # il passo "Salva stato" non trova altro da fare
+                print("💾 stato salvato su GitHub")
+                return
+            print(f"   push rifiutato, riprovo ({i + 1}): {p.stderr.strip()[:120]}")
+            time.sleep(1 + i)
+        # file cambiati da altri nel frattempo: si riportano su disco, così il passo dopo non li annulla
+        altri = [f for f in _git("diff", "--name-only", "-z").stdout.split("\0") if f and f not in file]
+        for i in range(0, len(altri), 200):
+            _git("checkout", "--", *altri[i:i + 200])
+        print("⚠ salvataggio diretto non riuscito: ci pensa il passo Salva stato del workflow")
+    except Exception as e:  # noqa: BLE001 — il salvataggio non deve mai fermare il bot
+        print(f"⚠ salvataggio diretto non riuscito: {str(e)[:200]}")
+
+
 def esegui(prova=False, adesso=None):
     g = cfg_generale()
     tz = ZoneInfo(g["fuso_orario"])
@@ -343,6 +388,7 @@ def esegui(prova=False, adesso=None):
                     st.setdefault("scartati", {})[r["id"]] = str(e)[:300]
         scrivi_stato(nome, st)
     if not prova:
+        salva_pubblicazioni()          # prima dei lavori lenti: i reel usciti non devono mai andare persi
         # risposte automatiche ai commenti con la parola chiave (DM col link): mai bloccanti
         try:
             import risposte
@@ -394,6 +440,8 @@ def esegui(prova=False, adesso=None):
         except Exception as e:  # noqa: BLE001
             print(f"dati ufficio non riusciti: {str(e)[:200]}")
     pannello(stampa=False)
+    if not prova:
+        salva_pubblicazioni()
 
 
 def subito(nome, prova=False):

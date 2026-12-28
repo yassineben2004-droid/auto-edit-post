@@ -3066,8 +3066,16 @@
       "fb_stato": "pubblicato"
     },
     "2026-12-28 14:00": {
-      "esito": "mancato",
-      "motivo": "più turni arretrati: pubblicato solo il più recente"
+      "esito": "pubblicato",
+      "id": "ciabattepazze-00189",
+      "file": "ciabattepazze-00189.mp4",
+      "link": "https://www.instagram.com/reel/DhfqlzWTbwv/",
+      "audio": "inserito: DgQggw2scrh.m4a",
+      "audio_id": null,
+      "audio_file": "DgQggw2scrh.m4a",
+      "ora": "2026-12-28T14:59+01:00",
+      "nota": "recuperato dal log: salvataggio perso",
+      "fb_link": "https://www.facebook.com/reel/1657303406149884"
     },
     "2026-12-28 15:30": {
       "esito": "pubblicato",

@@ -1458,8 +1458,26 @@
       "ora": "2026-12-28T12:56+01:00"
     },
     "2026-12-28 13:30": {
-      "esito": "mancato",
-      "motivo": "nessuna esecuzione in tempo"
+      "esito": "pubblicato",
+      "id": "lanella-00119",
+      "file": "lanella-00119.mp4",
+      "link": "https://www.instagram.com/reel/Dhfqsp7zyC7/",
+      "audio": "inserito: DgQggw2scrh.m4a",
+      "audio_id": null,
+      "audio_file": "DgQggw2scrh.m4a",
+      "ora": "2026-12-28T14:00+01:00",
+      "nota": "recuperato dal log: salvataggio perso"
+    },
+    "2026-12-28 16:00": {
+      "esito": "pubblicato",
+      "id": "lanella-00119",
+      "file": "lanella-00119.mp4",
+      "link": "https://www.instagram.com/reel/Dhf21wHzc3n/",
+      "audio": "inserito: DgQggw2scrh.m4a",
+      "audio_id": null,
+      "audio_file": "DgQggw2scrh.m4a",
+      "ora": "2026-12-28T16:47+01:00",
+      "nota": "recuperato dal log: salvataggio perso"
     }
   },
   "usati": [
@@ -1580,7 +1598,8 @@
     "lanella-00099",
     "lanella-00112",
     "lanella-00093",
-    "lanella-00118"
+    "lanella-00118",
+    "lanella-00119"
   ],
   "scartati": {},
   "errori": {},
