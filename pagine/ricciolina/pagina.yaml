@@ -30,6 +30,9 @@ audio_inseriti:
   comuni: false          # NON usare audio_comuni/: contiene gli audio originali del competitor
   pesi:                  # le canzoni con la voce dell'hook non vanno in rotazione
     voce_addormentato_DeQ30juIto-: 0.001
+    DgQnkhVhiD2_rcf01: 0.001
+    Dfn9wfYR-6A_rcf02: 0.001
+    DfXJfGTRPnC_rcf03: 0.001
     voce_addormentato_Dfn9wfYR-6A: 0.001
     voce_fidanzato_De2HYYvqdNK: 0.001
     voce_fidanzato_Dfn9wfYR-6A: 0.001

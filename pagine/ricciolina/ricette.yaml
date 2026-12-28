@@ -474,3 +474,89 @@ reel:
     - m2_09_trucco 0.8 0
     - m2_10_divano 1.2 0 1.35
     - m2_11_reveal 0.35 0 1.12
+
+  # --- Folla ricce (28/12/2026): format "Scherzo…" del reel lanella.it DhIbAVWhB4K; folla + canzone già mixate
+  - nome: rcf01_parrucchiere
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: DgQnkhVhiD2_rcf01.m4a
+    battute:
+    - 1
+    - 1
+    - 1
+    - 1
+    testi_scene:
+    - Hanno aperto un parrucchiere SOLO per ricce 😳🌀
+    - Scherzo… però questa esiste davvero 💜
+    - Commenta RICCI se la vuoi 💜
+    - Commenta RICCI se la vuoi 💜
+    - La trovi nella bio 🌀
+    posizioni_scene:
+    - 0.58
+    - 0.62
+    - 0.62
+    - 0.62
+    - 0.62
+    pezzi:
+    - m2_12_folla 0 4.8500 1
+    - m2_07_infila 0.400 3.3250 1.500
+    - m2_08_collega 1.450 2.8150 1.300
+    - m2_09_trucco 0.800 2.2833 1.000
+    - m2_11_reveal 0.350 2.5133 1.100
+  - nome: rcf02_finalmente
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: Dfn9wfYR-6A_rcf02.m4a
+    battute:
+    - 1
+    - 1
+    - 1
+    - 1
+    testi_scene:
+    - Finalmente qualcuno che sa trattare i ricci 😭🌀
+    - Magari! Intanto c’è lei 💜
+    - Commenta RICCI se la vuoi 💜
+    - Commenta RICCI se la vuoi 💜
+    - La trovi nella bio 🌀
+    posizioni_scene:
+    - 0.58
+    - 0.62
+    - 0.62
+    - 0.62
+    - 0.62
+    pezzi:
+    - m2_12_folla 0 4.7500 1
+    - m2_07_infila 0.400 3.2000 1.500
+    - m2_08_collega 1.450 3.0750 1.300
+    - m2_10_divano 1.200 3.4600 1.200
+    - m2_11_reveal 0.350 2.0550 1.100
+  - nome: rcf03_prima_fila
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: DfXJfGTRPnC_rcf03.m4a
+    battute:
+    - 1
+    - 1
+    - 1
+    - 1
+    testi_scene:
+    - Tagga la riccia che sarebbe in prima fila 👇😂
+    - Il salone è un sogno… lei no 💜
+    - Commenta RICCI se la vuoi 💜
+    - Commenta RICCI se la vuoi 💜
+    - La trovi nella bio 🌀
+    posizioni_scene:
+    - 0.58
+    - 0.62
+    - 0.62
+    - 0.62
+    - 0.62
+    pezzi:
+    - m2_12_folla 0 4.4833 1
+    - m2_08_collega 1.450 3.9700 1.191
+    - m2_07_infila 0.400 2.0500 1.500
+    - m2_09_trucco 0.800 2.4000 1.000
+    - m2_11_reveal 0.350 2.5500 1.100
