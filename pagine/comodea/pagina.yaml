@@ -18,7 +18,7 @@ orari:
   ogni_giorno: ["09:30", "13:00", "20:30"]   # 3 al giorno: test degli hook
 
 # Niente "Link in Bio" finché non c'è il sito
-caption_cta: "Commenta COMODA se la vuoi anche tu 🤍"
+caption_cta: "Link in Bio o Commenta COMODA se la vuoi anche tu 🤍"
 
 hashtag: "#pulizie #puliziedicasa #casapulita #cleantok #casa #mammeitaliane #consiglidicasa #comodità"
 caption: []
