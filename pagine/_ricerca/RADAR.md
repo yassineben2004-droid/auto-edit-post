@@ -1,4 +1,4 @@
-# Radar prodotti — giro 131, 27/12 20:07 UTC
+# Radar prodotti — giro 132, 28/12 01:47 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| zverev oggi | — |
-| il cane del papa | — |
-| zverev | — |
-| fidel castro | — |
-| arrival | — |
-| terremoto veneto | — |
-| portiere | — |
-| robert kvarnström | — |
-| banca ifis | — |
-| amir yaron | — |
+| spurs - hawks | — |
+| heat - hornets | — |
+| diesel | — |
+| knicks - nets | — |
+| nikola topić | — |
+| nancy brilli | — |
+| gwyneth paltrow | — |
+| signs | — |
+| lily collins | — |
+| luke littler | — |
