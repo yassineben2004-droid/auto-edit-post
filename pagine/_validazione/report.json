@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T07:10",
+ "aggiornato": "2026-12-28T07:52",
  "prodotti": [
   {
    "pagina": "lanella",
@@ -14,7 +14,7 @@
     {
      "reel": "ln92_frecciarossa.mp4",
      "link": "https://www.instagram.com/reel/DhXmmcMsfXQ/",
-     "valore": 541
+     "valore": 542
     },
     {
      "reel": "ln93_gatto.mp4",
@@ -29,8 +29,8 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 7178,
-   "views_max": 541,
+   "views_7g": 6921,
+   "views_max": 542,
    "prefissi": [
     "ln",
     "lnv"
@@ -119,17 +119,17 @@
   {
    "pagina": "ciabattepazze",
    "nome_pagina": "Soleo",
-   "prodotto": "CIABATTE",
+   "prodotto": "PIEDI",
    "sito": "soleostore.eu",
    "reel": 1,
    "metrica": "like",
-   "mediana": 2,
+   "mediana": 0,
    "outlier": 0,
    "migliori": [
     {
-     "reel": "cp45_ordinate_di_notte.mp4",
-     "link": "https://www.instagram.com/reel/Dgz82vhzloy/",
-     "valore": 2
+     "reel": "msy01_figlio_divano.mp4",
+     "link": "https://www.instagram.com/reel/Dhe-P4Tgkqy/",
+     "valore": 0
     }
    ],
    "cta": 0,
@@ -137,10 +137,10 @@
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
-    "cp"
+    "msy"
    ],
    "verdetto": "continua",
-   "giorni_test": 16,
+   "giorni_test": -1,
    "mancano_al_kill": 14
   },
   {

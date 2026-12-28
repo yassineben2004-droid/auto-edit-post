@@ -1,6 +1,6 @@
-# Classifica — 28/12/2026 07:12
+# Classifica — 28/12/2026 07:54
 
-## BottiZero — 3 reel online da almeno 48h (su 11)
+## BottiZero — 3 reel online da almeno 48h (su 12)
 Misura: punti interazione (views non disponibili). Media pagina: 0.0
 
 ### Prodotto (almeno 3 reel)
@@ -22,6 +22,8 @@ Misura: punti interazione (views non disponibili). Media pagina: 0.0
 | bzv22_cane_di_casa.mp4 | 0 | Dgw_3EwuisU.m4a | https://www.facebook.com/reel/29720189080944099 |
 | bzv16_ama_cane.mp4 | 0 | Df4Hc2Jx6Zz.m4a | https://www.facebook.com/reel/1172092832389396 |
 | bzv07_soluzione_botti.mp4 | 0 | DfiR3S_PWbU.m4a | https://www.facebook.com/reel/1755746425883520 |
+
+## Soleo — 0 reel online da almeno 48h (su 1)
 
 ## Doni di Natale — 6 reel online da almeno 48h (su 6)
 Misura: views. Media pagina: 30.8
@@ -50,27 +52,27 @@ Misura: views. Media pagina: 30.8
 | stamp02e_pov.mp4 | 13 | DfgRouGID1p.m4a | https://www.instagram.com/reel/DhYASPQTxPi/ |
 | stamp02a_non_esiste.mp4 | 7 | DfgRouGID1p.m4a | https://www.instagram.com/reel/DhXtlcfBSdn/ |
 
-## Lanella — 48 reel online da almeno 48h (su 57)
-Misura: views. Media pagina: 166.0
+## Lanella — 49 reel online da almeno 48h (su 57)
+Misura: views. Media pagina: 165.5
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| PECORA | 48 | 151.5 | 166.0 |
+| PECORA | 49 | 149.0 | 165.5 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
 |---|---|---|---|
 | - | 4 | 164.5 | 166.2 |
-| DgQnkhVhiD2.m4a | 18 | 159.5 | 196.3 |
+| DgQnkhVhiD2.m4a | 19 | 156.0 | 193.4 |
 | DgQnkhVhiD2_voce_folla.m4a | 4 | 154.0 | 161.5 |
 | DgQnkhVhiD2_folla.m4a | 3 | 142.0 | 143.7 |
 
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
-| 07:45 | 5 | 193.0 | 195.6 |
-| 11:30 | 5 | 163.0 | 236.4 |
+| 07:45 | 6 | 188.5 | 186.3 |
+| 11:30 | 5 | 163.0 | 236.6 |
 | 21:00 | 9 | 163.0 | 178.6 |
 | 09:00 | 9 | 154.0 | 155.0 |
 | 13:30 | 7 | 154.0 | 144.1 |
@@ -80,7 +82,7 @@ Misura: views. Media pagina: 166.0
 ### Migliori 10 reel
 | reel | valore | audio | link |
 |---|---|---|---|
-| ln92_frecciarossa.mp4 | 541 | DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhXmmcMsfXQ/ |
+| ln92_frecciarossa.mp4 | 542 | DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhXmmcMsfXQ/ |
 | ln93_gatto.mp4 | 322 | DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhYmlkGOyZE/ |
 | ln65_negozio_galleria_milano_gia.mp4 | 258 | DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhM5vwIA4PA/ |
 | ln66_stand_lanella_duomo_gia.mp4 | 227 | DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhOTRIITdXw/ |

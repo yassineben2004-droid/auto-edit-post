@@ -1,7 +1,7 @@
-# Statistiche reel — 28/12/2026 07:10 (ultimi 14 giorni)
+# Statistiche reel — 28/12/2026 07:52 (ultimi 14 giorni)
 
 
-## BottiZero — 11 reel (parola CTA: quella di ogni caption)
+## BottiZero — 12 reel (parola CTA: quella di ogni caption)
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
@@ -16,6 +16,13 @@
 | bzv20_babbo_natale.mp4 | 12-27 12:45 | 0 | 0 | 0 | 0 |  | DfsqxFko-Mw.m4a |
 | bzv19_manda_pauroso.mp4 | 12-27 18:30 | 0 | 0 | 0 | 0 |  | Df5yhlst2Lx.m4a |
 | bzv11_mi_guarda.mp4 | 12-27 21:00 | 0 | 0 | 0 | 0 |  | Dfsgh1CIpAO.m4a |
+| bzv09_feste_paese.mp4 | 12-28 08:15 | 0 | 0 | 0 | 0 |  | DfcePltxWpz.m4a |
+
+## Soleo — 1 reel (parola CTA: quella di ogni caption)
+
+| reel | quando | views | like | commenti | cta | condiv. | audio |
+|---|---|---|---|---|---|---|---|
+| msy01_figlio_divano.mp4 | 12-28 08:15 | 8 | 0 | 0 | 0 | 0 | Dfsgh1CIpAO.m4a |
 
 ## Doni di Natale — 6 reel (parola CTA: quella di ogni caption)
 
@@ -32,7 +39,7 @@
 
 | reel | quando | views | like | commenti | cta | condiv. | audio |
 |---|---|---|---|---|---|---|---|
-| ln92_frecciarossa.mp4 | 12-25 11:30 | 541 | 3 | 0 | 0 | 0 | DgQnkhVhiD2.m4a |
+| ln92_frecciarossa.mp4 | 12-25 11:30 | 542 | 3 | 0 | 0 | 0 | DgQnkhVhiD2.m4a |
 | ln93_gatto.mp4 | 12-25 21:00 | 322 | 4 | 0 | 0 | 1 | DgQnkhVhiD2.m4a |
 | ln65_negozio_galleria_milano_gia.m | 12-21 07:45 | 258 | 1 | 0 | 0 | 0 | DgQnkhVhiD2.m4a |
 | ln66_stand_lanella_duomo_gia.mp4 | 12-21 21:00 | 227 | 1 | 0 | 0 | 1 | DgQnkhVhiD2.m4a |
