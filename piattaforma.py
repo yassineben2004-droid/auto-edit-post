@@ -198,6 +198,16 @@ def reel_di_prova(pag, k):
     return g
 
 
+def scegli_luogo(pag, st):
+    """Luogo del Reel Instagram, a rotazione fra le città di `luoghi:` in pagina.yaml ([{nome, id}, ...]).
+    `luoghi_ogni: 2` = un reel sì e uno no, così le statistiche dicono se il luogo serve. Senza `luoghi` non fa nulla."""
+    citta = pag.get("luoghi") or []
+    if not citta:
+        return None
+    n, ogni = int(st.get("luoghi_n", 0)), max(1, int(pag.get("luoghi_ogni", 1)))
+    return citta[(n // ogni) % len(citta)] if n % ogni == 0 else None
+
+
 # ================================================================ esecuzione
 def pubblica_video(meta, pag, nome, r, st, prova, k=None):
     video = PAGINE / nome / "coda" / r["file"]
@@ -215,11 +225,21 @@ def pubblica_video(meta, pag, nome, r, st, prova, k=None):
                  "video_volume": int(a.get("volume_video", 1))} if aid else None
     descr = descrivi_audio(audio) if audio else (aid or (f"inserito: {r['audio_file']}" if r.get("audio_file") else "-"))
     grad = reel_di_prova(pag, k)
-    print(f"   {r['id']} ({r['file']}) | audio: {descr} [{info}]" + (f" | TRIAL {grad}" if grad else ""))
+    luogo = scegli_luogo(pag, st)
+    print(f"   {r['id']} ({r['file']}) | audio: {descr} [{info}]" + (f" | TRIAL {grad}" if grad else "")
+          + (f" | luogo: {luogo['nome']}" if luogo else ""))
     if prova:
         return {"esito": "prova", "id": r["id"], "audio": descr}
-    cid = meta.crea_container(pag["ig_user_id"], r.get("caption", ""), cfg_audio,
-                              share_to_feed=pag.get("anche_nel_feed", True), prova_grad=grad)
+    opz = dict(share_to_feed=pag.get("anche_nel_feed", True), prova_grad=grad)
+    try:
+        cid = meta.crea_container(pag["ig_user_id"], r.get("caption", ""), cfg_audio,
+                                  **opz, **({"location_id": luogo["id"]} if luogo else {}))
+    except ErroreAPI as e:
+        if not luogo or e.temporaneo:
+            raise
+        print(f"   ⚠ luogo {luogo['nome']} rifiutato, pubblico senza: {e}")
+        luogo = None
+        cid = meta.crea_container(pag["ig_user_id"], r.get("caption", ""), cfg_audio, **opz)
     meta.carica_file(cid, str(video))
     meta.aspetta_pronto(cid)
     media_id = meta.pubblica(pag["ig_user_id"], cid)
@@ -230,8 +250,11 @@ def pubblica_video(meta, pag, nome, r, st, prova, k=None):
         pass
     if aid:
         st["audio_usati"] = (st["audio_usati"] + [str(aid)])[-200:]
+    if pag.get("luoghi"):
+        st["luoghi_n"] = int(st.get("luoghi_n", 0)) + 1
     return {"esito": "pubblicato", "id": r["id"], "file": r["file"], "media_id": media_id,
-            "link": link, "audio": descr, "audio_id": aid, "audio_file": r.get("audio_file", ""), **({"trial": grad} if grad else {})}
+            "link": link, "audio": descr, "audio_id": aid, "audio_file": r.get("audio_file", ""), **({"trial": grad} if grad else {}),
+            **({"luogo": luogo["nome"]} if luogo else {})}
 
 
 def pubblica_video_fb(meta, pag, r, video, prova):
@@ -959,27 +982,23 @@ def _verifica():
     luoghi()
 
 
-CITTA = ["Milano", "Roma", "Napoli", "Torino", "Bologna", "Firenze", "Palermo", "Bari", "Catania", "Verona", "Genova", "Padova"]
-
-
 def luoghi():
-    """Solo lettura: cerca gli ID delle città (Pagine Facebook con posizione) da mettere in `luoghi:` di pagina.yaml."""
-    g = cfg_generale()
-    tok = token_per({"token_env": "TOKEN_META_STORE"})
-    if not tok:
-        print("[luoghi] manca il token")
-        return
-    m = Meta(tok, g["api_version"])
-    for c in CITTA:
-        try:
-            res = m.get("pages/search", q=f"{c}, Italy", fields="id,name,location", limit=25).get("data", [])
-            con = [x for x in res if (x.get("location") or {}).get("latitude")]
-            print(f"[luoghi] {c}: {len(res)} risultati, {len(con)} con posizione")
-            for x in con[:6]:
-                print(f"[luoghi]    {x['id']} | {x['name']} | {x['location']}")
-        except Exception as e:  # noqa: BLE001
-            print(f"[luoghi] {c}: ERRORE {e}")
-            break
+    """Convalida gli ID in `luoghi:` di ogni pagina.yaml: per ognuno crea una bozza di Reel con quel luogo, SENZA
+    pubblicarla (Meta la elimina da sola dopo 24 ore). Gli ID delle città vengono da Wikidata (proprietà P1997):
+    la ricerca luoghi di Meta (pages/search) è riservata alle app approvate."""
+    g, visti = cfg_generale(), set()
+    for nome in elenco_pagine():
+        pag = cfg_pagina(nome)
+        tok = token_per(pag)
+        for x in (pag.get("luoghi") or []) if tok else []:
+            if x["id"] in visti:
+                continue
+            visti.add(x["id"])
+            try:
+                Meta(tok, g["api_version"]).crea_container(pag["ig_user_id"], "prova luogo", None, location_id=x["id"])
+                print(f"[luoghi] {x['nome']} ({x['id']}): accettato")
+            except Exception as e:  # noqa: BLE001
+                print(f"[luoghi] {x['nome']} ({x['id']}): RIFIUTATO {e}")
 
 
 def account():

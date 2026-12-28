@@ -30,3 +30,19 @@ audio:
 
 risposte:
   attivo: false                   # da accendere col sito
+
+# LUOGO del Reel Instagram, a rotazione. luoghi_ogni: 2 = un reel sì e uno no, per vedere se serve davvero
+luoghi_ogni: 2
+luoghi:
+  - {nome: "Milano", id: "108581069173026"}
+  - {nome: "Roma", id: "115353315143936"}
+  - {nome: "Napoli", id: "115247758487174"}
+  - {nome: "Torino", id: "115351801811432"}
+  - {nome: "Palermo", id: "106439142725244"}
+  - {nome: "Bologna", id: "110340245656034"}
+  - {nome: "Firenze", id: "105782926129203"}
+  - {nome: "Bari", id: "102165119825467"}
+  - {nome: "Genova", id: "106073859432101"}
+  - {nome: "Catania", id: "111665038853258"}
+  - {nome: "Verona", id: "115367971811113"}
+  - {nome: "Padova", id: "110539155637396"}

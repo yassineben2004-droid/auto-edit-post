@@ -51,7 +51,7 @@ class Meta:
         return res.get("audio") or res.get("data") or []
 
     # --- reel
-    def crea_container(self, ig_user_id, caption, audio_cfg, share_to_feed=True, video_url=None, prova_grad=None):
+    def crea_container(self, ig_user_id, caption, audio_cfg, share_to_feed=True, video_url=None, prova_grad=None, location_id=None):
         data = {"media_type": "REELS", "caption": caption, "share_to_feed": "true" if share_to_feed else "false"}
         if prova_grad:  # trial reel: visto prima solo da chi non segue la pagina
             data["trial_params"] = json.dumps({"graduation_strategy": prova_grad})
@@ -59,6 +59,8 @@ class Meta:
             data["video_url"] = video_url
         else:
             data["upload_type"] = "resumable"
+        if location_id:  # luogo del post: ID di una Pagina Facebook con posizione
+            data["location_id"] = str(location_id)
         if audio_cfg:
             data["audio_configuration"] = json.dumps(audio_cfg)
         return self.post(f"{ig_user_id}/media", **data)["id"]
