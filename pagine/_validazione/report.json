@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-27T07:06",
+ "aggiornato": "2026-12-28T07:10",
  "prodotti": [
   {
    "pagina": "lanella",
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 59,
+   "reel": 57,
    "metrica": "views",
    "mediana": 148,
    "outlier": 0,
@@ -14,23 +14,23 @@
     {
      "reel": "ln92_frecciarossa.mp4",
      "link": "https://www.instagram.com/reel/DhXmmcMsfXQ/",
-     "valore": 540
-    },
-    {
-     "reel": "ln55_senza_impazzire.mp4",
-     "link": "https://www.instagram.com/reel/Dg5XngYwsOM/",
-     "valore": 471
+     "valore": 541
     },
     {
      "reel": "ln93_gatto.mp4",
      "link": "https://www.instagram.com/reel/DhYmlkGOyZE/",
-     "valore": 321
+     "valore": 322
+    },
+    {
+     "reel": "ln65_negozio_galleria_milano_gia.mp4",
+     "link": "https://www.instagram.com/reel/DhM5vwIA4PA/",
+     "valore": 258
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 7490,
-   "views_max": 540,
+   "views_7g": 7178,
+   "views_max": 541,
    "prefissi": [
     "ln",
     "lnv"
@@ -67,7 +67,7 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 4173,
+   "views_7g": 2872,
    "views_max": 275,
    "prefissi": [
     "pd",
@@ -75,7 +75,7 @@
     "pdx"
    ],
    "verdetto": "kill",
-   "giorni_test": 10,
+   "giorni_test": 11,
    "mancano_al_kill": 0
   },
   {
@@ -106,14 +106,14 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 2966,
+   "views_7g": 2153,
    "views_max": 175,
    "prefissi": [
     "rc",
     "ricciolina"
    ],
    "verdetto": "kill",
-   "giorni_test": 9,
+   "giorni_test": 10,
    "mancano_al_kill": 0
   },
   {
@@ -140,7 +140,7 @@
     "cp"
    ],
    "verdetto": "continua",
-   "giorni_test": 15,
+   "giorni_test": 16,
    "mancano_al_kill": 14
   },
   {
@@ -156,7 +156,7 @@
     {
      "reel": "stamp02b_mamma.mp4",
      "link": "https://www.instagram.com/reel/DhX3ATCsWoW/",
-     "valore": 99
+     "valore": 106
     },
     {
      "reel": "stamp02f_nonni.mp4",
@@ -171,13 +171,13 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 176,
-   "views_max": 99,
+   "views_7g": 185,
+   "views_max": 106,
    "prefissi": [
     "stamp"
    ],
    "verdetto": "continua",
-   "giorni_test": 1,
+   "giorni_test": 2,
    "mancano_al_kill": 9
   },
   {
@@ -204,7 +204,7 @@
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 35,
+   "giorni_test": 36,
    "mancano_al_kill": 14
   },
   {

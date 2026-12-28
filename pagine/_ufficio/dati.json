@@ -1,14 +1,38 @@
 {
- "generato": "2026-12-28T02:47",
+ "generato": "2026-12-28T08:13",
  "eventi": [
   {
-   "t": "2026-12-28T02:47",
+   "t": "2026-12-28T08:12",
    "tipo": "analisi",
    "agente": "Radar",
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 132: 75 video letti, 0 caldi",
+   "testo": "Radar giro 133: 75 video letti, 0 caldi",
    "link": null
+  },
+  {
+   "t": "2026-12-28T08:09",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
+  },
+  {
+   "t": "2026-12-28T07:10",
+   "tipo": "analisi",
+   "agente": "Agente validazione",
+   "piano": "validazione",
+   "nome_piano": "Validazione",
+   "testo": "Valutati 8 prodotti: 3 verso il kill, 0 store, 0 scala"
+  },
+  {
+   "t": "2026-12-28T07:10",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-27T21:07",
@@ -56,14 +80,6 @@
    "nome_piano": "BottiZero"
   },
   {
-   "t": "2026-12-27T08:06",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
-  },
-  {
    "t": "2026-12-27T08:05",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -71,22 +87,6 @@
    "link": "https://www.instagram.com/reel/DhcWZ4iMwN7/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-27T07:06",
-   "tipo": "analisi",
-   "agente": "Agente validazione",
-   "piano": "validazione",
-   "nome_piano": "Validazione",
-   "testo": "Valutati 8 prodotti: 3 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-27T07:06",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-26T21:00",
@@ -387,7 +387,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 113
+     "v": 112
     },
     {
      "l": "Allarmi",
@@ -503,7 +503,7 @@
       "BottiZero: 11 reel in 7 giorni",
       "Soleo: 0 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
-      "Lanella: 44 reel in 7 giorni",
+      "Lanella: 43 reel in 7 giorni",
       "Luce di Fede: 12 reel in 7 giorni",
       "PopDisegno: 23 reel in 7 giorni",
       "Ricciolina: 17 reel in 7 giorni"
@@ -513,7 +513,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-27T07:06",
+     "t": "2026-12-28T07:10",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -690,9 +690,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@mrcomfyshark: 25 video",
       "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video"
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -732,7 +732,7 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-27 08:06"
+      "Niente sopra la media · aggiornato 2026-12-28 08:09"
      ],
      "link": []
     },
@@ -749,16 +749,16 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-28T02:47",
+     "t": "2026-12-28T08:12",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 132: 75 video letti, 0 caldi",
+     "testo": "Radar giro 133: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-27T08:06",
+     "t": "2026-12-28T08:09",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
@@ -766,7 +766,7 @@
      "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
     },
     {
-     "t": "2026-12-27T07:06",
+     "t": "2026-12-28T07:10",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -809,7 +809,7 @@
      "compito": "Ogni prodotto: 15 reel senza outlier = kill, domanda = store, numeri = scala",
      "stato": "giallo",
      "righe": [
-      "🪦 Lanella · Pecora · 59 reel",
+      "🪦 Lanella · Pecora · 57 reel",
       "🪦 PopDisegno · Disegna · 68 reel",
       "🪦 Ricciolina · Ricci · 41 reel",
       "🧪 Soleo · Ciabatte · 1 reel",
@@ -826,7 +826,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-27 07:06",
+      "Aggiornate 2026-12-28 07:10",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -834,7 +834,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-27T07:06",
+     "t": "2026-12-28T07:10",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
@@ -1293,7 +1293,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 44
+     "v": 43
     }
    ],
    "agenti": [
@@ -1310,7 +1310,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "44 reel usciti in 7 giorni, 5 turni non andati",
+      "43 reel usciti in 7 giorni, 6 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1325,7 +1325,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "Pecora: Kill · 59 reel, 0 outlier, 0 commenti-parola"
+      "Pecora: Kill · 57 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {
