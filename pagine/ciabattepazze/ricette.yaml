@@ -1782,145 +1782,6 @@ reel:
 
 
   # ---- 18/12/2026: varianti di copy su clip esistenti (split test copywriting) ----
-  - nome: cpv11_calde_gelati
-    testo: "Chi ha sempre i piedi gelati capirà 🥶🦶"
-    posizione: 0.58
-    cta: "Addio piedi di ghiaccio 🔥"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
-    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
-    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
-    - ../ciabattepazze_calde/c11_regalo_sorpresa 0.1 2.95
-  - nome: cpv12_calde_accende
-    testo: "Il momento in cui parte il calore 🔥🦶"
-    posizione: 0.58
-    cta: "Comode da impazzire 😌"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_calde/c1_negozio_caffe 0 5.0
-    - ../ciabattepazze_calde/c2_apre_scatola 0 2.2
-    - ../ciabattepazze_calde/c3_piedi_tappeto 0 1.5
-    - ../ciabattepazze_calde/c4_pulsante_rosso 0.4 1.6
-    - ../ciabattepazze_calde/c5_divano_gatto 0 5.0
-  - nome: cpv13_calde_pov_freddo
-    testo: "POV: a casa fa freddo ma i piedi no 🔥"
-    posizione: 0.58
-    cta: "Non le toglie più 🦶"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_calde/c6_pavimento_gelato 0.1 2.95
-    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
-    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
-    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
-  - nome: cpv14_calde_scettica
-    testo: "Mia mamma scettica… poi le ha accese 😏🔥"
-    posizione: 0.58
-    cta: "Convertita 🥹"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
-    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
-    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
-    - ../ciabattepazze_calde/c11_regalo_sorpresa 0.1 2.95
-  - nome: cpv15_calde_infreddolito
-    testo: "Il regalo per chi è sempre infreddolito 🧣🦶"
-    posizione: 0.58
-    cta: "Caldo subito 🔥"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_calde/c1_negozio_caffe 0 5.0
-    - ../ciabattepazze_calde/c2_apre_scatola 0 2.2
-    - ../ciabattepazze_calde/c3_piedi_tappeto 0 1.5
-    - ../ciabattepazze_calde/c4_pulsante_rosso 0.4 1.6
-    - ../ciabattepazze_calde/c5_divano_gatto 0 5.0
-  - nome: cpv16_calde_gatto
-    testo: "Il gatto ha già scelto il suo posto 😹🦶"
-    posizione: 0.58
-    cta: "Piedi al caldo ❤️"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_calde/c6_pavimento_gelato 0.1 2.95
-    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
-    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
-    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
-  - nome: cpv17_calde_da1a10
-    testo: "Da 1 a 10 quanto le vorresti adesso? 👇🔥"
-    posizione: 0.58
-    cta: "Piedi felici 🦶"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_calde/c8_accende_parquet 0.1 2.95
-    - ../ciabattepazze_calde/c7_pulsante_infila 0.1 2.95
-    - ../ciabattepazze_calde/c9_divano_tisana 0.1 2.95
-    - ../ciabattepazze_calde/c11_regalo_sorpresa 0.1 2.95
-  - nome: cpv18_calde_regalo_freddolosi
-    testo: "Il regalo di Natale per i freddolosi di casa 🧣"
-    posizione: 0.58
-    cta: "Garantito 🔥"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_calde/c1_negozio_caffe 0 5.0
-    - ../ciabattepazze_calde/c2_apre_scatola 0 2.2
-    - ../ciabattepazze_calde/c3_piedi_tappeto 0 1.5
-    - ../ciabattepazze_calde/c4_pulsante_rosso 0.4 1.6
-    - ../ciabattepazze_calde/c5_divano_gatto 0 5.0
-  - nome: cpv19_snug_prima_volta
-    testo: "Quando le infili la prima volta 😮🦶"
-    posizione: 0.58
-    cta: "Non torni più indietro 😌"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_snug/s1_caffe_cade 0 3.04
-    - ../ciabattepazze_snug/s2_apre_scatola 1 3
-    - ../ciabattepazze_snug/s3_infila 0 1.8
-    - ../ciabattepazze_snug/s4_bottone 0 1.5
-    - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
-  - nome: cpv20_snug_tutti_vogliono
-    testo: "Il regalo comodo che tutti vorrebbero 🎁🦶"
-    posizione: 0.58
-    cta: "Provare per credere 😮‍💨"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_snug/s1_caffe_cade 0 3.04
-    - ../ciabattepazze_snug/s2_apre_scatola 1 3
-    - ../ciabattepazze_snug/s3_infila 0 1.8
-    - ../ciabattepazze_snug/s4_bottone 0 1.5
-    - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
-  - nome: cpv21_snug_pace
-    testo: "Casa + queste pantofole = pace 🏡🦶"
-    posizione: 0.58
-    cta: "Comodità assurda 😌"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_snug/s1_caffe_cade 0 3.04
-    - ../ciabattepazze_snug/s2_apre_scatola 1 3
-    - ../ciabattepazze_snug/s3_infila 0 1.8
-    - ../ciabattepazze_snug/s4_bottone 0 1.5
-    - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
-  - nome: cpv22_snug_gatto
-    testo: "Anche il gatto approva le pantofole nuove 😹🦶"
-    posizione: 0.58
-    cta: "Comode pure per lui 😂"
-    cta_posizione: 0.58
-    cta_secondi: 3.0
-    pezzi:
-    - ../ciabattepazze_snug/s1_caffe_cade 0 3.04
-    - ../ciabattepazze_snug/s2_apre_scatola 1 3
-    - ../ciabattepazze_snug/s3_infila 0 1.8
-    - ../ciabattepazze_snug/s4_bottone 0 1.5
-    - ../ciabattepazze_snug/s5_divano_gatto 0 3.04
   - nome: msy01_figlio_divano
     testo: "Il regalo che ha fatto sparire mio figlio dal divano 😂"
     posizione: 0.58
@@ -2257,3 +2118,227 @@ reel:
     - p1_pov_ingresso 0.1 0
     - ../ciabattepazze_nov/n3_cane 0.1 0
     - p5_mamma_famiglia 0.1 0
+  - nome: cry01_piedi_gelati
+    testo: "Chi ha sempre i piedi gelati capirà 🥶🦶"
+    posizione: 0.58
+    cta: "Addio piedi di ghiaccio 🔥"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_snug/s6_piedi_gelati 0 2.60
+    - ../ciabattepazze_snug/s4_bottone 0 0
+    - ../ciabattepazze_snug/s3_infila 0 0
+    - ../ciabattepazze_calde/c9_divano_tisana 0 0
+  - nome: ity01_fine_turno
+    testo: "Fine turno. Le caviglie: 💀"
+    posizione: 0.58
+    cta: "Poi arrivo a casa 😮‍💨"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [4, 3, 6]
+    pezzi:
+    - ../aftershift/it_n1_infermiera_corsia 0 2.60
+    - ../aftershift/k_infila_lei 0 0
+    - ../aftershift/k_38 0 0
+    - ../aftershift/it_n2_infermiera_divano 0 0
+  - nome: cry02_lei_congelata
+    testo: "La mia ragazza in casa da novembre a marzo 🥶"
+    posizione: 0.58
+    cta: "Problema risolto 😂🔥"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - ../ciabattepazze_calde/cr_n1_lei_gelata 0 2.60
+    - ../ciabattepazze_calde/c8_accende_parquet 0 0
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_calde/cr_n2_lei_ciabatte 0 0
+  - nome: ity02_parrucchiera
+    testo: "Chi lavora in salone capirà 💇‍♀️🥲"
+    posizione: 0.58
+    cta: "10 ore in piedi, poi questo 😌"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [4, 3, 6]
+    pezzi:
+    - ../aftershift/k_salone 0 1.87
+    - ../aftershift/k_infila_lei 0 0
+    - ../aftershift/k_38 0 0
+    - ../aftershift/k_relax_lei 0 0
+  - nome: cry03_pavimento
+    testo: "Il pavimento di casa mia a gennaio 🧊"
+    posizione: 0.58
+    cta: "Ora non lo sento più 🔥"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - ../ciabattepazze_calde/c6_pavimento_gelato 0 2.60
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_snug/s4_bottone 0 0
+    - ../ciabattepazze_snug/s5_divano_gatto 0 0
+  - nome: ity03_magazzino
+    testo: "Chi lavora in magazzino lo sa 📦🥲"
+    posizione: 0.58
+    cta: "Finalmente a riposo 😮‍💨"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [3, 2, 4]
+    pezzi:
+    - ../aftershift/k_magazzino 0 1.87
+    - ../aftershift/k_infila_lui 0 0
+    - ../aftershift/k_38 0 0
+    - ../aftershift/k_relax_lui 0 0
+  - nome: cry04_gatto
+    testo: "Il gatto ha già scelto il suo posto 😹🦶"
+    posizione: 0.58
+    cta: "Al caldo, ovviamente 🔥"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_snug/s5_divano_gatto 0 2.60
+    - ../ciabattepazze_snug/s4_bottone 0 0
+    - ../ciabattepazze_calde/c8_accende_parquet 0 0
+    - ../ciabattepazze_calde/c9_divano_tisana 0 0
+  - nome: ity04_cosa_fa
+    testo: "Calore e massaggio dove serve davvero 🔥🦶"
+    posizione: 0.58
+    cta: "Altro che divano e basta 😌"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 4, 6]
+    pezzi:
+    - ../aftershift/k_mano 0 2.57
+    - ../aftershift/k_raggi 0 0
+    - ../aftershift/k_infila_lui 0 0
+    - ../aftershift/it_n2_infermiera_divano 0 0
+  - nome: cry05_si_accende
+    testo: "Il momento in cui parte il calore 🔥🦶"
+    posizione: 0.58
+    cta: "Comode da impazzire 😌"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - ../ciabattepazze_calde/c8_accende_parquet 0 2.60
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_snug/s3_infila 0 0
+    - ../ciabattepazze_calde/cr_n2_lei_ciabatte 0 0
+  - nome: ity05_tagga
+    testo: "Tagga chi sta in piedi tutto il giorno 👇"
+    posizione: 0.58
+    cta: "Se lo merita 🥹"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [3, 5, 6]
+    pezzi:
+    - ../aftershift/it_n1_infermiera_corsia 0 2.60
+    - ../aftershift/k_38 0 0
+    - ../aftershift/k_raggi 0 0
+    - ../aftershift/k_relax_lei 0 0
+  - nome: cry06_coperta
+    testo: "Lei in casa con tre paia di calzini 🧦😂"
+    posizione: 0.58
+    cta: "Bastava un pulsante 🔥"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - ../ciabattepazze_calde/cr_n1_lei_gelata 0 2.60
+    - ../ciabattepazze_snug/s4_bottone 0 0
+    - ../ciabattepazze_calde/c9_divano_tisana 0 0
+    - ../ciabattepazze_snug/s3_infila 0 0
+  - nome: ity06_lui_lo_sa
+    testo: "Lui sa quante ore sto in piedi 🥹"
+    posizione: 0.58
+    cta: "Promosso 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [4, 3, 4]
+    pezzi:
+    - ../aftershift/k_salone 0 1.87
+    - ../aftershift/k_scatola 0 0
+    - ../aftershift/k_infila_lei 0 0
+    - ../aftershift/k_relax_lei 0 0
+  - nome: cry07_piedi_addosso
+    testo: "Quando ti mette i piedi gelati addosso 🥶😂"
+    posizione: 0.58
+    cta: "Gliele ho prese subito 🔥"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../ciabattepazze_snug/s6_piedi_gelati 0 2.60
+    - ../ciabattepazze_calde/cr_n1_lei_gelata 0 0
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_calde/cr_n2_lei_ciabatte 0 0
+  - nome: ity07_divano
+    testo: "Io dopo 8 ore in piedi 😮‍💨"
+    posizione: 0.58
+    cta: "Non chiamatemi 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 3, 6]
+    pezzi:
+    - ../aftershift/k_magazzino 0 1.87
+    - ../aftershift/k_mano 0 0
+    - ../aftershift/k_38 0 0
+    - ../aftershift/k_relax_lui 0 0
+  - nome: cry08_da1a10
+    testo: "Da 1 a 10 quanto le vorresti adesso? 👇🔥"
+    posizione: 0.58
+    cta: "Piedi felici 🦶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - ../ciabattepazze_snug/s4_bottone 0 2.60
+    - ../ciabattepazze_calde/c6_pavimento_gelato 0 0
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_calde/c9_divano_tisana 0 0
+  - nome: ity08_infermiera
+    testo: "Tagga l'infermiera che ne ha bisogno 👩‍⚕️👇"
+    posizione: 0.58
+    cta: "Lei corre sempre per tutti 🥹"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - ../aftershift/it_n1_infermiera_corsia 0 2.60
+    - ../aftershift/k_mano 0 0
+    - ../aftershift/k_raggi 0 0
+    - ../aftershift/it_n2_infermiera_divano 0 0

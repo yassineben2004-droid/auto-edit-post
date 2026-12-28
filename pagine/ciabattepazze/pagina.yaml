@@ -23,6 +23,7 @@ facebook:
 caption_cta:                       # caption = CTA diretta, per prodotto (prefisso del nome clip)
   ms: "Link in Bio o Commenta PIEDI per l'offerta del massaggiatore 🦶✨"
   cr: "Link in Bio o Commenta CALDE per l'offerta delle ciabatte riscaldate 🔥🦶"
+  it: "Link in Bio o Commenta TURNO per l'offerta del massaggiatore caviglie 🦶✨"
   altro: "Link in Bio o Commenta CIABATTE per l'offerta 🦶"
 
 hashtag: "#soleostore #ciabatte #pantofole #massaggiopiedi #piedistanchi #relax #ideeregalo #perte"   # senza Natale dal 27/12/2026
@@ -57,4 +58,10 @@ risposte:
   sito: "soleostore.eu"
   parole_extra: [TURNO]
 
-sospesi: ["itk", "itx", "cr", "crk", "crv", "crx"]   # KILL approvato dall'Ufficio
+# 28/12/2026: ciabatte riscaldate (cr*) e massaggiatore caviglia (it*) riattivati da Yasso, KILL annullato
+
+# 28/12/2026: ciabatte riscaldate (cr*) e massaggiatore caviglia (it*) riattivati da Yasso, KILL annullato
+
+# 28/12/2026: ciabatte riscaldate (cr*) e massaggiatore caviglia (it*) riattivati da Yasso, KILL annullato
+
+# 28/12/2026: ciabatte riscaldate (cr*) e massaggiatore caviglia (it*) riattivati da Yasso, KILL annullato
