@@ -401,6 +401,7 @@ def main():
     filtri = [a for a in sys.argv[2:] if not a.startswith("--")]
     ricette = yaml.safe_load((BASE / "pagine" / pagina / "ricette.yaml").read_text(encoding="utf-8"))
     assegna_stili(ricette["reel"])
+    fatti = []
     with tempfile.TemporaryDirectory() as tmp:
         for r in ricette["reel"]:
             if filtri and not any(r["nome"].startswith(f) for f in filtri):
@@ -409,6 +410,37 @@ def main():
                 continue
             monta(pagina, r, tmp)
             registra_stile(pagina, r)
+            fatti.append(r["nome"])
+    salva_su_github(pagina, fatti)
+
+
+def salva_su_github(pagina, nomi):
+    """Dentro GitHub Actions salva subito i reel montati, ripartendo dall'ultima versione di main e riprovando.
+    Prima ci pensava solo il passo "Salva" del workflow: il suo git pull dura 10-15 minuti e, se intanto un'altra
+    esecuzione pubblicava, il push veniva rifiutato e i reel montati andavano persi (27/12/2026)."""
+    if os.environ.get("GITHUB_ACTIONS") != "true" or not nomi:
+        return
+    def git(*a):
+        return subprocess.run(["git", *a], cwd=BASE, capture_output=True, text=True)
+    git("config", "user.name", "auto-edit-post")
+    git("config", "user.email", "auto-edit-post@users.noreply.github.com")
+    file = [f"clip_montate/{pagina}/{n}.mp4" for n in nomi] + [f"clip_montate/{pagina}/stili.csv"]
+    for _ in range(6):
+        if git("fetch", "-q", "--depth=1", "origin", "main").returncode:
+            continue
+        git("reset", "-q", "--mixed", "FETCH_HEAD")            # indice = main aggiornato, i file montati restano su disco
+        git("add", "-f", "--", *file)
+        if git("diff", "--cached", "--quiet").returncode == 0:
+            break
+        git("commit", "-q", "-m", f"reel montati {pagina}: {len(nomi)}")
+        p = git("push", "-q", "origin", "HEAD:main")
+        if p.returncode == 0:
+            git("reset", "-q", "--hard", "HEAD")               # cartella pulita: il passo "Salva" non ha altro da fare
+            git("clean", "-fdq", "clip_montate")               # montati già pubblicati nel frattempo: non rimetterli
+            print(f"💾 {len(nomi)} reel salvati su GitHub")
+            return
+        print(f"  push rifiutato, riprovo: {p.stderr.strip()[:150]}")
+    print("⚠ salvataggio diretto non riuscito: ci pensa il passo Salva del workflow")
 
 
 def assegna_stili(reel):

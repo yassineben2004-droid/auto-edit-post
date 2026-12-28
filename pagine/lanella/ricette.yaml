@@ -1112,3 +1112,297 @@ reel:
     - b2_campagna_rosa 0.5 2.1
     - c4_tavolo_verde 0.5 2.1
     - c3_alza_pecora 0.5 2.3
+  - nome: lny01_treno_carrozza
+    testo: "Il mio gomitolo ha fatto tutta la carrozza 🚄🧶"
+    posizione: 0.58
+    cta: "Mai più senza di lei 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i1_treno_gomitolo 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i3_balcone_senape 0 0
+  - nome: lny02_gatto_ladro
+    testo: "Il gatto due secondi dopo che mi alzo 🐈🧶"
+    posizione: 0.58
+    cta: "Adesso il gomitolo sta qui 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i5_gatto_gomitolo 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - i7_divano_bordeaux 0 0
+    - i2_mani_verde 0 0
+  - nome: lny03_unboxing_lana
+    testo: "Dentro questa scatola c'è una pecora 📦🐑"
+    posizione: 0.58
+    cta: "Tiene il gomitolo e i ferri 🧶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - u1a_unboxing_kraft 0 2.35
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i4_signora_berretto_lilla 0 0
+  - nome: lny04_treno_scusi
+    testo: "«Scusi, mi passa il gomitolo?» 😂🚄"
+    posizione: 0.58
+    cta: "Problema risolto 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i1_treno_gomitolo 0 2.60
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lny05_come_funziona
+    testo: "Come funziona? Così 👇🧶"
+    posizione: 0.58
+    cta: "Metti il gomitolo e inizia 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - i6_inserisce_gomitolo 0 2.60
+    - i2_mani_verde 0 0
+    - i3_balcone_senape 0 0
+    - i4_signora_berretto_lilla 0 0
+  - nome: lny06_gatto_colpevole
+    testo: "Trova il colpevole 🐈👀"
+    posizione: 0.58
+    cta: "Il filo ora è al sicuro 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [4, 4, 3]
+    pezzi:
+    - i5_gatto_gomitolo 0 2.60
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - u2b_veranda 0 0
+  - nome: lny07_finito_berretto
+    testo: "Finito in una sera senza un nodo 🧶"
+    posizione: 0.58
+    cta: "Merito della pecora 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i4_signora_berretto_lilla 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lny08_treno_tutti
+    testo: "Tutto il treno sa che faccio l'uncinetto 😅🧶"
+    posizione: 0.58
+    cta: "La prossima volta porto lei 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 4, 6]
+    pezzi:
+    - i1_treno_gomitolo 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - u4b_veranda 0 0
+    - i3_balcone_senape 0 0
+  - nome: lny09_filo_scorre
+    testo: "Guarda come scorre il filo 😌🧶"
+    posizione: 0.58
+    cta: "Niente nodi, niente rincorse 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - i2_mani_verde 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - i3_balcone_senape 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lny10_gatto_patto
+    testo: "Io e il gatto abbiamo fatto un patto 🐈🤝"
+    posizione: 0.58
+    cta: "Lui il divano, io il gomitolo 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 4, 6]
+    pezzi:
+    - i5_gatto_gomitolo 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - u2c_ragazza_felpa 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lny11_unboxing_mamma
+    testo: "Mia mamma pensava fosse un soprammobile 😂"
+    posizione: 0.58
+    cta: "Poi ci ha messo il gomitolo 🧶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - u1a_unboxing_kraft 0 2.35
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - i4_signora_berretto_lilla 0 0
+  - nome: lny12_treno_metri
+    testo: "Quanti metri di filo in mezzo al corridoio? 😭🧶"
+    posizione: 0.58
+    cta: "Con lei: zero 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [4, 4, 4]
+    pezzi:
+    - i1_treno_gomitolo 0 2.60
+    - i2_mani_verde 0 0
+    - i7_divano_bordeaux 0 0
+    - i6_inserisce_gomitolo 0 0
+  - nome: lny13_tagga_gatto
+    testo: "Tagga chi lavora a maglia con un gatto in casa 🐈👇"
+    posizione: 0.58
+    cta: "Le serve questa 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i5_gatto_gomitolo 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i3_balcone_senape 0 0
+  - nome: lny14_colori
+    testo: "Azzurro, verde o senape? Scegline uno 👇🧶"
+    posizione: 0.58
+    cta: "Lei li tiene tutti 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i6_inserisce_gomitolo 0 2.60
+    - i2_mani_verde 0 0
+    - i3_balcone_senape 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lny15_amica_berretto
+    testo: "L'amica che fa berretti per tutti 🧶👇"
+    posizione: 0.58
+    cta: "Taggala qui sotto 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [5, 6, 7]
+    pezzi:
+    - i4_signora_berretto_lilla 0 2.60
+    - u1e_coperta_blu 0 0
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+  - nome: lny16_treno_nonna
+    testo: "Mamma in treno, atto primo 🚄😂"
+    posizione: 0.58
+    cta: "Atto secondo: la pecora 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfsgh1CIpAO.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i1_treno_gomitolo 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - i4_signora_berretto_lilla 0 0
+    - i2_mani_verde 0 0
+  - nome: lny17_gatto_silenzio
+    testo: "Quando c'è troppo silenzio in salotto 🐈👀"
+    posizione: 0.58
+    cta: "Stavolta non trova niente 😂🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - i5_gatto_gomitolo 0 2.60
+    - i7_divano_bordeaux 0 0
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+  - nome: lny18_unboxing_utile
+    testo: "Carina sì, ma a cosa serve? 🤔"
+    posizione: 0.58
+    cta: "A non rincorrere il gomitolo 🧶"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [4, 4, 4]
+    pezzi:
+    - u1a_unboxing_kraft 0 2.35
+    - i6_inserisce_gomitolo 0 0
+    - i3_balcone_senape 0 0
+    - i2_mani_verde 0 0
+  - nome: lny19_serata
+    testo: "Il mio programma per stasera 🧶😌"
+    posizione: 0.58
+    cta: "Non disturbare 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 3, 6]
+    pezzi:
+    - i2_mani_verde 0 2.60
+    - i7_divano_bordeaux 0 0
+    - u3e_pigiama 0 0
+    - i6_inserisce_gomitolo 0 0
+  - nome: lny20_treno_viaggio
+    testo: "Uncinetto in viaggio: aspettative vs realtà 😂"
+    posizione: 0.58
+    cta: "Da oggi vince l'aspettativa 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i1_treno_gomitolo 0 2.60
+    - i3_balcone_senape 0 0
+    - i6_inserisce_gomitolo 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lny21_gatto_innocente
+    testo: "«Io? Non ho toccato niente» 🐈😇"
+    posizione: 0.58
+    cta: "Certo. Gomitolo in custodia 😂🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - i5_gatto_gomitolo 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - i4_signora_berretto_lilla 0 0
+    - i3_balcone_senape 0 0
