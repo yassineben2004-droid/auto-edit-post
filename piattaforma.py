@@ -281,7 +281,7 @@ def salva_pubblicazioni(tentativi=10):
     if os.environ.get("GITHUB_ACTIONS") != "true":
         return
     try:
-        righe = _git("status", "--porcelain", "-z", "--untracked-files=all", "--", "pagine", "clip_montate").stdout.split("\0")
+        righe = _git("status", "--porcelain", "-z", "--untracked-files=all", "--", "pagine", "clip_montate", "PANNELLO.md").stdout.split("\0")
         # coda.csv la cambiano solo le sessioni: mai riscriverla da qui, si perderebbero i reel appena aggiunti
         file = [r[3:] for r in righe if r and not r.endswith("coda.csv")]
         if not file:
