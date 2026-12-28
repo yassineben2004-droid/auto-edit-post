@@ -1,4 +1,4 @@
-# verifica — 2026-12-28T16:57:10
+# verifica — 2026-12-28T17:18:43
 [aftershift] account OK: @popdisegno.art (7 follower)
 [aftershift] quota pubblicazioni: {'data': [{'quota_usage': 0, 'config': {'quota_total': 100, 'quota_duration': 86400}}]}
 [aftershift] token valido, scade: mai, permessi: read_insights, catalog_management, pages_show_list, business_management, instagram_basic, instagram_manage_comments, instagram_manage_insights, instagram_content_publish, instagram_manage_messages, pages_read_engagement, pages_manage_metadata, pages_read_user_content, pages_manage_posts, pages_manage_engagement, instagram_shopping_tag_products, instagram_branded_content_brand, instagram_branded_content_ads_brand, instagram_manage_contents, facebook_branded_content_ads_brand, public_profile
@@ -17,15 +17,26 @@
 [insegnia] quota pubblicazioni: {'data': [{'quota_usage': 0, 'config': {'quota_total': 100, 'quota_duration': 86400}}]}
 [insegnia] token valido, scade: mai, permessi: read_insights, catalog_management, pages_show_list, business_management, instagram_basic, instagram_manage_comments, instagram_manage_insights, instagram_content_publish, instagram_manage_messages, pages_read_engagement, pages_manage_metadata, pages_read_user_content, pages_manage_posts, pages_manage_engagement, instagram_shopping_tag_products, instagram_branded_content_brand, instagram_branded_content_ads_brand, instagram_manage_contents, facebook_branded_content_ads_brand, public_profile
 [lanella] account OK: @lanella.shop (1123 follower)
-[lanella] quota pubblicazioni: {'data': [{'quota_usage': 4, 'config': {'quota_total': 100, 'quota_duration': 86400}}]}
+[lanella] quota pubblicazioni: {'data': [{'quota_usage': 5, 'config': {'quota_total': 100, 'quota_duration': 86400}}]}
 [lanella] token valido, scade: mai, permessi: read_insights, catalog_management, pages_show_list, business_management, instagram_basic, instagram_manage_comments, instagram_manage_insights, instagram_content_publish, instagram_manage_messages, pages_read_engagement, pages_manage_metadata, pages_read_user_content, pages_manage_posts, pages_manage_engagement, instagram_shopping_tag_products, instagram_branded_content_brand, instagram_branded_content_ads_brand, instagram_manage_contents, facebook_branded_content_ads_brand, public_profile
-[lucedifede] ERRORE: HTTP 400: {"message": "Unsupported get request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api", "code": 100, "type": "GraphMethodException", "error_subcode": 33, "fbtrace_id": "AdpLWGO_OHBivsdrLJ-Xg9Z"}
-[pijamamania] ERRORE: HTTP 400: {"message": "Unsupported get request. Object with ID '17841428063511900' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api", "code": 100, "type": "GraphMethodException", "error_subcode": 33, "fbtrace_id": "APZvXqa0QaqOoo8_LZt4xzl"}
+[lucedifede] ERRORE: HTTP 400: {"message": "Unsupported get request. Object with ID '17841472291969379' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api", "code": 100, "type": "GraphMethodException", "error_subcode": 33, "fbtrace_id": "Au3aBj5ed2yslltYdj_7k7A"}
+[pijamamania] ERRORE: HTTP 400: {"message": "Unsupported get request. Object with ID '17841428063511900' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api", "code": 100, "type": "GraphMethodException", "error_subcode": 33, "fbtrace_id": "A34Cf9Pg5aH1f9GoVgQQvUK"}
 [popdisegno] account OK: @popdisegno.art (7 follower)
 [popdisegno] quota pubblicazioni: {'data': [{'quota_usage': 0, 'config': {'quota_total': 100, 'quota_duration': 86400}}]}
 [popdisegno] token valido, scade: mai, permessi: read_insights, catalog_management, pages_show_list, business_management, instagram_basic, instagram_manage_comments, instagram_manage_insights, instagram_content_publish, instagram_manage_messages, pages_read_engagement, pages_manage_metadata, pages_read_user_content, pages_manage_posts, pages_manage_engagement, instagram_shopping_tag_products, instagram_branded_content_brand, instagram_branded_content_ads_brand, instagram_manage_contents, facebook_branded_content_ads_brand, public_profile
-[ravenandresin] ERRORE: HTTP 400: {"message": "Unsupported get request. Object with ID 'DA_INSERIRE' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api", "type": "GraphMethodException", "code": 100, "error_subcode": 33, "fbtrace_id": "AVQ0EuPCOANVe_ok9ui-dzX"}
+[ravenandresin] ERRORE: HTTP 400: {"message": "Unsupported get request. Object with ID 'DA_INSERIRE' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api", "type": "GraphMethodException", "code": 100, "error_subcode": 33, "fbtrace_id": "AD2sjx5U5_U35yqGZmuG9Bp"}
 [ricciolina] account OK: @ricciolina.store (0 follower)
-[ricciolina] quota pubblicazioni: {'data': [{'quota_usage': 2, 'config': {'quota_total': 100, 'quota_duration': 86400}}]}
+[ricciolina] quota pubblicazioni: {'data': [{'quota_usage': 3, 'config': {'quota_total': 100, 'quota_duration': 86400}}]}
 [ricciolina] token valido, scade: mai, permessi: read_insights, catalog_management, pages_show_list, business_management, instagram_basic, instagram_manage_comments, instagram_manage_insights, instagram_content_publish, instagram_manage_messages, pages_read_engagement, pages_manage_metadata, pages_read_user_content, pages_manage_posts, pages_manage_engagement, instagram_shopping_tag_products, instagram_branded_content_brand, instagram_branded_content_ads_brand, instagram_manage_contents, facebook_branded_content_ads_brand, public_profile
-[luoghi] Milano: ERRORE HTTP 400: {"message": "Authorization Error", "code": 100, "type": "OAuthException", "fbtrace_id": "AZzygs5fte7GIRR3EUVs5zq"}
+[luoghi] Milano (108581069173026): accettato
+[luoghi] Roma (115353315143936): accettato
+[luoghi] Napoli (115247758487174): accettato
+[luoghi] Torino (115351801811432): accettato
+[luoghi] Palermo (106439142725244): accettato
+[luoghi] Bologna (110340245656034): accettato
+[luoghi] Firenze (105782926129203): accettato
+[luoghi] Bari (102165119825467): accettato
+[luoghi] Genova (106073859432101): accettato
+[luoghi] Catania (111665038853258): accettato
+[luoghi] Verona (115367971811113): accettato
+[luoghi] Padova (110539155637396): accettato
