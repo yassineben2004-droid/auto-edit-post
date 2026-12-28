@@ -1,0 +1,9 @@
+# Etichette dei brani (lette da suoni.py e da metti-audio). Nomi senza estensione.
+# natale: campanelle o testo natalizio → escono solo dal 10 novembre al 25 dicembre
+natale: [De2HYYvqdNK, De2eB4GxCRg, De9mXGYxfUc, DeHqy9oRpiE, Det5jkoxU4q, DeWAYKMIsHe, Df5yhlst2Lx, DfN_bzwinf5,
+         DfVk91wsXyg, DfblaVNxHsY, Dfc14MBxfoy, DfdTxVtAxLK, DfiR3S_PWbU, Dfm9PhcoZmS, DfoYCD4hnZI, DfpjVkfN_lK,
+         DfqXdhSoITe, DfxfzLtKSwL, DfxwXrQpgSh, De-DMbQPfLZ, DemuZChuX50, embermist_natale]
+# parlato: voce o rumori della clip originale → mai nella rotazione automatica
+parlato: [Dgw_3EwuisU, tt_7256508873501183278_casadi, DhQDFVMB5Nm, DhIbAVWhB4K]
+# scartati: troppo piano all'inizio e poi troppo forte, il colpo non si sente
+scartati: [tr_windows_in_brazil]

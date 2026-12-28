@@ -36,3 +36,13 @@ Ogni ricetta nuova, su tutte le pagine, ha `fps: 60`, `a_tempo: true`, `audio:` 
 Uscita sempre 1080x1920: niente 4K (le API di Meta accettano al massimo 1920 px di larghezza).
 Se la canzone è troppo corta o l'hook supera l'intro prima del drop, cambiare canzone o accorciare l'hook.
 I reel già montati e in coda non si rifanno.
+
+## Suoni: mai sempre gli stessi (chiesto da Yasso il 28/12/2026)
+- Prima di scrivere `audio:` in una ricetta: `python suoni.py scegli <pagina>` (brani meno usati su TUTTE le pagine).
+  Non più di 2-3 reel della stessa infornata sullo stesso brano. `python suoni.py stato` mostra quanto è uscito ogni brano.
+- Brani natalizi, con parlato o scartati: segnarli in `audio_comuni/etichette.yaml` (i natalizi escono solo 10/11 - 25/12).
+- Dopo `metti-audio`, e prima del push: `python suoni.py verifica <pagina>`. Ogni taglio deve cadere su un colpo che si sente
+  (tempo_audio.json a volte segna battute mute: Dfsgh1CIpAO ne aveva una a -275 ms). Se esce ⚠: `python suoni.py cambia <pagina> <id>`.
+- Per rinfrescare la musica di reel già in coda senza rimontarli: `python suoni.py cambia <pagina> --tieni 4`.
+- Brani nuovi (ogni 2 settimane circa): link in `clip_originali/_audio_nuovi/tiktok.txt`, push, il bot li scarica; tenere solo
+  quelli senza parlato/rumori, in `audio_comuni/tr_<nome>.m4a`, poi `python tempo.py analizza`; infine cancellare la cartella.

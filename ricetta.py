@@ -91,7 +91,7 @@ def bozza(pagina, rep, clip, n):
     out.append(f"    cta_posizione: {POS_DEFAULT}")
     out.append("    fps: 60")
     if len(scene) > 1:
-        out.append('    audio: "TODO.m4a"      # poi: python tempo.py analizza <file>')
+        out.append(f'    audio: "TODO.m4a"      # python suoni.py scegli {pagina} → brano poco usato')
         out.append("    a_tempo: true")
         out.append(f"    battute: {[max(1, round(x * 2)) for x in scene[1:]]}   # a ~120 bpm; adattale alla canzone")
     out.append("    pezzi:")

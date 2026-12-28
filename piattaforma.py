@@ -762,10 +762,17 @@ def metti_audio(nome, rifai=False, rinnova=False):
         tracce += sorted(p for p in COMUNI.glob("*") if p.suffix.lower() in ESTENSIONI_AUDIO and p.name not in propri)
     if not tracce:
         sys.exit(f"nessun audio in pagine/{nome}/audio/ né in audio_comuni/ (mp3, m4a, wav o video mp4)")
-    durate = {t.name: _durata(t) for t in tracce}
+    # brani natalizi fuori stagione e audio con parlato: non entrano nella rotazione (audio_comuni/etichette.yaml);
+    # se una ricetta li chiede per nome restano utilizzabili
+    import suoni
+    tutte = tracce
+    tracce = [t for t in tracce if suoni.adatto(t.name)] or tracce
+    durate = {t.name: _durata(t) for t in tutte}
+    # quante volte ogni brano è già uscito o è in coda su TUTTE le pagine negli ultimi 14 giorni
+    rete = suoni.totale(sum(suoni.uso(), suoni.collections.Counter()))
     # pesi da pagina.yaml (audio_inseriti.pesi: {"nomefile": 3}) — peso 3 = usato 3 volte più spesso
     pesi_cfg = ((cfg_pagina(nome).get("audio_inseriti") or {}).get("pesi") or {})
-    peso = {t.name: float(pesi_cfg.get(t.name, pesi_cfg.get(t.stem, 1)) or 1) for t in tracce}
+    peso = {t.name: float(pesi_cfg.get(t.name, pesi_cfg.get(t.stem, 1)) or 1) for t in tutte}
     # audio fissato nella ricetta (ricette.yaml: `audio: "DfxwXrQpgSh.m4a"`) → vince sulla rotazione,
     # così ogni variante montaggio + testo + audio è decisa a mano
     audio_ricetta, a_tempo = {}, {}
@@ -776,9 +783,9 @@ def metti_audio(nome, rifai=False, rinnova=False):
                 audio_ricetta[ric["nome"]] = ric["audio"]
             if ric.get("a_tempo"):
                 a_tempo[ric["nome"]] = tempo.inizio_canzone(ric)      # il drop cade sul primo taglio
-    per_nome = {t.name: t for t in tracce} | {t.stem: t for t in tracce}
+    per_nome = {t.name: t for t in tutte} | {t.stem: t for t in tutte}
     coda = leggi_coda(nome)
-    uso = {t.name: 0 for t in tracce}
+    uso = {t.name: 0 for t in tutte}
     if not rifai:
         for r in coda:
             if r.get("audio_file") in uso:
@@ -802,7 +809,7 @@ def metti_audio(nome, rifai=False, rinnova=False):
             continue
         d = _durata(vid)
         # meno usata, mai uguale alla precedente; preferisce tracce lunghe almeno quanto il video
-        cand = sorted(tracce, key=lambda t: (t.name == prec, durate[t.name] + 0.2 < d, (uso[t.name] + 1) / peso[t.name], random.random()))
+        cand = sorted(tracce, key=lambda t: (t.name == prec, durate[t.name] + 0.2 < d, (uso[t.name] + rete[suoni.brano(t.name)] + 1) / peso[t.name], random.random()))
         t = cand[0]
         scelto = rifatti.get(r["id"]) or audio_ricetta.get(Path(r.get("origine", "")).stem)
         if scelto:
