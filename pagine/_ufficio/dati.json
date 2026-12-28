@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-28T08:33",
+ "generato": "2026-12-28T09:08",
  "eventi": [
   {
    "t": "2026-12-28T08:32",
@@ -37,7 +37,7 @@
    "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
   },
   {
-   "t": "2026-12-28T07:10",
+   "t": "2026-12-28T07:52",
    "tipo": "analisi",
    "agente": "Agente validazione",
    "piano": "validazione",
@@ -387,7 +387,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 112
+     "v": 111
     },
     {
      "l": "Allarmi",
@@ -503,7 +503,7 @@
       "BottiZero: 12 reel in 7 giorni",
       "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
-      "Lanella: 43 reel in 7 giorni",
+      "Lanella: 42 reel in 7 giorni",
       "Luce di Fede: 11 reel in 7 giorni",
       "PopDisegno: 22 reel in 7 giorni",
       "Ricciolina: 17 reel in 7 giorni"
@@ -812,7 +812,7 @@
       "🪦 Lanella · Pecora · 57 reel",
       "🪦 PopDisegno · Disegna · 68 reel",
       "🪦 Ricciolina · Ricci · 41 reel",
-      "🧪 Soleo · Ciabatte · 1 reel",
+      "🧪 Soleo · Piedi · 1 reel",
       "🧪 Doni di Natale · Stampa · 6 reel",
       "🧪 Insegnia · 12_ · 1 reel",
       "⚠️ Insegnia · 13_ · 1 reel",
@@ -826,7 +826,7 @@
      "compito": "Like, commenti, commenti con la parola chiave per ogni reel",
      "stato": "verde",
      "righe": [
-      "Aggiornate 2026-12-28 07:10",
+      "Aggiornate 2026-12-28 07:52",
       "Views non disponibili: si misura sui like"
      ],
      "link": []
@@ -834,7 +834,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-28T07:10",
+     "t": "2026-12-28T07:52",
      "tipo": "analisi",
      "agente": "Agente validazione",
      "piano": "validazione",
@@ -1095,7 +1095,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Ciabatte: In test · 1 reel, 0 outlier, 0 commenti-parola"
+      "Piedi: In test · 1 reel, 0 outlier, 0 commenti-parola"
      ]
     },
     {
@@ -1306,7 +1306,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 43
+     "v": 42
     }
    ],
    "agenti": [
@@ -1323,7 +1323,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "43 reel usciti in 7 giorni, 6 turni non andati",
+      "42 reel usciti in 7 giorni, 7 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
