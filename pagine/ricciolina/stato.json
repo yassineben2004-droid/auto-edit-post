@@ -638,6 +638,10 @@
       "ora": "2026-12-28T18:08+01:00",
       "fb_link": "https://www.facebook.com/reel/1698365578496403",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-28 20:30": {
+      "esito": "mancato",
+      "motivo": "più turni arretrati: pubblicato solo il più recente"
     }
   },
   "usati": [
@@ -689,7 +693,8 @@
     "ricciolina-00023": "HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuthException\", \"error_subcode\": 2207027, \"is_transient\": false, \"error_user_msg\": \"Il contenuto multimediale non è pronto per la pubblicazione, attendi un momento\", \"error_user_title\": \"Impossibile pubblicare\", \"fbtrace_id\":",
     "ricciolina-00043": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
     "ricciolina-00061": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
-    "ricciolina-00046": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
+    "ricciolina-00046": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+    "ricciolina-00047": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
   },
   "errori": {
     "2026-12-28 15:00": [
@@ -710,6 +715,14 @@
       {
         "quando": "2026-12-28T21:26+01:00",
         "video": "ricciolina-00046",
+        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+        "temporaneo": false
+      }
+    ],
+    "2026-12-28 22:00": [
+      {
+        "quando": "2026-12-28T22:06+01:00",
+        "video": "ricciolina-00047",
         "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
         "temporaneo": false
       }
