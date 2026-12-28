@@ -413,6 +413,9 @@ def main():
             monta(pagina, r, tmp)
             registra_stile(pagina, r)
             fatti.append(r["nome"])
+            if len(fatti) == 3:                    # ogni 3 reel: se il run va oltre i 30 minuti non si perde il lavoro
+                salva_su_github(pagina, fatti)
+                fatti = []
     salva_su_github(pagina, fatti)
 
 
