@@ -1,4 +1,4 @@
-# Radar prodotti — giro 133, 28/12 07:12 UTC
+# Radar prodotti — giro 134, 28/12 11:57 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| gianni de gennaro | — |
-| torino | — |
-| sofia goggia | — |
-| circus krone | — |
-| benevento | — |
-| ansa | — |
-| david lisnard | — |
-| tesla | — |
-| regola del 90 10 | — |
-| big audio dynamite | — |
+| previsioni meteo capodanno 2027 | — |
+| afterparty | — |
+| gigante femminile oggi | — |
+| share ultimo rai 1 | — |
+| soccorsi | — |
+| rusia | — |
+| messina | — |
+| robert fico | — |
+| vigile del fuoco | — |
+| john stones | — |
