@@ -17,18 +17,22 @@ orari:
 
 caption_cta: "Link in Bio o Commenta RICCI e ti mando il link 🌀"
 
-hashtag: "#capelliricci #ricci #curlyhair #asciugacapelli #phon #hairtok #beautytok #ideeregalo #regalidinatale #natale2026"
+hashtag: "#capelliricci #ricci #curlyhair #asciugacapelli #phon #hairtok #beautytok #curlygirl #capellimossi #ricciperfetti"
 
 caption:
   - "Link in Bio o Commenta RICCI 🌀 e ti mando il link"
   - "Link in Bio o Commenta RICCI 💆‍♀️ asciuga i ricci a mani libere"
-  - "Link in Bio o Commenta RICCI 🎁 il regalo perfetto per chi ha i ricci"
+  - "Link in Bio o Commenta RICCI 💜 fatta apposta per chi ha i ricci"
   - "Link in Bio o Commenta RICCI 🌀 la piega da salone, a casa"
   - "Link in Bio o Commenta RICCI ✨ mani libere mentre asciughi"
 
 audio_inseriti:
   comuni: false          # NON usare audio_comuni/: contiene gli audio originali del competitor
-  pesi: {}
+  pesi:                  # le canzoni con la voce dell'hook non vanno in rotazione
+    voce_addormentato_DeQ30juIto-: 0.001
+    voce_addormentato_Dfn9wfYR-6A: 0.001
+    voce_fidanzato_De2HYYvqdNK: 0.001
+    voce_fidanzato_Dfn9wfYR-6A: 0.001
 
 audio:
   attivo: false

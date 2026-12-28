@@ -147,3 +147,330 @@ reel:
     audio: "Dfc14MBxfoy.m4a"      # drop a 6.3s = cuffia in testa
     pezzi:
       - ai_pov_sera 0 10.9
+
+  # --- Muse Video 2 (28/12/2026): 6 hook x 3 giri. Giro 1 = stesso corpo e stessa canzone; giro 2 = cambia solo il testo;
+  # giro 3 = cambia la canzone. voce_*.m4a = canzone + battuta parlata dell'hook ---
+  - nome: rcm01_fidanzato
+    testo: "Lui la prima volta che l'ha vista 😂"
+    posizione: 0.62
+    cta: "Ricci asciutti, mani libere 💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "voce_fidanzato_Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_05_fidanzato 0.7 3.3
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm02_cuffia
+    testo: "Ogni riccia dovrebbe averla 🌀"
+    posizione: 0.62
+    cta: "Ricci asciutti, mani libere 💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_01_cuffia 0.3 3.0
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm03_fila
+    testo: "La fila per la cuffia che asciuga i ricci 😳"
+    posizione: 0.62
+    cta: "Scherzo, la trovi da noi 😂💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_04_fila 0.5 3.4
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm04_braccio
+    testo: "Il braccio dopo 10 minuti di phon 🫠"
+    posizione: 0.62
+    cta: "Ricci asciutti, mani libere 💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_03_braccio 0.3 3.4
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm05_addormentato
+    testo: "Io che devo ancora asciugare i ricci 🙃"
+    posizione: 0.62
+    cta: "Ricci asciutti, mani libere 💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "voce_addormentato_Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_06_addormentato 0 3.0
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm06_occhi
+    testo: "Se hai i ricci, fermati un secondo ✋"
+    posizione: 0.62
+    cta: "Ricci asciutti, mani libere 💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_02_occhi 0 2.9
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm07_fidanzato
+    testo: "Lui ride. Poi vede i ricci 💅"
+    posizione: 0.62
+    cta: "Chi ride adesso? 😌"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "voce_fidanzato_Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_05_fidanzato 0.7 3.3
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm08_cuffia
+    testo: "Si attacca al phon che hai già 😳"
+    posizione: 0.62
+    cta: "E tu intanto fai altro ☕"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_01_cuffia 0.3 3.0
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm09_fila
+    testo: "Se le ricce scoprono questa cuffia… 🌀"
+    posizione: 0.62
+    cta: "Tranquilla, niente fila 😂"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_04_fila 0.5 3.4
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm10_braccio
+    testo: "POV: hai i ricci e devi uscire 😩"
+    posizione: 0.62
+    cta: "E tu intanto fai altro ☕"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_03_braccio 0.3 3.4
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm11_addormentato
+    testo: "«Cinque minuti» di una riccia 😂"
+    posizione: 0.62
+    cta: "Adesso si trucca mentre asciuga 💄"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "voce_addormentato_Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_06_addormentato 0 3.0
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm12_occhi
+    testo: "Ricci bagnati e zero voglia di asciugarli? 💧"
+    posizione: 0.62
+    cta: "E tu intanto fai altro ☕"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_02_occhi 0 2.9
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm13_fidanzato
+    testo: "Fidanzati di ragazze ricce, preparatevi 😂"
+    posizione: 0.62
+    cta: "Ne vale la pena 💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "voce_fidanzato_De2HYYvqdNK.m4a"
+    battute: [3, 5, 3, 3, 6]
+    pezzi:
+    - m2_05_fidanzato 0.7 3.3
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm14_cuffia
+    testo: "La cosa più strana che ho in bagno 😂"
+    posizione: 0.62
+    cta: "E la più usata 💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [3, 5, 3, 3, 6]
+    pezzi:
+    - m2_01_cuffia 0.3 3.0
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm15_fila
+    testo: "Manda questo reel a un'amica riccia 🌀"
+    posizione: 0.62
+    cta: "Scherzo sulla fila, la cuffia è vera 😂"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [3, 5, 3, 3, 6]
+    pezzi:
+    - m2_04_fila 0.5 3.4
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm16_braccio
+    testo: "Basta tenere il phon in mano 🙅‍♀️"
+    posizione: 0.62
+    cta: "Lo tiene lei al posto tuo 🌀"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "De2HYYvqdNK.m4a"
+    battute: [3, 5, 3, 3, 6]
+    pezzi:
+    - m2_03_braccio 0.3 3.4
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm17_addormentato
+    testo: "Tagga chi ti fa aspettare sempre 😴"
+    posizione: 0.62
+    cta: "Regalale questa e uscite 😂"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "voce_addormentato_DeQ30juIto-.m4a"
+    battute: [3, 5, 3, 3, 6]
+    pezzi:
+    - m2_06_addormentato 0 3.0
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcm18_occhi
+    testo: "Taggati se i tuoi ricci ci mettono una vita 🌀"
+    posizione: 0.62
+    cta: "Così ci metti zero fatica 💜"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [3, 5, 3, 3, 6]
+    pezzi:
+    - m2_02_occhi 0 2.9
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
