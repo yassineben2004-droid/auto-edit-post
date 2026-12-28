@@ -1,6 +1,24 @@
 {
- "generato": "2026-12-28T08:13",
+ "generato": "2026-12-28T08:33",
  "eventi": [
+  {
+   "t": "2026-12-28T08:32",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00188)",
+   "link": "https://www.instagram.com/reel/Dhe-P4Tgkqy/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
+  },
+  {
+   "t": "2026-12-28T08:31",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (bottizero-00090)",
+   "link": "https://www.facebook.com/reel/2210111889581377",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
+  },
   {
    "t": "2026-12-28T08:12",
    "tipo": "analisi",
@@ -168,15 +186,6 @@
    "link": "https://www.instagram.com/reel/DhZ-XMlqQK1/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-26T08:19",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (bottizero-00081)",
-   "link": "https://www.facebook.com/reel/1954555345952244",
-   "piano": "bottizero",
-   "nome_piano": "BottiZero"
   },
   {
    "t": "2026-12-25T17:55",
@@ -348,15 +357,6 @@
    "link": "https://www.instagram.com/reel/DhSE7QQAfKL/",
    "piano": "lucedifede",
    "nome_piano": "Luce di Fede"
-  },
-  {
-   "t": "2026-12-22T22:08",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00037)",
-   "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
   }
  ],
  "piani": [
@@ -383,7 +383,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 52
+     "v": 50
     },
     {
      "l": "Reel 7 gg",
@@ -484,8 +484,8 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 12 video, 3.0 giorni",
-      "Soleo: 40 video, 4.0 giorni",
+      "BottiZero: 11 video, 2.8 giorni",
+      "Soleo: 39 video, 3.9 giorni",
       "Doni di Natale: 0 video, 0.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
@@ -500,12 +500,12 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 11 reel in 7 giorni",
-      "Soleo: 0 reel in 7 giorni",
+      "BottiZero: 12 reel in 7 giorni",
+      "Soleo: 1 reel in 7 giorni",
       "Doni di Natale: 6 reel in 7 giorni",
       "Lanella: 43 reel in 7 giorni",
-      "Luce di Fede: 12 reel in 7 giorni",
-      "PopDisegno: 23 reel in 7 giorni",
+      "Luce di Fede: 11 reel in 7 giorni",
+      "PopDisegno: 22 reel in 7 giorni",
       "Ricciolina: 17 reel in 7 giorni"
      ],
      "link": []
@@ -853,7 +853,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 52
+     "v": 50
     },
     {
      "l": "Crediti usati",
@@ -913,6 +913,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-28T08:31",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (bottizero-00090)",
+     "link": "https://www.facebook.com/reel/2210111889581377"
+    },
+    {
      "t": "2026-12-27T21:07",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -960,31 +967,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (bottizero-00083)",
      "link": "https://www.facebook.com/reel/1909707090038769"
-    },
-    {
-     "t": "2026-12-26T08:19",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00081)",
-     "link": "https://www.facebook.com/reel/1954555345952244"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 12
+     "v": 11
     },
     {
      "l": "Giorni",
-     "v": 3.0
+     "v": 2.8
     },
     {
      "l": "Oggi",
-     "v": "0/4"
+     "v": "1/4"
     },
     {
      "l": "7 giorni",
-     "v": 11
+     "v": 12
     }
    ],
    "agenti": [
@@ -993,8 +993,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 video pronti, 3.0 giorni di copertura",
-      "Prossimo: bzv09_feste_paese"
+      "11 video pronti, 2.8 giorni di copertura",
+      "Prossimo: bzv04_pov_mezzanotte"
      ]
     },
     {
@@ -1002,13 +1002,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "11 reel usciti in 7 giorni, 17 turni non andati",
+      "12 reel usciti in 7 giorni, 16 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-27 21:00",
-       "u": "https://www.facebook.com/reel/1826986685048840"
+       "t": "Ultimo reel · 12-28 08:15",
+       "u": "https://www.facebook.com/reel/2210111889581377"
       }
      ]
     },
@@ -1038,23 +1038,31 @@
    "sottotitolo": "soleostore.eu",
    "stato": "verde",
    "allarmi": [],
-   "eventi": [],
+   "eventi": [
+    {
+     "t": "2026-12-28T08:32",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00188)",
+     "link": "https://www.instagram.com/reel/Dhe-P4Tgkqy/"
+    }
+   ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 40
+     "v": 39
     },
     {
      "l": "Giorni",
-     "v": 4.0
+     "v": 3.9
     },
     {
      "l": "Oggi",
-     "v": "0/10"
+     "v": "1/10"
     },
     {
      "l": "7 giorni",
-     "v": 0
+     "v": 1
     }
    ],
    "agenti": [
@@ -1063,8 +1071,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 video pronti, 4.0 giorni di copertura",
-      "Prossimo: msy01_figlio_divano"
+      "39 video pronti, 3.9 giorni di copertura",
+      "Prossimo: cpy01_supermercato"
      ]
     },
     {
@@ -1072,10 +1080,15 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "0 reel usciti in 7 giorni, 70 turni non andati",
+      "1 reel usciti in 7 giorni, 69 turni non andati",
       "10 turni al giorno"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "Ultimo reel · 12-28 08:15",
+       "u": "https://www.instagram.com/reel/Dhe-P4Tgkqy/"
+      }
+     ]
     },
     {
      "nome": "Validazione",
@@ -1421,7 +1434,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 12
+     "v": 11
     }
    ],
    "agenti": [
@@ -1438,7 +1451,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 reel usciti in 7 giorni, 16 turni non andati",
+      "11 reel usciti in 7 giorni, 17 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1550,7 +1563,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 23
+     "v": 22
     }
    ],
    "agenti": [
@@ -1567,7 +1580,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "23 reel usciti in 7 giorni, 47 turni non andati",
+      "22 reel usciti in 7 giorni, 48 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
