@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-28T21:26",
+ "generato": "2026-12-28T22:07",
  "eventi": [
+  {
+   "t": "2026-12-28T22:06",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-28T21:26",
    "tipo": "errore",
@@ -346,15 +354,6 @@
    "link": "https://www.instagram.com/reel/DhSzh3_zOeC/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-23T13:07",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00119)",
-   "link": "https://www.instagram.com/reel/DhSlxFtRDg1/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -378,11 +377,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 102
+     "v": 101
     },
     {
      "l": "Reel 7 gg",
-     "v": 104
+     "v": 102
     },
     {
      "l": "Allarmi",
@@ -485,7 +484,7 @@
       "Lanella: 22 video, 3.1 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 18 video, 4.5 giorni",
-      "Ricciolina: 16 video, 2.7 giorni"
+      "Ricciolina: 15 video, 2.5 giorni"
      ],
      "link": []
     },
@@ -500,13 +499,21 @@
       "Comodea: 0 reel in 7 giorni",
       "Lanella: 42 reel in 7 giorni",
       "Luce di Fede: 8 reel in 7 giorni",
-      "PopDisegno: 16 reel in 7 giorni",
-      "Ricciolina: 14 reel in 7 giorni"
+      "PopDisegno: 15 reel in 7 giorni",
+      "Ricciolina: 13 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-28T22:06",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+     "piano": "ricciolina",
+     "nome_piano": "Ricciolina"
+    },
     {
      "t": "2026-12-28T21:26",
      "tipo": "errore",
@@ -867,7 +874,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 102
+     "v": 101
     },
     {
      "l": "Crediti usati",
@@ -1176,7 +1183,7 @@
    "id": "comodea",
    "tipo": "store",
    "nome": "Comodea",
-   "sottotitolo": "senza sito",
+   "sottotitolo": "comodea-store.vercel.app",
    "stato": "verde",
    "allarmi": [],
    "eventi": [],
@@ -1576,7 +1583,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 16
+     "v": 15
     }
    ],
    "agenti": [
@@ -1594,7 +1601,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 reel usciti in 7 giorni, 51 turni non andati",
+      "15 reel usciti in 7 giorni, 51 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1634,6 +1641,12 @@
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-28T22:06",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
+    },
     {
      "t": "2026-12-28T21:26",
      "tipo": "errore",
@@ -1694,23 +1707,16 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00038)",
      "link": "https://www.instagram.com/reel/DhSQIckTXJ_/"
-    },
-    {
-     "t": "2026-12-22T22:08",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00037)",
-     "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 16
+     "v": 15
     },
     {
      "l": "Giorni",
-     "v": 2.7
+     "v": 2.5
     },
     {
      "l": "Oggi",
@@ -1718,7 +1724,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 14
+     "v": 13
     }
    ],
    "agenti": [
@@ -1727,8 +1733,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 video pronti, 2.7 giorni di copertura",
-      "Prossimo: rcm05_addormentato"
+      "15 video pronti, 2.5 giorni di copertura",
+      "Prossimo: rcf03_prima_fila"
      ]
     },
     {
@@ -1736,7 +1742,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "14 reel usciti in 7 giorni, 27 turni non andati",
+      "13 reel usciti in 7 giorni, 28 turni non andati",
       "6 turni al giorno",
       "Ultimo errore: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
      ],
