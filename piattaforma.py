@@ -956,6 +956,30 @@ def _verifica():
                 print(f"[{nome}] (dettagli token non disponibili: {e})")
         except Exception as e:  # noqa: BLE001
             print(f"[{nome}] ERRORE: {e}")
+    luoghi()
+
+
+CITTA = ["Milano", "Roma", "Napoli", "Torino", "Bologna", "Firenze", "Palermo", "Bari", "Catania", "Verona", "Genova", "Padova"]
+
+
+def luoghi():
+    """Solo lettura: cerca gli ID delle città (Pagine Facebook con posizione) da mettere in `luoghi:` di pagina.yaml."""
+    g = cfg_generale()
+    tok = token_per({"token_env": "TOKEN_META_STORE"})
+    if not tok:
+        print("[luoghi] manca il token")
+        return
+    m = Meta(tok, g["api_version"])
+    for c in CITTA:
+        try:
+            res = m.get("pages/search", q=f"{c}, Italy", fields="id,name,location", limit=25).get("data", [])
+            con = [x for x in res if (x.get("location") or {}).get("latitude")]
+            print(f"[luoghi] {c}: {len(res)} risultati, {len(con)} con posizione")
+            for x in con[:6]:
+                print(f"[luoghi]    {x['id']} | {x['name']} | {x['location']}")
+        except Exception as e:  # noqa: BLE001
+            print(f"[luoghi] {c}: ERRORE {e}")
+            break
 
 
 def account():
