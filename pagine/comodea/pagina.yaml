@@ -1,0 +1,32 @@
+# Pagina: Comodea — ergonomia e comodità in casa (ex Doni di Natale, stessa pagina IG/FB). Primo prodotto: sedia bassa con ruote.
+# SPENTA finché Yasso non ha rinominato la pagina e approvato i reel. Mettere attiva: true solo allora.
+nome: "Comodea"
+attiva: false
+ig_user_id: "17841472771979592"   # ex @donidinatale.it, da rinominare comodea.it
+token_env: TOKEN_META_STORE
+anche_nel_feed: true
+elimina_dopo: true
+
+facebook:
+  attivo: true
+  fb_page_id: "1373503919179249"
+  orari: "tutti"
+
+orari:
+  ogni_giorno: ["09:30", "13:00", "20:30"]   # 3 al giorno: test degli hook
+
+# Niente "Link in Bio" finché non c'è il sito
+caption_cta: "Commenta COMODA se la vuoi anche tu 🤍"
+
+hashtag: "#pulizie #puliziedicasa #casapulita #cleantok #casa #mammeitaliane #consiglidicasa #comodità"
+caption: []
+
+audio_inseriti:
+  comuni: false
+  pesi: {}
+
+audio:
+  attivo: false
+
+risposte:
+  attivo: false                   # da accendere col sito
