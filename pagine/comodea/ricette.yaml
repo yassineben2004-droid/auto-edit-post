@@ -1,0 +1,244 @@
+# Comodea: sedia bassa con ruote. Test hook: stesso corpo, stessa musica (Dfsgh1CIpAO), cambia l'hook.
+# L'audio di ogni reel ha già dentro voce dell'hook + musica, quindi va usato solo col suo reel.
+reel:
+- nome: cmd01_mamma_figlia
+  stile: tiktok
+  posizione: 0.68
+  fps: 60
+  a_tempo: true
+  audio: comodea_cmd01_mamma_figlia.m4a
+  battute:
+  - 3
+  - 2
+  - 3
+  - 6
+  - 5
+  testi_scene:
+  - 'Mia mamma:
+
+    non ce la faccio più 😫
+
+    Io:'
+  - 'Mia mamma:
+
+    non ce la faccio più 😫
+
+    Io:'
+  - 'Mia mamma:
+
+    non ce la faccio più 😫
+
+    Io:'
+  - 'Mia mamma:
+
+    non ce la faccio più 😫
+
+    Io:'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_mamma_figlia 0.05 3.75
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmd02_ogni_sabato
+  stile: tiktok
+  posizione: 0.71
+  fps: 60
+  a_tempo: true
+  audio: comodea_cmd02_ogni_sabato.m4a
+  battute:
+  - 3
+  - 2
+  - 3
+  - 6
+  - 5
+  testi_scene:
+  - 'Io ogni sabato,
+
+    prima di scoprirla 😩'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_sabato 0 3.6
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmd03_mamma_scettica
+  stile: tiktok
+  posizione: 0.71
+  fps: 60
+  a_tempo: true
+  audio: comodea_cmd03_mamma_scettica.m4a
+  battute:
+  - 3
+  - 2
+  - 3
+  - 6
+  - 5
+  testi_scene:
+  - 'Le ho detto:
+
+    mamma, fidati 😂'
+  - 'Le ho detto:
+
+    mamma, fidati 😂'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_scettica 0 3.6
+  - cm_forno 0 0
+  - cm_spinta 0.25 0
+  - cm_ante 0.6 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmd04_marito
+  stile: tiktok
+  posizione: 0.71
+  fps: 60
+  a_tempo: true
+  audio: comodea_cmd04_marito.m4a
+  battute:
+  - 3
+  - 2
+  - 3
+  - 6
+  - 5
+  testi_scene:
+  - 'L''ho presa per pulire.
+
+    Lui:'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_marito 0 3.3
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmd05_nonna
+  stile: tiktok
+  posizione: 0.71
+  fps: 60
+  a_tempo: true
+  audio: comodea_cmd05_nonna.m4a
+  battute:
+  - 3
+  - 2
+  - 3
+  - 6
+  - 5
+  testi_scene:
+  - 'Le avevo detto
+
+    di riposarsi 😂'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_nonna 0.1 3.6
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmd06_pov
+  stile: tiktok
+  posizione: 0.71
+  fps: 60
+  a_tempo: true
+  audio: comodea_cmd06_pov.m4a
+  battute:
+  - 3
+  - 2
+  - 3
+  - 3
+  - 3
+  - 5
+  testi_scene:
+  - 'POV: pulisci tutta la cucina
+
+    senza alzarti 😌'
+  - 'POV: pulisci tutta la cucina
+
+    senza alzarti 😌'
+  - 'POV: pulisci tutta la cucina
+
+    senza alzarti 😌'
+  - 'POV: pulisci tutta la cucina
+
+    senza alzarti 😌'
+  - 'POV: pulisci tutta la cucina
+
+    senza alzarti 😌'
+  - 'POV: pulisci tutta la cucina
+
+    senza alzarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_scivola 0 3.6
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_mamma_figlia 2.7 0
+  - cm_ante 2.2 0
+  - cm_spinta 1.45 0
