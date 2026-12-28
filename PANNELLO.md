@@ -1,20 +1,21 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 28/12/2026 17:19
+Aggiornato: 28/12/2026 18:10
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 10 | 2.5 gg | lun 18:30 | 12-28 12:45 ✅ | 13 pubblicati, 15 saltati |
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 34 | 3.4 gg | lun 18:30 | 12-28 17:15 ✅ | 7 pubblicati, 63 saltati |
+| Comodea | ⏸ in pausa · IG | 09:30, 13:00, 20:30 | 3 | 0 | 0.0 gg | - | - | 0 pubblicati |
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 63 saltati |
 | Insegnia | ✅ attiva · IG | 15:30, 22:30 | 2 | 0 | 0.0 gg | lun 22:30 | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 14 saltati |
-| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 24 | 3.4 gg | lun 18:00 | 12-28 16:00 ✅ | 42 pubblicati, 7 saltati |
+| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 23 | 3.3 gg | lun 21:00 | 12-28 18:00 ✅ | 42 pubblicati, 7 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | lun 18:30 | 12-28 12:45 ⚠ coda_vuota | 10 pubblicati, 18 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 20 | 5.0 gg | lun 19:00 | 12-28 13:00 ⚠ coda_vuota | 17 pubblicati, 51 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 20 | 5.0 gg | lun 19:00 | 12-28 13:00 ⚠ coda_vuota | 16 pubblicati, 51 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 16 | 2.7 gg | lun 18:00 | 12-28 15:00 ✅ | 15 pubblicati, 27 saltati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 18 | 3.0 gg | lun 20:30 | 12-28 18:00 ✅ | 15 pubblicati, 27 saltati |
 
 ## ⚠ Da guardare
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
@@ -23,6 +24,8 @@ Aggiornato: 28/12/2026 17:19
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-28 18:00 | Ricciolina | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/DhgANibRzdd/ · FB: https://www.facebook.com/reel/1698365578496403 |
+| 2026-12-28 18:00 | Lanella | inserito: DgQnkhVhiD2_lfr01.m4a | https://www.instagram.com/reel/DhgAJaNR1jk/ |
 | 2026-12-28 17:15 | Soleo | inserito: De2HYYvqdNK.m4a | https://www.instagram.com/reel/Dhf6UQaMTh7/ · FB: https://www.facebook.com/reel/1950395059670862 |
 | 2026-12-28 16:00 | Lanella | inserito: DgQggw2scrh.m4a | https://www.instagram.com/reel/Dhf21wHzc3n/ |
 | 2026-12-28 15:30 | Soleo | inserito: DgQggw2scrh.m4a | https://www.instagram.com/reel/Dhfus5mA_mp/ · FB: https://www.facebook.com/reel/2171966226748358 |
@@ -41,5 +44,3 @@ Aggiornato: 28/12/2026 17:19
 | 2026-12-27 12:45 | BottiZero | inserito: DfsqxFko-Mw.m4a | https://www.facebook.com/reel/1858965715335473 |
 | 2026-12-27 09:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhcjGC1NiVc/ |
 | 2026-12-27 08:15 | BottiZero | inserito: Dfm9PhcoZmS.m4a | https://www.facebook.com/reel/1681616073651530 |
-| 2026-12-27 07:45 | Lanella | inserito: DgQnkhVhiD2_folla.m4a | https://www.instagram.com/reel/DhcWZ4iMwN7/ |
-| 2026-12-26 21:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhbKWhqOcfJ/ |

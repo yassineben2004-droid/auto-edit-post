@@ -1,6 +1,24 @@
 {
- "generato": "2026-12-28T17:18",
+ "generato": "2026-12-28T18:10",
  "eventi": [
+  {
+   "t": "2026-12-28T18:08",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00139)",
+   "link": "https://www.instagram.com/reel/DhgAJaNR1jk/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-28T18:08",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00045)",
+   "link": "https://www.instagram.com/reel/DhgANibRzdd/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-28T17:18",
    "tipo": "analisi",
@@ -250,15 +268,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-26T16:05",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00111)",
-   "link": "https://www.instagram.com/reel/DhaohJ1NU4u/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-24T22:05",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -347,15 +356,6 @@
    "link": "https://www.instagram.com/reel/DhSWcfWxWOg/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-23T09:58",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00038)",
-   "link": "https://www.instagram.com/reel/DhSQIckTXJ_/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
   }
  ],
  "piani": [
@@ -378,11 +378,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 104
+     "v": 105
     },
     {
      "l": "Reel 7 gg",
-     "v": 104
+     "v": 103
     },
     {
      "l": "Allarmi",
@@ -396,8 +396,8 @@
      "compito": "Briefing alle 08:20 e alle 21:30, assegna i lavori gratis ai piani, richiama chi è fermo",
      "stato": "rosso",
      "righe": [
-      "6 store attivi, 4 in pausa",
-      "In pausa: AfterShift, Doni di Natale, PijamaMania, Raven & Resin by Cole"
+      "6 store attivi, 5 in pausa",
+      "In pausa: AfterShift, Comodea, Doni di Natale, PijamaMania, Raven & Resin by Cole"
      ],
      "link": []
     },
@@ -479,10 +479,10 @@
      "righe": [
       "BottiZero: 10 video, 2.5 giorni",
       "Soleo: 34 video, 3.4 giorni",
-      "Lanella: 24 video, 3.4 giorni",
+      "Lanella: 23 video, 3.3 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 20 video, 5.0 giorni",
-      "Ricciolina: 16 video, 2.7 giorni"
+      "Ricciolina: 18 video, 3.0 giorni"
      ],
      "link": []
     },
@@ -496,7 +496,7 @@
       "Soleo: 7 reel in 7 giorni",
       "Lanella: 42 reel in 7 giorni",
       "Luce di Fede: 10 reel in 7 giorni",
-      "PopDisegno: 17 reel in 7 giorni",
+      "PopDisegno: 16 reel in 7 giorni",
       "Ricciolina: 15 reel in 7 giorni"
      ],
      "link": []
@@ -852,7 +852,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 104
+     "v": 105
     },
     {
      "l": "Crediti usati",
@@ -1161,6 +1161,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-28T18:08",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00139)",
+     "link": "https://www.instagram.com/reel/DhgAJaNR1jk/"
+    },
+    {
      "t": "2026-12-28T16:47",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1208,27 +1215,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00103)",
      "link": "https://www.instagram.com/reel/Dha2UnkObsz/"
-    },
-    {
-     "t": "2026-12-26T16:05",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00111)",
-     "link": "https://www.instagram.com/reel/DhaohJ1NU4u/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 24
+     "v": 23
     },
     {
      "l": "Giorni",
-     "v": 3.4
+     "v": 3.3
     },
     {
      "l": "Oggi",
-     "v": "3/7"
+     "v": "4/7"
     },
     {
      "l": "7 giorni",
@@ -1241,8 +1241,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "24 video pronti, 3.4 giorni di copertura",
-      "Prossimo: lfr01_roma"
+      "23 video pronti, 3.3 giorni di copertura",
+      "Prossimo: lny03_unboxing_lana"
      ]
     },
     {
@@ -1255,8 +1255,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-28 16:00",
-       "u": "https://www.instagram.com/reel/Dhf21wHzc3n/"
+       "t": "Ultimo reel · 12-28 18:00",
+       "u": "https://www.instagram.com/reel/DhgAJaNR1jk/"
       }
      ]
     },
@@ -1489,7 +1489,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 17
+     "v": 16
     }
    ],
    "agenti": [
@@ -1507,7 +1507,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 51 turni non andati",
+      "16 reel usciti in 7 giorni, 51 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1546,6 +1546,13 @@
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-28T18:08",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00045)",
+     "link": "https://www.instagram.com/reel/DhgANibRzdd/"
+    },
     {
      "t": "2026-12-28T16:47",
      "tipo": "reel",
@@ -1600,27 +1607,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00037)",
      "link": "https://www.instagram.com/reel/DhQ-2kPg1Jh/"
-    },
-    {
-     "t": "2026-12-22T21:18",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00036)",
-     "link": "https://www.instagram.com/reel/DhQ5IwlthIP/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 16
+     "v": 18
     },
     {
      "l": "Giorni",
-     "v": 2.7
+     "v": 3.0
     },
     {
      "l": "Oggi",
-     "v": "1/6"
+     "v": "2/6"
     },
     {
      "l": "7 giorni",
@@ -1633,8 +1633,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 video pronti, 2.7 giorni di copertura",
-      "Prossimo: rcm03_fila"
+      "18 video pronti, 3.0 giorni di copertura",
+      "Prossimo: rcf01_parrucchiere"
      ]
     },
     {
@@ -1647,8 +1647,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-28 15:00",
-       "u": "https://www.instagram.com/reel/Dhf25ySzapT/"
+       "t": "Ultimo reel · 12-28 18:00",
+       "u": "https://www.instagram.com/reel/DhgANibRzdd/"
       }
      ]
     },
