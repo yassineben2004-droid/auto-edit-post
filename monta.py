@@ -356,7 +356,9 @@ def monta(pagina, r, tmp):
         # un testo diverso per ogni pezzo (come nei virali che cambiano scritta a ogni scena);
         # "" = nessun testo su quel pezzo, pezzi consecutivi con lo stesso testo restano un'unica scritta
         finestre, t = [], 0.0
-        for (_, a, b, v), testo in zip(pezzi, r["testi_scene"]):
+        # posizioni_scene (facoltativo): un'altezza per ogni pezzo, altrimenti vale `posizione` per tutti
+        pos_sc = r.get("posizioni_scene") or [pos] * len(pezzi)
+        for (_, a, b, v), testo, pos in zip(pezzi, r["testi_scene"], pos_sc):
             t1 = t + (b - a) / v
             if testo and finestre and finestre[-1][0] == testo:
                 finestre[-1] = (testo, None, pos, finestre[-1][3], t1)

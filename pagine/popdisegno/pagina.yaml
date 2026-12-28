@@ -14,16 +14,16 @@ facebook:
 
 # 10 AL GIORNO (dal 03/12/2026 sera: da 20 a 10, richiesta di Yasso): ogni 1h30 dalle 08:30 alle 22:00
 orari:
-  ogni_giorno: ["08:30", "10:00", "11:30", "13:00", "14:30", "16:00", "17:30", "19:00", "20:30", "22:00"]
+  ogni_giorno: ["08:30", "13:00", "19:00", "20:30"]   # 4 al giorno dal 28/12/2026: ultimo test con le clip Muse 2
 
 caption_cta: "Link in Bio o Commenta DISEGNA e ti mando il link 🎨✨"
-hashtag: "#popdisegno #pennarellimagici #disegnibambini #ideeregalo #regalidinatale #lavoretti #mammeitaliane #presepe #natale2026"
+hashtag: "#popdisegno #pennarellimagici #disegnibambini #lavoretti #lavorettiperbambini #mammeitaliane #mammaebambino #disegnare #ideeregalo #creativita"   # senza Natale dal 28/12/2026
 caption: []
 
 # AUDIO INSERITI: ogni ricetta ha il suo audio fisso (ricette.yaml), niente libreria comune
 audio_inseriti:
   comuni: false
-  pesi: {"Dgb90LHhBXO.m4a": 5, "DgVc1TWpjHc.m4a": 3, "DgcwugmxyJM.m4a": 2, "DgdDYgmoUIU.m4a": 0.001, "Dgc-EQGSnkS.m4a": 0.001}
+  pesi: {"Dgb90LHhBXO.m4a": 5, "DgVc1TWpjHc.m4a": 3, "DgcwugmxyJM.m4a": 2, "DgdDYgmoUIU.m4a": 0.001, "Dgc-EQGSnkS.m4a": 0.001, "DgQnkhVhiD2_pdm01.m4a": 0.001, "DfXJfGTRPnC_pdm02.m4a": 0.001, "DgQggw2scrh_pdm03.m4a": 0.001, "DfcePltxWpz_pdm04.m4a": 0.001, "DgQnkhVhiD2_pdm05.m4a": 0.001, "DgQggw2scrh_pdm06.m4a": 0.001, "DfXJfGTRPnC_pdm07.m4a": 0.001, "DgQggw2scrh_pdm08.m4a": 0.001, "DfcePltxWpz_pdm09.m4a": 0.001, "DgQnkhVhiD2_pdm10.m4a": 0.001, "DfXJfGTRPnC_pdm11.m4a": 0.001, "DfXJfGTRPnC_pdm12.m4a": 0.001, "DgQggw2scrh_pdm13.m4a": 0.001, "DgQnkhVhiD2_pdm14.m4a": 0.001, "DfcePltxWpz_pdm15.m4a": 0.001, "DfcePltxWpz_pdm16.m4a": 0.001, "DgQnkhVhiD2_pdm17.m4a": 0.001, "DfXJfGTRPnC_pdm18.m4a": 0.001, "DgQggw2scrh_pdm19.m4a": 0.001, "DgQnkhVhiD2_pdm20.m4a": 0.001}
 
 audio:
   attivo: false
