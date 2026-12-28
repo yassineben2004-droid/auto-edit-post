@@ -30,8 +30,14 @@ audio_inseriti:
 audio:
   attivo: false
 
+# solo risposta pubblica sotto il commento, niente DM
 risposte:
-  attivo: false                   # da accendere col sito
+  attivo: true
+  sito: "comodea-store.vercel.app"   # da cambiare quando c'è il dominio
+  testi:
+    - "Grazie! La trovi dal link in bio sul nostro profilo 🤍"
+    - "Ciao! Vai sul nostro profilo e apri il link in bio: trovi foto, dettagli e prezzo 🤍"
+    - "Eccola: apri il nostro profilo e tocca il link in bio 🤍"
 
 # LUOGO del Reel Instagram, a rotazione. luoghi_ogni: 2 = un reel sì e uno no, per vedere se serve davvero
 luoghi_ogni: 2
