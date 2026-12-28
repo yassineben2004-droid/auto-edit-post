@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-28T21:20",
+ "generato": "2026-12-28T21:26",
  "eventi": [
+  {
+   "t": "2026-12-28T21:26",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 20:30 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-28T21:20",
    "tipo": "analisi",
@@ -9,14 +17,6 @@
    "nome_piano": "Ricerca prodotto",
    "testo": "Radar giro 136: 75 video letti, 0 caldi",
    "link": null
-  },
-  {
-   "t": "2026-12-28T21:19",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 20:30 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
   },
   {
    "t": "2026-12-28T21:18",
@@ -378,7 +378,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 103
+     "v": 102
     },
     {
      "l": "Reel 7 gg",
@@ -485,7 +485,7 @@
       "Lanella: 22 video, 3.1 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 18 video, 4.5 giorni",
-      "Ricciolina: 17 video, 2.8 giorni"
+      "Ricciolina: 16 video, 2.7 giorni"
      ],
      "link": []
     },
@@ -508,7 +508,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-28T21:19",
+     "t": "2026-12-28T21:26",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 20:30 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
@@ -867,7 +867,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 103
+     "v": 102
     },
     {
      "l": "Crediti usati",
@@ -1635,7 +1635,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-28T21:19",
+     "t": "2026-12-28T21:26",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 20:30 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
@@ -1706,11 +1706,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 17
+     "v": 16
     },
     {
      "l": "Giorni",
-     "v": 2.8
+     "v": 2.7
     },
     {
      "l": "Oggi",
@@ -1727,8 +1727,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 video pronti, 2.8 giorni di copertura",
-      "Prossimo: rcm04_braccio"
+      "16 video pronti, 2.7 giorni di copertura",
+      "Prossimo: rcm05_addormentato"
      ]
     },
     {
