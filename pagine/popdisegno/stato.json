@@ -1970,6 +1970,19 @@
       "ora": "2026-12-28T19:07+01:00",
       "fb_link": "https://www.facebook.com/reel/3056238671377281",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-28 20:30": {
+      "esito": "pubblicato",
+      "id": "popdisegno-00121",
+      "file": "popdisegno-00121.mp4",
+      "media_id": "18162789598519497",
+      "link": "https://www.instagram.com/reel/DhgV70XtOO0/",
+      "audio": "inserito: DfXJfGTRPnC_pdm02.m4a",
+      "audio_id": null,
+      "audio_file": "DfXJfGTRPnC_pdm02.m4a",
+      "ora": "2026-12-28T21:18+01:00",
+      "fb_link": "https://www.facebook.com/reel/1499324445001352",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -2092,7 +2105,8 @@
     "popdisegno-00117",
     "popdisegno-00118",
     "popdisegno-00119",
-    "popdisegno-00120"
+    "popdisegno-00120",
+    "popdisegno-00121"
   ],
   "scartati": {},
   "errori": {},
