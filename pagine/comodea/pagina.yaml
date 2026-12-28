@@ -1,8 +1,10 @@
 # Pagina: Comodea — ergonomia e comodità in casa (ex Doni di Natale, stessa pagina IG/FB). Primo prodotto: sedia bassa con ruote.
-# SPENTA finché Yasso non ha rinominato la pagina e approvato i reel. Mettere attiva: true solo allora.
+# Accesa il 28/12/2026: pagina rinominata da Yasso (verificata), primo reel il 29/12 alle 09:30.
 nome: "Comodea"
-attiva: false
-ig_user_id: "17841472771979592"   # ex @donidinatale.it, da rinominare comodea.it
+attiva: true
+inizia_dal: "2026-12-29"
+ordine_fisso: true
+ig_user_id: "17841472771979592"   # ex @donidinatale.it, ora @comodea.it
 token_env: TOKEN_META_STORE
 anche_nel_feed: true
 elimina_dopo: true
