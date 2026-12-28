@@ -1,6 +1,6 @@
 # Pagina: Doni di Natale — Instagram @donidinatale.it + stesso Reel sulla Pagina Facebook (dal 19/11/2026)
 nome: "Doni di Natale"
-attiva: true                      # accesa il 18/11/2026 (verifica 13/11: permessi Reel FB ok)
+attiva: false                     # spenta il 28/12/2026 su richiesta di Yasso: la pagina diventa Comodea (sedia bassa con ruote)
 ig_user_id: "17841472771979592"   # @donidinatale.it (collegato alla Pagina FB il 19/11/2026)
 token_env: TOKEN_META_STORE       # token del portafoglio Business del profilo personale
 anche_nel_feed: true
