@@ -1,45 +1,235 @@
 {
- "aggiornato": "2026-12-29 13:05",
+ "aggiornato": "2026-12-29 21:19",
  "pagine": {
-  "pijamamania": {
+  "lanella": {
    "trovati": [],
    "errori": [
-    "@rosyblink_: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
-    "@sharkblankieshop: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
-    "@mrcomfyshark: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
+    "@puntocalma.tienda: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non lo fa leggere (correggi in scout.yaml o usa tiktok:nome)",
+    "@lanella.it: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non lo fa leggere (correggi in scout.yaml o usa tiktok:nome)"
    ],
-   "profili": 9
+   "profili": 2,
+   "giorni": 90
   },
-  "donidinatale": {
+  "ricciolina": {
    "trovati": [],
    "errori": [
-    "@hohoveil: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
-    "@printlovely: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
-    "@eternafee: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
+    "@airchioma: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non lo fa leggere (correggi in scout.yaml o usa tiktok:nome)"
    ],
-   "profili": 4
+   "profili": 1,
+   "giorni": 90
+  },
+  "comodea": {
+   "trovati": [
+    {
+     "profilo": "my.rolli",
+     "follower": 6502,
+     "x": 110.3,
+     "like": 26972,
+     "commenti": 5454,
+     "views": 1963056,
+     "link": "https://www.instagram.com/reel/Dhdps9bR5LW/",
+     "data": "27/12",
+     "caption": "Comment “ROLLI” if you want one! 🤍🧼 #cleantok #cleaninghacks #backpain #cleaningmotivaton #momlife",
+     "n": 1
+    },
+    {
+     "profilo": "my.rolli",
+     "follower": 6502,
+     "x": 12.5,
+     "like": 2382,
+     "commenti": 843,
+     "views": 170925,
+     "link": "https://www.instagram.com/reel/DhgBPzBRqKB/",
+     "data": "28/12",
+     "caption": "Comment “ROLLI” if you want one! 🤍🧼 #cleaninghacks #cleaning #momlife #backpain",
+     "n": 2
+    }
+   ],
+   "errori": [],
+   "profili": 1,
+   "giorni": 7
   },
   "ciabattepazze": {
-   "trovati": [],
-   "errori": [
-    "@plushwalk: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
+   "trovati": [
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12664,
+     "x": 29.5,
+     "like": 993,
+     "commenti": 62,
+     "views": 91988,
+     "link": "https://www.instagram.com/reel/Dg78ui7t4Gw/",
+     "data": "14/12",
+     "caption": "Every American line cook already owns the knives, the clogs and three hoodies. What he doesn’t own is something for his feet after a double ",
+     "n": 3
+    },
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12664,
+     "x": 14.3,
+     "like": 434,
+     "commenti": 46,
+     "views": 31562,
+     "link": "https://www.instagram.com/reel/Dg79njntfYt/",
+     "data": "14/12",
+     "caption": "Hardest person on the list? The one who stands through every rush and never says a word about his feet 🥹 Drop “CHEF” in the comments and we’",
+     "n": 4
+    },
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12664,
+     "x": 6.8,
+     "like": 216,
+     "commenti": 18,
+     "views": 37493,
+     "link": "https://www.instagram.com/reel/Dg786J5t62j/",
+     "data": "14/12",
+     "caption": "If your husband works the line and swears he doesn’t need anything, his feet after a 12-hour shift probably disagree 🥲 Type “CHEF” below and",
+     "n": 5
+    },
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12664,
+     "x": 3.8,
+     "like": 117,
+     "commenti": 11,
+     "views": 17385,
+     "link": "https://www.instagram.com/reel/Dg9zfFbTVBd/",
+     "data": "15/12",
+     "caption": "Snow piling up on a Chicago street outside, a full rail inside, and the grill cook hasn’t sat down since open ❄️🔥 Say “CHEF” below and we’ll",
+     "n": 6
+    },
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12664,
+     "x": 3.7,
+     "like": 115,
+     "commenti": 11,
+     "views": 9477,
+     "link": "https://www.instagram.com/reel/Dge1m91p_en/",
+     "data": "03/12",
+     "caption": "The hardest person to shop for this Christmas? The one who’s on his feet for every single holiday shift 🎅👟 Drop a “CHEF” below and we’ll sen",
+     "n": 7
+    },
+    {
+     "profilo": "alldaylegs.co",
+     "follower": 12664,
+     "x": 2.0,
+     "like": 47,
+     "commenti": 11,
+     "views": 7730,
+     "link": "https://www.instagram.com/reel/Dge1e7BpswI/",
+     "data": "03/12",
+     "caption": "Snowstorm double in New York: the radiator hisses, the tickets keep printing and his ankles gave up hours ago 🗽🌨️ Want one? Type “CHEF” in t",
+     "n": 8
+    }
    ],
-   "profili": 4
-  },
-  "lucedifede": {
-   "trovati": [],
-   "errori": [
-    "@holyveil: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
-   ],
-   "profili": 1
+   "errori": [],
+   "profili": 4,
+   "giorni": 30
   },
   "popdisegno": {
    "trovati": [],
    "errori": [
-    "@puffdraw: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im",
-    "@flipora: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuthException\", \"error_subcode\": 2207013, \"is_transient\": false, \"error_user_msg\": \"Im"
+    "@puffdraw: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non lo fa leggere (correggi in scout.yaml o usa tiktok:nome)",
+    "@dolcenda: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non lo fa leggere (correggi in scout.yaml o usa tiktok:nome)"
    ],
-   "profili": 2
+   "profili": 3,
+   "giorni": 90
+  },
+  "lucedifede": {
+   "trovati": [],
+   "errori": [
+    "@holyveil: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non lo fa leggere (correggi in scout.yaml o usa tiktok:nome)",
+    "@theholyglow: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non lo fa leggere (correggi in scout.yaml o usa tiktok:nome)"
+   ],
+   "profili": 2,
+   "giorni": 90
+  },
+  "mestolina": {
+   "trovati": [
+    {
+     "profilo": "salvaforno_italia",
+     "follower": 3114,
+     "x": 48.8,
+     "like": 2973,
+     "commenti": 2572,
+     "views": 509705,
+     "link": "https://www.instagram.com/reel/DhdRpYXgX4d/",
+     "data": "27/12",
+     "caption": "Ogni mamma che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e la carta forno non la compri più. 👇 Commenta “FOR",
+     "n": 9
+    },
+    {
+     "profilo": "salvaforno_italia",
+     "follower": 3114,
+     "x": 20.1,
+     "like": 1414,
+     "commenti": 999,
+     "views": 174388,
+     "link": "https://www.instagram.com/reel/DhbAejvyOtE/",
+     "data": "26/12",
+     "caption": "Ogni nonna che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e la carta forno non la compri più. 👇 Commenta “FOR",
+     "n": 10
+    },
+    {
+     "profilo": "devocio.cocina",
+     "follower": 3172,
+     "x": 17.3,
+     "like": 10861,
+     "commenti": 801,
+     "views": 1190726,
+     "link": "https://www.instagram.com/reel/Dhdoxg9t_sO/",
+     "data": "27/12",
+     "caption": "Comenta “TIJERAS” y te mando el enlace 👇 ¡Deja de perder el tiempo picando verdura a mano! ✂️🥗 Un solo corte hace el trabajo de cinco: perfe",
+     "n": 11
+    },
+    {
+     "profilo": "salvaforno_italia",
+     "follower": 3114,
+     "x": 10.4,
+     "like": 779,
+     "commenti": 501,
+     "views": 128978,
+     "link": "https://www.instagram.com/reel/Dhc07oqAAP8/",
+     "data": "27/12",
+     "caption": "Ogni mamma che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e la carta forno non la compri più. 👇 Commenta “FOR",
+     "n": 12
+    },
+    {
+     "profilo": "devocio.cocina",
+     "follower": 3172,
+     "x": 7.6,
+     "like": 4612,
+     "commenti": 413,
+     "views": 907286,
+     "link": "https://www.instagram.com/reel/DhgBdcJtczZ/",
+     "data": "28/12",
+     "caption": "Comenta “TIJERAS” y te mando el enlace 👇 ¡Deja de perder el tiempo picando verdura a mano! ✂️🥗 Un solo corte hace el trabajo de cinco: perfe",
+     "n": 13
+    },
+    {
+     "profilo": "salvaforno_italia",
+     "follower": 3114,
+     "x": 4.4,
+     "like": 446,
+     "commenti": 169,
+     "views": 92934,
+     "link": "https://www.instagram.com/reel/DheBElqgPTd/",
+     "data": "27/12",
+     "caption": "Ogni mamma che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e la carta forno non la compri più. 👇 Commenta “FOR",
+     "n": 14
+    }
+   ],
+   "errori": [],
+   "profili": 2,
+   "giorni": 7
+  },
+  "pijamamania": {
+   "trovati": [],
+   "errori": [],
+   "profili": 6,
+   "giorni": 90
   }
  }
 }
