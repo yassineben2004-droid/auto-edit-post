@@ -1,9 +1,31 @@
 {
   "dal": "2026-12-28T21:16+01:00",
-  "turni": {},
-  "usati": [],
+  "turni": {
+    "2026-12-29 09:30": {
+      "esito": "mancato",
+      "motivo": "nessuna esecuzione in tempo"
+    },
+    "2026-12-29 13:00": {
+      "esito": "pubblicato",
+      "id": "comodea-00001",
+      "file": "comodea-00001.mp4",
+      "media_id": "18094305155283357",
+      "link": "https://www.instagram.com/reel/DhiB8gCg6M9/",
+      "audio": "inserito: comodea_cmd01_mamma_figlia.m4a",
+      "audio_id": null,
+      "audio_file": "comodea_cmd01_mamma_figlia.m4a",
+      "luogo": "Milano",
+      "ora": "2026-12-29T13:02+01:00",
+      "fb_link": "https://www.facebook.com/reel/1170572975715387",
+      "fb_stato": "pubblicato"
+    }
+  },
+  "usati": [
+    "comodea-00001"
+  ],
   "scartati": {},
   "errori": {},
   "audio_usati": [],
-  "risposte": {}
+  "risposte": {},
+  "luoghi_n": 1
 }
