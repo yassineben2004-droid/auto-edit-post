@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 29/12/2026 18:10
+Aggiornato: 29/12/2026 18:20
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -15,17 +15,17 @@ Aggiornato: 29/12/2026 18:10
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 22 | 5.5 gg | mar 19:00 | 12-29 13:00 ✅ | 10 pubblicati, 51 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 14 | 2.3 gg | mar 20:30 | 12-29 15:00 ✅ | 11 pubblicati, 30 saltati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 13 | 2.2 gg | mar 20:30 | 12-29 18:00 ✅ | 12 pubblicati, 30 saltati |
 
 ## ⚠ Da guardare
 - **BottiZero**: coda quasi finita (7 video ≈ 1.8 giorni)
 - **Insegnia**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Ricciolina** turno 2026-12-29 18:00: HTTP 400: {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-29 18:00 | Ricciolina | inserito: Dfn9wfYR-6A_rcf02.m4a | https://www.instagram.com/reel/DhimSkeN-TA/ · FB: https://www.facebook.com/reel/29905201932444963 |
 | 2026-12-29 18:00 | Lanella | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DhilFSzhbf-/ |
 | 2026-12-29 17:15 | Soleo | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/Dhik-7VRMhx/ · FB: https://www.facebook.com/reel/3013259329041144 |
 | 2026-12-29 16:00 | Lanella | inserito: DgQggw2scrh_lfr03.m4a | https://www.instagram.com/reel/DhiXQp9Pnc7/ |
@@ -45,4 +45,3 @@ Aggiornato: 29/12/2026 18:10
 | 2026-12-28 20:30 | PopDisegno | inserito: DfXJfGTRPnC_pdm02.m4a | https://www.instagram.com/reel/DhgV70XtOO0/ · FB: https://www.facebook.com/reel/1499324445001352 |
 | 2026-12-28 19:00 | PopDisegno | inserito: DgQnkhVhiD2_pdm01.m4a | https://www.instagram.com/reel/DhgG7Gsqyxa/ · FB: https://www.facebook.com/reel/3056238671377281 |
 | 2026-12-28 18:30 | Soleo | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DhgC33ChSg5/ · FB: https://www.facebook.com/reel/1122299334171199 |
-| 2026-12-28 18:30 | BottiZero | inserito: De9-6_5vUNU.m4a | https://www.facebook.com/reel/1729982098485043 |
