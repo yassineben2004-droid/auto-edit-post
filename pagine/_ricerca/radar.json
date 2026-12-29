@@ -1,16 +1,19 @@
 {
- "aggiornato": "2026-12-28T20:20+00:00",
- "giro": 136,
+ "aggiornato": "2026-12-29T12:08+00:00",
+ "giro": 137,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
+  "Radar TikTok hashtag": [
+   "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
+  ],
   "Radar TikTok profili": [
+   "@mrcomfyshark: 25 video",
    "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
-   "Tetto del mese raggiunto (1524 risultati)"
+   "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
   ],
   "Trend Google": [
    "10 ricerche di tendenza in IT"
@@ -18,75 +21,46 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 526,
-   "ieri": 396,
-   "crescita": 33,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 526,
-   "ieri": 396,
-   "crescita": 33,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 526,
-   "ieri": 396,
-   "crescita": 33,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 526,
-   "ieri": 396,
-   "crescita": 33,
-   "tipo": "nicchia"
-  }
- ],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "don matteo",
+   "keyword": "markus krösche",
    "traffico": null
   },
   {
-   "keyword": "guantanamo",
+   "keyword": "revisione",
    "traffico": null
   },
   {
-   "keyword": "ester exposito",
+   "keyword": "julián herranz casado",
    "traffico": null
   },
   {
-   "keyword": "gil vicente - arouca",
+   "keyword": "temperatura",
    "traffico": null
   },
   {
-   "keyword": "padre pio",
+   "keyword": "ascolti tv",
    "traffico": null
   },
   {
-   "keyword": "lotto",
+   "keyword": "vitinha genoa",
    "traffico": null
   },
   {
-   "keyword": "beirut",
+   "keyword": "pagamento",
    "traffico": null
   },
   {
-   "keyword": "giovanni tamburi",
+   "keyword": "lloyd kelly",
    "traffico": null
   },
   {
-   "keyword": "liverani",
+   "keyword": "francesco camarda",
    "traffico": null
   },
   {
-   "keyword": "animale",
+   "keyword": "julián quiñones",
    "traffico": null
   }
  ],

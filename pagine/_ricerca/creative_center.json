@@ -1,15 +1,10 @@
 {
- "aggiornato": "2026-12-28T07:12+00:00",
+ "aggiornato": "2026-12-29T12:08+00:00",
  "region": "IT",
  "hashtag": [],
  "ok": true,
  "debug": {
-  "urls_viste": [
-   {
-    "url": "https://ads.tiktok.com/creative_radar_api/v1/user/info",
-    "status": 403
-   }
-  ],
+  "urls_viste": [],
   "match_api": 0,
   "chiavi_json": []
  }
