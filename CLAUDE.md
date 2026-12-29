@@ -54,3 +54,10 @@ Un carosello in coda è una cartella di .jpg al posto del .mp4. Si aggiunge con:
 
 Da 2 a 10 foto, in ordine di nome. Esce al turno in cui è il primo della coda, su Instagram e sulla Pagina Facebook collegata.
 Le storie non sono gestite.
+
+## Punteggio dei reel: pari età e commenti d'acquisto (dal 29/12/2026)
+- `confronto.py`: ogni reel si confronta con quelli dello stesso prodotto a 24h, 72h e 7 giorni. Verdetti in `pagine/_statistiche/VERDETTI.md`
+  (TIENI / CAMBIA UNA COSA / STOP), storico in `storico.json`. Quando si rifà un reel "CAMBIA", toccare SOLO la cosa indicata.
+- "Vogliono comprare" = persone diverse che scrivono la parola chiave o chiedono prezzo/link/dove si compra.
+- Validazione: RILANCIA = numeri da kill ma almeno 10 persone l'hanno chiesto (anche settimane fa) → nuovo angolo, non kill.
+- Competitor dello scout in `scout.yaml`: ogni pagina attiva deve averne almeno uno leggibile.

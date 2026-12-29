@@ -82,7 +82,7 @@ def store(nome, adesso, validazione, scout):
                for e in lst[-1:] if str(e.get("quando", ""))[:16] >= (adesso - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M")]
     eventi.sort(key=lambda e: e["t"], reverse=True)
     stato = "rosso" if errore_recente or copertura < 1 else "giallo" if allarmi else "verde"
-    ETI = {"scala": "Scala", "store": "Apri store", "kill": "Kill", "continua_esteso": "Continua fino a 25",
+    ETI = {"scala": "Scala", "store": "Apri store", "kill": "Kill", "rilancia": "Rilancia con un nuovo angolo", "continua_esteso": "Continua fino a 25",
            "continua": "In test", "dati_mancanti": "Senza numeri"}
     return {
         "id": nome, "tipo": "store", "nome": pag.get("nome", nome), "sottotitolo": (pag.get("risposte") or {}).get("sito") or "senza sito",
@@ -100,7 +100,7 @@ def store(nome, adesso, validazione, scout):
              "link": [{"t": f"Ultimo reel · {k[5:]}", "u": v.get("link")} for k, v in ok[-1:] if v.get("link")]},
             {"nome": "Validazione", "tipo": "operaio", "stato": "giallo" if any(p["verdetto"] == "kill" for p in prodotti) else "verde",
              "righe": [f"{p['prodotto'].title()}: {ETI.get(p['verdetto'], p['verdetto'])} · {p['reel']} reel, {p['outlier']} outlier, "
-                       f"{p['cta']} commenti-parola" for p in prodotti] or ["Ancora nessuna valutazione"]},
+                       f"{p.get('domanda_totale', p['cta'])} vogliono comprare" for p in prodotti] or ["Ancora nessuna valutazione"]},
             {"nome": "Competitor", "tipo": "operaio", "stato": "giallo" if sc.get("errori") else "verde",
              "righe": [f"@{r['profilo']} ×{r['x']}" for r in sc.get("trovati", [])[:4]]
                       or ([f"{len(sc.get('errori', []))} profili non leggibili ({_errore_meta(sc['errori'][0])})"] if sc.get("errori")
@@ -170,12 +170,12 @@ def costruisci():
                      "Scout virale": [{"t": f"@{r['profilo']} ×{r['x']}", "u": r["link"]} for _, r in sc_top[:5]]})
     # Validazione
     conta = {k: sum(p["verdetto"] == k for p in validazione) for k in ("kill", "store", "scala", "continua", "continua_esteso", "dati_mancanti")}
-    ETI = {"scala": "🚀", "store": "🛒", "kill": "🪦", "continua_esteso": "⭐", "continua": "🧪", "dati_mancanti": "⚠️"}
+    ETI = {"scala": "🚀", "store": "🛒", "kill": "🪦", "rilancia": "🔁", "continua_esteso": "⭐", "continua": "🧪", "dati_mancanti": "⚠️"}
     validaz = fisso("validazione", "giallo" if conta["kill"] or conta["dati_mancanti"] else "verde",
                     [f"{conta['dati_mancanti']} prodotti senza numeri da Meta (token o permessi)"] if conta["dati_mancanti"] else [],
                     [{"l": "Prodotti", "v": len(validazione)}, {"l": "Kill", "v": conta["kill"]}, {"l": "Store", "v": conta["store"]},
                      {"l": "Scala", "v": conta["scala"]}],
-                    {"Agente validazione": [f"{ETI[p['verdetto']]} {p['nome_pagina']} · {p['prodotto'].title()} · {p['reel']} reel" for p in validazione[:12]]
+                    {"Agente validazione": [f"{ETI.get(p['verdetto'], '•')} {p['nome_pagina']} · {p['prodotto'].title()} · {p['reel']} reel" for p in validazione[:12]]
                                            or ["Primo giro domani mattina"],
                      "Statistiche": [f"Aggiornate {str(val.get('aggiornato', 'mai'))[:16].replace('T', ' ')}",
                                      "Views non disponibili: si misura sui like" if any(p.get("metrica") == "like" for p in validazione) else "Misura sulle views"]})

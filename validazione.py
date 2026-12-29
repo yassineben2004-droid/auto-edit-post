@@ -6,6 +6,7 @@ Regole del metodo Mani + TTPAnt (skill metodo-dropshipping-organico):
     (views ≥ 10.000; finché Meta non dà le views — permesso insights — si usano i like: ≥ 100)
   - KILL    = 15 reel senza outlier, oppure 25 reel con meno di 2 outlier (mai se ha già ≥ 10 commenti con la parola: c'è domanda,
               e mai prima di 4 giorni dal primo reel: i reel hanno bisogno di tempo per prendere views)
+  - RILANCIA = numeri da kill ma ≥ 10 persone hanno chiesto il prodotto (anche mesi fa): nuovo angolo/format, non si uccide
   - STORE   = domanda vera: ≥ 20 commenti con la parola chiave, oppure un reel ≥ 80.000 views — se la pagina non ha ancora il sito
   - SCALA   = pagina con sito e ≥ 50 commenti-parola in 7 giorni, oppure ≥ 3 outlier, oppure ≥ 300.000 views in 7 giorni
               → 3-6 account sullo stesso prodotto (struttura vincente, nuovo angolo, variante, paese)
@@ -43,14 +44,22 @@ def _prefisso(reel):
     return m[0] if m else reel[:3].lower()
 
 
-def valuta_prodotto(righe, ha_sito, adesso, S=SOGLIE):
+def domanda_storica(stato, parola):
+    """Tutti i commenti con la parola chiave a cui il bot ha già risposto, da sempre (non solo gli ultimi 14 giorni).
+    Senza questo, Lanella/PECORA a fine dicembre risultava "zero domanda" pur avendo avuto 20 richieste a inizio mese."""
+    return sum(1 for x in (stato.get("risposte") or {}).values()
+               if x.get("esito") == "inviato" and str(x.get("parola", "")).upper() == parola.upper())
+
+
+def valuta_prodotto(righe, ha_sito, adesso, S=SOGLIE, storica=0):
     """righe = reel di UN prodotto (dal CSV delle statistiche). Ritorna metriche + verdetto."""
     tutte = len(righe)
     # reel senza numeri (errore di lettura, permesso mancante) NON contano come zero: si scartano
     righe = [r for r in righe if _num(r.get("views")) is not None or _num(r.get("like")) is not None]
     if not righe or len(righe) < 0.6 * tutte:
         return {"reel": tutte, "metrica": "—", "mediana": 0, "outlier": 0, "migliori": [], "cta": 0, "cta_7g": 0,
-                "views_7g": 0, "views_max": 0, "prefissi": [], "verdetto": "dati_mancanti", "mancano_al_kill": 0}
+                "views_7g": 0, "views_max": 0, "prefissi": [], "verdetto": "dati_mancanti", "mancano_al_kill": 0,
+                "acquisto": 0, "domanda_totale": storica}
     views = [_num(r.get("views")) for r in righe]
     usa_views = sum(v is not None and v > 0 for v in views) >= max(3, len(righe) // 2)
     met = [(_num(r.get("views")) if usa_views else _num(r.get("like"))) or 0 for r in righe]
@@ -58,6 +67,8 @@ def valuta_prodotto(righe, ha_sito, adesso, S=SOGLIE):
     med = median(met) if met else 0
     outlier = [r for r, v in zip(righe, met) if v >= max(minimo, S["outlier_x"] * max(med, 1))]
     cta = sum(int(_num(r.get("commenti_cta")) or 0) for r in righe)
+    acquisto = sum(int(_num(r.get("commenti_acquisto")) or _num(r.get("commenti_cta")) or 0) for r in righe)
+    domanda = max(acquisto, cta, storica)      # chi vuole comprare: parola chiave o "quanto costa?", anche nel passato
     sett = adesso - timedelta(days=7)
 
     def recente(r):
@@ -77,10 +88,11 @@ def valuta_prodotto(righe, ha_sito, adesso, S=SOGLIE):
     giorni_test = (adesso - min(map(quando, righe))).days
     if ha_sito and (cta7 >= S["scala_cta_7g"] or len(outlier) >= S["scala_outlier"] or v7 >= S["scala_views_7g"]):
         verdetto = "scala"
-    elif not ha_sito and (cta >= S["store_cta"] or vmax >= S["store_views"]):
+    elif not ha_sito and (domanda >= S["store_cta"] or vmax >= S["store_views"]):
         verdetto = "store"
-    elif giorni_test >= S["kill_giorni_min"] and cta < S["kill_salvo_cta"] and ((n >= S["kill_reel"] and not outlier) or (n >= S["kill_reel_esteso"] and len(outlier) < 2)):
-        verdetto = "kill"
+    elif giorni_test >= S["kill_giorni_min"] and ((n >= S["kill_reel"] and not outlier) or (n >= S["kill_reel_esteso"] and len(outlier) < 2)):
+        # domanda vera avuta ma reel fermi: è il contenuto che si è stancato, non il prodotto
+        verdetto = "kill" if domanda < S["kill_salvo_cta"] else "rilancia"
     elif outlier and n < S["kill_reel_esteso"]:
         verdetto = "continua_esteso"      # c'è un outlier: si arriva a 25 video
     else:
@@ -88,7 +100,7 @@ def valuta_prodotto(righe, ha_sito, adesso, S=SOGLIE):
     return {"reel": n, "metrica": "views" if usa_views else "like", "mediana": round(med), "outlier": len(outlier),
             "migliori": sorted(({"reel": r["reel"], "link": r.get("link", ""), "valore": round(v)} for r, v in zip(righe, met)),
                                key=lambda x: -x["valore"])[:3],
-            "cta": cta, "cta_7g": cta7, "views_7g": round(v7), "views_max": round(vmax),
+            "cta": cta, "cta_7g": cta7, "acquisto": acquisto, "domanda_totale": domanda, "views_7g": round(v7), "views_max": round(vmax),
             "prefissi": sorted({_prefisso(r["reel"]) for r in righe}), "verdetto": verdetto, "giorni_test": giorni_test,
             "mancano_al_kill": max(0, (S["kill_reel_esteso"] if outlier else S["kill_reel"]) - n)}
 
@@ -148,19 +160,20 @@ def validazione(P, invia=True, aggiorna_statistiche=True, adesso=None):
             if r.get("piattaforma") == "FB":
                 continue                     # su FB le metriche non sono confrontabili: valuto Instagram
             gruppi[_parola(r.get("caption")) or _prefisso(r["reel"]).upper()].append(r)
+        stato = P.leggi_stato(nome)
         for prodotto, rr in gruppi.items():
-            v = valuta_prodotto(rr, bool(sito), adesso)
+            v = valuta_prodotto(rr, bool(sito), adesso, storica=domanda_storica(stato, prodotto))
             risultati.append({"pagina": nome, "nome_pagina": pag.get("nome", nome), "prodotto": prodotto, "sito": sito, **v})
-    ordine = {"scala": 0, "store": 1, "kill": 2, "continua_esteso": 3, "continua": 4, "dati_mancanti": 5}
+    ordine = {"scala": 0, "store": 1, "rilancia": 1.5, "kill": 2, "continua_esteso": 3, "continua": 4, "dati_mancanti": 5}
     risultati.sort(key=lambda r: (ordine[r["verdetto"]], r["pagina"]))
-    ETI = {"scala": "🚀 SCALA", "store": "🛒 APRI STORE", "kill": "🪦 KILL", "continua_esteso": "⭐ continua fino a 25", "continua": "🧪 continua",
+    ETI = {"scala": "🚀 SCALA", "store": "🛒 APRI STORE", "kill": "🪦 KILL", "rilancia": "🔁 RILANCIA (domanda c'è, cambia angolo)", "continua_esteso": "⭐ continua fino a 25", "continua": "🧪 continua",
            "dati_mancanti": "⚠️ Meta non dà i numeri"}
     md = [f"# Validazione — {adesso:%d/%m/%Y %H:%M}",
           "Regole Mani + TTPAnt: kill a 15 reel senza outlier (25 se c'è un outlier), store a 20 commenti-parola o 80k views, "
           "scala con sito e 50 commenti-parola/7gg, 3 outlier o 300k views/7gg. Outlier = 3× la mediana del prodotto.", "",
-          "| pagina | prodotto | reel | metrica | mediana | outlier | commenti parola (7gg) | verdetto |", "|---|---|---|---|---|---|---|---|"]
+          "| pagina | prodotto | reel | metrica | mediana | outlier | commenti parola (7gg) | vogliono comprare (da sempre) | verdetto |", "|---|---|---|---|---|---|---|---|---|"]
     md += [f"| {r['nome_pagina']} | {r['prodotto']} | {r['reel']} | {r['metrica']} | {r['mediana']} | {r['outlier']} | "
-           f"{r['cta']} ({r['cta_7g']}) | {ETI[r['verdetto']]} |" for r in risultati]
+           f"{r['cta']} ({r['cta_7g']}) | {r['domanda_totale']} | {ETI[r['verdetto']]} |" for r in risultati]
     if any(r["metrica"] == "like" for r in risultati):
         md += ["", "Nota: Meta non restituisce le views dei reel (manca il permesso insights), quindi l'outlier si misura sui like."]
     (cartella / "REPORT.md").write_text("\n".join(md) + "\n", encoding="utf-8")
@@ -180,7 +193,7 @@ def validazione(P, invia=True, aggiorna_statistiche=True, adesso=None):
             U.prodotto(id=pid, nome=f"{r['prodotto'].title()} ({r['nome_pagina']})", brand=r["nome_pagina"], stato=stato,
                        agente="validazione", evento=f"validazione: {r['verdetto']}",
                        scheda={"reel_pubblicati": r["reel"], "outlier": r["outlier"], f"mediana_{r['metrica']}": r["mediana"],
-                               "commenti_parola": r["cta"], "verdetto_validazione": ETI[r["verdetto"]],
+                               "commenti_parola": r["cta"], "vogliono_comprare": r["domanda_totale"], "verdetto_validazione": ETI[r["verdetto"]],
                                "migliori_reel": "\n".join(f"{m['valore']} {r['metrica']} · {m['link']}" for m in r["migliori"])})
             if r["verdetto"] not in ("kill", "store", "scala"):
                 continue

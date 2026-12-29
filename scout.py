@@ -54,6 +54,18 @@ def classifica_profilo(utente, follower, posts, adesso, giorni=7, soglia=1.5):
     return out
 
 
+def errore_chiaro(e):
+    """L'errore di Meta tradotto in cosa fare."""
+    t = str(e)
+    if "2207013" in t or "Invalid user id" in t:
+        return "nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non lo fa leggere (correggi in scout.yaml o usa tiktok:nome)"
+    if '"code": 10' in t or '"code": 200' in t:
+        return "al token manca un permesso"
+    if '"code": 190' in t:
+        return "token scaduto"
+    return t[:150]
+
+
 def tiktok_di(utente):
     """Ultimi video di un profilo TikTok pubblico con yt-dlp (gratis, senza token)."""
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--playlist-end", "25", "-J",
@@ -87,8 +99,37 @@ def scout(P, adesso=None):
     locale = adesso.astimezone(ZoneInfo(g["fuso_orario"]))
     dati = {"aggiornato": locale.strftime("%Y-%m-%d %H:%M"), "pagine": {}}
     md = [f"# Scout virale — {locale:%d/%m/%Y %H:%M}",
-          "Post video degli ultimi 7 giorni che rendono molto più del solito per quel profilo "
+          "Post video recenti (7 giorni, o 30/90 se la settimana è fiacca) che rendono molto più del solito per quel profilo "
           "(x = quante volte la mediana: like + 3 × commenti su Instagram, views su TikTok). Per farne varianti: dì a Claude «approva N»."]
+    letti = {}      # stesso competitor su più pagine: si legge una volta sola
+
+    def leggi(u):
+        """(funzione classifica, dati) di un profilo; lancia l'errore più utile se nessuno riesce a leggerlo."""
+        if u in letti:
+            if isinstance(letti[u], Exception):
+                raise letti[u]
+            return letti[u]
+        try:
+            if u.startswith("tiktok:"):
+                vv = tiktok_di(u[7:])
+                r = lambda g, s: classifica_tiktok(u[7:], vv, adesso, g, s)
+            else:
+                ultimo = RuntimeError("nessun token Meta disponibile")
+                for meta, mio in lettori[:2]:
+                    try:
+                        foll, posts = media_di(meta, mio, u)
+                        break
+                    except Exception as e:  # noqa: BLE001
+                        ultimo = e
+                else:
+                    raise ultimo
+                r = lambda g, s: classifica_profilo(u, foll, posts, adesso, g, s)
+        except Exception as e:  # noqa: BLE001
+            letti[u] = e
+            raise
+        letti[u] = r
+        return r
+
     # profilo da cui interrogare Meta: basta un account Instagram valido con il suo token
     lettori = []
     for nome in P.elenco_pagine():
@@ -96,38 +137,32 @@ def scout(P, adesso=None):
         tok = P.token_per(pag)
         if tok and str(pag.get("ig_user_id", "")).isdigit():
             lettori.append((Meta(tok, g["api_version"]), str(pag["ig_user_id"])))
-    err = "nessun token Meta disponibile"
     n = 0
     for nome, utenti in (cfg.get("pagine") or {}).items():
-        trovati, errori = [], []
+        trovati, errori, lettori_ok, finestra = [], [], [], 7
         for u in utenti or []:
-            if u.startswith("tiktok:"):
-                try:
-                    trovati += classifica_tiktok(u[7:], tiktok_di(u[7:]), adesso)
-                except Exception as e:  # noqa: BLE001
-                    errori.append(f"{u}: {str(e)[:150]}")
-                continue
-            for meta, mio in lettori[:2]:
-                try:
-                    foll, posts = media_di(meta, mio, u)
-                    trovati += classifica_profilo(u, foll, posts, adesso)
-                    break
-                except Exception as e:  # noqa: BLE001
-                    err = str(e)[:150]
-            else:
-                errori.append(f"@{u}: {err}")
+            try:
+                lettori_ok.append(leggi(u))
+            except Exception as e:  # noqa: BLE001
+                errori.append(f"{u if u.startswith('tiktok:') else '@' + u}: {errore_chiaro(e)}")
+        # settimana fiacca? si allarga la finestra invece di consegnare un report vuoto
+        for finestra, soglia in ((7, 1.5), (30, 2.0), (90, 3.0)):
+            trovati = [r for f in lettori_ok for r in f(finestra, soglia)]
+            if trovati:
+                break
         trovati = sorted(trovati, key=lambda r: r["x"], reverse=True)[:6]
         for r in trovati:
             n += 1
             r["n"] = n
-        dati["pagine"][nome] = {"trovati": trovati, "errori": errori, "profili": len(utenti or [])}
-        md.append(f"\n## {nome}")
+        dati["pagine"][nome] = {"trovati": trovati, "errori": errori, "profili": len(utenti or []), "giorni": finestra}
+        md.append(f"\n## {nome} — {len(utenti or []) - len(errori)} profili letti su {len(utenti or [])}"
+                  + (f" (ultimi {finestra} giorni: questa settimana niente di forte)" if trovati and finestra > 7 else ""))
         if trovati:
             md += ["| N | profilo | x | like | commenti | data | caption | link |", "|---|---|---|---|---|---|---|---|"]
             md += [f"| {r['n']} | @{r['profilo']} | {r['x']} | {r['like']} | {r['commenti']} | {r['data']} | "
                    f"{r['caption'][:90]} | {r['link']} |" for r in trovati]
         else:
-            md.append("Niente sopra la media questa settimana.")
+            md.append("Niente sopra la media negli ultimi 90 giorni." if lettori_ok else "Nessun competitor leggibile.")
         if errori:
             md += ["", "Profili non letti:"] + [f"- {e}" for e in errori]
     out = P.PAGINE / "_scout"

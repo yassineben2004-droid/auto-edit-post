@@ -1,19 +1,21 @@
 """Statistiche dei reel pubblicati dal bot: views, like, commenti, condivisioni, salvataggi e commenti con la parola chiave.
 uso: python piattaforma.py statistiche [pagina ...] [--giorni N]
 Scrive pagine/_statistiche/<pagina>.csv e pagine/_statistiche/RIEPILOGO.md"""
-import csv, re
+import csv, json, re
 from datetime import datetime, timedelta
 from statistics import median
+from zoneinfo import ZoneInfo
 
+import confronto as CF
 import lib_meta
 from lib_meta import ErroreAPI, Meta
 
 NOTE = []
 CAMPI = ["pubblicato", "turno", "piattaforma", "reel", "media_id", "link", "views", "reach", "like", "commenti",
-         "condivisioni", "salvati", "commenti_cta", "audio", "caption"]
+         "condivisioni", "salvati", "commenti_cta", "audio", "caption", "commenti_acquisto", "ritenzione"]
 
 
-def _ig(m, mid, parola):
+def _ig(m, mid, parola, nostro="", durata=0):
     d, err = {}, []
     for metriche in ("views,reach,likes,comments,shares,saved", "plays,reach,likes,comments,shares,saved",
                      "reach,likes,comments,shares,saved"):
@@ -32,16 +34,26 @@ def _ig(m, mid, parola):
             d = {"likes": r.get("like_count"), "comments": r.get("comments_count")}
         except ErroreAPI as e:
             d = {"errore": str(e)[:120]}
-    cta = ""
-    if parola:
+    cta = acq = rit = ""
+    if d.get("comments") != 0:      # zero commenti: inutile chiederli
         try:
-            testi = [c.get("text", "") for c in m.get(f"{mid}/comments", fields="text", limit=100).get("data", [])]
-            cta = sum(1 for t in testi if parola.lower() in t.lower())
+            cc = [(c.get("username", ""), c.get("text", "")) for c in m.get(f"{mid}/comments", fields="text,username", limit=100).get("data", [])]
+            cta = sum(1 for _, t in cc if parola and parola.lower() in t.lower())
+            acq = CF.interessati(cc, parola, (nostro,))
+        except ErroreAPI:
+            pass
+    else:
+        cta = acq = 0
+    if durata and "errore" not in d:   # quanta parte del reel guardano in media (tempo medio / durata)
+        try:
+            w = m.get(f"{mid}/insights", metric="ig_reels_avg_watch_time").get("data", [])
+            ms = _n((w[0].get("values") or [{}])[0].get("value")) if w else 0
+            rit = round(ms / 1000 / durata, 3) if ms else ""
         except ErroreAPI:
             pass
     return {"views": d.get("views", d.get("plays", "")), "reach": d.get("reach", ""), "like": d.get("likes", ""),
             "commenti": d.get("comments", ""), "condivisioni": d.get("shares", ""), "salvati": d.get("saved", ""),
-            "commenti_cta": cta}
+            "commenti_cta": cta, "commenti_acquisto": acq, "ritenzione": rit}
 
 
 def _fb(m, page_id, vid, parola):
@@ -55,14 +67,15 @@ def _fb(m, page_id, vid, parola):
             d[x["name"]] = v
     except ErroreAPI as e:
         d["errore"] = str(e)[:120]; NOTE.append("FB video_insights: " + str(e)[:200])
-    like = com = cta = ""
+    like = com = cta = acq = ""
     try:
-        r = mp.get(vid, fields="likes.summary(true).limit(0),comments.summary(true).limit(100){message}")
+        r = mp.get(vid, fields="likes.summary(true).limit(0),comments.summary(true).limit(100){message,from}")
         like = (r.get("likes") or {}).get("summary", {}).get("total_count", "")
         cc = r.get("comments") or {}
         com = cc.get("summary", {}).get("total_count", "")
         if parola:
             cta = sum(1 for c in cc.get("data", []) if parola.lower() in (c.get("message") or "").lower())
+        acq = CF.interessati([((c.get("from") or {}).get("id", ""), c.get("message")) for c in cc.get("data", [])], parola, (str(page_id),))
     except ErroreAPI:
         pass
     reaz = d.get("post_video_likes_by_reaction_type")
@@ -72,7 +85,7 @@ def _fb(m, page_id, vid, parola):
     return {"views": d.get("blue_reels_play_count", d.get("fb_reels_total_plays", "")),
             "reach": d.get("post_impressions_unique", ""), "like": like, "commenti": com,
             "condivisioni": soc.get("SHARE", soc.get("share", "")) if isinstance(soc, dict) else "",
-            "salvati": "", "commenti_cta": cta}
+            "salvati": "", "commenti_cta": cta, "commenti_acquisto": acq, "ritenzione": ""}
 
 
 def _parola(testo):
@@ -128,6 +141,10 @@ def statistiche(P, pagine=None, giorni=7):
     out_dir.mkdir(exist_ok=True)
     riepilogo = [f"# Statistiche reel — {datetime.now().strftime('%d/%m/%Y %H:%M')} (ultimi {giorni} giorni)\n"]
     classifiche = []
+    ora_it = datetime.now(ZoneInfo(g["fuso_orario"])).replace(tzinfo=None)   # i turni sono in ora italiana
+    fs = out_dir / "storico.json"
+    storico = json.loads(fs.read_text(encoding="utf-8")) if fs.exists() else {}
+    nomi = {}
     for nome in (pagine or P.elenco_pagine()):
         pag = P.cfg_pagina(nome)
         st = P.leggi_stato(nome)
@@ -136,6 +153,12 @@ def statistiche(P, pagine=None, giorni=7):
         cta_txt = str(pag.get("caption_cta") or "")
         generica = _parola(cta_txt)
         limite = datetime.now() - timedelta(days=giorni)
+        nostro = ""
+        if str(pag.get("ig_user_id", "")).isdigit():
+            try:
+                nostro = m.get(str(pag["ig_user_id"]), fields="username").get("username", "")
+            except Exception:  # noqa: BLE001
+                pass
         righe = []
         for k, t in sorted(st.get("turni", {}).items()):
             if not isinstance(t, dict) or t.get("esito") != "pubblicato" or not t.get("media_id"):
@@ -150,7 +173,7 @@ def statistiche(P, pagine=None, giorni=7):
             fb = t.get("piattaforma") == "facebook"
             parola = _parola(r.get("caption")) or generica  # ogni prodotto ha la sua parola chiave
             try:
-                met = _fb(m, pag["fb_page_id"], t["media_id"], parola) if fb else _ig(m, t["media_id"], parola)
+                met = _fb(m, pag["fb_page_id"], t["media_id"], parola) if fb else _ig(m, t["media_id"], parola, nostro, _n(r.get("durata")))
             except Exception as e:  # noqa: BLE001
                 met = {"views": f"errore: {str(e)[:80]}"}
             righe.append({"pubblicato": k, "turno": k[-5:], "piattaforma": "FB" if fb else "IG", "reel": reel,
@@ -169,10 +192,17 @@ def statistiche(P, pagine=None, giorni=7):
                              f"{x.get('commenti','')} | {x.get('commenti_cta','')} | {x.get('condivisioni','')} | {str(x.get('audio',''))[:24]} |")
         print(f"✓ {nome}: {len(righe)} reel")
         classifiche.extend(classifica(pag.get("nome", nome), righe))
+        CF.registra(storico, nome, righe, ora_it, lambda r: _parola(r.get("caption")) or "-")
     if classifiche:
         (out_dir / "CLASSIFICA.md").write_text(
             f"# Classifica — {datetime.now().strftime('%d/%m/%Y %H:%M')}\n" + "\n".join(classifiche) + "\n",
             encoding="utf-8")
+    try:
+        for n in P.elenco_pagine():
+            nomi[n] = P.cfg_pagina(n).get("nome", n)
+        CF.scrivi(out_dir, storico, nomi, ora_it)
+    except Exception as e:  # noqa: BLE001 — i verdetti non devono mai fermare statistiche e validazione
+        print(f"verdetti a pari età non riusciti: {str(e)[:200]}")
     if NOTE:
         riepilogo.append("\n## Errori Meta (primi)\n" + "\n".join(f"- {x}" for x in list(dict.fromkeys(NOTE))[:6]))
     (out_dir / "RIEPILOGO.md").write_text("\n".join(riepilogo) + "\n", encoding="utf-8")

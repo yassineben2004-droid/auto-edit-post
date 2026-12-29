@@ -1,9 +1,13 @@
 # Competitor da controllare ogni mattina, per pagina (username Instagram senza @, profili Business/Creator pubblici).
 # Aggiungi o togli righe quando vuoi: i profili che Meta non riesce a leggere compaiono in fondo al report.
 # "tiktok:nome" = profilo TikTok (letto con yt-dlp, senza permessi Meta)
+# Se un nome non esiste o non è Business/Creator il report lo dice: correggilo qui.
 pagine:
-  pijamamania: ["tiktok:mycozysharkblanket", "tiktok:sharkblankieshop", "tiktok:mrcomfyshark", "tiktok:sheldonandgeorgie", rosyblink_, mycozysharkblanket, sharkblankieshop, mrcomfyshark, cozyco]
-  donidinatale: [merrylux.shop, hohoveil, printlovely, eternafee]
-  ciabattepazze: [alldaylegs.co, yourelief, snugtoes, plushwalk]
-  lucedifede: [holyveil]
-  popdisegno: [puffdraw, flipora]
+  lanella: [puntocalma.tienda, lanella.it]
+  ricciolina: [airchioma]
+  comodea: [my.rolli]
+  ciabattepazze: [alldaylegs.co, yourelief, snugtoes, whatthefeetshop]
+  popdisegno: [puffdraw, "tiktok:puffdraw", dolcenda]
+  lucedifede: [holyveil, theholyglow]
+  mestolina: [salvaforno_italia, devocio.cocina]     # store nuovo: la pagina non è ancora nel bot, ma le idee servono già
+  pijamamania: ["tiktok:mycozysharkblanket", "tiktok:sharkblankieshop", "tiktok:mrcomfyshark", "tiktok:sheldonandgeorgie", mycozysharkblanket, cozyco]
