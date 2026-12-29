@@ -1530,6 +1530,17 @@
       "audio_id": null,
       "audio_file": "tr_housewife.m4a",
       "ora": "2026-12-29T15:02+01:00"
+    },
+    "2026-12-29 16:00": {
+      "esito": "pubblicato",
+      "id": "lanella-00141",
+      "file": "lanella-00141.mp4",
+      "media_id": "17960313864312710",
+      "link": "https://www.instagram.com/reel/DhiXQp9Pnc7/",
+      "audio": "inserito: DgQggw2scrh_lfr03.m4a",
+      "audio_id": null,
+      "audio_file": "DgQggw2scrh_lfr03.m4a",
+      "ora": "2026-12-29T16:08+01:00"
     }
   },
   "usati": [
@@ -1655,7 +1666,8 @@
     "lanella-00139",
     "lanella-00120",
     "lanella-00140",
-    "lanella-00121"
+    "lanella-00121",
+    "lanella-00141"
   ],
   "scartati": {},
   "errori": {},
