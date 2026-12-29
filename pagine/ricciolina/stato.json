@@ -689,6 +689,18 @@
       "ora": "2026-12-29T18:19+01:00",
       "fb_link": "https://www.facebook.com/reel/29905201932444963",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-29 20:30": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00050",
+      "file": "ricciolina-00050.mp4",
+      "media_id": "17919354843595321",
+      "link": "https://www.instagram.com/reel/Dhi2ervsYDk/",
+      "audio": "inserito: Dfn9wfYR-6A.m4a",
+      "audio_id": null,
+      "audio_file": "Dfn9wfYR-6A.m4a",
+      "ora": "2026-12-29T20:41+01:00",
+      "fb_errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '2117601108916080' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
     }
   },
   "usati": [
@@ -737,7 +749,8 @@
     "ricciolina-00045",
     "ricciolina-00063",
     "ricciolina-00048",
-    "ricciolina-00062"
+    "ricciolina-00062",
+    "ricciolina-00050"
   ],
   "scartati": {
     "ricciolina-00023": "HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuthException\", \"error_subcode\": 2207027, \"is_transient\": false, \"error_user_msg\": \"Il contenuto multimediale non è pronto per la pubblicazione, attendi un momento\", \"error_user_title\": \"Impossibile pubblicare\", \"fbtrace_id\":",

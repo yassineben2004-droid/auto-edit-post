@@ -18,14 +18,28 @@
       "ora": "2026-12-29T13:02+01:00",
       "fb_link": "https://www.facebook.com/reel/1170572975715387",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-29 20:30": {
+      "esito": "pubblicato",
+      "id": "comodea-00002",
+      "file": "comodea-00002.mp4",
+      "media_id": "17917162650668275",
+      "link": "https://www.instagram.com/reel/Dhi2NUDs8Qo/",
+      "audio": "inserito: comodea_cmd02_ogni_sabato.m4a",
+      "audio_id": null,
+      "audio_file": "comodea_cmd02_ogni_sabato.m4a",
+      "ora": "2026-12-29T20:39+01:00",
+      "fb_link": "https://www.facebook.com/reel/1180129138142171",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
-    "comodea-00001"
+    "comodea-00001",
+    "comodea-00002"
   ],
   "scartati": {},
   "errori": {},
   "audio_usati": [],
   "risposte": {},
-  "luoghi_n": 1
+  "luoghi_n": 2
 }
