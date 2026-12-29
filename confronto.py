@@ -142,7 +142,7 @@ def giudica(storico_pagina, adesso):
             elif eta < 72 or not base or base < 72:
                 verdetto = "presto"
                 perche = "meno di 72 ore" if eta < 72 else "pochi reel per confrontarlo"
-            elif acq == 1 or (volte >= 1.5 and v[base] >= MIN_VIEWS) or (r and med_rit and r >= 1.25 * med_rit):
+            elif acq == 1 or (volte >= 1.5 and v[base] >= MIN_VIEWS) or (volte >= 1 and r and med_rit and r >= 1.25 * med_rit):
                 verdetto = "cambia"
                 if volte >= 1.5 and r and med_rit and r < 0.8 * med_rit:
                     cambia = "corpo: hook ok, ma se ne vanno presto (accorcia, mostra prima il prodotto)"
