@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 29/12/2026 22:24
+Aggiornato: 30/12/2026 00:08
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Aggiornato: 29/12/2026 22:24
 | Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 27 | 2.7 gg | mer 08:15 | 12-29 22:15 ✅ | 16 pubblicati, 54 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 6 | 2.0 gg | mer 09:30 | 12-29 20:30 ✅ | 2 pubblicati, 1 saltati |
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 50 saltati |
-| Insegnia | ✅ attiva · IG | 21:00 | 1 | 4 | 4.0 gg | gio 13:00 | 12-29 21:00 ✅ | 1 pubblicati, 14 saltati |
+| Insegnia | ✅ attiva · IG | - | 0 | 4 | 4.0 gg | gio 13:00 | 12-29 21:00 ✅ | 1 pubblicati, 13 saltati |
 | Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 19 | 2.7 gg | mer 07:45 | 12-29 21:00 ✅ | 40 pubblicati, 9 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | mer 08:15 | 12-29 21:00 ⚠ coda_vuota | 4 pubblicati, 24 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
