@@ -24,7 +24,7 @@ Comandi:
   python piattaforma.py rispondi [pagina...] [--prova]   DM col link a chi commenta la parola chiave (gira anche dentro esegui)
   python piattaforma.py metti-audio <pagina> --rinnova   rifà i video in coda dai reel rimontati (stesso audio)
 """
-import argparse, csv, json, os, random, re, subprocess, sys, time
+import argparse, csv, json, os, random, re, shutil, subprocess, sys, time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -211,6 +211,8 @@ def scegli_luogo(pag, st):
 # ================================================================ esecuzione
 def pubblica_video(meta, pag, nome, r, st, prova, k=None):
     video = PAGINE / nome / "coda" / r["file"]
+    if video.is_dir():
+        return pubblica_carosello(meta, pag, nome, r, prova)
     if su_facebook(pag):
         return pubblica_video_fb(meta, pag, r, video, prova)
     durata = float(r.get("durata") or 0)
@@ -257,6 +259,84 @@ def pubblica_video(meta, pag, nome, r, st, prova, k=None):
             **({"luogo": luogo["nome"]} if luogo else {})}
 
 
+# ---------------------------------------------------------------- caroselli
+# Un carosello in coda è una CARTELLA di .jpg (01.jpg, 02.jpg, ...) al posto del file .mp4.
+def foto_carosello(nome, r):
+    return sorted((PAGINE / nome / "coda" / r["file"]).glob("*.jpg"))
+
+
+def url_pubblico(p):
+    """Per le foto Instagram vuole un indirizzo pubblico: uso il file già salvato su main (il repo è pubblico)."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "yassineben2004-droid/auto-edit-post")
+    return f"https://raw.githubusercontent.com/{repo}/main/{Path(p).resolve().relative_to(BASE.resolve()).as_posix()}"
+
+
+def pubblica_carosello(meta, pag, nome, r, prova):
+    foto = foto_carosello(nome, r)
+    print(f"   {r['id']} | carosello di {len(foto)} foto" + (" | Facebook" if su_facebook(pag) else ""))
+    if not 2 <= len(foto) <= 10:
+        raise ErroreAPI(f"un carosello vuole da 2 a 10 foto .jpg, qui sono {len(foto)}")
+    if prova:
+        return {"esito": "prova", "id": r["id"], "audio": "-"}
+    base = {"esito": "pubblicato", "id": r["id"], "file": r["file"], "tipo": "carosello", "audio": "-",
+            "audio_id": None, "audio_file": ""}
+    if su_facebook(pag):
+        pid = meta.pubblica_foto_fb(pag["fb_page_id"], foto, r.get("caption", ""))
+        return {**base, "media_id": pid, "link": f"https://www.facebook.com/{pid}", "piattaforma": "facebook"}
+    media_id = meta.pubblica_carosello(pag["ig_user_id"], [url_pubblico(p) for p in foto], r.get("caption", ""))
+    link = ""
+    try:
+        link = meta.get(media_id, fields="permalink").get("permalink", "")
+    except ErroreAPI:
+        pass
+    return {**base, "media_id": media_id, "link": link}
+
+
+def _elimina(p):
+    """Toglie dalla coda un file video o la cartella di un carosello."""
+    if p.is_dir():
+        shutil.rmtree(p, ignore_errors=True)
+    else:
+        p.unlink(missing_ok=True)
+
+
+def aggiungi_carosello(nome, cartella, caption_file, dopo=None):
+    """Mette in coda un carosello: foto (.jpg/.png) in ordine di nome e caption da un file di testo.
+    dopo = id della riga dopo cui inserirlo (senza: in fondo; "inizio": per primo)."""
+    pag, coda = cfg_pagina(nome), leggi_coda(nome)
+    foto = sorted((p for p in Path(cartella).iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png")),
+                  key=lambda p: [int(x) if x.isdigit() else x.lower() for x in re.split(r"(\d+)", p.name)])   # 2 prima di 10
+    if not 2 <= len(foto) <= 10:
+        sys.exit(f"un carosello vuole da 2 a 10 foto, qui sono {len(foto)}")
+    ids = [r["id"] for r in coda]
+    if dopo and dopo != "inizio" and dopo not in ids:
+        sys.exit(f"id {dopo} non presente nella coda di {nome}")
+    pid = f"{nome}-{max([int(i.rsplit('-', 1)[-1]) for i in ids] or [0]) + 1:05d}"
+    dst = PAGINE / nome / "coda" / pid
+    dst.mkdir(parents=True, exist_ok=False)
+    for i, p in enumerate(foto, 1):
+        # massimo 1080 px di larghezza; Instagram accetta da 4:5 a 1.91:1, il resto si completa con un bordo bianco
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(p), "-frames:v", "1", "-vf",
+                        "scale='min(1080,iw)':-2,pad='max(iw,ceil(ih*4/5/2)*2)':'max(ih,ceil(iw/1.91/2)*2)':(ow-iw)/2:(oh-ih)/2:white",
+                        "-pix_fmt", "yuvj420p", "-q:v", "2", str(dst / f"{i:02d}.jpg")], check=True)
+    riga = {"id": pid, "file": pid, "durata": "0", "caption": Path(caption_file).read_text(encoding="utf-8").strip(),
+            "ricerca_audio": "", "audio_id": "", "origine": str(cartella), "aggiunto": date.today().isoformat()}
+    pos = 0 if dopo == "inizio" else ids.index(dopo) + 1 if dopo else len(coda)
+    coda.insert(pos, riga)
+    scrivi_coda(nome, coda)
+    print(f"+ {pid}: carosello di {len(foto)} foto in coda di {pag['nome']}, posizione {pos + 1}")
+    pannello(stampa=False)
+
+
+def controlla_carosello(nome, cartella):
+    """Fa scaricare a Instagram le foto di un carosello già salvate su main, SENZA pubblicare nulla."""
+    pag = cfg_pagina(nome)
+    meta = Meta(token_per(pag), cfg_generale()["api_version"])
+    foto = sorted((BASE / cartella).glob("*.jpg"))[:10]
+    meta.prepara_carosello(pag["ig_user_id"], [url_pubblico(p) for p in foto], "prova")
+    print(f"✅ Instagram accetta il carosello di {len(foto)} foto (non pubblicato)")
+
+
 def pubblica_video_fb(meta, pag, r, video, prova):
     """Reel sulla Pagina Facebook. L'audio è quello già inserito nel video (metti-audio):
     da API Facebook non si può agganciare la musica di tendenza."""
@@ -283,6 +363,15 @@ def anche_su_facebook(meta, pag, r, k, ris):
     if orari != "tutti" and k[-5:] not in {str(x) for x in orari}:
         return
     video = PAGINE / pag["_slug"] / "coda" / r["file"]
+    if video.is_dir():
+        try:
+            pid = meta.pubblica_foto_fb(str(fb["fb_page_id"]), foto_carosello(pag["_slug"], r), r.get("caption", ""))
+            ris["fb_link"], ris["fb_stato"] = f"https://www.facebook.com/{pid}", "pubblicato"
+            print(f"   ✅ anche su Facebook: {ris['fb_link']}")
+        except Exception as e:  # noqa: BLE001
+            ris["fb_errore"] = str(e)[:300]
+            print(f"   ⚠ Facebook non riuscito (Instagram ok): {e}")
+        return
     try:
         vid, stato_fb = meta.pubblica_reel_fb(str(fb["fb_page_id"]), str(video), r.get("caption", ""))
         ris["fb_link"] = f"https://www.facebook.com/reel/{vid}"
@@ -396,7 +485,7 @@ def esegui(prova=False, adesso=None):
                 st["usati"].append(r["id"])
                 st["errori"].pop(k, None)
                 if pag.get("elimina_dopo", True):
-                    (PAGINE / nome / "coda" / r["file"]).unlink(missing_ok=True)
+                    _elimina(PAGINE / nome / "coda" / r["file"])
                     togli_montato(r, st)
             except Exception as e:  # noqa: BLE001 — qualsiasi errore va registrato, non deve fermare le altre pagine
                 temp = getattr(e, "temporaneo", False) or e.__class__.__module__.startswith("requests")
@@ -495,7 +584,7 @@ def subito(nome, prova=False):
         st["usati"].append(r["id"])
         print(f"   ✅ pubblicato: {ris['link'] or ris['media_id']}")
         if pag.get("elimina_dopo", True):
-            (PAGINE / nome / "coda" / r["file"]).unlink(missing_ok=True)
+            _elimina(PAGINE / nome / "coda" / r["file"])
             togli_montato(r, st)
         return 0
     except Exception as e:  # noqa: BLE001
@@ -1109,6 +1198,9 @@ def main():
     a.add_argument("--testi", nargs="*", default=[]); a.add_argument("--ricerca-audio", default="")
     a.add_argument("--quanti", type=int); a.add_argument("--seed", type=int)
     a.add_argument("--ricarica", action="store_true", help="dopo l'aggiunta mette subito l'audio (ordine 'Ricarica la coda' dall'Ufficio)")
+    ac = sub.add_parser("aggiungi-carosello"); ac.add_argument("pagina"); ac.add_argument("cartella"); ac.add_argument("caption_file")
+    ac.add_argument("--dopo", help='id della riga dopo cui inserirlo, oppure "inizio" (senza: in fondo)')
+    pc = sub.add_parser("prova-carosello"); pc.add_argument("pagina"); pc.add_argument("cartella")
     sub.add_parser("cron")
     sub.add_parser("prossimo")
     su = sub.add_parser("subito"); su.add_argument("pagina"); su.add_argument("--prova", action="store_true")
@@ -1152,6 +1244,10 @@ def main():
         aggiungi(x.pagina, x.cartelle, x.testi, x.ricerca_audio, x.seed, x.quanti)
         if x.ricarica:
             metti_audio(x.pagina)
+    elif x.cmd == "aggiungi-carosello":
+        aggiungi_carosello(x.pagina, x.cartella, x.caption_file, x.dopo)
+    elif x.cmd == "prova-carosello":
+        controlla_carosello(x.pagina, x.cartella)
     elif x.cmd == "subito":
         sys.exit(subito(x.pagina, x.prova))
     elif x.cmd == "cron":

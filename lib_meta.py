@@ -91,6 +91,31 @@ class Meta:
         return self.post(f"{ig_user_id}/media_publish", creation_id=container_id)["id"]
 
 
+    # --- caroselli di foto
+    def prepara_carosello(self, ig_user_id, urls, caption):
+        """Crea i contenitori delle foto e quello del carosello (niente è visibile finché non si pubblica)."""
+        figli = []
+        for u in urls:
+            cid = self.post(f"{ig_user_id}/media", image_url=u, is_carousel_item="true")["id"]
+            self.aspetta_pronto(cid, max_sec=180, ogni=5)
+            figli.append(cid)
+        cid = self.post(f"{ig_user_id}/media", media_type="CAROUSEL", children=",".join(figli), caption=caption)["id"]
+        self.aspetta_pronto(cid, max_sec=180, ogni=5)
+        return cid
+
+    def pubblica_carosello(self, ig_user_id, urls, caption):
+        return self.pubblica(ig_user_id, self.prepara_carosello(ig_user_id, urls, caption))
+
+    def pubblica_foto_fb(self, page_id, foto, testo):
+        """Post con più foto sulla Pagina Facebook."""
+        ptok, ids = self.token_pagina(page_id), []
+        for p in foto:
+            with open(p, "rb") as fh:
+                ids.append(self._chk(self.s.post(f"{GRAPH}/{self.v}/{page_id}/photos", files={"source": fh},
+                                                 data={"access_token": ptok, "published": "false"}, timeout=120))["id"])
+        dati = {f"attached_media[{i}]": json.dumps({"media_fbid": x}) for i, x in enumerate(ids)}
+        return self._pag("post", f"{page_id}/feed", page_id, message=testo, **dati)["id"]
+
     # --- Facebook Reels (Pagina)
     # Serve il token della PAGINA: lo ricavo dal token dell'utente di sistema (permesso pages_manage_posts).
     def token_pagina(self, page_id):

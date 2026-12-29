@@ -50,3 +50,13 @@ audio:
   volume_video: 1
   vietati: []
   pubblica_senza_audio: true
+
+# RISPOSTA AUTOMATICA AI COMMENTI (risposte.py): risposta pubblica sotto il commento, niente DM.
+risposte:
+  attivo: true
+  sito: "insegnia.it/unghie"
+  parole_extra: [SITO]
+  testi:
+    - "Ciao! 👋 Prova la demo dal telefono: {sito} · Se vuoi un sito così per la tua attività, scrivici in DM."
+    - "Eccola! 👉 Apri {sito} e tocca le unghie. Per averne uno tuo, mandaci un DM con il nome dell'attività."
+    - "Grazie! 😊 La demo è su {sito}. Scrivici in DM che attività hai e ti diciamo cosa possiamo farti."

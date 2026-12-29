@@ -83,9 +83,9 @@ def _recenti(st, limite):
             out.append(("fb", str(t["media_id"])))
         else:
             out.append(("ig", str(t["media_id"])))
-            vid = re.search(r"/reel/(\d+)", str(t.get("fb_link") or ""))
+            vid = re.search(r"/reel/(\d+)|facebook\.com/(\d+_\d+)", str(t.get("fb_link") or ""))
             if vid:
-                out.append(("fb", vid.group(1)))
+                out.append(("fb", vid.group(1) or vid.group(2)))
     return out
 
 

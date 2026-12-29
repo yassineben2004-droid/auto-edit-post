@@ -46,3 +46,11 @@ I reel già montati e in coda non si rifanno.
 - Per rinfrescare la musica di reel già in coda senza rimontarli: `python suoni.py cambia <pagina> --tieni 4`.
 - Brani nuovi (ogni 2 settimane circa): link in `clip_originali/_audio_nuovi/tiktok.txt`, push, il bot li scarica; tenere solo
   quelli senza parlato/rumori, in `audio_comuni/tr_<nome>.m4a`, poi `python tempo.py analizza`; infine cancellare la cartella.
+
+## Caroselli di foto (dal 29/12/2026)
+Un carosello in coda è una cartella di .jpg al posto del .mp4. Si aggiunge con:
+
+    python piattaforma.py aggiungi-carosello <pagina> <cartella foto> <file caption.txt> [--dopo <id> | --dopo inizio]
+
+Da 2 a 10 foto, in ordine di nome. Esce al turno in cui è il primo della coda, su Instagram e sulla Pagina Facebook collegata.
+Le storie non sono gestite.
