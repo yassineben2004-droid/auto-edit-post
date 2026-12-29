@@ -1,14 +1,14 @@
 {
- "aggiornato": "2026-12-29T12:06",
+ "aggiornato": "2026-12-29T19:48",
  "prodotti": [
   {
    "pagina": "lanella",
    "nome_pagina": "Lanella",
    "prodotto": "PECORA",
    "sito": "lanella.art",
-   "reel": 57,
+   "reel": 60,
    "metrica": "views",
-   "mediana": 143,
+   "mediana": 145,
    "outlier": 0,
    "migliori": [
     {
@@ -29,7 +29,9 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 5849,
+   "acquisto": 0,
+   "domanda_totale": 20,
+   "views_7g": 6103,
    "views_max": 542,
    "prefissi": [
     "lfr",
@@ -37,7 +39,7 @@
     "lnv",
     "lny"
    ],
-   "verdetto": "kill",
+   "verdetto": "rilancia",
    "giorni_test": 10,
    "mancano_al_kill": 0
   },
@@ -46,11 +48,16 @@
    "nome_pagina": "PopDisegno",
    "prodotto": "DISEGNA",
    "sito": "popdisegno.art",
-   "reel": 71,
+   "reel": 73,
    "metrica": "views",
    "mediana": 122,
    "outlier": 0,
    "migliori": [
+    {
+     "reel": "pdm03_dino1.mp4",
+     "link": "https://www.instagram.com/reel/DhiCJMbguLl/",
+     "valore": 1546
+    },
     {
      "reel": "pdx16.mp4",
      "link": "https://www.instagram.com/reel/DhGW6sIN8xz/",
@@ -59,18 +66,15 @@
     {
      "reel": "pdm02_negozio1.mp4",
      "link": "https://www.instagram.com/reel/DhgV70XtOO0/",
-     "valore": 255
-    },
-    {
-     "reel": "pdx04.mp4",
-     "link": "https://www.instagram.com/reel/DhISehHgM2Q/",
-     "valore": 173
+     "valore": 267
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 1755,
-   "views_max": 275,
+   "acquisto": 0,
+   "domanda_totale": 0,
+   "views_7g": 2871,
+   "views_max": 1546,
    "prefissi": [
     "pd",
     "pdm",
@@ -78,7 +82,7 @@
     "pdx"
    ],
    "verdetto": "kill",
-   "giorni_test": 12,
+   "giorni_test": 13,
    "mancano_al_kill": 0
   },
   {
@@ -86,7 +90,7 @@
    "nome_pagina": "Ricciolina",
    "prodotto": "RICCI",
    "sito": "ricciolina.store",
-   "reel": 43,
+   "reel": 46,
    "metrica": "views",
    "mediana": 132,
    "outlier": 0,
@@ -109,7 +113,9 @@
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 1474,
+   "acquisto": 0,
+   "domanda_totale": 0,
+   "views_7g": 1518,
    "views_max": 175,
    "prefissi": [
     "rc",
@@ -126,101 +132,117 @@
    "nome_pagina": "Soleo",
    "prodotto": "PIEDI",
    "sito": "soleostore.eu",
-   "reel": 3,
-   "metrica": "like",
-   "mediana": 0,
+   "reel": 4,
+   "metrica": "views",
+   "mediana": 160,
    "outlier": 0,
    "migliori": [
     {
      "reel": "msy01_figlio_divano.mp4",
      "link": "https://www.instagram.com/reel/Dhe-P4Tgkqy/",
-     "valore": 0
+     "valore": 1499
     },
     {
      "reel": "msy02_nonna_non_viene.mp4",
      "link": "https://www.instagram.com/reel/Dhfus5mA_mp/",
-     "valore": 0
+     "valore": 165
     },
     {
-     "reel": "msy03_zio_dorme.mp4",
-     "link": "https://www.instagram.com/reel/DhiB19Ggblt/",
-     "valore": 0
+     "reel": "msy04_in_piedi.mp4",
+     "link": "https://www.instagram.com/reel/DhiUNK-pFNs/",
+     "valore": 156
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 0,
-   "views_max": 0,
+   "acquisto": 0,
+   "domanda_totale": 0,
+   "views_7g": 1948,
+   "views_max": 1499,
    "prefissi": [
     "msy"
    ],
    "verdetto": "continua",
    "giorni_test": 1,
-   "mancano_al_kill": 12
+   "mancano_al_kill": 11
   },
   {
    "pagina": "ciabattepazze",
    "nome_pagina": "Soleo",
    "prodotto": "CIABATTE",
    "sito": "soleostore.eu",
-   "reel": 2,
-   "metrica": "like",
-   "mediana": 4,
+   "reel": 4,
+   "metrica": "views",
+   "mediana": 1065,
    "outlier": 0,
    "migliori": [
     {
      "reel": "cpy01_supermercato.mp4",
      "link": "https://www.instagram.com/reel/DhfId0VRGji/",
-     "valore": 7
+     "valore": 1669
     },
     {
-     "reel": "cpy02_zia_pranzo.mp4",
-     "link": "https://www.instagram.com/reel/Dhf6UQaMTh7/",
-     "valore": 0
+     "reel": "cpy03_posta.mp4",
+     "link": "https://www.instagram.com/reel/DhiPj8dhPHk/",
+     "valore": 1344
+    },
+    {
+     "reel": "cpy04_cane.mp4",
+     "link": "https://www.instagram.com/reel/Dhik-7VRMhx/",
+     "valore": 786
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 0,
-   "views_max": 0,
+   "acquisto": 0,
+   "domanda_totale": 0,
+   "views_7g": 4408,
+   "views_max": 1669,
    "prefissi": [
     "cpy"
    ],
    "verdetto": "continua",
    "giorni_test": 1,
-   "mancano_al_kill": 13
+   "mancano_al_kill": 11
   },
   {
    "pagina": "ciabattepazze",
    "nome_pagina": "Soleo",
    "prodotto": "CALDE",
    "sito": "soleostore.eu",
-   "reel": 2,
-   "metrica": "like",
-   "mediana": 0,
+   "reel": 3,
+   "metrica": "views",
+   "mediana": 247,
    "outlier": 0,
    "migliori": [
     {
      "reel": "cry03_pavimento.mp4",
      "link": "https://www.instagram.com/reel/DhgC33ChSg5/",
-     "valore": 1
+     "valore": 1293
     },
     {
      "reel": "cry01_piedi_gelati.mp4",
      "link": "https://www.instagram.com/reel/DhfOPxgKa4j/",
-     "valore": 0
+     "valore": 247
+    },
+    {
+     "reel": "cry02_lei_congelata.mp4",
+     "link": "https://www.instagram.com/reel/DhisL5npep9/",
+     "valore": 143
     }
    ],
    "cta": 0,
    "cta_7g": 0,
-   "views_7g": 0,
-   "views_max": 0,
+   "acquisto": 0,
+   "domanda_totale": 2,
+   "views_7g": 1683,
+   "views_max": 1293,
    "prefissi": [
     "cry"
    ],
    "verdetto": "continua",
    "giorni_test": 1,
-   "mancano_al_kill": 13
+   "mancano_al_kill": 12
   },
   {
    "pagina": "ciabattepazze",
@@ -245,13 +267,15 @@
    ],
    "cta": 0,
    "cta_7g": 0,
+   "acquisto": 0,
+   "domanda_totale": 0,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
     "ity"
    ],
    "verdetto": "continua",
-   "giorni_test": 0,
+   "giorni_test": 1,
    "mancano_al_kill": 13
   },
   {
@@ -259,33 +283,40 @@
    "nome_pagina": "Comodea",
    "prodotto": "COMODA",
    "sito": "comodea-store.vercel.app",
-   "reel": 1,
+   "reel": 2,
    "metrica": "like",
-   "mediana": 0,
+   "mediana": 5,
    "outlier": 0,
    "migliori": [
     {
      "reel": "cmd01_mamma_figlia.mp4",
      "link": "https://www.instagram.com/reel/DhiB8gCg6M9/",
+     "valore": 10
+    },
+    {
+     "reel": "cmd02_ogni_sabato.mp4",
+     "link": "https://www.instagram.com/reel/Dhi2NUDs8Qo/",
      "valore": 0
     }
    ],
    "cta": 0,
    "cta_7g": 0,
+   "acquisto": 0,
+   "domanda_totale": 0,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
     "cmd"
    ],
    "verdetto": "continua",
-   "giorni_test": -1,
-   "mancano_al_kill": 14
+   "giorni_test": 0,
+   "mancano_al_kill": 13
   },
   {
    "pagina": "insegnia",
    "nome_pagina": "Insegnia",
    "prodotto": "12_",
-   "sito": "",
+   "sito": "insegnia.it/unghie",
    "reel": 1,
    "metrica": "like",
    "mediana": 4,
@@ -299,20 +330,22 @@
    ],
    "cta": 0,
    "cta_7g": 0,
+   "acquisto": 0,
+   "domanda_totale": 0,
    "views_7g": 0,
    "views_max": 0,
    "prefissi": [
     "12_"
    ],
    "verdetto": "continua",
-   "giorni_test": 37,
+   "giorni_test": 38,
    "mancano_al_kill": 14
   },
   {
    "pagina": "insegnia",
    "nome_pagina": "Insegnia",
    "prodotto": "13_",
-   "sito": "",
+   "sito": "insegnia.it/unghie",
    "reel": 1,
    "metrica": "—",
    "mediana": 0,
@@ -324,7 +357,9 @@
    "views_max": 0,
    "prefissi": [],
    "verdetto": "dati_mancanti",
-   "mancano_al_kill": 0
+   "mancano_al_kill": 0,
+   "acquisto": 0,
+   "domanda_totale": 0
   },
   {
    "pagina": "lucedifede",
@@ -342,7 +377,9 @@
    "views_max": 0,
    "prefissi": [],
    "verdetto": "dati_mancanti",
-   "mancano_al_kill": 0
+   "mancano_al_kill": 0,
+   "acquisto": 0,
+   "domanda_totale": 8
   }
  ]
 }
