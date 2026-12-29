@@ -37,7 +37,8 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Esegui
         env:
-          SEGRETI: ${{ toJSON(secrets) }}
+                  TOKEN_META: ${{ secrets.TOKEN_META }}
+          TOKEN_META_STORE: ${{ secrets.TOKEN_META_STORE }}
           COMANDO: ${{ github.event.inputs.comando || 'esegui' }}
         run: python piattaforma.py $COMANDO
       - name: Salva stato
