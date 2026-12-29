@@ -1,9 +1,11 @@
-# Radar prodotti — giro 139, 29/12 18:13 UTC
-75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 140, 29/12 21:13 UTC
+52 video letti, 2 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
 |---|---|---|---|---|---|
+| 20 | 173 | 0 | @puffdraw | #TimeWarpScan#fyp#foryou#foryoupage#vural#art#illusion#trend#trending. | https://www.tiktok.com/@puffdraw/video/6913647531880615174 |
+| 20 | 514 | 0 | @puffdraw | Hope you have a good drawing day ❤️ #fyp#drawing#art#foryoupage@charl. | https://www.tiktok.com/@puffdraw/video/6913374357263748358 |
 
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
@@ -12,13 +14,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| luca de meo | — |
-| abraham frosinone | — |
-| filippo inzaghi | — |
-| urto | — |
-| previsioni meteo | — |
-| boeing 777 | — |
-| andre napoli | — |
-| alessandro antonello | — |
-| kenan yıldız | — |
-| davide bartesaghi | — |
+| miguel díaz-canel | — |
+| christian bale | — |
+| nicholas fada | — |
+| monica setta | — |
+| tom cruise | — |
+| demi moore | — |
+| francesca eastwood | — |
+| giuseppe conte | — |
+| verità nascoste | — |
+| championship | — |

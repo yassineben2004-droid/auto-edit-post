@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-29T22:06",
+ "generato": "2026-12-29T22:13",
  "eventi": [
+  {
+   "t": "2026-12-29T22:13",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 140: 52 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-29T22:05",
    "tipo": "reel",
@@ -79,15 +88,6 @@
    "piano": "validazione",
    "nome_piano": "Validazione",
    "testo": "Valutati 11 prodotti: 2 verso il kill, 0 store, 0 scala"
-  },
-  {
-   "t": "2026-12-29T19:13",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 139: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-29T19:12",
@@ -251,14 +251,6 @@
    "testo": "Ad Library: permesso Meta mancante"
   },
   {
-   "t": "2026-12-28T22:06",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
    "t": "2026-12-28T21:18",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -356,6 +348,15 @@
    "link": "https://www.instagram.com/reel/Dhf25ySzapT/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-28T12:55",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (bottizero-00091)",
+   "link": "https://www.facebook.com/reel/1917028882804423",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
   }
  ],
  "piani": [
@@ -515,14 +516,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-28T22:06",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-     "piano": "ricciolina",
-     "nome_piano": "Ricciolina"
     }
    ]
   },
@@ -662,7 +655,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 75
+     "v": 52
     },
     {
      "l": "Caldi",
@@ -686,7 +679,16 @@
      "righe": [
       "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "20 pt · 173",
+       "u": "https://www.tiktok.com/@puffdraw/video/6913647531880615174"
+      },
+      {
+       "t": "20 pt · 514",
+       "u": "https://www.tiktok.com/@puffdraw/video/6913374357263748358"
+      }
+     ]
     },
     {
      "nome": "Radar TikTok profili",
@@ -694,9 +696,11 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@puffdraw: 2 video",
       "@sharkblankieshop: 25 video",
       "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video"
+      "20 pt · @puffdraw ×None",
+      "20 pt · @puffdraw ×None"
      ],
      "link": []
     },
@@ -778,21 +782,21 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-29T22:13",
+     "tipo": "analisi",
+     "agente": "Radar",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Radar giro 140: 52 video letti, 0 caldi",
+     "link": null
+    },
+    {
      "t": "2026-12-29T21:19",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
-    },
-    {
-     "t": "2026-12-29T19:13",
-     "tipo": "analisi",
-     "agente": "Radar",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 139: 75 video letti, 0 caldi",
-     "link": null
     },
     {
      "t": "2026-12-29T12:06",
@@ -1711,12 +1715,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00063)",
      "link": "https://www.instagram.com/reel/DhiCPmZA0CX/"
-    },
-    {
-     "t": "2026-12-28T22:06",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
     },
     {
      "t": "2026-12-28T18:08",
