@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-29T21:05",
+ "generato": "2026-12-29T21:37",
  "eventi": [
+  {
+   "t": "2026-12-29T21:19",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
+  },
   {
    "t": "2026-12-29T21:04",
    "tipo": "reel",
@@ -181,14 +189,6 @@
    "nome_piano": "Ricciolina"
   },
   {
-   "t": "2026-12-29T13:05",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
-  },
-  {
    "t": "2026-12-29T13:04",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -246,14 +246,6 @@
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-28T21:26",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 20:30 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
   },
@@ -355,6 +347,15 @@
    "link": "https://www.instagram.com/reel/Dhf25ySzapT/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-28T12:55",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (bottizero-00091)",
+   "link": "https://www.facebook.com/reel/1917028882804423",
+   "piano": "bottizero",
+   "nome_piano": "BottiZero"
   }
  ],
  "piani": [
@@ -521,14 +522,6 @@
      "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
      "piano": "ricciolina",
      "nome_piano": "Ricciolina"
-    },
-    {
-     "t": "2026-12-28T21:26",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 20:30 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-     "piano": "ricciolina",
-     "nome_piano": "Ricciolina"
     }
    ]
   },
@@ -663,7 +656,7 @@
    "stato": "rosso",
    "allarmi": [
     "Ad Library: permesso Meta mancante — serve la verifica dell'identità su facebook.com/ads/library/api",
-    "Scout: 10 profili Instagram non leggibili"
+    "Scout: 7 profili Instagram non leggibili"
    ],
    "kpi": [
     {
@@ -680,7 +673,7 @@
     },
     {
      "l": "Errori",
-     "v": 11
+     "v": 8
     }
    ],
    "agenti": [
@@ -742,9 +735,34 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "Niente sopra la media · aggiornato 2026-12-29 13:05"
+      "comodea: @my.rolli ×110.3",
+      "mestolina: @salvaforno_italia ×48.8",
+      "ciabattepazze: @alldaylegs.co ×29.5",
+      "mestolina: @salvaforno_italia ×20.1",
+      "mestolina: @devocio.cocina ×17.3"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "@my.rolli ×110.3",
+       "u": "https://www.instagram.com/reel/Dhdps9bR5LW/"
+      },
+      {
+       "t": "@salvaforno_italia ×48.8",
+       "u": "https://www.instagram.com/reel/DhdRpYXgX4d/"
+      },
+      {
+       "t": "@alldaylegs.co ×29.5",
+       "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
+      },
+      {
+       "t": "@salvaforno_italia ×20.1",
+       "u": "https://www.instagram.com/reel/DhbAejvyOtE/"
+      },
+      {
+       "t": "@devocio.cocina ×17.3",
+       "u": "https://www.instagram.com/reel/Dhdoxg9t_sO/"
+      }
+     ]
     },
     {
      "nome": "Analista prodotto",
@@ -759,6 +777,14 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-29T21:19",
+     "tipo": "analisi",
+     "agente": "Scout virale",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
+    },
+    {
      "t": "2026-12-29T19:13",
      "tipo": "analisi",
      "agente": "Radar",
@@ -766,14 +792,6 @@
      "nome_piano": "Ricerca prodotto",
      "testo": "Radar giro 139: 75 video letti, 0 caldi",
      "link": null
-    },
-    {
-     "t": "2026-12-29T13:05",
-     "tipo": "analisi",
-     "agente": "Scout virale",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Giro dello scout: 0 video sopra la media, 10 profili non letti"
     },
     {
      "t": "2026-12-29T12:06",
@@ -1168,11 +1186,31 @@
     {
      "nome": "Competitor",
      "tipo": "operaio",
-     "stato": "giallo",
+     "stato": "verde",
      "righe": [
-      "1 profili non leggibili (@plushwalk: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAut…)"
+      "@alldaylegs.co ×29.5",
+      "@alldaylegs.co ×14.3",
+      "@alldaylegs.co ×6.8",
+      "@alldaylegs.co ×3.8"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "@alldaylegs.co ×29.5",
+       "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
+      },
+      {
+       "t": "@alldaylegs.co ×14.3",
+       "u": "https://www.instagram.com/reel/Dg79njntfYt/"
+      },
+      {
+       "t": "@alldaylegs.co ×6.8",
+       "u": "https://www.instagram.com/reel/Dg786J5t62j/"
+      },
+      {
+       "t": "@alldaylegs.co ×3.8",
+       "u": "https://www.instagram.com/reel/Dg9zfFbTVBd/"
+      }
+     ]
     }
    ]
   },
@@ -1255,9 +1293,19 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "Nessun competitor in scout.yaml"
+      "@my.rolli ×110.3",
+      "@my.rolli ×12.5"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "@my.rolli ×110.3",
+       "u": "https://www.instagram.com/reel/Dhdps9bR5LW/"
+      },
+      {
+       "t": "@my.rolli ×12.5",
+       "u": "https://www.instagram.com/reel/DhgBPzBRqKB/"
+      }
+     ]
     }
    ]
   },
@@ -1380,9 +1428,9 @@
     {
      "nome": "Competitor",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "giallo",
      "righe": [
-      "Nessun competitor in scout.yaml"
+      "2 profili non leggibili (@puntocalma.tienda: nome sbagliato, profilo chiuso oppure non Business/Creator:…)"
      ],
      "link": []
     }
@@ -1482,7 +1530,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "1 profili non leggibili (@holyveil: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuth…)"
+      "2 profili non leggibili (@holyveil: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non…)"
      ],
      "link": []
     }
@@ -1611,7 +1659,7 @@
      "tipo": "operaio",
      "stato": "giallo",
      "righe": [
-      "2 profili non leggibili (@puffdraw: HTTP 400: {\"message\": \"Invalid user id\", \"code\": 110, \"type\": \"OAuth…)"
+      "2 profili non leggibili (@puffdraw: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta non…)"
      ],
      "link": []
     }
@@ -1660,12 +1708,6 @@
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 22:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
-    },
-    {
-     "t": "2026-12-28T21:26",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 20:30 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
     },
     {
      "t": "2026-12-28T18:08",
@@ -1750,9 +1792,9 @@
     {
      "nome": "Competitor",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "giallo",
      "righe": [
-      "Nessun competitor in scout.yaml"
+      "1 profili non leggibili (@airchioma: nome sbagliato, profilo chiuso oppure non Business/Creator: Meta no…)"
      ],
      "link": []
     }
