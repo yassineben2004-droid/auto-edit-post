@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-29T21:37",
+ "generato": "2026-12-29T22:06",
  "eventi": [
+  {
+   "t": "2026-12-29T22:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00065)",
+   "link": "https://www.instagram.com/reel/DhjADoSo3-X/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-29T21:19",
    "tipo": "analisi",
@@ -347,15 +356,6 @@
    "link": "https://www.instagram.com/reel/Dhf25ySzapT/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-28T12:55",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (bottizero-00091)",
-   "link": "https://www.facebook.com/reel/1917028882804423",
-   "piano": "bottizero",
-   "nome_piano": "BottiZero"
   }
  ],
  "piani": [
@@ -369,6 +369,7 @@
     "BottiZero: Coda per 1.2 giorni",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
+    "Ricciolina: Coda per 1.8 giorni",
     "Ricciolina: 🪦 Verso il kill: Ricci"
    ],
    "kpi": [
@@ -378,15 +379,15 @@
     },
     {
      "l": "Video pronti",
-     "v": 90
+     "v": 89
     },
     {
      "l": "Reel 7 gg",
-     "v": 101
+     "v": 100
     },
     {
      "l": "Allarmi",
-     "v": 4
+     "v": 5
     }
    ],
    "agenti": [
@@ -444,7 +445,7 @@
       "Lanella: tutto ok",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "PopDisegno: 🪦 Verso il kill: Disegna",
-      "Ricciolina: 🪦 Verso il kill: Ricci",
+      "Ricciolina: Coda per 1.8 giorni",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -485,7 +486,7 @@
       "Lanella: 19 video, 2.7 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 20 video, 5.0 giorni",
-      "Ricciolina: 12 video, 2.0 giorni"
+      "Ricciolina: 11 video, 1.8 giorni"
      ],
      "link": []
     },
@@ -500,7 +501,7 @@
       "Comodea: 2 reel in 7 giorni",
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 4 reel in 7 giorni",
-      "PopDisegno: 10 reel in 7 giorni",
+      "PopDisegno: 9 reel in 7 giorni",
       "Ricciolina: 12 reel in 7 giorni"
      ],
      "link": []
@@ -884,7 +885,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 90
+     "v": 89
     },
     {
      "l": "Crediti usati",
@@ -1618,7 +1619,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 10
+     "v": 9
     }
    ],
    "agenti": [
@@ -1636,7 +1637,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "10 reel usciti in 7 giorni, 51 turni non andati",
+      "9 reel usciti in 7 giorni, 51 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1672,9 +1673,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "giallo",
    "allarmi": [
+    "Coda per 1.8 giorni",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-29T22:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00065)",
+     "link": "https://www.instagram.com/reel/DhjADoSo3-X/"
+    },
     {
      "t": "2026-12-29T20:41",
      "tipo": "reel",
@@ -1729,27 +1738,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00042)",
      "link": "https://www.instagram.com/reel/DhWIKztqmTj/"
-    },
-    {
-     "t": "2026-12-24T21:13",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00041)",
-     "link": "https://www.instagram.com/reel/DhWCN_jx7md/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 12
+     "v": 11
     },
     {
      "l": "Giorni",
-     "v": 2.0
+     "v": 1.8
     },
     {
      "l": "Oggi",
-     "v": "4/6"
+     "v": "5/6"
     },
     {
      "l": "7 giorni",
@@ -1762,8 +1764,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 video pronti, 2.0 giorni di copertura",
-      "Prossimo: rcz02_finalmente"
+      "11 video pronti, 1.8 giorni di copertura",
+      "Prossimo: rcm09_fila"
      ]
     },
     {
@@ -1776,8 +1778,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-29 20:30",
-       "u": "https://www.instagram.com/reel/Dhi2ervsYDk/"
+       "t": "Ultimo reel · 12-29 22:00",
+       "u": "https://www.instagram.com/reel/DhjADoSo3-X/"
       }
      ]
     },
