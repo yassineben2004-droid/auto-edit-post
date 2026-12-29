@@ -2342,3 +2342,32 @@ reel:
     - ../aftershift/k_mano 0 0
     - ../aftershift/k_raggi 0 0
     - ../aftershift/it_n2_infermiera_divano 0 0
+  # --- Test testi virali (29/12/2026): stesso montaggio e audio di un reel esistente, cambia solo il testo
+  - nome: cpz01_nonmettetele
+    testo: "NON mettetele a pranzo con lo zio 😂"
+    posizione: 0.58
+    cta: "Pranzo rovinato 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - p3_zio_vino 0 2.60
+    - p1_pov_ingresso 0.1 0
+    - p2_nonna_paste 0.1 0
+    - p5_mamma_famiglia 0.1 0
+  - nome: cpz02_errore
+    testo: "Che errore mettermele per uscire 🦶"
+    posizione: 0.58
+    cta: "Perché mi guardano tutti? 😂"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DeQ30juIto-.m4a"
+    battute: [6, 6, 7]
+    pezzi:
+    - r2_supermercato 0 2.60
+    - r3_bar 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r4_posta 0.1 0

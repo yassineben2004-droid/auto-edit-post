@@ -396,11 +396,23 @@ def monta(pagina, r, tmp):
 
 
 def main():
+    """Più pagine in un colpo solo, separate da "+":  python monta.py popdisegno pdm21 + lanella lnz"""
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    pagina = sys.argv[1]
-    solo_nuovi = "--solo-nuovi" in sys.argv[2:]
-    filtri = [a for a in sys.argv[2:] if not a.startswith("--")]
+    gruppi = [[]]
+    for a in sys.argv[1:]:
+        if a == "+":
+            gruppi.append([])
+        else:
+            gruppi[-1].append(a)
+    for g in gruppi:
+        if g:
+            monta_pagina(g[0], g[1:])
+
+
+def monta_pagina(pagina, opzioni):
+    solo_nuovi = "--solo-nuovi" in opzioni
+    filtri = [a for a in opzioni if not a.startswith("--")]
     ricette = yaml.safe_load((BASE / "pagine" / pagina / "ricette.yaml").read_text(encoding="utf-8"))
     assegna_stili(ricette["reel"])
     fatti = []

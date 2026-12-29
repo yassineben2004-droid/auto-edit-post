@@ -242,3 +242,85 @@ reel:
   - cm_mamma_figlia 2.7 0
   - cm_ante 2.2 0
   - cm_spinta 1.45 0
+# --- Test testi virali (29/12/2026): stesso montaggio e audio di un reel esistente, cambia solo il testo
+- nome: cmz01_nonfate
+  stile: tiktok
+  posizione: 0.71
+  fps: 60
+  a_tempo: true
+  audio: comodea_cmd05_nonna.m4a
+  battute:
+  - 3
+  - 2
+  - 3
+  - 6
+  - 5
+  testi_scene:
+  - 'NON fatela vedere
+
+    a vostra nonna 😂'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_nonna 0.1 3.6
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmz02_finalmente
+  stile: tiktok
+  posizione: 0.71
+  fps: 60
+  a_tempo: true
+  audio: comodea_cmd06_pov.m4a
+  battute:
+  - 3
+  - 2
+  - 3
+  - 3
+  - 3
+  - 5
+  testi_scene:
+  - 'Finalmente una sedia
+
+    fatta per chi pulisce 🧽'
+  - 'Finalmente una sedia
+
+    fatta per chi pulisce 🧽'
+  - 'Finalmente una sedia
+
+    fatta per chi pulisce 🧽'
+  - 'Finalmente una sedia
+
+    fatta per chi pulisce 🧽'
+  - 'Finalmente una sedia
+
+    fatta per chi pulisce 🧽'
+  - 'Finalmente una sedia
+
+    fatta per chi pulisce 🧽'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_scivola 0 3.6
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_mamma_figlia 2.7 0
+  - cm_ante 2.2 0
+  - cm_spinta 1.45 0

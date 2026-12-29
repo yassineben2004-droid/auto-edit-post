@@ -560,3 +560,40 @@ reel:
     - m2_07_infila 0.400 2.0500 1.500
     - m2_09_trucco 0.800 2.4000 1.000
     - m2_11_reveal 0.350 2.5500 1.100
+  # --- Test testi virali (29/12/2026): stesso montaggio e audio di un reel esistente, cambia solo il testo
+  - nome: rcz01_nonfate
+    testo: "NON fatela vedere a una riccia 🌀"
+    posizione: 0.62
+    cta: "E tu intanto fai altro ☕"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_01_cuffia 0.3 3.0
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12
+  - nome: rcz02_finalmente
+    testo: "Finalmente qualcosa fatto per noi ricce 😭"
+    posizione: 0.62
+    cta: "E tu intanto fai altro ☕"
+    cta_posizione: 0.62
+    cta_secondi: 2.4
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: "Dfn9wfYR-6A.m4a"
+    battute: [2, 3, 2, 2, 4]
+    pezzi:
+    - m2_02_occhi 0 2.9
+    - m2_07_infila 0.4 0 1.5
+    - m2_08_collega 1.45 0 1.3
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.2 0 1.35
+    - m2_11_reveal 0.35 0 1.12

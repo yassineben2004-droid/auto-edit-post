@@ -1548,3 +1548,32 @@ reel:
     - i2_mani_verde 0.500 1.5833 1
     - m_bandierine 0.500 2.0333 1
     - m_letto 0.500 2.1667 1
+  # --- Test testi virali (29/12/2026): stesso montaggio e audio di un reel esistente, cambia solo il testo
+  - nome: lnz01_nonfate
+    testo: "NON fatela vedere a chi fa l'uncinetto 🐑"
+    posizione: 0.58
+    cta: "Lei li tiene tutti 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQggw2scrh.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i6_inserisce_gomitolo 0 2.60
+    - i2_mani_verde 0 0
+    - i3_balcone_senape 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lnz02_finalmente
+    testo: "Finalmente qualcosa fatto per chi lavora a maglia 🧶"
+    posizione: 0.58
+    cta: "Merito della pecora 🐑"
+    cta_posizione: 0.58
+    fps: 60
+    a_tempo: true
+    audio: "DgQnkhVhiD2.m4a"
+    battute: [5, 5, 6]
+    pezzi:
+    - i4_signora_berretto_lilla 0 2.60
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i7_divano_bordeaux 0 0
