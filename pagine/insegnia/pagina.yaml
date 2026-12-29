@@ -11,10 +11,15 @@ elimina_dopo: true
 audio_originale: true             # niente audio inserito, niente silenzio
 ordine_fisso: true                # escono nell'ordine del calendario (nome file 01_, 02_, ...)
 
-# 2 al giorno dal 17/11 (per finire prima i reel in coda).
-# 15:30 = pausa tra pranzo e cena; 22:30 = fine servizio, quando i titolari scrollano
+# Dal 29/12/2026 (rilancio siti 3D): solo date precise, nessun orario fisso.
+# Un reel per ogni data, nell'ordine della coda. Per aggiungerne altri: una riga "AAAA-MM-GG": ["HH:MM"] + il video in coda.
 orari:
-  ogni_giorno: ["15:30", "22:30"]
+  ogni_giorno: []
+  "2026-12-29": ["21:00"]   # Questo non è un video
+  "2026-12-31": ["13:00"]   # la mano esce dal telefono
+  "2027-01-02": ["13:00"]   # Hai un salone?
+  "2027-01-03": ["21:00"]   # Quale prenoteresti?
+  "2027-01-04": ["13:00"]   # reel 5 A: Il tuo sito fa questo?
 
 facebook:
   attivo: true
@@ -39,6 +44,11 @@ caption:
   - "L'ultimo post del tuo bar è un cappuccino sfocato del 2019? ☕📸\nUn post al giorno, all'ora giusta, in automatico. E il bar si riempie.\n👉 Commenta INSTAGRAM e ti mostriamo come pubblicare in automatico.\n🔗 Oppure scrivici in DM · insegnia.it\n\n#bar #caffetteria #instagrammarketing #socialmedia"
   - "Black Friday col volantino attaccato al palo. 😂📄\nSe l'offerta non è su Google, sul sito e su Instagram, non la vede nessuno.\n👉 Commenta INSEGNIA e ti mandiamo l'offerta speciale del Black Friday.\n🔗 Oppure scrivici in DM · insegnia.it\n\n#blackfriday #pizzeria #ristoratori #marketinglocale"
   - "Sabato sera, 10 persone scrivono su WhatsApp… e nessuno risponde. 📵🍕\nOgni messaggio senza risposta è un tavolo perso.\n👉 Commenta PRENOTA e ti attiviamo le risposte automatiche h24.\n🔗 Oppure scrivici in DM · insegnia.it\n\n#pizzeria #ristoratori #whatsappbusiness #prenotazioni"
+  - "Sembra un video, invece lo puoi toccare.\n\nÈ un sito: scorri e le unghie cambiano, scegli il tuo set e il messaggio per prenotare si scrive da solo. Si può fare per ogni attività.\n\nLink in Bio o Commenta SITO e ti mandiamo la demo da provare.\n\n#nailartist #unghie #sitoweb #attivitalocali #parrucchieri"
+  - "Il tuo Instagram è bellissimo. E il tuo sito?\n\nLe clienti provano gli stili, creano il loro set e ti scrivono già decise.\n\nLink in Bio o Commenta SITO e ti mandiamo la demo da provare.\n\n#nailartist #unghie #ricostruzioneunghie #nailsitalia #sitoweb"
+  - "Hai un salone? Questo potrebbe essere il tuo sito.\n\nLe clienti provano colore, piega e lunghezza sui capelli in 3D, poi ti scrivono già con l’idea chiara.\n\nLink in Bio o Commenta SITO e ti mandiamo la demo da provare.\n\n#parrucchieri #hairstylist #balayage #salonediparrucchieri #sitoweb"
+  - "Stesso studio, due siti. Tu quale prenoteresti, 1 o 2?\n\nIl primo dice di telefonare ore pasti. Il secondo fa scegliere, mostra i prezzi e scrive il messaggio al posto tuo.\n\nLink in Bio o Commenta SITO e ti mandiamo la demo da provare.\n\n#sitoweb #primaedopo #attivitalocali #nailartist #webdesign"
+  - "Il tuo sito fa provare, scegliere e prenotare? Questo sì.\n\nLo facciamo per ogni attività: unghie, capelli, palestre, locali.\n\nLink in Bio o Commenta SITO e ti mandiamo la demo da provare.\n\n#sitoweb #attivitalocali #nailartist #parrucchieri #barbiere"
 
 audio:
   attivo: false                   # niente musica di tendenza Meta: coprirebbe le voci
