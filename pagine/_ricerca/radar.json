@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-29T12:08+00:00",
- "giro": 137,
+ "aggiornato": "2026-12-29T15:09+00:00",
+ "giro": 138,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
@@ -8,9 +8,9 @@
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
+   "@sheldonandgeorgie: 25 video",
    "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@sharkblankieshop: 25 video"
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "markus krösche",
+   "keyword": "lebron james",
    "traffico": null
   },
   {
-   "keyword": "revisione",
+   "keyword": "motorola signature 27 recensione",
    "traffico": null
   },
   {
-   "keyword": "julián herranz casado",
+   "keyword": "cardinale julian herranz",
    "traffico": null
   },
   {
-   "keyword": "temperatura",
+   "keyword": "lucca",
    "traffico": null
   },
   {
-   "keyword": "ascolti tv",
+   "keyword": "apollo 8",
    "traffico": null
   },
   {
-   "keyword": "vitinha genoa",
+   "keyword": "cucciolo",
    "traffico": null
   },
   {
-   "keyword": "pagamento",
+   "keyword": "boves",
    "traffico": null
   },
   {
-   "keyword": "lloyd kelly",
+   "keyword": "avio",
    "traffico": null
   },
   {
-   "keyword": "francesco camarda",
+   "keyword": "questura di venezia",
    "traffico": null
   },
   {
-   "keyword": "julián quiñones",
+   "keyword": "vivispettacolo 2027",
    "traffico": null
   }
  ],

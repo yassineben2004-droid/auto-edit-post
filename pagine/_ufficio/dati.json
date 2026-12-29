@@ -1,6 +1,24 @@
 {
- "generato": "2026-12-29T15:42",
+ "generato": "2026-12-29T16:09",
  "eventi": [
+  {
+   "t": "2026-12-29T16:09",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 138: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2026-12-29T16:08",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00141)",
+   "link": "https://www.instagram.com/reel/DhiXQp9Pnc7/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2026-12-29T15:41",
    "tipo": "reel",
@@ -36,15 +54,6 @@
    "link": "https://www.instagram.com/reel/DhiPj8dhPHk/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2026-12-29T13:08",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 137: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-29T13:05",
@@ -330,15 +339,6 @@
    "nome_piano": "BottiZero"
   },
   {
-   "t": "2026-12-27T09:56",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00093)",
-   "link": "https://www.instagram.com/reel/DhcjGC1NiVc/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-24T22:05",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -379,11 +379,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 91
+     "v": 90
     },
     {
      "l": "Reel 7 gg",
-     "v": 99
+     "v": 98
     },
     {
      "l": "Allarmi",
@@ -483,7 +483,7 @@
       "BottiZero: 7 video, 1.8 giorni",
       "Soleo: 29 video, 2.9 giorni",
       "Comodea: 5 video, 1.7 giorni",
-      "Lanella: 20 video, 2.9 giorni",
+      "Lanella: 19 video, 2.7 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 17 video, 4.2 giorni",
       "Ricciolina: 13 video, 2.2 giorni"
@@ -501,7 +501,7 @@
       "Comodea: 1 reel in 7 giorni",
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 6 reel in 7 giorni",
-      "PopDisegno: 12 reel in 7 giorni",
+      "PopDisegno: 11 reel in 7 giorni",
       "Ricciolina: 12 reel in 7 giorni"
      ],
      "link": []
@@ -702,9 +702,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@sharkblankieshop: 25 video"
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -761,12 +761,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-29T13:08",
+     "t": "2026-12-29T16:09",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 137: 75 video letti, 0 caldi",
+     "testo": "Radar giro 138: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -868,7 +868,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 91
+     "v": 90
     },
     {
      "l": "Crediti usati",
@@ -1269,6 +1269,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-29T16:08",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00141)",
+     "link": "https://www.instagram.com/reel/DhiXQp9Pnc7/"
+    },
+    {
      "t": "2026-12-29T15:02",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1316,27 +1323,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00118)",
      "link": "https://www.instagram.com/reel/DhfciRuhk-M/"
-    },
-    {
-     "t": "2026-12-27T09:56",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00093)",
-     "link": "https://www.instagram.com/reel/DhcjGC1NiVc/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 20
+     "v": 19
     },
     {
      "l": "Giorni",
-     "v": 2.9
+     "v": 2.7
     },
     {
      "l": "Oggi",
-     "v": "2/7"
+     "v": "3/7"
     },
     {
      "l": "7 giorni",
@@ -1349,8 +1349,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 video pronti, 2.9 giorni di copertura",
-      "Prossimo: lfr03_sotto_casa"
+      "19 video pronti, 2.7 giorni di copertura",
+      "Prossimo: lny05_come_funziona"
      ]
     },
     {
@@ -1363,8 +1363,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-29 13:30",
-       "u": "https://www.instagram.com/reel/DhiPqq7BuUU/"
+       "t": "Ultimo reel · 12-29 16:00",
+       "u": "https://www.instagram.com/reel/DhiXQp9Pnc7/"
       }
      ]
     },
@@ -1583,7 +1583,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 12
+     "v": 11
     }
    ],
    "agenti": [
@@ -1601,7 +1601,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 reel usciti in 7 giorni, 51 turni non andati",
+      "11 reel usciti in 7 giorni, 51 turni non andati",
       "4 turni al giorno"
      ],
      "link": [

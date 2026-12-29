@@ -1,4 +1,4 @@
-# Radar prodotti — giro 137, 29/12 12:08 UTC
+# Radar prodotti — giro 138, 29/12 15:09 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| markus krösche | — |
-| revisione | — |
-| julián herranz casado | — |
-| temperatura | — |
-| ascolti tv | — |
-| vitinha genoa | — |
-| pagamento | — |
-| lloyd kelly | — |
-| francesco camarda | — |
-| julián quiñones | — |
+| lebron james | — |
+| motorola signature 27 recensione | — |
+| cardinale julian herranz | — |
+| lucca | — |
+| apollo 8 | — |
+| cucciolo | — |
+| boves | — |
+| avio | — |
+| questura di venezia | — |
+| vivispettacolo 2027 | — |
