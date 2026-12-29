@@ -1,4 +1,4 @@
-# Radar prodotti — giro 138, 29/12 15:09 UTC
+# Radar prodotti — giro 139, 29/12 18:13 UTC
 75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| lebron james | — |
-| motorola signature 27 recensione | — |
-| cardinale julian herranz | — |
-| lucca | — |
-| apollo 8 | — |
-| cucciolo | — |
-| boves | — |
-| avio | — |
-| questura di venezia | — |
-| vivispettacolo 2027 | — |
+| luca de meo | — |
+| abraham frosinone | — |
+| filippo inzaghi | — |
+| urto | — |
+| previsioni meteo | — |
+| boeing 777 | — |
+| andre napoli | — |
+| alessandro antonello | — |
+| kenan yıldız | — |
+| davide bartesaghi | — |

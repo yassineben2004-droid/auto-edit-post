@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-29T15:09+00:00",
- "giro": 138,
+ "aggiornato": "2026-12-29T18:13+00:00",
+ "giro": 139,
  "video_letti": 75,
  "nuovi": 0,
  "squadre": {
@@ -8,9 +8,9 @@
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
+   "@sharkblankieshop: 25 video",
    "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video"
+   "@mrcomfyshark: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "lebron james",
+   "keyword": "luca de meo",
    "traffico": null
   },
   {
-   "keyword": "motorola signature 27 recensione",
+   "keyword": "abraham frosinone",
    "traffico": null
   },
   {
-   "keyword": "cardinale julian herranz",
+   "keyword": "filippo inzaghi",
    "traffico": null
   },
   {
-   "keyword": "lucca",
+   "keyword": "urto",
    "traffico": null
   },
   {
-   "keyword": "apollo 8",
+   "keyword": "previsioni meteo",
    "traffico": null
   },
   {
-   "keyword": "cucciolo",
+   "keyword": "boeing 777",
    "traffico": null
   },
   {
-   "keyword": "boves",
+   "keyword": "andre napoli",
    "traffico": null
   },
   {
-   "keyword": "avio",
+   "keyword": "alessandro antonello",
    "traffico": null
   },
   {
-   "keyword": "questura di venezia",
+   "keyword": "kenan yıldız",
    "traffico": null
   },
   {
-   "keyword": "vivispettacolo 2027",
+   "keyword": "davide bartesaghi",
    "traffico": null
   }
  ],
