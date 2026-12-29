@@ -676,6 +676,19 @@
       "ora": "2026-12-29T15:02+01:00",
       "fb_link": "https://www.facebook.com/reel/1203510212258667",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-29 18:00": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00062",
+      "file": "ricciolina-00062.mp4",
+      "media_id": "18153069406566567",
+      "link": "https://www.instagram.com/reel/DhimSkeN-TA/",
+      "audio": "inserito: Dfn9wfYR-6A_rcf02.m4a",
+      "audio_id": null,
+      "audio_file": "Dfn9wfYR-6A_rcf02.m4a",
+      "ora": "2026-12-29T18:19+01:00",
+      "fb_link": "https://www.facebook.com/reel/29905201932444963",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -723,7 +736,8 @@
     "ricciolina-00044",
     "ricciolina-00045",
     "ricciolina-00063",
-    "ricciolina-00048"
+    "ricciolina-00048",
+    "ricciolina-00062"
   ],
   "scartati": {
     "ricciolina-00023": "HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuthException\", \"error_subcode\": 2207027, \"is_transient\": false, \"error_user_msg\": \"Il contenuto multimediale non è pronto per la pubblicazione, attendi un momento\", \"error_user_title\": \"Impossibile pubblicare\", \"fbtrace_id\":",
@@ -760,14 +774,6 @@
       {
         "quando": "2026-12-28T22:06+01:00",
         "video": "ricciolina-00047",
-        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
-        "temporaneo": false
-      }
-    ],
-    "2026-12-29 18:00": [
-      {
-        "quando": "2026-12-29T18:09+01:00",
-        "video": "ricciolina-00049",
         "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
         "temporaneo": false
       }
