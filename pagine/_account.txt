@@ -1,9 +1,10 @@
-# account per token — 2026-12-30T14:32:56
+# account per token — 2026-12-30T15:09:48
 
 [TOKEN_META]
   secret mancante su GitHub
 
 [TOKEN_META_STORE]
+  Pagina: Mestolina.it  fb_page_id: 1530480713483474  →  Instagram: @mestolina.it  ig_user_id: 17841452088325349
   Pagina: Trucchina.it  fb_page_id: 1571708272689027  →  Instagram: @-  ig_user_id: NON COLLEGATO
   Pagina: GiocaBirba  fb_page_id: 1511280585404239  →  Instagram: @giocabirba  ig_user_id: 17841412560456442
   Pagina: Ricciolina.storee  fb_page_id: 1568967469624663  →  Instagram: @ricciolina.store  ig_user_id: 17841458830191291
