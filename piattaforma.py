@@ -242,7 +242,19 @@ def pubblica_video(meta, pag, nome, r, st, prova, k=None):
         print(f"   ⚠ luogo {luogo['nome']} rifiutato, pubblico senza: {e}")
         luogo = None
         cid = meta.crea_container(pag["ig_user_id"], r.get("caption", ""), cfg_audio, **opz)
-    meta.carica_file(cid, str(video))
+    # "ProcessingFailedError" al caricamento è un rifiuto casuale di Instagram (stessi video, stesso formato, altre volte
+    # passano): si riprova subito con un contenitore nuovo. Il 30/12/2026 aveva bruciato 13 reel di Ricciolina.
+    for tentativo in range(3):
+        try:
+            meta.carica_file(cid, str(video))
+            break
+        except ErroreAPI as e:
+            if "ProcessingFailedError" not in str(e) or tentativo == 2:
+                raise
+            print(f"   ↻ caricamento rifiutato da Instagram, riprovo ({tentativo + 2}/3)")
+            time.sleep(20 * (tentativo + 1))
+            cid = meta.crea_container(pag["ig_user_id"], r.get("caption", ""), cfg_audio,
+                                      **opz, **({"location_id": luogo["id"]} if luogo else {}))
     meta.aspetta_pronto(cid)
     media_id = meta.pubblica(pag["ig_user_id"], cid)
     link = ""
@@ -491,6 +503,10 @@ def esegui(prova=False, adesso=None):
                 temp = getattr(e, "temporaneo", False) or e.__class__.__module__.startswith("requests")
                 # permessi/token/limiti di Meta NON sono colpa del video: non lo scarto (prima bruciava la coda)
                 temp = temp or bool(re.search(r'"code": (4|10|17|32|190|200|613|80004)\b', str(e)))
+                # caricamento rifiutato: il video si scarta solo dopo 3 esecuzioni diverse andate male
+                if "ProcessingFailedError" in str(e):
+                    temp = sum(x.get("video") == r["id"] and "ProcessingFailedError" in x.get("errore", "")
+                               for l in st["errori"].values() for x in l) < 2
                 st["errori"].setdefault(k, []).append({"quando": datetime.now(tz).isoformat(timespec="minutes"),
                                                        "video": r["id"], "errore": str(e)[:500], "temporaneo": temp})
                 st["errori"][k] = st["errori"][k][-10:]
