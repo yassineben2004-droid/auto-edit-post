@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-30T19:40+00:00",
- "giro": 146,
- "video_letti": 52,
- "nuovi": 0,
+ "aggiornato": "2026-12-30T23:02+00:00",
+ "giro": 147,
+ "video_letti": 75,
+ "nuovi": 1,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@puffdraw: 2 video"
+   "@sharkblankieshop: 25 video",
+   "@sheldonandgeorgie: 25 video",
+   "@mrcomfyshark: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -20,7 +20,25 @@
   ]
  },
  "errori": [],
- "caldi": [],
+ "caldi": [
+  {
+   "id": "tt:7725080056317398290",
+   "piattaforma": "TikTok",
+   "fonte": "@sheldonandgeorgie",
+   "link": "https://www.tiktok.com/@sheldonandgeorgie/video/7725080056317398290",
+   "autore": "sheldonandgeorgie",
+   "testo": "#karadavid #goldenretriever #goldenretrievers #funnyvideos😂 #funnydogs",
+   "views": 68,
+   "like": 12,
+   "commenti": 0,
+   "condivisioni": 0,
+   "ts": 1798669800,
+   "follower": null,
+   "x_profilo": 0.1,
+   "punti": 30,
+   "views_ora": 68
+  }
+ ],
  "trend": [
   {
    "tag": "viralc",
@@ -53,43 +71,43 @@
  ],
  "google_trends": [
   {
-   "keyword": "laveno",
+   "keyword": "aston villa vs liverpool f.c. standings",
    "traffico": null
   },
   {
-   "keyword": "rentner",
+   "keyword": "noa lang",
    "traffico": null
   },
   {
-   "keyword": "dinamo sassari - fortitudo bologna",
+   "keyword": "federal reserve system",
    "traffico": null
   },
   {
-   "keyword": "atp ranking",
+   "keyword": "anne hathaway",
    "traffico": null
   },
   {
-   "keyword": "screening",
+   "keyword": "classifica di coventry city - brentford",
    "traffico": null
   },
   {
-   "keyword": "il paradiso delle signore",
+   "keyword": "marion cotillard",
    "traffico": null
   },
   {
-   "keyword": "coventry city - brentford",
+   "keyword": "estrazione del lotto 30 dicembre",
    "traffico": null
   },
   {
-   "keyword": "lotto in diretta",
+   "keyword": "robert redford",
    "traffico": null
   },
   {
-   "keyword": "soccorsi",
+   "keyword": "televisione",
    "traffico": null
   },
   {
-   "keyword": "newcastle - nottingham forest",
+   "keyword": "classifica di crystal palace - afc bournemouth",
    "traffico": null
   }
  ],

@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-30T22:47",
+ "generato": "2026-12-31T00:02",
  "eventi": [
+  {
+   "t": "2026-12-31T00:02",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 147: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-30T22:46",
    "tipo": "reel",
@@ -36,15 +45,6 @@
    "link": "https://www.facebook.com/reel/1700224752117390",
    "piano": "bottizero",
    "nome_piano": "BottiZero"
-  },
-  {
-   "t": "2026-12-30T20:40",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 146: 52 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-30T20:38",
@@ -666,7 +666,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 52
+     "v": 75
     },
     {
      "l": "Caldi",
@@ -690,7 +690,12 @@
      "righe": [
       "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
      ],
-     "link": []
+     "link": [
+      {
+       "t": "30 pt · 68",
+       "u": "https://www.tiktok.com/@sheldonandgeorgie/video/7725080056317398290"
+      }
+     ]
     },
     {
      "nome": "Radar TikTok profili",
@@ -698,9 +703,10 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
+      "@sharkblankieshop: 25 video",
+      "@sheldonandgeorgie: 25 video",
       "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@puffdraw: 2 video"
+      "30 pt · @sheldonandgeorgie ×0.1"
      ],
      "link": []
     },
@@ -785,12 +791,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-30T20:40",
+     "t": "2026-12-31T00:02",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 146: 52 video letti, 0 caldi",
+     "testo": "Radar giro 147: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1020,7 +1026,7 @@
     },
     {
      "l": "Oggi",
-     "v": "4/4"
+     "v": "0/4"
     },
     {
      "l": "7 giorni",
@@ -1147,7 +1153,7 @@
     },
     {
      "l": "Oggi",
-     "v": "10/10"
+     "v": "0/10"
     },
     {
      "l": "7 giorni",
@@ -1276,7 +1282,7 @@
     },
     {
      "l": "Oggi",
-     "v": "3/3"
+     "v": "0/3"
     },
     {
      "l": "7 giorni",
@@ -1413,7 +1419,7 @@
     },
     {
      "l": "Oggi",
-     "v": "7/7"
+     "v": "0/7"
     },
     {
      "l": "7 giorni",
@@ -1557,7 +1563,7 @@
     },
     {
      "l": "Oggi",
-     "v": "1/1"
+     "v": "0/1"
     },
     {
      "l": "7 giorni",
@@ -1706,7 +1712,7 @@
     },
     {
      "l": "Oggi",
-     "v": "4/4"
+     "v": "0/4"
     },
     {
      "l": "7 giorni",
@@ -1842,7 +1848,7 @@
     },
     {
      "l": "Oggi",
-     "v": "3/6"
+     "v": "0/6"
     },
     {
      "l": "7 giorni",
