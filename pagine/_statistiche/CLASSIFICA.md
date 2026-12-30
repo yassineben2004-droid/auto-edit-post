@@ -1,12 +1,12 @@
-# Classifica — 29/12/2026 19:51
+# Classifica — 30/12/2026 06:55
 
-## BottiZero — 10 reel online da almeno 48h (su 17)
+## BottiZero — 11 reel online da almeno 48h (su 18)
 Misura: punti interazione (views non disponibili). Media pagina: 0.0
 
 ### Prodotto (almeno 3 reel)
 | prodotto | reel | mediana | media |
 |---|---|---|---|
-| BOTTI | 10 | 0.0 | 0.0 |
+| BOTTI | 11 | 0.0 | 0.0 |
 
 ### Audio (almeno 3 reel)
 | audio | reel | mediana | media |
@@ -15,6 +15,7 @@ Misura: punti interazione (views non disponibili). Media pagina: 0.0
 ### Orario (almeno 3 reel)
 | orario | reel | mediana | media |
 |---|---|---|---|
+| 21:00 | 3 | 0.0 | 0.0 |
 | 18:30 | 3 | 0.0 | 0.0 |
 | 12:45 | 3 | 0.0 | 0.0 |
 
@@ -32,11 +33,13 @@ Misura: punti interazione (views non disponibili). Media pagina: 0.0
 | bzv20_babbo_natale.mp4 | 0 | DfsqxFko-Mw.m4a | https://www.facebook.com/reel/1858965715335473 |
 | bzv19_manda_pauroso.mp4 | 0 | Df5yhlst2Lx.m4a | https://www.facebook.com/reel/1088733077597045 |
 
-## Soleo — 0 reel online da almeno 48h (su 13)
+## Soleo — 0 reel online da almeno 48h (su 15)
 
 ## Comodea — 0 reel online da almeno 48h (su 2)
 
-## Lanella — 53 reel online da almeno 48h (su 60)
+## Insegnia — 0 reel online da almeno 48h (su 1)
+
+## Lanella — 53 reel online da almeno 48h (su 62)
 Misura: views. Media pagina: 160.3
 
 ### Prodotto (almeno 3 reel)
@@ -157,7 +160,7 @@ Misura: views. Media pagina: 123.8
 | pdv12_nipote_piatto.mp4 | 141 | DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhNMwVBNoXX/ |
 | pdv27_colpo_befana.mp4 | 141 | DgcwugmxyJM_senzavoci.m4a | https://www.instagram.com/reel/DhOFQXwTZuv/ |
 
-## Ricciolina — 41 reel online da almeno 48h (su 46)
+## Ricciolina — 41 reel online da almeno 48h (su 47)
 Misura: views. Media pagina: 134.5
 
 ### Prodotto (almeno 3 reel)

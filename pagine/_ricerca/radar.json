@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-30T01:23+00:00",
- "giro": 141,
- "video_letti": 52,
+ "aggiornato": "2026-12-30T06:55+00:00",
+ "giro": 142,
+ "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@puffdraw: 2 video"
+   "@sharkblankieshop: 25 video",
+   "@sheldonandgeorgie: 25 video",
+   "@mrcomfyshark: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "hacker",
+   "keyword": "aumenti stipendio docenti gennaio 2027",
    "traffico": null
   },
   {
-   "keyword": "eva grimaldi",
+   "keyword": "meteo napoli",
    "traffico": null
   },
   {
-   "keyword": "imma battaglia",
+   "keyword": "mohammed ben sulayem",
    "traffico": null
   },
   {
-   "keyword": "previsioni neve",
+   "keyword": "guerra",
    "traffico": null
   },
   {
-   "keyword": "padova",
+   "keyword": "buongiorno mercoledì 30 dicembre 2026",
    "traffico": null
   },
   {
-   "keyword": "30 dicembre",
+   "keyword": "società sportiva calcio napoli",
    "traffico": null
   },
   {
-   "keyword": "luke littler",
+   "keyword": "stefano de martino",
    "traffico": null
   },
   {
-   "keyword": "natasha stefanenko",
+   "keyword": "branko",
    "traffico": null
   },
   {
-   "keyword": "micaela ramazzotti",
+   "keyword": "sentenza",
    "traffico": null
   },
   {
-   "keyword": "southampton - west ham",
+   "keyword": "погода",
    "traffico": null
   }
  ],

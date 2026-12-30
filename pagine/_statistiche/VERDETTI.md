@@ -1,7 +1,7 @@
-# Verdetti reel — 29/12/2026 20:48
+# Verdetti reel — 30/12/2026 07:53
 Ogni reel contro gli altri dello stesso prodotto alla stessa età (24h, 72h, 7 giorni). Conta prima chi vuole comprare, poi quanto lo guardano, poi le views.
 
-## BottiZero — 17 reel: ⏳ non si può dire 17
+## BottiZero — 18 reel: ⏳ non si può dire 18
 | verdetto | reel | 24h | 72h | 7gg | × pari età | vogliono comprare | ritenzione | cosa fare |
 |---|---|---|---|---|---|---|---|---|
 | ⏳ non si può dire | [bzv22_cane_di_casa.mp4](https://www.facebook.com/reel/29720189080944099) | 0 | 0 | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
@@ -11,8 +11,8 @@ Ogni reel contro gli altri dello stesso prodotto alla stessa età (24h, 72h, 7 g
 | ⏳ non si può dire | [bzv06_niente_sotto_letto.mp4](https://www.facebook.com/reel/1909707090038769) | 0 | 0 | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
 | ⏳ non si può dire | [bzv08_mio_cane_questanno.mp4](https://www.facebook.com/reel/2289104138614947) | 0 | 0 | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
 | ⏳ non si può dire | [bzv12_ti_chiederebbe.mp4](https://www.facebook.com/reel/1835473354848203) | 0 | 0 | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
-| ⏳ non si può dire | [bzv01_pronto_capodanno.mp4](https://www.facebook.com/reel/1681616073651530) | 0 | — | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
-| ⏳ non si può dire | [bzv20_babbo_natale.mp4](https://www.facebook.com/reel/1858965715335473) | 0 | — | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
+| ⏳ non si può dire | [bzv01_pronto_capodanno.mp4](https://www.facebook.com/reel/1681616073651530) | 0 | 0 | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
+| ⏳ non si può dire | [bzv20_babbo_natale.mp4](https://www.facebook.com/reel/1858965715335473) | 0 | 0 | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
 | ⏳ non si può dire | [bzv19_manda_pauroso.mp4](https://www.facebook.com/reel/1088733077597045) | 0 | — | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
 | ⏳ non si può dire | [bzv11_mi_guarda.mp4](https://www.facebook.com/reel/1826986685048840) | 0 | — | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
 | ⏳ non si può dire | [bzv09_feste_paese.mp4](https://www.facebook.com/reel/2210111889581377) | 0 | — | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
@@ -20,28 +20,30 @@ Ogni reel contro gli altri dello stesso prodotto alla stessa età (24h, 72h, 7 g
 | ⏳ non si può dire | [bzv17_esiste_davvero.mp4](https://www.facebook.com/reel/1729982098485043) | 0 | — | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
 | ⏳ non si può dire | [bzv23_mezzanotte_con_noi.mp4](https://www.facebook.com/reel/1928536848626335) | 0 | — | — | 0.0 | 0 | — | Meta dà zero views a tutti i reel: numeri da verificare |
 
-## Soleo — 13 reel: ⏳ non si può dire 13
+## Soleo — 15 reel: ⏳ non si può dire 15
 | verdetto | reel | 24h | 72h | 7gg | × pari età | vogliono comprare | ritenzione | cosa fare |
 |---|---|---|---|---|---|---|---|---|
 | ⏳ non si può dire | [cpy01_supermercato.mp4](https://www.instagram.com/reel/DhfId0VRGji/) | 1458 | — | — | — | 0 | 51% | meno di 72 ore |
 | ⏳ non si può dire | [msy01_figlio_divano.mp4](https://www.instagram.com/reel/Dhe-P4Tgkqy/) | 1237 | — | — | — | 0 | 62% | meno di 72 ore |
+| ⏳ non si può dire | [msy05_mamma_non_serve.mp4](https://www.instagram.com/reel/DhjCMO2u6cI/) | — | — | — | — | 0 | 57% | meno di 72 ore |
 | ⏳ non si può dire | [cpy03_posta.mp4](https://www.instagram.com/reel/DhiPj8dhPHk/) | — | — | — | — | 0 | 54% | meno di 72 ore |
 | ⏳ non si può dire | [cry03_pavimento.mp4](https://www.instagram.com/reel/DhgC33ChSg5/) | 1289 | — | — | — | 0 | 50% | meno di 72 ore |
-| ⏳ non si può dire | [cpy04_cane.mp4](https://www.instagram.com/reel/Dhik-7VRMhx/) | — | — | — | — | 0 | 40% | meno di 72 ore |
+| ⏳ non si può dire | [cpy04_cane.mp4](https://www.instagram.com/reel/Dhik-7VRMhx/) | — | — | — | — | 0 | 42% | meno di 72 ore |
 | ⏳ non si può dire | [cpy02_zia_pranzo.mp4](https://www.instagram.com/reel/Dhf6UQaMTh7/) | 601 | — | — | — | 0 | 43% | meno di 72 ore |
 | ⏳ non si può dire | [cry01_piedi_gelati.mp4](https://www.instagram.com/reel/DhfOPxgKa4j/) | 222 | — | — | — | 0 | 34% | meno di 72 ore |
 | ⏳ non si può dire | [ity02_parrucchiera.mp4](https://www.instagram.com/reel/DhgVw_UtDsD/) | 238 | — | — | — | 0 | 60% | meno di 72 ore |
+| ⏳ non si può dire | [ity03_magazzino.mp4](https://www.instagram.com/reel/Dhi48lfpPsv/) | — | — | — | — | 0 | 43% | meno di 72 ore |
+| ⏳ non si può dire | [cry02_lei_congelata.mp4](https://www.instagram.com/reel/DhisL5npep9/) | — | — | — | — | 0 | 37% | meno di 72 ore |
+| ⏳ non si può dire | [msy04_in_piedi.mp4](https://www.instagram.com/reel/DhiUNK-pFNs/) | — | — | — | — | 0 | 36% | meno di 72 ore |
 | ⏳ non si può dire | [msy02_nonna_non_viene.mp4](https://www.instagram.com/reel/Dhfus5mA_mp/) | 162 | — | — | — | 0 | 53% | meno di 72 ore |
-| ⏳ non si può dire | [msy04_in_piedi.mp4](https://www.instagram.com/reel/DhiUNK-pFNs/) | — | — | — | — | 0 | 38% | meno di 72 ore |
-| ⏳ non si può dire | [cry02_lei_congelata.mp4](https://www.instagram.com/reel/DhisL5npep9/) | — | — | — | — | 0 | 36% | meno di 72 ore |
 | ⏳ non si può dire | [ity01_fine_turno.mp4](https://www.instagram.com/reel/DhfcZ1VJsvE/) | 132 | — | — | — | 0 | 39% | meno di 72 ore |
-| ⏳ non si può dire | [msy03_zio_dorme.mp4](https://www.instagram.com/reel/DhiB19Ggblt/) | — | — | — | — | 0 | 39% | meno di 72 ore |
+| ⏳ non si può dire | [msy03_zio_dorme.mp4](https://www.instagram.com/reel/DhiB19Ggblt/) | — | — | — | — | 0 | 40% | meno di 72 ore |
 
 ## Comodea — 2 reel: ⏳ non si può dire 2
 | verdetto | reel | 24h | 72h | 7gg | × pari età | vogliono comprare | ritenzione | cosa fare |
 |---|---|---|---|---|---|---|---|---|
 | ⏳ non si può dire | [cmd01_mamma_figlia.mp4](https://www.instagram.com/reel/DhiB8gCg6M9/) | — | — | — | — | 0 | 49% | meno di 72 ore |
-| ⏳ non si può dire | [cmd02_ogni_sabato.mp4](https://www.instagram.com/reel/Dhi2NUDs8Qo/) | — | — | — | — | 0 | — | meno di 72 ore |
+| ⏳ non si può dire | [cmd02_ogni_sabato.mp4](https://www.instagram.com/reel/Dhi2NUDs8Qo/) | — | — | — | — | 0 | 35% | meno di 72 ore |
 
 ## Doni di Natale — 6 reel: ⏳ non si può dire 1, ⛔ STOP 5
 | verdetto | reel | 24h | 72h | 7gg | × pari età | vogliono comprare | ritenzione | cosa fare |
@@ -53,7 +55,12 @@ Ogni reel contro gli altri dello stesso prodotto alla stessa età (24h, 72h, 7 g
 | ⛔ STOP | [stamp02e_pov.mp4](https://www.instagram.com/reel/DhYASPQTxPi/) | 9 | 13 | — | 0.8 | 0 | — | 0.8× gli altri a 72h, nessuno chiede |
 | ⛔ STOP | [stamp02a_non_esiste.mp4](https://www.instagram.com/reel/DhXtlcfBSdn/) | 4 | 7 | — | 0.4 | 0 | — | 0.4× gli altri a 72h, nessuno chiede |
 
-## Lanella — 60 reel: 🔧 CAMBIA UNA COSA 8, ⏳ non si può dire 10, ⛔ STOP 42
+## Insegnia — 1 reel: ⏳ non si può dire 1
+| verdetto | reel | 24h | 72h | 7gg | × pari età | vogliono comprare | ritenzione | cosa fare |
+|---|---|---|---|---|---|---|---|---|
+| ⏳ non si può dire | [01_questo-non-e-un-video.mp4](https://www.instagram.com/reel/Dhi5DKFpipT/) | — | — | — | — | 0 | 32% | meno di 72 ore |
+
+## Lanella — 62 reel: 🔧 CAMBIA UNA COSA 8, ⏳ non si può dire 10, ⛔ STOP 44
 | verdetto | reel | 24h | 72h | 7gg | × pari età | vogliono comprare | ritenzione | cosa fare |
 |---|---|---|---|---|---|---|---|---|
 | 🔧 CAMBIA UNA COSA | [ln92_frecciarossa.mp4](https://www.instagram.com/reel/DhXmmcMsfXQ/) | 515 | 542 | — | 3.7 | 0 | 48% | offerta/CTA: lo guardano ma nessuno chiede (altra promessa o altro angolo) |
@@ -65,12 +72,12 @@ Ogni reel contro gli altri dello stesso prodotto alla stessa età (24h, 72h, 7 g
 | 🔧 CAMBIA UNA COSA | [ln95_cappuccino.mp4](https://www.instagram.com/reel/DhZ-XMlqQK1/) | 161 | 163 | — | 1.1 | 0 | 40% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | 🔧 CAMBIA UNA COSA | [lnv04_usera_ogni_sera.mp4](https://www.instagram.com/reel/DhSDX-ZB5w8/) | 146 | 148 | 148 | 1.0 | 0 | 47% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | ⏳ non si può dire | [lny03_unboxing_lana.mp4](https://www.instagram.com/reel/DhgV39FtnkT/) | 157 | — | — | 1.1 | 0 | 45% | meno di 72 ore |
-| ⏳ non si può dire | [ln72_galleria_milano_elena_it.mp](https://www.instagram.com/reel/DhcjGC1NiVc/) | 134 | — | — | 1.0 | 0 | 31% | meno di 72 ore |
-| ⏳ non si può dire | [ln91_san_gregorio_gia_it_folla.m](https://www.instagram.com/reel/DhcWZ4iMwN7/) | 131 | — | — | 0.9 | 0 | 26% | meno di 72 ore |
-| ⏳ non si può dire | [ln78_galleria_mamma_vetrina.mp4](https://www.instagram.com/reel/DhbKWhqOcfJ/) | 134 | 135 | — | 0.9 | 0 | 30% | meno di 72 ore |
 | ⏳ non si può dire | [lny01_treno_carrozza.mp4](https://www.instagram.com/reel/DhfciRuhk-M/) | 127 | — | — | 0.9 | 0 | 43% | meno di 72 ore |
+| ⏳ non si può dire | [ln72_galleria_milano_elena_it.mp](https://www.instagram.com/reel/DhcjGC1NiVc/) | 134 | 134 | — | 0.9 | 0 | 31% | meno di 72 ore |
 | ⏳ non si può dire | [lfr01_roma.mp4](https://www.instagram.com/reel/DhgAJaNR1jk/) | 131 | — | — | 0.9 | 0 | 34% | meno di 72 ore |
-| ⏳ non si può dire | [lny04_treno_scusi.mp4](https://www.instagram.com/reel/DhiPqq7BuUU/) | — | — | — | — | 0 | 46% | meno di 72 ore |
+| ⏳ non si può dire | [lny04_treno_scusi.mp4](https://www.instagram.com/reel/DhiPqq7BuUU/) | — | — | — | — | 0 | 45% | meno di 72 ore |
+| ⏳ non si può dire | [lfr02_prima_fila.mp4](https://www.instagram.com/reel/DhiCFhwgUQj/) | — | — | — | — | 0 | 37% | meno di 72 ore |
+| ⏳ non si può dire | [lfr03_sotto_casa.mp4](https://www.instagram.com/reel/DhiXQp9Pnc7/) | — | — | — | — | 0 | 66% | meno di 72 ore |
 | ⛔ STOP | [ln88_galleria_mamma_vetrina_voce](https://www.instagram.com/reel/DhXZuBRovXy/) | 193 | 198 | — | 1.3 | 0 | 30% | 1.3× gli altri a 72h, nessuno chiede |
 | ⛔ STOP | [ln96_nonna_321.mp4](https://www.instagram.com/reel/DhXMzBAMPAH/) | 189 | 193 | — | 1.3 | 0 | 38% | 1.3× gli altri a 72h, nessuno chiede |
 | ⛔ STOP | [lnv14_amante_lana.mp4](https://www.instagram.com/reel/DhKhnPQz6vU/) | 179 | 189 | 189 | 1.2 | 0 | 26% | 1.2× gli altri a 168h, nessuno chiede |
@@ -124,26 +131,26 @@ Ogni reel contro gli altri dello stesso prodotto alla stessa età (24h, 72h, 7 g
 | ⛔ STOP | [pdv12_nipote_piatto.mp4](https://www.instagram.com/reel/DhNMwVBNoXX/) | 139 | 141 | — | 1.2 | 0 | 38% | 1.2× gli altri a 72h, nessuno chiede |
 | ⛔ STOP | [pdx03.mp4](https://www.instagram.com/reel/DhKn5w-sGA5/) | 131 | 133 | — | 1.1 | 0 | 42% | 1.1× gli altri a 72h, nessuno chiede |
 
-## Ricciolina — 46 reel: 🔧 CAMBIA UNA COSA 11, ⏳ non si può dire 5, ⛔ STOP 30
+## Ricciolina — 47 reel: 🔧 CAMBIA UNA COSA 10, ⏳ non si può dire 6, ⛔ STOP 31
 | verdetto | reel | 24h | 72h | 7gg | × pari età | vogliono comprare | ritenzione | cosa fare |
 |---|---|---|---|---|---|---|---|---|
 | 🔧 CAMBIA UNA COSA | [ricciolina-00008.mp4](https://www.instagram.com/reel/DhFrlzSB_xR/) | 171 | 174 | 175 | 1.3 | 0 | 78% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | 🔧 CAMBIA UNA COSA | [rc3_19_metti_collega_prepara.mp4](https://www.instagram.com/reel/DhQ-2kPg1Jh/) | 168 | 168 | 168 | 1.3 | 0 | 83% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
-| 🔧 CAMBIA UNA COSA | [rc3_01_mentre_fai_altro.mp4](https://www.instagram.com/reel/DhSkH2lJcjo/) | 165 | 166 | 166 | 1.2 | 0 | 124% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
+| 🔧 CAMBIA UNA COSA | [rc3_01_mentre_fai_altro.mp4](https://www.instagram.com/reel/DhSkH2lJcjo/) | 165 | 166 | 166 | 1.3 | 0 | 124% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | 🔧 CAMBIA UNA COSA | [rc3_04_senza_sbattimento.mp4](https://www.instagram.com/reel/DhLufR0OvgQ/) | 161 | 163 | 163 | 1.2 | 0 | 78% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | 🔧 CAMBIA UNA COSA | [ricciolina-00007.mp4](https://www.instagram.com/reel/DhFX3z0tx8p/) | 159 | 159 | 159 | 1.2 | 0 | 65% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | 🔧 CAMBIA UNA COSA | [rc3_03_un_ora_col_phon.mp4](https://www.instagram.com/reel/DhNspvSBaE_/) | 157 | 157 | 157 | 1.2 | 0 | 74% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
-| 🔧 CAMBIA UNA COSA | [rc3_02_phon_in_mano.mp4](https://www.instagram.com/reel/DhP_FCFyITo/) | 150 | 152 | 152 | 1.1 | 0 | 78% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
+| 🔧 CAMBIA UNA COSA | [rc3_02_phon_in_mano.mp4](https://www.instagram.com/reel/DhP_FCFyITo/) | 150 | 152 | 152 | 1.2 | 0 | 78% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | 🔧 CAMBIA UNA COSA | [ricciolina-00015.mp4](https://www.instagram.com/reel/DhIfictiY_m/) | 143 | 143 | 143 | 1.1 | 0 | 72% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | 🔧 CAMBIA UNA COSA | [ricciolina-00009.mp4](https://www.instagram.com/reel/DhF-LL0hmp1/) | 140 | 140 | 140 | 1.1 | 0 | 85% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | 🔧 CAMBIA UNA COSA | [rc3_20_mentre_fai_altro.mp4](https://www.instagram.com/reel/DhLE9UlB6Rm/) | 136 | 136 | 136 | 1.0 | 0 | 63% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
-| 🔧 CAMBIA UNA COSA | [rc3_12_zero_mani.mp4](https://www.instagram.com/reel/DhOaBHbIdhK/) | 35 | 49 | 49 | 0.4 | 0 | 61% | hook: chi resta lo guarda, ma in pochi si fermano (stesso video, nuovi primi 2 secondi) |
 | ⏳ non si può dire | [rcm03_fila.mp4](https://www.instagram.com/reel/DhgANibRzdd/) | 118 | — | — | 0.9 | 0 | 44% | meno di 72 ore |
 | ⏳ non si può dire | [rcf02_finalmente.mp4](https://www.instagram.com/reel/DhimSkeN-TA/) | — | — | — | — | 0 | 48% | meno di 72 ore |
 | ⏳ non si può dire | [rcf03_prima_fila.mp4](https://www.instagram.com/reel/DhiCPmZA0CX/) | — | — | — | — | 0 | 48% | meno di 72 ore |
-| ⏳ non si può dire | [rcm06_occhi.mp4](https://www.instagram.com/reel/DhiPuofBltn/) | — | — | — | — | 0 | 33% | meno di 72 ore |
+| ⏳ non si può dire | [rcm08_cuffia.mp4](https://www.instagram.com/reel/Dhi2ervsYDk/) | — | — | — | — | 0 | 44% | meno di 72 ore |
+| ⏳ non si può dire | [rcz02_finalmente.mp4](https://www.instagram.com/reel/DhjADoSo3-X/) | — | — | — | — | 0 | 35% | meno di 72 ore |
 | ⛔ STOP | [rc4_02_pov_sera.mp4](https://www.instagram.com/reel/DhWIKztqmTj/) | 165 | 165 | — | 1.2 | 0 | 46% | 1.2× gli altri a 72h, nessuno chiede |
+| ⛔ STOP | [ricciolina-00012.mp4](https://www.instagram.com/reel/DhGrubyJ1Hl/) | 132 | 137 | 152 | 1.2 | 0 | 49% | 1.2× gli altri a 168h, nessuno chiede |
 | ⛔ STOP | [ricciolina-00006.mp4](https://www.instagram.com/reel/DhEGvhWOCxn/) | 132 | 143 | 147 | 1.1 | 0 | 52% | 1.1× gli altri a 168h, nessuno chiede |
-| ⛔ STOP | [ricciolina-00012.mp4](https://www.instagram.com/reel/DhGrubyJ1Hl/) | 132 | 137 | 152 | 1.1 | 0 | 49% | 1.1× gli altri a 168h, nessuno chiede |
 | ⛔ STOP | [ricciolina-00010.mp4](https://www.instagram.com/reel/DhGQwmEPtT1/) | 150 | 150 | 150 | 1.1 | 0 | 60% | 1.1× gli altri a 168h, nessuno chiede |
 | ⛔ STOP | [ricciolina-00011.mp4](https://www.instagram.com/reel/DhGqNmZh5zh/) | 147 | 147 | 147 | 1.1 | 0 | 55% | 1.1× gli altri a 168h, nessuno chiede |
