@@ -1,8 +1,8 @@
 {
- "generato": "2026-12-30T18:17",
+ "generato": "2026-12-30T18:24",
  "eventi": [
   {
-   "t": "2026-12-30T18:17",
+   "t": "2026-12-30T18:23",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
@@ -372,7 +372,7 @@
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
     "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-    "Ricciolina: Coda quasi vuota: 3 video",
+    "Ricciolina: Coda quasi vuota: 2 video",
     "Ricciolina: 🪦 Verso il kill: Ricci"
    ],
    "kpi": [
@@ -382,7 +382,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 61
+     "v": 60
     },
     {
      "l": "Reel 7 gg",
@@ -489,7 +489,7 @@
       "Lanella: 13 video, 1.9 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 18 video, 4.5 giorni",
-      "Ricciolina: 3 video, 0.5 giorni"
+      "Ricciolina: 2 video, 0.3 giorni"
      ],
      "link": []
     },
@@ -512,7 +512,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-30T18:17",
+     "t": "2026-12-30T18:23",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
@@ -887,7 +887,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 61
+     "v": 60
     },
     {
      "l": "Crediti usati",
@@ -1673,12 +1673,12 @@
    "stato": "rosso",
    "allarmi": [
     "Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-    "Coda quasi vuota: 3 video",
+    "Coda quasi vuota: 2 video",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
     {
-     "t": "2026-12-30T18:17",
+     "t": "2026-12-30T18:23",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
@@ -1743,11 +1743,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 3
+     "v": 2
     },
     {
      "l": "Giorni",
-     "v": 0.5
+     "v": 0.3
     },
     {
      "l": "Oggi",
@@ -1764,8 +1764,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "3 video pronti, 0.5 giorni di copertura",
-      "Prossimo: rcm16_braccio"
+      "2 video pronti, 0.3 giorni di copertura",
+      "Prossimo: rcm17_addormentato"
      ]
     },
     {
