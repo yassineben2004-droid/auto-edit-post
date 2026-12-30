@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-30T08:25",
+ "generato": "2026-12-30T08:38",
  "eventi": [
+  {
+   "t": "2026-12-30T08:37",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00140)",
+   "link": "https://www.instagram.com/reel/DhkIaJiPiBA/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
   {
    "t": "2026-12-30T08:23",
    "tipo": "reel",
@@ -348,15 +357,6 @@
    "link": "https://www.instagram.com/reel/DhgANibRzdd/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-28T16:47",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00044)",
-   "link": "https://www.instagram.com/reel/Dhf25ySzapT/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
   }
  ],
  "piani": [
@@ -380,7 +380,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 85
+     "v": 84
     },
     {
      "l": "Reel 7 gg",
@@ -486,7 +486,7 @@
       "Comodea: 6 video, 2.0 giorni",
       "Lanella: 18 video, 2.6 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
-      "PopDisegno: 20 video, 5.0 giorni",
+      "PopDisegno: 19 video, 4.8 giorni",
       "Ricciolina: 11 video, 1.8 giorni"
      ],
      "link": []
@@ -877,7 +877,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 85
+     "v": 84
     },
     {
      "l": "Crediti usati",
@@ -1533,6 +1533,13 @@
    ],
    "eventi": [
     {
+     "t": "2026-12-30T08:37",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00140)",
+     "link": "https://www.instagram.com/reel/DhkIaJiPiBA/"
+    },
+    {
      "t": "2026-12-29T20:40",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1580,27 +1587,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00118)",
      "link": "https://www.instagram.com/reel/DhSbo--Jit-/"
-    },
-    {
-     "t": "2026-12-23T10:53",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00117)",
-     "link": "https://www.instagram.com/reel/DhSWcfWxWOg/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 20
+     "v": 19
     },
     {
      "l": "Giorni",
-     "v": 5.0
+     "v": 4.8
     },
     {
      "l": "Oggi",
-     "v": "0/4"
+     "v": "1/4"
     },
     {
      "l": "7 giorni",
@@ -1613,8 +1613,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 video pronti, 5.0 giorni di copertura",
-      "Prossimo: pdm21_nonfate"
+      "19 video pronti, 4.8 giorni di copertura",
+      "Prossimo: pdm06_negozio2"
      ]
     },
     {
@@ -1627,8 +1627,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-29 20:30",
-       "u": "https://www.instagram.com/reel/Dhi2V7JsUIe/"
+       "t": "Ultimo reel · 12-30 08:30",
+       "u": "https://www.instagram.com/reel/DhkIaJiPiBA/"
       }
      ]
     },
