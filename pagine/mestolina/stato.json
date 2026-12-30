@@ -1,0 +1,24 @@
+{
+  "dal": "2026-12-30T18:35+01:00",
+  "turni": {
+    "2026-12-30 18:35 (subito)": {
+      "esito": "pubblicato",
+      "id": "mestolina-00001",
+      "file": "mestolina-00001.mp4",
+      "media_id": "18124266026519944",
+      "link": "https://www.instagram.com/reel/DhlM75nIf5X/",
+      "audio": "-",
+      "audio_id": null,
+      "audio_file": "",
+      "ora": "2026-12-30T18:36+01:00",
+      "fb_link": "https://www.facebook.com/reel/2758232827951582",
+      "fb_stato": "pubblicato"
+    }
+  },
+  "usati": [
+    "mestolina-00001"
+  ],
+  "scartati": {},
+  "errori": {},
+  "audio_usati": []
+}

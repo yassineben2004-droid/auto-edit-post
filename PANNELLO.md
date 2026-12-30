@@ -1,17 +1,18 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/12/2026 18:24
+Aggiornato: 30/12/2026 18:36
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 3 | 0.8 gg | mer 18:30 | 12-30 12:45 ✅ | 20 pubblicati, 8 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 20 | 2.0 gg | mer 18:30 | 12-30 17:15 ✅ | 23 pubblicati, 47 saltati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 3 | 0.8 gg | mer 21:00 | 12-30 12:45 ✅ | 20 pubblicati, 7 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 20 | 2.0 gg | mer 21:00 | 12-30 17:15 ✅ | 23 pubblicati, 46 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 4 | 1.3 gg | mer 20:30 | 12-30 13:00 ✅ | 4 pubblicati, 1 saltati |
-| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 43 saltati |
+| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 42 saltati |
 | Insegnia | ✅ attiva · IG | - | 0 | 4 | 4.0 gg | gio 13:00 | 12-29 21:00 ✅ | 1 pubblicati, 12 saltati |
 | Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 13 | 1.9 gg | mer 21:00 | 12-30 18:00 ✅ | 40 pubblicati, 9 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | mer 18:30 | 12-30 12:45 ⚠ coda_vuota | 2 pubblicati, 26 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | mer 21:00 | 12-30 12:45 ⚠ coda_vuota | 1 pubblicati, 26 saltati |
+| Mestolina | ✅ attiva · IG | 19:30 | 1 | 4 | 4.0 gg | gio 19:30 | 12-30 18:35 (subito) ✅ | 1 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 18 | 4.5 gg | mer 19:00 | 12-30 13:00 ✅ | 7 pubblicati, 48 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
@@ -31,6 +32,7 @@ Aggiornato: 30/12/2026 18:24
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-30 18:35 (subito) | Mestolina | - | https://www.instagram.com/reel/DhlM75nIf5X/ · FB: https://www.facebook.com/reel/2758232827951582 |
 | 2026-12-30 18:00 | Lanella | inserito: tr_im_with_you.m4a | https://www.instagram.com/reel/DhlJ2VwBIXV/ |
 | 2026-12-30 17:15 | Soleo | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhlEc_lvLXH/ · FB: https://www.facebook.com/reel/1835510011077034 |
 | 2026-12-30 16:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/Dhk9-3XMycv/ |
@@ -50,4 +52,3 @@ Aggiornato: 30/12/2026 18:24
 | 2026-12-30 09:30 | Comodea | inserito: comodea_cmd05_nonna.m4a | https://www.instagram.com/reel/DhkPZ8GIcKU/ · FB: https://www.facebook.com/reel/2615293838882753 |
 | 2026-12-30 09:00 | Lanella | inserito: tr_im_a_believer.m4a | https://www.instagram.com/reel/DhkL5qkTIqj/ |
 | 2026-12-30 08:30 | PopDisegno | inserito: DgQggw2scrh_pdm03.m4a | https://www.instagram.com/reel/DhkIaJiPiBA/ · FB: https://www.facebook.com/reel/2294055741528103 |
-| 2026-12-30 08:15 | Soleo | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhkG498KF-j/ · FB: https://www.facebook.com/reel/2679892819192512 |
