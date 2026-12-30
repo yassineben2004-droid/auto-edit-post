@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-30T13:11",
+ "generato": "2026-12-30T13:45",
  "eventi": [
+  {
+   "t": "2026-12-30T13:45",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00143)",
+   "link": "https://www.instagram.com/reel/DhkrndDKaOo/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2026-12-30T13:10",
    "tipo": "reel",
@@ -341,15 +350,6 @@
    "nome_piano": "PopDisegno"
   },
   {
-   "t": "2026-12-29T13:03",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00140)",
-   "link": "https://www.instagram.com/reel/DhiCFhwgUQj/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-29T13:02",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -381,7 +381,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 73
+     "v": 72
     },
     {
      "l": "Reel 7 gg",
@@ -485,7 +485,7 @@
       "BottiZero: 3 video, 0.8 giorni",
       "Soleo: 23 video, 2.3 giorni",
       "Comodea: 4 video, 1.3 giorni",
-      "Lanella: 16 video, 2.3 giorni",
+      "Lanella: 15 video, 2.1 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 18 video, 4.5 giorni",
       "Ricciolina: 9 video, 1.5 giorni"
@@ -878,7 +878,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 73
+     "v": 72
     },
     {
      "l": "Crediti usati",
@@ -1328,6 +1328,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-30T13:45",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00143)",
+     "link": "https://www.instagram.com/reel/DhkrndDKaOo/"
+    },
+    {
      "t": "2026-12-30T11:38",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1375,27 +1382,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00121)",
      "link": "https://www.instagram.com/reel/DhiPqq7BuUU/"
-    },
-    {
-     "t": "2026-12-29T13:03",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00140)",
-     "link": "https://www.instagram.com/reel/DhiCFhwgUQj/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 16
+     "v": 15
     },
     {
      "l": "Giorni",
-     "v": 2.3
+     "v": 2.1
     },
     {
      "l": "Oggi",
-     "v": "3/7"
+     "v": "4/7"
     },
     {
      "l": "7 giorni",
@@ -1408,8 +1408,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 video pronti, 2.3 giorni di copertura",
-      "Prossimo: lfr05_saldi"
+      "15 video pronti, 2.1 giorni di copertura",
+      "Prossimo: lny07_finito_berretto"
      ]
     },
     {
@@ -1422,8 +1422,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-30 11:30",
-       "u": "https://www.instagram.com/reel/DhkdLDTtAYa/"
+       "t": "Ultimo reel · 12-30 13:30",
+       "u": "https://www.instagram.com/reel/DhkrndDKaOo/"
       }
      ]
     },
