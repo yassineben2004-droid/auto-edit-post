@@ -4,7 +4,7 @@ Una volta al giorno, DOPO la pubblicazione (mai bloccante):
   pagine/_ricerca/audio_tendenza.json   musica e suoni originali di tendenza per i nostri account, in ordine
 Brani da aggiungere alla libreria:
   scrivi i titoli in pagine/_audio_nuovi/cerca.txt, uno per riga:   nome_file | titolo da cercare | artista
-  (oppure: nome_file | id:1234567890) e fai push: al turno dopo il bot salva lì un ritaglio di ~30 s in alta
+  (oppure: nome_file | id:1234567890, o nome_file | titolo | originale per i remix/spezzoni virali) e fai push: al turno dopo il bot salva lì un ritaglio di ~30 s in alta
   qualità con il punto più forte (drop) a circa 8 s, più esito.json. Poi, dalla sessione Claude, si controllano
   e si spostano in audio_comuni/ig_<nome>.m4a e si lancia `python tempo.py analizza`.
 """
@@ -80,8 +80,16 @@ def _scegli(ris, titolo, artista):
         xt, xa = _pulito(x.get("title")), _pulito(x.get("display_artist") or x.get("ig_username"))
         return (bool(a) and any(p in xa for p in a.split() if len(p) > 2)) * 4 + (xt == t) * 3 + (t in xt) * 2 + bool(x.get("download_url"))
     ris = [x for x in ris if t.split()[0] in _pulito(x.get("title"))] if t else ris
-    m = max(ris, key=voto, default=None)
-    return m if m is not None and (not a or voto(m) >= 4) else None
+    if a:       # l'artista deve corrispondere: nel catalogo ci sono molti brani omonimi
+        ris = [x for x in ris if any(w in _pulito(x.get("display_artist") or x.get("ig_username")) for w in a.split() if len(w) > 2)]
+    return max(ris, key=voto, default=None)
+
+
+def _originali(meta, uid, titolo):
+    """Fino a 2 suoni originali (remix, spezzoni virali) col titolo cercato nel nome e un file scaricabile."""
+    parole = [w for w in _pulito(titolo).split() if len(w) > 2]
+    return [x for x in meta.cerca_audio(uid, "original_sound", titolo) if x.get("download_url")
+            and sum(w in _pulito(x.get("title")) for w in parole) >= max(1, len(parole) * 0.6)][:2]
 
 
 def _nuovi(meta, uid):
@@ -96,19 +104,38 @@ def _nuovi(meta, uid):
         if len(c) < 2 or riga.startswith("#") or c[0] in esito:
             continue
         nome, tit, art = c[0], c[1], c[2] if len(c) > 2 else ""
+        if art == "originale":                       # nome | titolo | originale → nome_1, nome_2
+            try:
+                trovati = _originali(meta, uid, tit)
+            except Exception as e:  # noqa: BLE001
+                trovati = []
+                print(f"suoni originali {nome}: {type(e).__name__}")
+            esito[nome] = {"esito": f"suoni originali: {len(trovati)}"}
+            coppie = [(f"{nome}_{i}", x) for i, x in enumerate(trovati, 1)]
+        else:
+            coppie = [(nome, None)]
+        for nome, x in coppie:
+            ff = _uno(meta, uid, nome, tit, art, x, esito, ff)
+    es.write_text(json.dumps(esito, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"audio nuovi: {sum(v.get('esito') == 'ok' for v in esito.values())} pronti su {len(esito)}")
+
+
+def _uno(meta, uid, nome, tit, art, x, esito, ff):
         try:
-            if tit.startswith("id:"):
+            if x is not None:
+                pass
+            elif tit.startswith("id:"):
                 x = meta.get(tit[3:], user_id=uid)
             else:
                 ris = meta.cerca_audio(uid, "music", f"{tit} {art}".strip()) or meta.cerca_audio(uid, "music", tit)
                 x = _scegli(ris, tit, art)
                 if x is None:
                     esito[nome] = {"esito": "non trovato", "proposte": [_voce(r) for r in ris[:4]]}
-                    continue
+                    return ff
             esito[nome] = _voce(x)
             if not x.get("download_url"):
                 esito[nome]["esito"] = "senza file"
-                continue
+                return ff
             ff = ff or _ffmpeg()
             with tempfile.TemporaryDirectory() as tmp:
                 src = Path(tmp) / "a"
@@ -120,8 +147,7 @@ def _nuovi(meta, uid):
             esito[nome] |= {"esito": "ok", "da": da, "durata_file": dur, "sorgente": (re.findall(r"Audio: (.+)", info) or [""])[0][:120]}
         except Exception as e:  # noqa: BLE001
             esito[nome] = esito.get(nome, {}) | {"esito": f"errore: {type(e).__name__}"}      # mai il testo: potrebbe contenere il token
-    es.write_text(json.dumps(esito, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"audio nuovi: {sum(v.get('esito') == 'ok' for v in esito.values())} pronti su {len(esito)}")
+        return ff
 
 
 def una_volta_al_giorno(P):
