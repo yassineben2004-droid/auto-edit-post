@@ -513,6 +513,12 @@ def esegui(prova=False, adesso=None):
             scout.una_volta_al_giorno(sys.modules[__name__])
         except Exception as e:  # noqa: BLE001
             print(f"scout non riuscito: {str(e)[:200]}")
+        # audio di tendenza dal catalogo ufficiale di Instagram, una volta al giorno: mai bloccante
+        try:
+            import tendenze_audio
+            tendenze_audio.una_volta_al_giorno(sys.modules[__name__])
+        except Exception as e:  # noqa: BLE001
+            print(f"tendenze audio non riuscite: {type(e).__name__}")
         # agente ricerca prodotto (Meta Ad Library), una volta al giorno: mai bloccante
         try:
             import ricerca
