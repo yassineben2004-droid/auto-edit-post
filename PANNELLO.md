@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/12/2026 17:23
+Aggiornato: 30/12/2026 18:10
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -10,25 +10,28 @@ Aggiornato: 30/12/2026 17:23
 | Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 4 | 1.3 gg | mer 20:30 | 12-30 13:00 ✅ | 4 pubblicati, 1 saltati |
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 43 saltati |
 | Insegnia | ✅ attiva · IG | - | 0 | 4 | 4.0 gg | gio 13:00 | 12-29 21:00 ✅ | 1 pubblicati, 12 saltati |
-| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 14 | 2.0 gg | mer 18:00 | 12-30 16:00 ✅ | 40 pubblicati, 9 saltati |
+| Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 13 | 1.9 gg | mer 21:00 | 12-30 18:00 ✅ | 40 pubblicati, 9 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | mer 18:30 | 12-30 12:45 ⚠ coda_vuota | 2 pubblicati, 26 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 18 | 4.5 gg | mer 19:00 | 12-30 13:00 ✅ | 7 pubblicati, 49 saltati |
+| PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 18 | 4.5 gg | mer 19:00 | 12-30 13:00 ✅ | 7 pubblicati, 48 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 5 | 0.8 gg | mer 18:00 | 12-30 15:00 ✅ | 12 pubblicati, 30 saltati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 4 | 0.7 gg | mer 20:30 | 12-30 15:00 ✅ | 12 pubblicati, 29 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
 - **BottiZero**: coda quasi finita (3 video ≈ 0.8 giorni)
 - **Comodea**: coda quasi finita (4 video ≈ 1.3 giorni)
+- **Lanella**: coda quasi finita (13 video ≈ 1.9 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Ricciolina**: coda quasi finita (5 video ≈ 0.8 giorni)
+- **Ricciolina**: coda quasi finita (4 video ≈ 0.7 giorni)
 - **Ricciolina** turno 2026-12-29 20:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '2117601108916080' does not exist, cannot be loaded due to missing permission
 - **Ricciolina** turno 2026-12-30 15:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1207306284970299' does not exist, cannot be loaded due to missing permission
+- **Ricciolina** turno 2026-12-30 18:00: HTTP 400: {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-30 18:00 | Lanella | inserito: tr_im_with_you.m4a | https://www.instagram.com/reel/DhlJ2VwBIXV/ |
 | 2026-12-30 17:15 | Soleo | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhlEc_lvLXH/ · FB: https://www.facebook.com/reel/1835510011077034 |
 | 2026-12-30 16:00 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/Dhk9-3XMycv/ |
 | 2026-12-30 15:30 | Soleo | inserito: Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/Dhk5I0co5-k/ · FB: https://www.facebook.com/reel/1993346748707358 |
@@ -48,4 +51,3 @@ Aggiornato: 30/12/2026 17:23
 | 2026-12-30 09:00 | Lanella | inserito: tr_im_a_believer.m4a | https://www.instagram.com/reel/DhkL5qkTIqj/ |
 | 2026-12-30 08:30 | PopDisegno | inserito: DgQggw2scrh_pdm03.m4a | https://www.instagram.com/reel/DhkIaJiPiBA/ · FB: https://www.facebook.com/reel/2294055741528103 |
 | 2026-12-30 08:15 | Soleo | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhkG498KF-j/ · FB: https://www.facebook.com/reel/2679892819192512 |
-| 2026-12-30 08:15 | BottiZero | inserito: Df4Hc2Jx6Zz.m4a | https://www.facebook.com/reel/2129778897683951 |

@@ -1,6 +1,23 @@
 {
- "generato": "2026-12-30T17:23",
+ "generato": "2026-12-30T18:10",
  "eventi": [
+  {
+   "t": "2026-12-30T18:09",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00125)",
+   "link": "https://www.instagram.com/reel/DhlJ2VwBIXV/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-30T18:09",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-30T17:22",
    "tipo": "reel",
@@ -323,15 +340,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-29T16:08",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00141)",
-   "link": "https://www.instagram.com/reel/DhiXQp9Pnc7/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
    "t": "2026-12-29T15:02",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -348,15 +356,6 @@
    "link": "https://www.instagram.com/reel/DhiCPmZA0CX/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2026-12-29T13:04",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00122)",
-   "link": "https://www.instagram.com/reel/DhiCJMbguLl/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -369,9 +368,11 @@
    "allarmi": [
     "BottiZero: Coda quasi vuota: 3 video",
     "Comodea: Coda per 1.3 giorni",
+    "Lanella: Coda per 1.9 giorni",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda quasi vuota: 5 video",
+    "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+    "Ricciolina: Coda quasi vuota: 4 video",
     "Ricciolina: 🪦 Verso il kill: Ricci"
    ],
    "kpi": [
@@ -381,7 +382,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 64
+     "v": 62
     },
     {
      "l": "Reel 7 gg",
@@ -389,7 +390,7 @@
     },
     {
      "l": "Allarmi",
-     "v": 6
+     "v": 8
     }
    ],
    "agenti": [
@@ -444,10 +445,10 @@
       "BottiZero: Coda quasi vuota: 3 video",
       "Soleo: tutto ok",
       "Comodea: Coda per 1.3 giorni",
-      "Lanella: tutto ok",
+      "Lanella: Coda per 1.9 giorni",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "PopDisegno: 🪦 Verso il kill: Disegna",
-      "Ricciolina: Coda quasi vuota: 5 video",
+      "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -485,10 +486,10 @@
       "BottiZero: 3 video, 0.8 giorni",
       "Soleo: 20 video, 2.0 giorni",
       "Comodea: 4 video, 1.3 giorni",
-      "Lanella: 14 video, 2.0 giorni",
+      "Lanella: 13 video, 1.9 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 18 video, 4.5 giorni",
-      "Ricciolina: 5 video, 0.8 giorni"
+      "Ricciolina: 4 video, 0.7 giorni"
      ],
      "link": []
     },
@@ -510,6 +511,14 @@
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-30T18:09",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+     "piano": "ricciolina",
+     "nome_piano": "Ricciolina"
+    },
     {
      "t": "2026-12-30T06:53",
      "tipo": "errore",
@@ -878,7 +887,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 64
+     "v": 62
     },
     {
      "l": "Crediti usati",
@@ -1324,9 +1333,18 @@
    "tipo": "store",
    "nome": "Lanella",
    "sottotitolo": "lanella.art",
-   "stato": "verde",
-   "allarmi": [],
+   "stato": "giallo",
+   "allarmi": [
+    "Coda per 1.9 giorni"
+   ],
    "eventi": [
+    {
+     "t": "2026-12-30T18:09",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00125)",
+     "link": "https://www.instagram.com/reel/DhlJ2VwBIXV/"
+    },
     {
      "t": "2026-12-30T16:25",
      "tipo": "reel",
@@ -1375,27 +1393,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00122)",
      "link": "https://www.instagram.com/reel/DhilFSzhbf-/"
-    },
-    {
-     "t": "2026-12-29T16:08",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00141)",
-     "link": "https://www.instagram.com/reel/DhiXQp9Pnc7/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 14
+     "v": 13
     },
     {
      "l": "Giorni",
-     "v": 2.0
+     "v": 1.9
     },
     {
      "l": "Oggi",
-     "v": "5/7"
+     "v": "6/7"
     },
     {
      "l": "7 giorni",
@@ -1408,8 +1419,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 video pronti, 2.0 giorni di copertura",
-      "Prossimo: lny08_treno_tutti"
+      "13 video pronti, 1.9 giorni di copertura",
+      "Prossimo: lny09_filo_scorre"
      ]
     },
     {
@@ -1422,8 +1433,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-30 16:00",
-       "u": "https://www.instagram.com/reel/Dhk9-3XMycv/"
+       "t": "Ultimo reel · 12-30 18:00",
+       "u": "https://www.instagram.com/reel/DhlJ2VwBIXV/"
       }
      ]
     },
@@ -1625,7 +1636,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "7 reel usciti in 7 giorni, 49 turni non andati",
+      "7 reel usciti in 7 giorni, 48 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1661,10 +1672,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 5 video",
+    "Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+    "Coda quasi vuota: 4 video",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-30T18:09",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
+    },
     {
      "t": "2026-12-30T16:26",
      "tipo": "reel",
@@ -1725,11 +1743,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 5
+     "v": 4
     },
     {
      "l": "Giorni",
-     "v": 0.8
+     "v": 0.7
     },
     {
      "l": "Oggi",
@@ -1746,17 +1764,18 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "5 video pronti, 0.8 giorni di copertura",
-      "Prossimo: rcm14_cuffia"
+      "4 video pronti, 0.7 giorni di copertura",
+      "Prossimo: rcm15_fila"
      ]
     },
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "12 reel usciti in 7 giorni, 30 turni non andati",
-      "6 turni al giorno"
+      "12 reel usciti in 7 giorni, 29 turni non andati",
+      "6 turni al giorno",
+      "Ultimo errore: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
      ],
      "link": [
       {
