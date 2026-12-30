@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-30T13:07+00:00",
- "giro": 144,
- "video_letti": 75,
+ "aggiornato": "2026-12-30T16:22+00:00",
+ "giro": 145,
+ "video_letti": 52,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video"
+   "@puffdraw: 2 video",
+   "@sharkblankieshop: 25 video",
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "ladro",
+   "keyword": "ascolti tv ieri",
    "traffico": null
   },
   {
-   "keyword": "genova24",
+   "keyword": "filip stanković",
    "traffico": null
   },
   {
-   "keyword": "fusione",
+   "keyword": "india women's national cricket team vs south africa women's national cricket tea",
    "traffico": null
   },
   {
-   "keyword": "francia",
+   "keyword": "davide bonolis",
    "traffico": null
   },
   {
-   "keyword": "bracconaggio",
+   "keyword": "incendio",
    "traffico": null
   },
   {
-   "keyword": "john stones",
+   "keyword": "conti correnti cointestati manovra 2027",
    "traffico": null
   },
   {
-   "keyword": "gianluigi buffon",
+   "keyword": "guerra ucraina russia",
    "traffico": null
   },
   {
-   "keyword": "ministero",
+   "keyword": "uefa europa league",
    "traffico": null
   },
   {
-   "keyword": "gazzetta di reggio",
+   "keyword": "allerta meteo",
    "traffico": null
   },
   {
-   "keyword": "wang meta",
+   "keyword": "achille barosi",
    "traffico": null
   }
  ],
