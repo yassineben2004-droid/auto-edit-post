@@ -1585,6 +1585,17 @@
       "audio_id": null,
       "audio_file": "tr_im_a_believer.m4a",
       "ora": "2026-12-30T09:07+01:00"
+    },
+    "2026-12-30 11:30": {
+      "esito": "pubblicato",
+      "id": "lanella-00145",
+      "file": "lanella-00145.mp4",
+      "media_id": "18104954663425080",
+      "link": "https://www.instagram.com/reel/DhkdLDTtAYa/",
+      "audio": "inserito: DgQnkhVhiD2.m4a",
+      "audio_id": null,
+      "audio_file": "DgQnkhVhiD2.m4a",
+      "ora": "2026-12-30T11:38+01:00"
     }
   },
   "usati": [
@@ -1715,7 +1726,8 @@
     "lanella-00122",
     "lanella-00142",
     "lanella-00144",
-    "lanella-00123"
+    "lanella-00123",
+    "lanella-00145"
   ],
   "scartati": {},
   "errori": {},
