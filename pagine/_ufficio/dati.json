@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-30T11:00",
+ "generato": "2026-12-30T11:39",
  "eventi": [
+  {
+   "t": "2026-12-30T11:38",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00145)",
+   "link": "https://www.instagram.com/reel/DhkdLDTtAYa/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2026-12-30T10:59",
    "tipo": "analisi",
@@ -326,15 +335,6 @@
    "t": "2026-12-28T21:18",
    "tipo": "reel",
    "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00120)",
-   "link": "https://www.instagram.com/reel/DhgV39FtnkT/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-28T21:18",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
    "testo": "Reel pubblicato (popdisegno-00121)",
    "link": "https://www.instagram.com/reel/DhgV70XtOO0/",
    "piano": "popdisegno",
@@ -381,11 +381,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 79
+     "v": 78
     },
     {
      "l": "Reel 7 gg",
-     "v": 104
+     "v": 103
     },
     {
      "l": "Allarmi",
@@ -485,7 +485,7 @@
       "BottiZero: 4 video, 1.0 giorni",
       "Soleo: 24 video, 2.4 giorni",
       "Comodea: 5 video, 1.7 giorni",
-      "Lanella: 17 video, 2.4 giorni",
+      "Lanella: 16 video, 2.3 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 19 video, 4.8 giorni",
       "Ricciolina: 10 video, 1.7 giorni"
@@ -503,7 +503,7 @@
       "Comodea: 3 reel in 7 giorni",
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 3 reel in 7 giorni",
-      "PopDisegno: 8 reel in 7 giorni",
+      "PopDisegno: 7 reel in 7 giorni",
       "Ricciolina: 12 reel in 7 giorni"
      ],
      "link": []
@@ -878,7 +878,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 79
+     "v": 78
     },
     {
      "l": "Crediti usati",
@@ -1321,6 +1321,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-30T11:38",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00145)",
+     "link": "https://www.instagram.com/reel/DhkdLDTtAYa/"
+    },
+    {
      "t": "2026-12-30T09:07",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1368,27 +1375,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00140)",
      "link": "https://www.instagram.com/reel/DhiCFhwgUQj/"
-    },
-    {
-     "t": "2026-12-28T21:18",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00120)",
-     "link": "https://www.instagram.com/reel/DhgV39FtnkT/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 17
+     "v": 16
     },
     {
      "l": "Giorni",
-     "v": 2.4
+     "v": 2.3
     },
     {
      "l": "Oggi",
-     "v": "2/7"
+     "v": "3/7"
     },
     {
      "l": "7 giorni",
@@ -1401,8 +1401,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 video pronti, 2.4 giorni di copertura",
-      "Prossimo: lnz02_finalmente"
+      "16 video pronti, 2.3 giorni di copertura",
+      "Prossimo: lfr05_saldi"
      ]
     },
     {
@@ -1415,8 +1415,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-30 09:00",
-       "u": "https://www.instagram.com/reel/DhkL5qkTIqj/"
+       "t": "Ultimo reel · 12-30 11:30",
+       "u": "https://www.instagram.com/reel/DhkdLDTtAYa/"
       }
      ]
     },
@@ -1590,13 +1590,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00119)",
      "link": "https://www.instagram.com/reel/DhSlxFtRDg1/"
-    },
-    {
-     "t": "2026-12-23T11:39",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00118)",
-     "link": "https://www.instagram.com/reel/DhSbo--Jit-/"
     }
    ],
    "kpi": [
@@ -1614,7 +1607,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 8
+     "v": 7
     }
    ],
    "agenti": [
@@ -1632,7 +1625,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "8 reel usciti in 7 giorni, 51 turni non andati",
+      "7 reel usciti in 7 giorni, 51 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
