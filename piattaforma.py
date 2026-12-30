@@ -860,9 +860,12 @@ def metti_audio(nome, rifai=False, rinnova=False):
     tracce = sorted(p for p in cart.glob("*") if p.suffix.lower() in ESTENSIONI_AUDIO) if cart.exists() else []
     # libreria comune (audio_comuni/): valida per tutte le pagine italiane; in pagina.yaml
     # audio_inseriti: {comuni: false} per non usarla (es. pagine in inglese)
-    if ((cfg_pagina(nome).get("audio_inseriti") or {}).get("comuni", True)) and COMUNI.exists():
+    # i brani ig_* (tendenze Instagram, non dei competitor) valgono sempre, anche con comuni: false
+    if COMUNI.exists():
+        comuni = (cfg_pagina(nome).get("audio_inseriti") or {}).get("comuni", True)
         propri = {t.name for t in tracce}
-        tracce += sorted(p for p in COMUNI.glob("*") if p.suffix.lower() in ESTENSIONI_AUDIO and p.name not in propri)
+        tracce += sorted(p for p in COMUNI.glob("*") if p.suffix.lower() in ESTENSIONI_AUDIO and p.name not in propri
+                         and (comuni or p.name.startswith("ig_")))
     if not tracce:
         sys.exit(f"nessun audio in pagine/{nome}/audio/ né in audio_comuni/ (mp3, m4a, wav o video mp4)")
     # brani natalizi fuori stagione e audio con parlato: non entrano nella rotazione (audio_comuni/etichette.yaml);

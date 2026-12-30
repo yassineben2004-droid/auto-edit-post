@@ -44,8 +44,13 @@ I reel già montati e in coda non si rifanno.
 - Dopo `metti-audio`, e prima del push: `python suoni.py verifica <pagina>`. Ogni taglio deve cadere su un colpo che si sente
   (tempo_audio.json a volte segna battute mute: Dfsgh1CIpAO ne aveva una a -275 ms). Se esce ⚠: `python suoni.py cambia <pagina> <id>`.
 - Per rinfrescare la musica di reel già in coda senza rimontarli: `python suoni.py cambia <pagina> --tieni 4`.
-- Brani nuovi (ogni 2 settimane circa): link in `clip_originali/_audio_nuovi/tiktok.txt`, push, il bot li scarica; tenere solo
-  quelli senza parlato/rumori, in `audio_comuni/tr_<nome>.m4a`, poi `python tempo.py analizza`; infine cancellare la cartella.
+- Brani nuovi (ogni 2 settimane circa): dal catalogo ufficiale di Instagram, NON da TikTok (yt-dlp dà solo 32-64 kbps, suona male).
+  1. Tendenze viste dai nostri account: `pagine/_ricerca/audio_tendenza.json` (aggiornato ogni giorno). Le hit famose non sono in
+     `music` (solo catalogo libero): cercarle tra i suoni originali.
+  2. Righe in `pagine/_audio_nuovi/cerca.txt` (`nome | id:123` oppure `nome | titolo | originale`), push: al turno dopo ci sono i ritagli.
+  3. Controllo: tenere solo quelli senza parlato/rumori (inaSpeechSegmenter), con banda oltre 15,5 kHz e titolo giusto in esito.json.
+  4. Spostarli in `audio_comuni/ig_<nome>.m4a`, `python tempo.py analizza`, poi svuotare la cartella `_audio_nuovi`.
+- Qualità audio (30/12/2026): sempre `suoni.volume()` + `suoni.CODIFICA` (192 kbps, volume fisso). Mai loudnorm in una passata.
 
 ## Caroselli di foto (dal 29/12/2026)
 Un carosello in coda è una cartella di .jpg al posto del .mp4. Si aggiunge con:
