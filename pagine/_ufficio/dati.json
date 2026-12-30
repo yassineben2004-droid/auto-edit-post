@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-30T00:08",
+ "generato": "2026-12-30T02:23",
  "eventi": [
+  {
+   "t": "2026-12-30T02:23",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 141: 52 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-29T22:23",
    "tipo": "reel",
@@ -9,15 +18,6 @@
    "link": "https://www.instagram.com/reel/DhjCMO2u6cI/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2026-12-29T22:13",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 140: 52 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-29T22:05",
@@ -679,16 +679,7 @@
      "righe": [
       "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
      ],
-     "link": [
-      {
-       "t": "20 pt · 173",
-       "u": "https://www.tiktok.com/@puffdraw/video/6913647531880615174"
-      },
-      {
-       "t": "20 pt · 514",
-       "u": "https://www.tiktok.com/@puffdraw/video/6913374357263748358"
-      }
-     ]
+     "link": []
     },
     {
      "nome": "Radar TikTok profili",
@@ -696,11 +687,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@puffdraw: 2 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "20 pt · @puffdraw ×None",
-      "20 pt · @puffdraw ×None"
+      "@mrcomfyshark: 25 video",
+      "@mycozysharkblanket: 25 video",
+      "@puffdraw: 2 video"
      ],
      "link": []
     },
@@ -782,12 +771,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-29T22:13",
+     "t": "2026-12-30T02:23",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 140: 52 video letti, 0 caldi",
+     "testo": "Radar giro 141: 52 video letti, 0 caldi",
      "link": null
     },
     {

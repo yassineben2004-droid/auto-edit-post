@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-29T21:13+00:00",
- "giro": 140,
+ "aggiornato": "2026-12-30T01:23+00:00",
+ "giro": 141,
  "video_letti": 52,
- "nuovi": 2,
+ "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@puffdraw: 2 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@mrcomfyshark: 25 video",
+   "@mycozysharkblanket: 25 video",
+   "@puffdraw: 2 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -20,82 +20,47 @@
   ]
  },
  "errori": [],
- "caldi": [
-  {
-   "id": "tt:6913647531880615174",
-   "piattaforma": "TikTok",
-   "fonte": "@puffdraw",
-   "link": "https://www.tiktok.com/@puffdraw/video/6913647531880615174",
-   "autore": "puffdraw",
-   "testo": "#TimeWarpScan#fyp#foryou#foryoupage#vural#art#illusion#trend#trending...",
-   "views": 173,
-   "like": 28,
-   "commenti": 4,
-   "condivisioni": 1,
-   "ts": 1609709018,
-   "follower": null,
-   "x_profilo": null,
-   "punti": 20,
-   "views_ora": 0
-  },
-  {
-   "id": "tt:6913374357263748358",
-   "piattaforma": "TikTok",
-   "fonte": "@puffdraw",
-   "link": "https://www.tiktok.com/@puffdraw/video/6913374357263748358",
-   "autore": "puffdraw",
-   "testo": "Hope you have a good drawing day ❤️ #fyp#drawing#art#foryoupage@charl...",
-   "views": 514,
-   "like": 76,
-   "commenti": 18,
-   "condivisioni": 0,
-   "ts": 1609645417,
-   "follower": null,
-   "x_profilo": null,
-   "punti": 20,
-   "views_ora": 0
-  }
- ],
+ "caldi": [],
  "trend": [],
  "google_trends": [
   {
-   "keyword": "miguel díaz-canel",
+   "keyword": "hacker",
    "traffico": null
   },
   {
-   "keyword": "christian bale",
+   "keyword": "eva grimaldi",
    "traffico": null
   },
   {
-   "keyword": "nicholas fada",
+   "keyword": "imma battaglia",
    "traffico": null
   },
   {
-   "keyword": "monica setta",
+   "keyword": "previsioni neve",
    "traffico": null
   },
   {
-   "keyword": "tom cruise",
+   "keyword": "padova",
    "traffico": null
   },
   {
-   "keyword": "demi moore",
+   "keyword": "30 dicembre",
    "traffico": null
   },
   {
-   "keyword": "francesca eastwood",
+   "keyword": "luke littler",
    "traffico": null
   },
   {
-   "keyword": "giuseppe conte",
+   "keyword": "natasha stefanenko",
    "traffico": null
   },
   {
-   "keyword": "verità nascoste",
+   "keyword": "micaela ramazzotti",
    "traffico": null
   },
   {
-   "keyword": "championship",
+   "keyword": "southampton - west ham",
    "traffico": null
   }
  ],
