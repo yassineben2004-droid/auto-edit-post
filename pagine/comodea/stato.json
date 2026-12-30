@@ -31,15 +31,30 @@
       "ora": "2026-12-29T20:39+01:00",
       "fb_link": "https://www.facebook.com/reel/1180129138142171",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-30 09:30": {
+      "esito": "pubblicato",
+      "id": "comodea-00007",
+      "file": "comodea-00007.mp4",
+      "media_id": "18141764863643632",
+      "link": "https://www.instagram.com/reel/DhkPZ8GIcKU/",
+      "audio": "inserito: comodea_cmd05_nonna.m4a",
+      "audio_id": null,
+      "audio_file": "comodea_cmd05_nonna.m4a",
+      "luogo": "Roma",
+      "ora": "2026-12-30T09:38+01:00",
+      "fb_link": "https://www.facebook.com/reel/2615293838882753",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
     "comodea-00001",
-    "comodea-00002"
+    "comodea-00002",
+    "comodea-00007"
   ],
   "scartati": {},
   "errori": {},
   "audio_usati": [],
   "risposte": {},
-  "luoghi_n": 2
+  "luoghi_n": 3
 }
