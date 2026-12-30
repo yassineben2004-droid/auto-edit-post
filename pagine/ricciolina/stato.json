@@ -752,6 +752,9 @@
       "audio_file": "voce_fidanzato_tr_im_with_you.m4a",
       "ora": "2026-12-30T16:26+01:00",
       "fb_errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '1207306284970299' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
+    },
+    "2026-12-30 18:00": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
