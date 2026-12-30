@@ -1,0 +1,729 @@
+{
+ "say_what": {
+  "audio_id": "356065061716490",
+  "title": "Say What",
+  "display_artist": "bldgs",
+  "duration_in_ms": 165458,
+  "ha_audio": true,
+  "esito": "ok",
+  "da": 102.5,
+  "durata_file": 165.5,
+  "sorgente": "aac (HE-AAC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 48 kb/s (default)"
+ },
+ "hypnotized": {
+  "audio_id": "651195550991841",
+  "title": "Hypnotized",
+  "display_artist": "Company Money",
+  "duration_in_ms": 172973,
+  "ha_audio": true,
+  "esito": "ok",
+  "da": 1.25,
+  "durata_file": 173.0,
+  "sorgente": "aac (HE-AAC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 48 kb/s (default)"
+ },
+ "heaven": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "1022983812582185",
+    "title": "Meadows",
+    "display_artist": "Ross Lara",
+    "duration_in_ms": 205660,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "459072197991384",
+    "title": "Caribbean Nights",
+    "display_artist": "Nick Gallant",
+    "duration_in_ms": 144625,
+    "ha_audio": true
+   }
+  ]
+ },
+ "con_calma": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "258211528081352",
+    "title": "Swim (feat. Barbasauce)",
+    "display_artist": "Neko Fuzz",
+    "duration_in_ms": 256990,
+    "ha_audio": true
+   }
+  ]
+ },
+ "night_changes": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "624522329201744",
+    "title": "Moondust",
+    "display_artist": "Flow Loris",
+    "duration_in_ms": 194895,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1150693053395073",
+    "title": "Trust",
+    "display_artist": "Dhruv Goel",
+    "duration_in_ms": 137050,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1671445394803952",
+    "title": "Dream With Me",
+    "display_artist": "Bryan Todd",
+    "duration_in_ms": 74799,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1834776351297778",
+    "title": "Adore You",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 152102,
+    "ha_audio": true
+   }
+  ]
+ },
+ "al_mio_paese": {
+  "esito": "non trovato",
+  "proposte": []
+ },
+ "la_testa_gira": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "1857571425641242",
+    "title": "Fast Cars",
+    "display_artist": "Cameron Rasmussen",
+    "duration_in_ms": 139646,
+    "ha_audio": true
+   }
+  ]
+ },
+ "sara_perche_ti_amo": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "380277807997530",
+    "title": "Italian Tarantella Remix",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 116915,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1717358362017914",
+    "title": "Delicato Pizzicato",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 125126,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "880664073362832",
+    "title": "Bye Bye",
+    "display_artist": "Mila Egred",
+    "duration_in_ms": 148454,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "768564337995343",
+    "title": "Romani Road",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 118429,
+    "ha_audio": true
+   }
+  ]
+ },
+ "viva_la_vida": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "592271352837708",
+    "title": "Beautiful",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 152054,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "645551997925278",
+    "title": "Toda La Vida (Instrumental)",
+    "display_artist": "Sara Jaramillo",
+    "duration_in_ms": 177770,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "932486288340954",
+    "title": "Moment",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 198600,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "2243880519448914",
+    "title": "Monaco (Instrumental)",
+    "display_artist": "Tony Dark Eyes",
+    "duration_in_ms": 131299,
+    "ha_audio": true
+   }
+  ]
+ },
+ "aint_in_la": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "554219611029403",
+    "title": "Runway",
+    "display_artist": "Sugartapes",
+    "duration_in_ms": 146708,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "502281281151580",
+    "title": "Wednesday (Loop)",
+    "display_artist": "SooK",
+    "duration_in_ms": 67764,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1469159697153115",
+    "title": "Bling",
+    "display_artist": "Sugartapes",
+    "duration_in_ms": 130731,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "995233471861144",
+    "title": "Sparks Fly (Reels Sound - Listcle)",
+    "display_artist": "BLACK DOVES",
+    "duration_in_ms": 18510,
+    "ha_audio": true
+   }
+  ]
+ },
+ "voyage_voyage": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "1602016994895947",
+    "title": "On The Beach",
+    "display_artist": "Jesse Robitaille",
+    "duration_in_ms": 68840,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "6458584800869792",
+    "title": "Le Voyage De Phileas (feat. Mia Bertelli)",
+    "display_artist": "Yann Falquet",
+    "duration_in_ms": 177853,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1168499650409402",
+    "title": "Voyage (feat. Neelamjit Dhillon)",
+    "display_artist": "Dhruv Goel",
+    "duration_in_ms": 171200,
+    "ha_audio": true
+   }
+  ]
+ },
+ "training_season": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "887314389758766",
+    "title": "La La La",
+    "display_artist": "Julia Gartha",
+    "duration_in_ms": 142663,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "628163227631641",
+    "title": "Ay Bendito (feat. Cosme)",
+    "display_artist": "Kolektivo",
+    "duration_in_ms": 188860,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "207290368560214",
+    "title": "Disco Love (Instrumental)",
+    "display_artist": "Chela Rivas",
+    "duration_in_ms": 202685,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "311811786956395",
+    "title": "Don't Stop",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 159193,
+    "ha_audio": true
+   }
+  ]
+ },
+ "end_of_the_world": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "920880257688447",
+    "title": "Heroes",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 52430,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "594550719516913",
+    "title": "Superhero Origin Story",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 171114,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1063509608641850",
+    "title": "Travel Motivation",
+    "display_artist": "Symphonic Planet",
+    "duration_in_ms": 223960,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "646464466845007",
+    "title": "Courage",
+    "display_artist": "Sam Marshall",
+    "duration_in_ms": 195405,
+    "ha_audio": true
+   }
+  ]
+ },
+ "back_in_black": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "1781482885196088",
+    "title": "Gotta Go Faster",
+    "display_artist": "Kolektivo",
+    "duration_in_ms": 154469,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "888166387285417",
+    "title": "Thunder Train",
+    "display_artist": "The Sonic Hijackers",
+    "duration_in_ms": 73124,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1202775270446157",
+    "title": "Rock & Glam",
+    "display_artist": "Lance Taber",
+    "duration_in_ms": 199452,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "2422994201393793",
+    "title": "Power On",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 116549,
+    "ha_audio": true
+   }
+  ]
+ },
+ "solace": {
+  "audio_id": "278482617705491",
+  "title": "Solace",
+  "display_artist": "Golden Braid Productions",
+  "duration_in_ms": 193096,
+  "ha_audio": true,
+  "esito": "ok",
+  "da": 141.25,
+  "durata_file": 193.1,
+  "sorgente": "aac (HE-AAC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 48 kb/s (default)"
+ },
+ "aura_farming": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "417398215780693",
+    "title": "Guardians Of Light (feat. Plum Soul)",
+    "display_artist": "Jumbo",
+    "duration_in_ms": 169675,
+    "ha_audio": true
+   }
+  ]
+ },
+ "me_and_the_devil": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "142755295346093",
+    "title": "Season Of Living",
+    "display_artist": "Trout Recording",
+    "duration_in_ms": 189164,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "429254169607708",
+    "title": "Change",
+    "display_artist": "Chela Rivas",
+    "duration_in_ms": 142260,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "434275513989636",
+    "title": "Toxic Rust",
+    "display_artist": "Austin Woodward",
+    "duration_in_ms": 188857,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1302186420869955",
+    "title": "Woman Roar (Instrumental)",
+    "display_artist": "Alex Blue",
+    "duration_in_ms": 185965,
+    "ha_audio": true
+   }
+  ]
+ },
+ "can_i_ride": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "333708399180717",
+    "title": "Rings",
+    "display_artist": "Otis McDonald",
+    "duration_in_ms": 160873,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "2253010538265352",
+    "title": "Up On The Housetop",
+    "display_artist": "Brent Bourgeois",
+    "duration_in_ms": 74625,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "557492351591921",
+    "title": "Nothing I Won't Do (feat. Kianna)",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 184510,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "462476684586725",
+    "title": "Great Idea (feat. Plum Soul)",
+    "display_artist": "Jumbo",
+    "duration_in_ms": 157396,
+    "ha_audio": true
+   }
+  ]
+ },
+ "jenny": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "546869053091785",
+    "title": "Sem Medo (feat. Kike Valderrama)",
+    "display_artist": "Destroyer Creator",
+    "duration_in_ms": 168009,
+    "ha_audio": true
+   }
+  ]
+ },
+ "music_all_over": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "706512097550104",
+    "title": "Lilliputt",
+    "display_artist": "Apesaw",
+    "duration_in_ms": 66117,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "4156242777853896",
+    "title": "Coastline",
+    "display_artist": "LAVLO",
+    "duration_in_ms": 65450,
+    "ha_audio": true
+   }
+  ]
+ },
+ "blame_boogie": {
+  "esito": "non trovato",
+  "proposte": []
+ },
+ "boom_clap": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "8319943151445527",
+    "title": "Tatarara (Let Me Know)",
+    "display_artist": "Kolektivo",
+    "duration_in_ms": 122720,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1347359892510006",
+    "title": "Class Of '80",
+    "display_artist": "Ecklectic Music",
+    "duration_in_ms": 187492,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1769049083977532",
+    "title": "Sale Or Sale (Reels Sound - Listicle)",
+    "display_artist": "Che Robot",
+    "duration_in_ms": 22564,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "528683314686820",
+    "title": "Stay Up (feat. Kianna)",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 143446,
+    "ha_audio": true
+   }
+  ]
+ },
+ "yenabi": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "322565551554019",
+    "title": "Deck The Halls (Jazz)",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 141791,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "2204495433821627",
+    "title": "Merry Merry",
+    "display_artist": "Magnetic Sirens",
+    "duration_in_ms": 62908,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1077180373816205",
+    "title": "Jingle Bass",
+    "display_artist": "Chela Rivas",
+    "duration_in_ms": 136450,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "709755712163848",
+    "title": "Jingle Bells Disco",
+    "display_artist": "Oshi",
+    "duration_in_ms": 127550,
+    "ha_audio": true
+   }
+  ]
+ },
+ "clint_eastwood": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "4341119192784152",
+    "title": "Bonnie Don't Hide (feat. Nikal Fieldz) (Instrumental)",
+    "display_artist": "ill Think in ink",
+    "duration_in_ms": 134330,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1043459181406476",
+    "title": "Black Stallion",
+    "display_artist": "Lightbox Music",
+    "duration_in_ms": 92160,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "429293805595060",
+    "title": "Jazzy Poetry Slam",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 132510,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "301576123866832",
+    "title": "Sunshine Dub",
+    "display_artist": "Marshall Watson",
+    "duration_in_ms": 212628,
+    "ha_audio": true
+   }
+  ]
+ },
+ "golden": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "1068857198463368",
+    "title": "Style (Instrumental)",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 109955,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "287421804185699",
+    "title": "Skyline",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 152780,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "973223100739056",
+    "title": "Bink Bink (prod. by d.higgs)",
+    "display_artist": "Alan Avry",
+    "duration_in_ms": 114703,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "858789573608037",
+    "title": "A Warm Hug (Instrumental)",
+    "display_artist": "Ruby Amanfu",
+    "duration_in_ms": 190511,
+    "ha_audio": true
+   }
+  ]
+ },
+ "misma_piedra": {
+  "esito": "non trovato",
+  "proposte": []
+ },
+ "last_train": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "892984443525343",
+    "title": "London",
+    "display_artist": "cloud cover",
+    "duration_in_ms": 67550,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "471120923650418",
+    "title": "Battle Of Jagrane",
+    "display_artist": "Scott Dugdale",
+    "duration_in_ms": 163909,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "124263652186537",
+    "title": "Hands",
+    "display_artist": "Brittany Clarke",
+    "duration_in_ms": 227165,
+    "ha_audio": true
+   }
+  ]
+ },
+ "milkshake": {
+  "audio_id": "2807796306269555",
+  "title": "Milkshake",
+  "display_artist": "LAVLO",
+  "duration_in_ms": 60863,
+  "ha_audio": true,
+  "esito": "ok",
+  "da": 28.75,
+  "durata_file": 60.9,
+  "sorgente": "aac (HE-AAC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 48 kb/s (default)"
+ },
+ "good_morning": {
+  "audio_id": "1476912127597946",
+  "title": "Good Morning",
+  "display_artist": "Giulio Cercato",
+  "duration_in_ms": 58610,
+  "ha_audio": true,
+  "esito": "ok",
+  "da": 3.5,
+  "durata_file": 58.6,
+  "sorgente": "aac (HE-AAC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 48 kb/s (default)"
+ },
+ "dream_kitchen": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "2991194837697937",
+    "title": "Chase It (Instrumental)",
+    "display_artist": "JQ, The Red Collective",
+    "duration_in_ms": 124850,
+    "ha_audio": true
+   }
+  ]
+ },
+ "beat_automotivo": {
+  "esito": "non trovato",
+  "proposte": []
+ },
+ "sunrise": {
+  "audio_id": "489019923351257",
+  "title": "Sunrise",
+  "display_artist": "Chela Rivas",
+  "duration_in_ms": 163840,
+  "ha_audio": true,
+  "esito": "ok",
+  "da": 22.25,
+  "durata_file": 163.8,
+  "sorgente": "aac (HE-AAC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 48 kb/s (default)"
+ },
+ "aesthetic": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "1692737101950915",
+    "title": "Autumn Reverie",
+    "display_artist": "Magnetic Sirens",
+    "duration_in_ms": 63697,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "309939839925328",
+    "title": "I'm Listening",
+    "display_artist": "Sleeping Lion",
+    "duration_in_ms": 177942,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1676059103285796",
+    "title": "Corazon (Instrumental)",
+    "display_artist": "Chela Rivas",
+    "duration_in_ms": 147500,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1703745093412785",
+    "title": "Shadowy",
+    "display_artist": "bbox",
+    "duration_in_ms": 198180,
+    "ha_audio": true
+   }
+  ]
+ },
+ "bby_wow": {
+  "esito": "non trovato",
+  "proposte": [
+   {
+    "audio_id": "2243880519448914",
+    "title": "Monaco (Instrumental)",
+    "display_artist": "Tony Dark Eyes",
+    "duration_in_ms": 131299,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1256638451637432",
+    "title": "Beautiful Life",
+    "display_artist": "CALIDAD",
+    "duration_in_ms": 170071,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "892770236885334",
+    "title": "Dreaming",
+    "display_artist": "LAVLO",
+    "duration_in_ms": 78050,
+    "ha_audio": true
+   },
+   {
+    "audio_id": "1586769505565154",
+    "title": "Latina",
+    "display_artist": "Tony Dark Eyes",
+    "duration_in_ms": 183380,
+    "ha_audio": true
+   }
+  ]
+ }
+}

@@ -1,4 +1,4 @@
-# Radar prodotti — giro 145, 30/12 16:22 UTC
+# Radar prodotti — giro 146, 30/12 19:40 UTC
 52 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -8,17 +8,21 @@
 ## Trend hashtag
 | hashtag | oggi | crescita | tipo |
 |---|---|---|---|
+| #viralc | 522 | 99% | nicchia |
+| #couplegoalsc | 522 | 99% | nicchia |
+| #trendingv | 522 | 99% | nicchia |
+| #cozysharkfyp | 522 | 99% | nicchia |
 
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| ascolti tv ieri | — |
-| filip stanković | — |
-| india women's national cricket team vs south africa women's national cricket tea | — |
-| davide bonolis | — |
-| incendio | — |
-| conti correnti cointestati manovra 2027 | — |
-| guerra ucraina russia | — |
-| uefa europa league | — |
-| allerta meteo | — |
-| achille barosi | — |
+| laveno | — |
+| rentner | — |
+| dinamo sassari - fortitudo bologna | — |
+| atp ranking | — |
+| screening | — |
+| il paradiso delle signore | — |
+| coventry city - brentford | — |
+| lotto in diretta | — |
+| soccorsi | — |
+| newcastle - nottingham forest | — |

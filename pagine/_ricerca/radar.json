@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-30T16:22+00:00",
- "giro": 145,
+ "aggiornato": "2026-12-30T19:40+00:00",
+ "giro": 146,
  "video_letti": 52,
  "nuovi": 0,
  "squadre": {
@@ -8,9 +8,9 @@
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@puffdraw: 2 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@mrcomfyshark: 25 video",
+   "@mycozysharkblanket: 25 video",
+   "@puffdraw: 2 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -21,46 +21,75 @@
  },
  "errori": [],
  "caldi": [],
- "trend": [],
+ "trend": [
+  {
+   "tag": "viralc",
+   "oggi": 522,
+   "ieri": 262,
+   "crescita": 99,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "couplegoalsc",
+   "oggi": 522,
+   "ieri": 262,
+   "crescita": 99,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "trendingv",
+   "oggi": 522,
+   "ieri": 262,
+   "crescita": 99,
+   "tipo": "nicchia"
+  },
+  {
+   "tag": "cozysharkfyp",
+   "oggi": 522,
+   "ieri": 262,
+   "crescita": 99,
+   "tipo": "nicchia"
+  }
+ ],
  "google_trends": [
   {
-   "keyword": "ascolti tv ieri",
+   "keyword": "laveno",
    "traffico": null
   },
   {
-   "keyword": "filip stanković",
+   "keyword": "rentner",
    "traffico": null
   },
   {
-   "keyword": "india women's national cricket team vs south africa women's national cricket tea",
+   "keyword": "dinamo sassari - fortitudo bologna",
    "traffico": null
   },
   {
-   "keyword": "davide bonolis",
+   "keyword": "atp ranking",
    "traffico": null
   },
   {
-   "keyword": "incendio",
+   "keyword": "screening",
    "traffico": null
   },
   {
-   "keyword": "conti correnti cointestati manovra 2027",
+   "keyword": "il paradiso delle signore",
    "traffico": null
   },
   {
-   "keyword": "guerra ucraina russia",
+   "keyword": "coventry city - brentford",
    "traffico": null
   },
   {
-   "keyword": "uefa europa league",
+   "keyword": "lotto in diretta",
    "traffico": null
   },
   {
-   "keyword": "allerta meteo",
+   "keyword": "soccorsi",
    "traffico": null
   },
   {
-   "keyword": "achille barosi",
+   "keyword": "newcastle - nottingham forest",
    "traffico": null
   }
  ],
