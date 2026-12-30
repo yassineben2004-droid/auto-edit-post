@@ -232,7 +232,7 @@ def pubblica_video(meta, pag, nome, r, st, prova, k=None):
           + (f" | luogo: {luogo['nome']}" if luogo else ""))
     if prova:
         return {"esito": "prova", "id": r["id"], "audio": descr}
-    opz = dict(share_to_feed=pag.get("anche_nel_feed", True), prova_grad=grad)
+    opz = dict(share_to_feed=pag.get("anche_nel_feed", True), prova_grad=grad, ai=bool(pag.get("contenuto_ai")))
     try:
         cid = meta.crea_container(pag["ig_user_id"], r.get("caption", ""), cfg_audio,
                                   **opz, **({"location_id": luogo["id"]} if luogo else {}))
@@ -345,7 +345,7 @@ def pubblica_video_fb(meta, pag, r, video, prova):
     if prova:
         meta.token_pagina(pag["fb_page_id"])   # in prova controllo almeno che il token della Pagina si ottenga
         return {"esito": "prova", "id": r["id"], "audio": descr}
-    vid, stato_fb = meta.pubblica_reel_fb(pag["fb_page_id"], str(video), r.get("caption", ""))
+    vid, stato_fb = meta.pubblica_reel_fb(pag["fb_page_id"], str(video), r.get("caption", ""), ai=bool(pag.get("contenuto_ai")))
     return {"esito": "pubblicato", "id": r["id"], "file": r["file"], "media_id": vid,
             "link": f"https://www.facebook.com/reel/{vid}", "audio": descr, "audio_id": None,
             "audio_file": r.get("audio_file", ""), "piattaforma": "facebook", "stato_fb": stato_fb}
@@ -373,7 +373,7 @@ def anche_su_facebook(meta, pag, r, k, ris):
             print(f"   ⚠ Facebook non riuscito (Instagram ok): {e}")
         return
     try:
-        vid, stato_fb = meta.pubblica_reel_fb(str(fb["fb_page_id"]), str(video), r.get("caption", ""))
+        vid, stato_fb = meta.pubblica_reel_fb(str(fb["fb_page_id"]), str(video), r.get("caption", ""), ai=bool(pag.get("contenuto_ai")))
         ris["fb_link"] = f"https://www.facebook.com/reel/{vid}"
         ris["fb_stato"] = stato_fb
         print(f"   ✅ anche su Facebook: {ris['fb_link']} ({stato_fb})")

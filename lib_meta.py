@@ -51,7 +51,7 @@ class Meta:
         return res.get("audio") or res.get("data") or []
 
     # --- reel
-    def crea_container(self, ig_user_id, caption, audio_cfg, share_to_feed=True, video_url=None, prova_grad=None, location_id=None):
+    def crea_container(self, ig_user_id, caption, audio_cfg, share_to_feed=True, video_url=None, prova_grad=None, location_id=None, ai=False):
         data = {"media_type": "REELS", "caption": caption, "share_to_feed": "true" if share_to_feed else "false"}
         if prova_grad:  # trial reel: visto prima solo da chi non segue la pagina
             data["trial_params"] = json.dumps({"graduation_strategy": prova_grad})
@@ -59,6 +59,8 @@ class Meta:
             data["video_url"] = video_url
         else:
             data["upload_type"] = "resumable"
+        if ai:  # etichetta "Info AI" (contenuto_ai: true in pagina.yaml)
+            data["is_ai_generated"] = "true"
         if location_id:  # luogo del post: ID di una Pagina Facebook con posizione
             data["location_id"] = str(location_id)
         if audio_cfg:
@@ -136,7 +138,7 @@ class Meta:
             return self._chk(self.s.get(url, params=dati, timeout=60))
         return self._chk(self.s.post(url, data=dati, timeout=120))
 
-    def pubblica_reel_fb(self, page_id, path, descrizione, max_sec=900, ogni=15):
+    def pubblica_reel_fb(self, page_id, path, descrizione, max_sec=900, ogni=15, ai=False):
         """Reel sulla Pagina Facebook: start → upload del file → finish (PUBLISHED) → attesa pubblicazione.
         Ritorna (video_id, stato_finale)."""
         ptok = self.token_pagina(page_id)
@@ -148,7 +150,8 @@ class Meta:
             self._chk(self.s.post(url, headers={"Authorization": f"OAuth {ptok}", "offset": "0",
                                                 "file_size": str(size)}, data=fh, timeout=600))
         fin = self._pag("post", f"{page_id}/video_reels", page_id, upload_phase="finish", video_id=vid,
-                        video_state="PUBLISHED", description=descrizione)
+                        video_state="PUBLISHED", description=descrizione,
+                        **({"is_ai_generated": "true"} if ai else {}))
         if not fin.get("success", True):
             raise ErroreAPI(f"Facebook non ha accettato il reel: {fin}")
         t0 = time.time()

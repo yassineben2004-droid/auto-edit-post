@@ -1,0 +1,31 @@
+# Pagina: Trucchina — brand beauty per ragazze (ex Ciglia Asciutte). Primo prodotto: timbro eyeliner a due punte.
+# Preparata il 30/12/2026. SPENTA finché Yasso non assegna Pagina FB e Instagram all'utente di sistema AUTOEDIT&POST.
+nome: "Trucchina"
+attiva: false
+ordine_fisso: true
+ig_user_id: "DA_INSERIRE"         # @trucchina.it
+token_env: TOKEN_META_STORE
+anche_nel_feed: true
+elimina_dopo: true
+
+audio_originale: true             # reel con dialoghi: escono con il loro audio
+contenuto_ai: true                # persone generate con l'AI: etichetta "Info AI" su Instagram e Facebook
+
+facebook:
+  attivo: true
+  fb_page_id: "DA_INSERIRE"
+  orari: "tutti"
+
+orari:
+  ogni_giorno: []                 # solo date precise o comando "subito trucchina"
+
+hashtag: "#eyeliner #trucco #makeupitalia #beautyhack"
+caption:
+  - "Lui aspetta mezz'ora, lei ci mette un timbro 👁️🖤\nCommenta OCCHI e ti avviso appena arriva"
+
+audio_inseriti:
+  comuni: false
+  pesi: {}
+
+audio:
+  attivo: false
