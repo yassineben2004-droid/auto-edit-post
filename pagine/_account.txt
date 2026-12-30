@@ -1,43 +1,35 @@
-# account per token — 2026-12-05T08:09:59
+# account per token — 2026-12-30T13:53:26
 
 [TOKEN_META]
-  Pagina: Lanella  fb_page_id: 1577147758804353  →  Instagram: @lanella.shop  ig_user_id: 17841428956522290
-  Pagina: AfterShift  fb_page_id: 1465124596678386  →  Instagram: @popdisegno.art  ig_user_id: 17841429655295961
-  Pagina: Insegnia.it  fb_page_id: 1455907850933451  →  Instagram: @insegnia.it  ig_user_id: 17841462126814223
-  Pagina: Lucedifede   fb_page_id: 1534306123097996  →  Instagram: @luce_di_fede_  ig_user_id: 17841472291969379
-  Pagina: Ciabattepazze  fb_page_id: 1385448827991605  →  Instagram: @soleostore.eu  ig_user_id: 17841414476658494
-  Pagina: Donidinatale  fb_page_id: 1373503919179249  →  Instagram: @donidinatale.it  ig_user_id: 17841472771979592
-  Pagina: BottiZero  fb_page_id: 1437785246079859  →  Instagram: @-  ig_user_id: NON COLLEGATO
-  utente del token: AUTOEDIT&POST (122100083349529783)
-  valido: True  app: Auto Edit Post  tipo: SYSTEM_USER
-  permessi: pages_show_list, business_management, instagram_basic, instagram_manage_comments, instagram_content_publish, pages_read_engagement, pages_read_user_content, pages_manage_posts, pages_manage_engagement, public_profile
-  pages_show_list: tutti
-  business_management: tutti
-  instagram_basic: tutti
-  instagram_manage_comments: tutti
-  instagram_content_publish: tutti
-  pages_read_engagement: tutti
-  pages_read_user_content: tutti
-  pages_manage_posts: tutti
-  pages_manage_engagement: tutti
+  secret mancante su GitHub
 
 [TOKEN_META_STORE]
+  Pagina: GiocaBirba  fb_page_id: 1511280585404239  →  Instagram: @giocabirba  ig_user_id: 17841412560456442
+  Pagina: Ricciolina.storee  fb_page_id: 1568967469624663  →  Instagram: @ricciolina.store  ig_user_id: 17841458830191291
   Pagina: Lanella  fb_page_id: 1577147758804353  →  Instagram: @lanella.shop  ig_user_id: 17841428956522290
   Pagina: AfterShift  fb_page_id: 1465124596678386  →  Instagram: @popdisegno.art  ig_user_id: 17841429655295961
   Pagina: Insegnia.it  fb_page_id: 1455907850933451  →  Instagram: @insegnia.it  ig_user_id: 17841462126814223
-  Pagina: Lucedifede   fb_page_id: 1534306123097996  →  Instagram: @luce_di_fede_  ig_user_id: 17841472291969379
+  Pagina: Lucedifede   fb_page_id: 1534306123097996  →  Instagram: @-  ig_user_id: NON COLLEGATO
   Pagina: Ciabattepazze  fb_page_id: 1385448827991605  →  Instagram: @soleostore.eu  ig_user_id: 17841414476658494
-  Pagina: Donidinatale  fb_page_id: 1373503919179249  →  Instagram: @donidinatale.it  ig_user_id: 17841472771979592
+  Pagina: Donidinatale  fb_page_id: 1373503919179249  →  Instagram: @comodea.it  ig_user_id: 17841472771979592
   Pagina: BottiZero  fb_page_id: 1437785246079859  →  Instagram: @-  ig_user_id: NON COLLEGATO
   utente del token: AUTOEDIT&POST (122100083349529783)
   valido: True  app: Auto Edit Post  tipo: SYSTEM_USER
-  permessi: pages_show_list, business_management, instagram_basic, instagram_manage_comments, instagram_content_publish, pages_read_engagement, pages_read_user_content, pages_manage_posts, pages_manage_engagement, public_profile
+  permessi: read_insights, catalog_management, pages_show_list, business_management, instagram_basic, instagram_manage_comments, instagram_manage_insights, instagram_content_publish, instagram_manage_messages, pages_read_engagement, pages_manage_metadata, pages_read_user_content, pages_manage_posts, pages_manage_engagement, instagram_shopping_tag_products, instagram_branded_content_brand, instagram_branded_content_ads_brand, instagram_manage_contents, facebook_branded_content_ads_brand, public_profile
   pages_show_list: tutti
   business_management: tutti
   instagram_basic: tutti
   instagram_manage_comments: tutti
+  instagram_manage_insights: tutti
   instagram_content_publish: tutti
+  instagram_manage_messages: tutti
   pages_read_engagement: tutti
+  pages_manage_metadata: tutti
   pages_read_user_content: tutti
   pages_manage_posts: tutti
   pages_manage_engagement: tutti
+  instagram_shopping_tag_products: tutti
+  instagram_branded_content_brand: tutti
+  instagram_branded_content_ads_brand: tutti
+  instagram_manage_contents: tutti
+  facebook_branded_content_ads_brand: tutti
