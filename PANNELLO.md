@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/12/2026 11:39
+Aggiornato: 30/12/2026 12:37
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -15,18 +15,19 @@ Aggiornato: 30/12/2026 11:39
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 19 | 4.8 gg | mer 13:00 | 12-30 08:30 ✅ | 7 pubblicati, 51 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 10 | 1.7 gg | mer 12:30 | 12-30 09:30 ✅ | 12 pubblicati, 30 saltati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 9 | 1.5 gg | mer 15:00 | 12-30 12:30 ✅ | 12 pubblicati, 30 saltati |
 
 ## ⚠ Da guardare
 - **BottiZero**: coda quasi finita (4 video ≈ 1.0 giorni)
 - **Comodea**: coda quasi finita (5 video ≈ 1.7 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Ricciolina**: coda quasi finita (10 video ≈ 1.7 giorni)
+- **Ricciolina**: coda quasi finita (9 video ≈ 1.5 giorni)
 - **Ricciolina** turno 2026-12-29 20:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '2117601108916080' does not exist, cannot be loaded due to missing permission
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-30 12:30 | Ricciolina | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/DhkjyPOuwpc/ · FB: https://www.facebook.com/reel/1197937362720387 |
 | 2026-12-30 11:30 | Lanella | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhkdLDTtAYa/ |
 | 2026-12-30 10:45 | Soleo | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DhkXyZlxrTD/ · FB: https://www.facebook.com/reel/2217472755645961 |
 | 2026-12-30 09:45 | Soleo | inserito: tr_mambo_n5.m4a | https://www.instagram.com/reel/DhkRAsryGkG/ · FB: https://www.facebook.com/reel/2609304376256447 |
@@ -46,4 +47,3 @@ Aggiornato: 30/12/2026 11:39
 | 2026-12-29 20:30 | Ricciolina | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/Dhi2ervsYDk/ |
 | 2026-12-29 20:30 | PopDisegno | inserito: DgQnkhVhiD2_pdm05.m4a | https://www.instagram.com/reel/Dhi2V7JsUIe/ · FB: https://www.facebook.com/reel/1015518977921643 |
 | 2026-12-29 20:30 | Comodea | inserito: comodea_cmd02_ogni_sabato.m4a | https://www.instagram.com/reel/Dhi2NUDs8Qo/ · FB: https://www.facebook.com/reel/1180129138142171 |
-| 2026-12-29 19:00 | PopDisegno | inserito: DfcePltxWpz_pdm04.m4a | https://www.instagram.com/reel/DhisT5jJiw9/ · FB: https://www.facebook.com/reel/2236982893698133 |
