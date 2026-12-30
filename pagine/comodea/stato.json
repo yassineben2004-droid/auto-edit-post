@@ -45,12 +45,26 @@
       "ora": "2026-12-30T09:38+01:00",
       "fb_link": "https://www.facebook.com/reel/2615293838882753",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-30 13:00": {
+      "esito": "pubblicato",
+      "id": "comodea-00003",
+      "file": "comodea-00003.mp4",
+      "media_id": "18123854506804203",
+      "link": "https://www.instagram.com/reel/DhkniFpK2zp/",
+      "audio": "inserito: comodea_cmd03_mamma_scettica.m4a",
+      "audio_id": null,
+      "audio_file": "comodea_cmd03_mamma_scettica.m4a",
+      "ora": "2026-12-30T13:09+01:00",
+      "fb_link": "https://www.facebook.com/reel/3207951106212015",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
     "comodea-00001",
     "comodea-00002",
-    "comodea-00007"
+    "comodea-00007",
+    "comodea-00003"
   ],
   "scartati": {},
   "errori": {},
@@ -60,5 +74,5 @@
       "esito": "ignorato"
     }
   },
-  "luoghi_n": 3
+  "luoghi_n": 4
 }
