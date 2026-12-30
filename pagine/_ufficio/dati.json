@@ -1,6 +1,14 @@
 {
- "generato": "2026-12-30T14:07",
+ "generato": "2026-12-30T15:07",
  "eventi": [
+  {
+   "t": "2026-12-30T15:07",
+   "tipo": "errore",
+   "agente": "Pubblicazione",
+   "testo": "Turno 15:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2026-12-30T14:07",
    "tipo": "analisi",
@@ -348,15 +356,6 @@
    "link": "https://www.instagram.com/reel/DhiCJMbguLl/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-29T13:02",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (comodea-00001)",
-   "link": "https://www.instagram.com/reel/DhiB8gCg6M9/",
-   "piano": "comodea",
-   "nome_piano": "Comodea"
   }
  ],
  "piani": [
@@ -371,7 +370,8 @@
     "Comodea: Coda per 1.3 giorni",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda per 1.5 giorni",
+    "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+    "Ricciolina: Coda per 1.3 giorni",
     "Ricciolina: 🪦 Verso il kill: Ricci"
    ],
    "kpi": [
@@ -381,15 +381,15 @@
     },
     {
      "l": "Video pronti",
-     "v": 71
+     "v": 70
     },
     {
      "l": "Reel 7 gg",
-     "v": 106
+     "v": 105
     },
     {
      "l": "Allarmi",
-     "v": 6
+     "v": 7
     }
    ],
    "agenti": [
@@ -399,8 +399,8 @@
      "compito": "Briefing alle 08:20 e alle 21:30, assegna i lavori gratis ai piani, richiama chi è fermo",
      "stato": "rosso",
      "righe": [
-      "7 store attivi, 4 in pausa",
-      "In pausa: AfterShift, Doni di Natale, PijamaMania, Raven & Resin by Cole"
+      "7 store attivi, 5 in pausa",
+      "In pausa: AfterShift, Doni di Natale, PijamaMania, Raven & Resin by Cole, Trucchina"
      ],
      "link": []
     },
@@ -447,7 +447,7 @@
       "Lanella: tutto ok",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "PopDisegno: 🪦 Verso il kill: Disegna",
-      "Ricciolina: Coda per 1.5 giorni",
+      "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
       "Customer care: tutto ok"
      ],
      "link": [],
@@ -488,7 +488,7 @@
       "Lanella: 15 video, 2.1 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 18 video, 4.5 giorni",
-      "Ricciolina: 9 video, 1.5 giorni"
+      "Ricciolina: 8 video, 1.3 giorni"
      ],
      "link": []
     },
@@ -504,12 +504,20 @@
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 2 reel in 7 giorni",
       "PopDisegno: 7 reel in 7 giorni",
-      "Ricciolina: 12 reel in 7 giorni"
+      "Ricciolina: 11 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
+    {
+     "t": "2026-12-30T15:07",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 15:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+     "piano": "ricciolina",
+     "nome_piano": "Ricciolina"
+    },
     {
      "t": "2026-12-30T06:53",
      "tipo": "errore",
@@ -878,7 +886,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 71
+     "v": 70
     },
     {
      "l": "Crediti usati",
@@ -1625,7 +1633,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "7 reel usciti in 7 giorni, 51 turni non andati",
+      "7 reel usciti in 7 giorni, 50 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1659,12 +1667,19 @@
    "tipo": "store",
    "nome": "Ricciolina",
    "sottotitolo": "ricciolina.store",
-   "stato": "giallo",
+   "stato": "rosso",
    "allarmi": [
-    "Coda per 1.5 giorni",
+    "Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+    "Coda per 1.3 giorni",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-30T15:07",
+     "tipo": "errore",
+     "agente": "Pubblicazione",
+     "testo": "Turno 15:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
+    },
     {
      "t": "2026-12-30T12:36",
      "tipo": "reel",
@@ -1725,11 +1740,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 9
+     "v": 8
     },
     {
      "l": "Giorni",
-     "v": 1.5
+     "v": 1.3
     },
     {
      "l": "Oggi",
@@ -1737,7 +1752,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 12
+     "v": 11
     }
    ],
    "agenti": [
@@ -1746,17 +1761,18 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "9 video pronti, 1.5 giorni di copertura",
-      "Prossimo: rcm10_braccio"
+      "8 video pronti, 1.3 giorni di copertura",
+      "Prossimo: rcm11_addormentato"
      ]
     },
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "12 reel usciti in 7 giorni, 30 turni non andati",
-      "6 turni al giorno"
+      "11 reel usciti in 7 giorni, 30 turni non andati",
+      "6 turni al giorno",
+      "Ultimo errore: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
      ],
      "link": [
       {
