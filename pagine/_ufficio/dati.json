@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30T19:11",
+ "generato": "2026-12-30T19:18",
  "eventi": [
   {
    "t": "2026-12-30T19:10",
@@ -1876,7 +1876,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "12 reel usciti in 7 giorni, 29 turni non andati",
+      "12 reel usciti in 7 giorni, 30 turni non andati",
       "6 turni al giorno",
       "Ultimo errore: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
      ],
