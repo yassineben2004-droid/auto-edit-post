@@ -1,0 +1,42 @@
+# Pagina: Mestolina — cucina furba (store mestolina-store.vercel.app). Prodotti: Teglia Pieghevole e Forbici a 5 lame.
+# Accesa il 30/12/2026: primo reel subito, poi 1 al giorno alle 19:30.
+nome: "Mestolina"
+attiva: true
+inizia_dal: "2026-12-31"
+ordine_fisso: true
+ig_user_id: "17841452088325349"   # @mestolina.it
+token_env: TOKEN_META_STORE
+anche_nel_feed: true
+elimina_dopo: true
+
+audio_originale: true             # reel con dialoghi: escono con il loro audio
+contenuto_ai: true                # persone generate con l'AI: etichetta "Info AI" su Instagram e Facebook
+
+facebook:
+  attivo: true
+  fb_page_id: "1530480713483474"
+  orari: "tutti"
+
+orari:
+  ogni_giorno: ["19:30"]          # 1 al giorno finché ci sono pochi reel
+
+# clip mst* = teglia, msf* = forbici
+caption_cta:
+  mst: "Link in Bio o Commenta TEGLIA se la vuoi anche tu 🥄"
+  msf: "Link in Bio o Commenta FORBICI se le vuoi anche tu 🌿"
+  altro: "Link in Bio o Commenta TEGLIA se la vuoi anche tu 🥄"
+
+hashtag: "#cucina #ricettefacili #cucinaitaliana #trucchidicucina #forno #casa #cucinafurba"
+caption: []
+
+audio_inseriti:
+  comuni: false
+  pesi: {}
+
+audio:
+  attivo: false
+
+# solo risposta pubblica sotto il commento, niente DM
+risposte:
+  attivo: true
+  sito: "mestolina-store.vercel.app"   # da cambiare quando c'è il dominio
