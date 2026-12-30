@@ -740,6 +740,18 @@
       "ora": "2026-12-30T12:36+01:00",
       "fb_link": "https://www.facebook.com/reel/1197937362720387",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-30 15:00": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00055",
+      "file": "ricciolina-00055.mp4",
+      "media_id": "18101959451143555",
+      "link": "https://www.instagram.com/reel/Dhk-CrshmYf/",
+      "audio": "inserito: voce_fidanzato_tr_im_with_you.m4a",
+      "audio_id": null,
+      "audio_file": "voce_fidanzato_tr_im_with_you.m4a",
+      "ora": "2026-12-30T16:26+01:00",
+      "fb_errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '1207306284970299' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
     }
   },
   "usati": [
@@ -792,7 +804,8 @@
     "ricciolina-00050",
     "ricciolina-00065",
     "ricciolina-00051",
-    "ricciolina-00064"
+    "ricciolina-00064",
+    "ricciolina-00055"
   ],
   "scartati": {
     "ricciolina-00023": "HTTP 400: {\"message\": \"Media ID is not available\", \"code\": 9007, \"type\": \"OAuthException\", \"error_subcode\": 2207027, \"is_transient\": false, \"error_user_msg\": \"Il contenuto multimediale non è pronto per la pubblicazione, attendi un momento\", \"error_user_title\": \"Impossibile pubblicare\", \"fbtrace_id\":",
@@ -832,26 +845,6 @@
       {
         "quando": "2026-12-28T22:06+01:00",
         "video": "ricciolina-00047",
-        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
-        "temporaneo": false
-      }
-    ],
-    "2026-12-30 15:00": [
-      {
-        "quando": "2026-12-30T15:07+01:00",
-        "video": "ricciolina-00052",
-        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
-        "temporaneo": false
-      },
-      {
-        "quando": "2026-12-30T15:14+01:00",
-        "video": "ricciolina-00053",
-        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
-        "temporaneo": false
-      },
-      {
-        "quando": "2026-12-30T15:44+01:00",
-        "video": "ricciolina-00054",
         "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
         "temporaneo": false
       }
