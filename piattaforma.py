@@ -574,6 +574,14 @@ def subito(nome, prova=False):
     k = f"{adesso:%Y-%m-%d %H:%M} (subito)"
     print(f"[{nome}] pubblicazione immediata")
     meta = Meta(token, g["api_version"])
+    if str(pag.get("ig_user_id")) == "DA_INSERIRE":   # pagina nuova: prendo l'Instagram collegato alla Pagina Facebook
+        fb = str((pag.get("facebook") or {}).get("fb_page_id") or "")
+        ig = (meta.get(fb, fields="instagram_business_account{id,username}").get("instagram_business_account") or {}) if fb.isdigit() else {}
+        if not ig.get("id"):
+            print(f"[{nome}] nessun Instagram collegato alla Pagina Facebook {fb}: non pubblico niente")
+            return 1
+        pag["ig_user_id"] = str(ig["id"])
+        print(f"[{nome}] Instagram trovato: @{ig.get('username')} ({ig['id']})")
     try:
         ris = pubblica_video(meta, pag, nome, r, st, prova)
         if prova:
