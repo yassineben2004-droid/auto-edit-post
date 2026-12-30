@@ -1,8 +1,8 @@
 {
- "generato": "2026-12-30T15:07",
+ "generato": "2026-12-30T15:14",
  "eventi": [
   {
-   "t": "2026-12-30T15:07",
+   "t": "2026-12-30T15:14",
    "tipo": "errore",
    "agente": "Pubblicazione",
    "testo": "Turno 15:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
@@ -371,7 +371,7 @@
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
     "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-    "Ricciolina: Coda per 1.3 giorni",
+    "Ricciolina: Coda per 1.2 giorni",
     "Ricciolina: 🪦 Verso il kill: Ricci"
    ],
    "kpi": [
@@ -381,7 +381,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 70
+     "v": 69
     },
     {
      "l": "Reel 7 gg",
@@ -488,7 +488,7 @@
       "Lanella: 15 video, 2.1 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "PopDisegno: 18 video, 4.5 giorni",
-      "Ricciolina: 8 video, 1.3 giorni"
+      "Ricciolina: 7 video, 1.2 giorni"
      ],
      "link": []
     },
@@ -511,7 +511,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-30T15:07",
+     "t": "2026-12-30T15:14",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 15:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
@@ -886,7 +886,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 70
+     "v": 69
     },
     {
      "l": "Crediti usati",
@@ -1670,12 +1670,12 @@
    "stato": "rosso",
    "allarmi": [
     "Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-    "Coda per 1.3 giorni",
+    "Coda per 1.2 giorni",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
     {
-     "t": "2026-12-30T15:07",
+     "t": "2026-12-30T15:14",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 15:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
@@ -1740,11 +1740,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 8
+     "v": 7
     },
     {
      "l": "Giorni",
-     "v": 1.3
+     "v": 1.2
     },
     {
      "l": "Oggi",
@@ -1761,8 +1761,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "8 video pronti, 1.3 giorni di copertura",
-      "Prossimo: rcm11_addormentato"
+      "7 video pronti, 1.2 giorni di copertura",
+      "Prossimo: rcm12_occhi"
      ]
     },
     {

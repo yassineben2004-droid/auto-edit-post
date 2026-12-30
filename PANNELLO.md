@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/12/2026 15:07
+Aggiornato: 30/12/2026 15:14
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -15,14 +15,14 @@ Aggiornato: 30/12/2026 15:07
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 18 | 4.5 gg | mer 19:00 | 12-30 13:00 ✅ | 7 pubblicati, 50 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 8 | 1.3 gg | mer 18:00 | 12-30 12:30 ✅ | 11 pubblicati, 30 saltati |
+| Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 7 | 1.2 gg | mer 18:00 | 12-30 12:30 ✅ | 11 pubblicati, 30 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
 - **BottiZero**: coda quasi finita (3 video ≈ 0.8 giorni)
 - **Comodea**: coda quasi finita (4 video ≈ 1.3 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **Ricciolina**: coda quasi finita (8 video ≈ 1.3 giorni)
+- **Ricciolina**: coda quasi finita (7 video ≈ 1.2 giorni)
 - **Ricciolina** turno 2026-12-29 20:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '2117601108916080' does not exist, cannot be loaded due to missing permission
 - **Ricciolina** turno 2026-12-30 15:00: HTTP 400: {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "Request processing failed"}}
 
