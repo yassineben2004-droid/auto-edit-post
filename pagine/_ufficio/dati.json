@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-30T09:40",
+ "generato": "2026-12-30T09:53",
  "eventi": [
+  {
+   "t": "2026-12-30T09:52",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00180)",
+   "link": "https://www.instagram.com/reel/DhkRAsryGkG/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
+  },
   {
    "t": "2026-12-30T09:39",
    "tipo": "reel",
@@ -305,15 +314,6 @@
    "nome_piano": "Comodea"
   },
   {
-   "t": "2026-12-29T13:01",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ciabattepazze-00190)",
-   "link": "https://www.instagram.com/reel/DhiB19Ggblt/",
-   "piano": "ciabattepazze",
-   "nome_piano": "Soleo"
-  },
-  {
    "t": "2026-12-29T13:00",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -381,11 +381,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 81
+     "v": 80
     },
     {
      "l": "Reel 7 gg",
-     "v": 103
+     "v": 104
     },
     {
      "l": "Allarmi",
@@ -483,7 +483,7 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 4 video, 1.0 giorni",
-      "Soleo: 26 video, 2.6 giorni",
+      "Soleo: 25 video, 2.5 giorni",
       "Comodea: 5 video, 1.7 giorni",
       "Lanella: 17 video, 2.4 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
@@ -499,7 +499,7 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 19 reel in 7 giorni",
-      "Soleo: 17 reel in 7 giorni",
+      "Soleo: 18 reel in 7 giorni",
       "Comodea: 3 reel in 7 giorni",
       "Lanella: 40 reel in 7 giorni",
       "Luce di Fede: 3 reel in 7 giorni",
@@ -878,7 +878,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 81
+     "v": 80
     },
     {
      "l": "Crediti usati",
@@ -1067,6 +1067,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2026-12-30T09:52",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00180)",
+     "link": "https://www.instagram.com/reel/DhkRAsryGkG/"
+    },
+    {
      "t": "2026-12-30T08:23",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1114,31 +1121,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ciabattepazze-00178)",
      "link": "https://www.instagram.com/reel/DhiPj8dhPHk/"
-    },
-    {
-     "t": "2026-12-29T13:01",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ciabattepazze-00190)",
-     "link": "https://www.instagram.com/reel/DhiB19Ggblt/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 26
+     "v": 25
     },
     {
      "l": "Giorni",
-     "v": 2.6
+     "v": 2.5
     },
     {
      "l": "Oggi",
-     "v": "1/10"
+     "v": "2/10"
     },
     {
      "l": "7 giorni",
-     "v": 17
+     "v": 18
     }
    ],
    "agenti": [
@@ -1147,8 +1147,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "26 video pronti, 2.6 giorni di copertura",
-      "Prossimo: cpy05_spazzatura"
+      "25 video pronti, 2.5 giorni di copertura",
+      "Prossimo: cpz02_errore"
      ]
     },
     {
@@ -1156,13 +1156,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 53 turni non andati",
+      "18 reel usciti in 7 giorni, 52 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-30 08:15",
-       "u": "https://www.instagram.com/reel/DhkG498KF-j/"
+       "t": "Ultimo reel · 12-30 09:45",
+       "u": "https://www.instagram.com/reel/DhkRAsryGkG/"
       }
      ]
     },

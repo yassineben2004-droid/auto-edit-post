@@ -55,6 +55,10 @@
   "scartati": {},
   "errori": {},
   "audio_usati": [],
-  "risposte": {},
+  "risposte": {
+    "18160827997529000": {
+      "esito": "ignorato"
+    }
+  },
   "luoghi_n": 3
 }
