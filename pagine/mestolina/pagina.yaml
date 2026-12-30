@@ -9,7 +9,7 @@ token_env: TOKEN_META_STORE
 anche_nel_feed: true
 elimina_dopo: true
 
-audio_originale: true             # reel con dialoghi: escono con il loro audio
+audio_originale: false            # voce + musica sono in pagine/mestolina/audio (li mette metti-audio)
 contenuto_ai: true                # persone generate con l'AI: etichetta "Info AI" su Instagram e Facebook
 
 facebook:

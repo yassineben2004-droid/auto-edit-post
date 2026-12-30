@@ -1,0 +1,204 @@
+# Mestolina, teglia: hook con voce + musica bassa, drop sul primo taglio, scene a tempo con una scritta ciascuna.
+# L'audio di ogni reel ha gia dentro voce + musica (mestolina_<reel>.m4a): va usato solo col suo reel.
+reel:
+- nome: mst11_canovaccio
+  stile: tiktok
+  posizione: 0.45
+  fps: 60
+  a_tempo: true
+  audio: mestolina_mst11_canovaccio.m4a
+  battute:
+  - 6
+  - 6
+  - 5
+  - 5
+  - 8
+  testi_scene:
+  - 'POV: porti in tavola
+
+    un tappetino da forno 😳'
+  - 'POV: porti in tavola
+
+    un tappetino da forno 😳'
+  - 'Chiudi gli angoli:
+
+    è una teglia 👌'
+  - 'Il condimento
+
+    resta lì dentro 🤤'
+  - 'Una sciacquata
+
+    e via 💦'
+  - 'Commenta TEGLIA
+
+    se la vuoi 🥄'
+  posizioni_scene:
+  - 0.45
+  - 0.45
+  - 0.7
+  - 0.72
+  - 0.72
+  - 0.72
+  pezzi:
+  - ms_canovaccio 0 3.32
+  - ms_canovaccio 3.32 0
+  - ms_angoli .75 0 1.5
+  - ms_forno .5 0
+  - ms_lava 2.0 0
+  - ms_cassetto 1.0 0
+- nome: mst12_nonno
+  stile: tiktok
+  posizione: 0.55
+  fps: 60
+  a_tempo: true
+  audio: mestolina_mst12_nonno.m4a
+  battute:
+  - 6
+  - 5
+  - 5
+  - 8
+  testi_scene:
+  - 'Nonno contro la
+
+    carta forno, round 47 😂'
+  - 'Chiudi gli angoli:
+
+    è una teglia 👌'
+  - 'Il condimento
+
+    resta lì dentro 🤤'
+  - 'Una sciacquata
+
+    e via 💦'
+  - 'Commenta TEGLIA
+
+    se la vuoi 🥄'
+  posizioni_scene:
+  - 0.55
+  - 0.7
+  - 0.72
+  - 0.72
+  - 0.72
+  pezzi:
+  - ms_nonno 0 4.8
+  - ms_angoli .75 0 1.5
+  - ms_forno .5 0
+  - ms_lava 2.0 0
+  - ms_cassetto 1.0 0
+- nome: mst13_mamma
+  stile: tiktok
+  posizione: 0.62
+  fps: 60
+  a_tempo: true
+  audio: mestolina_mst13_mamma.m4a
+  battute:
+  - 4
+  - 4
+  - 3
+  - 5
+  testi_scene:
+  - 'Mia madre prima
+
+    di provarla 🙄'
+  - 'Chiudi gli angoli:
+
+    è una teglia 👌'
+  - 'Il condimento
+
+    resta lì dentro 🤤'
+  - 'Una sciacquata
+
+    e via 💦'
+  - 'Commenta TEGLIA
+
+    se la vuoi 🥄'
+  posizioni_scene:
+  - 0.62
+  - 0.7
+  - 0.72
+  - 0.72
+  - 0.72
+  pezzi:
+  - ms_mamma 0 4.45
+  - ms_angoli .75 0 1.5
+  - ms_forno .5 0
+  - ms_lava 2.0 0
+  - ms_cassetto 1.0 0
+- nome: mst14_sorelle
+  stile: tiktok
+  posizione: 0.56
+  fps: 60
+  a_tempo: true
+  audio: mestolina_mst14_sorelle.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  - 6
+  testi_scene:
+  - 'Io che gratto la teglia
+
+    Lei che ha già finito 💅'
+  - 'Chiudi gli angoli:
+
+    è una teglia 👌'
+  - 'Il condimento
+
+    resta lì dentro 🤤'
+  - 'Una sciacquata
+
+    e via 💦'
+  - 'Commenta TEGLIA
+
+    se la vuoi 🥄'
+  posizioni_scene:
+  - 0.56
+  - 0.7
+  - 0.72
+  - 0.72
+  - 0.72
+  pezzi:
+  - ms_sorelle 0 4.0
+  - ms_angoli .75 0 1.5
+  - ms_forno .5 0
+  - ms_lava 2.0 0
+  - ms_cassetto 1.0 0
+- nome: mst15_tovaglietta
+  stile: tiktok
+  posizione: 0.47
+  fps: 60
+  a_tempo: true
+  audio: mestolina_mst15_tovaglietta.m4a
+  battute:
+  - 5
+  - 4
+  - 4
+  - 6
+  testi_scene:
+  - 'Quando lui la chiama
+
+    “tovaglietta” 🙄'
+  - 'Chiudi gli angoli:
+
+    è una teglia 👌'
+  - 'Il condimento
+
+    resta lì dentro 🤤'
+  - 'Una sciacquata
+
+    e via 💦'
+  - 'Commenta TEGLIA
+
+    se la vuoi 🥄'
+  posizioni_scene:
+  - 0.47
+  - 0.7
+  - 0.72
+  - 0.72
+  - 0.72
+  pezzi:
+  - ms_tovaglietta 0 2.4
+  - ms_angoli .75 0 1.5
+  - ms_forno .5 0
+  - ms_lava 2.0 0
+  - ms_cassetto 1.0 0
