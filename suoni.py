@@ -157,11 +157,24 @@ def _scarti(f, tagli):
     return [round(1000 * float(on[np.argmin(abs(on - t))] - t)) for t in tagli] if len(on) else []
 
 
+def volume(f, inizio=0.0, dur=None, lufs=-14.0, max_su=12.0):
+    """Filtro ffmpeg che porta il pezzo di brano a -14 LUFS con un guadagno FISSO + limitatore di picchi.
+    (loudnorm in una passata alzava e abbassava il volume durante il pezzo: l'intro e il drop uscivano schiacciati.)"""
+    err = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-ss", f"{inizio:.3f}", *(["-t", f"{dur:.3f}"] if dur else []),
+                          "-i", str(f), "-map", "0:a:0", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = re.findall(r"I:\s+(-?[0-9.]+) LUFS", err)
+    g = max(min(lufs - float(m[-1]), max_su), -20.0) if m and float(m[-1]) > -60 else 0.0
+    return f"volume={g:.2f}dB,alimiter=limit=0.84:attack=3:release=80:level=false:latency=true"
+
+
+CODIFICA = ["-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2"]       # uguale per tutto il bot
+
+
 def _metti(vid, brano_file, s, v, dur, out):
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(vid), "-i", str(brano_file), "-map", "0:v", "-map", "[a]",
                     "-filter_complex", f"[1:a:0]atrim=start={s},asetpts=PTS-STARTPTS,atempo={v},atrim=end={dur:.3f},"
-                    f"afade=t=in:d=0.05,afade=t=out:st={max(dur - 0.6, 0):.3f}:d=0.6,loudnorm=I=-14:TP=-1.5[a]",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart",
+                    f"{volume(brano_file, s, dur * v)},afade=t=in:d=0.05,afade=t=out:st={max(dur - 0.6, 0):.3f}:d=0.6[a]",
+                    "-c:v", "copy", *CODIFICA, "-movflags", "+faststart",
                     str(out)], check=True)
 
 

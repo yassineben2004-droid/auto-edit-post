@@ -743,7 +743,7 @@ def _comprimi(src, dst, audio_originale=False):
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(src),
                     *sorgente_audio,
                     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
-                    "-pix_fmt", "yuv420p", "-r", "60" if _fps(src) > 31 else "30", "-c:a", "aac", "-b:a", "64k",
+                    "-pix_fmt", "yuv420p", "-r", "60" if _fps(src) > 31 else "30", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", "-map_metadata", "-1", str(dst)], check=True)
 
 
@@ -923,8 +923,8 @@ def metti_audio(nome, rifai=False, rinnova=False):
             ss = ["-ss", f"{a_tempo[nome_reel]:.3f}"]
         subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(vid), *loop, *ss, "-i", str(t),
                         "-map", "0:v", "-map", "1:a:0", "-t", f"{d:.3f}",
-                        "-af", f"afade=t=in:d=0.05,afade=t=out:st={fade:.3f}:d=0.6,loudnorm=I=-14:TP=-1.5",
-                        "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2",
+                        "-af", f"{suoni.volume(t, float(ss[1]) if ss else 0.0, d)},afade=t=in:d=0.05,afade=t=out:st={fade:.3f}:d=0.6",
+                        "-c:v", "copy", *suoni.CODIFICA,
                         "-movflags", "+faststart", str(tmp)], check=True)
         tmp.replace(vid)
         r["audio_file"] = t.name
