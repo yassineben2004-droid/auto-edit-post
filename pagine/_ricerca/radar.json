@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-30T06:55+00:00",
- "giro": 142,
- "video_letti": 75,
+ "aggiornato": "2026-12-30T09:59+00:00",
+ "giro": 143,
+ "video_letti": 52,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video"
+   "@mycozysharkblanket: 25 video",
+   "@puffdraw: 2 video",
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "aumenti stipendio docenti gennaio 2027",
+   "keyword": "la prealpina",
    "traffico": null
   },
   {
-   "keyword": "meteo napoli",
+   "keyword": "hakan çalhanoğlu",
    "traffico": null
   },
   {
-   "keyword": "mohammed ben sulayem",
+   "keyword": "apple martin",
    "traffico": null
   },
   {
-   "keyword": "guerra",
+   "keyword": "graziano rossi",
    "traffico": null
   },
   {
-   "keyword": "buongiorno mercoledì 30 dicembre 2026",
+   "keyword": "concessione",
    "traffico": null
   },
   {
-   "keyword": "società sportiva calcio napoli",
+   "keyword": "sport in tv oggi",
    "traffico": null
   },
   {
-   "keyword": "stefano de martino",
+   "keyword": "risparmio",
    "traffico": null
   },
   {
-   "keyword": "branko",
+   "keyword": "magneti marelli",
    "traffico": null
   },
   {
-   "keyword": "sentenza",
+   "keyword": "high potential",
    "traffico": null
   },
   {
-   "keyword": "погода",
+   "keyword": "arvedi",
    "traffico": null
   }
  ],
