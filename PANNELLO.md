@@ -1,24 +1,24 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 30/12/2026 08:08
+Aggiornato: 30/12/2026 08:25
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 5 | 1.2 gg | mer 08:15 | 12-29 21:00 ✅ | 18 pubblicati, 10 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 27 | 2.7 gg | mer 08:15 | 12-29 22:15 ✅ | 16 pubblicati, 54 saltati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 4 | 1.0 gg | mer 12:45 | 12-30 08:15 ✅ | 19 pubblicati, 9 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 26 | 2.6 gg | mer 09:45 | 12-30 08:15 ✅ | 17 pubblicati, 53 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 6 | 2.0 gg | mer 09:30 | 12-29 20:30 ✅ | 2 pubblicati, 1 saltati |
-| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 50 saltati |
+| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 49 saltati |
 | Insegnia | ✅ attiva · IG | - | 0 | 4 | 4.0 gg | gio 13:00 | 12-29 21:00 ✅ | 1 pubblicati, 13 saltati |
 | Lanella | ✅ attiva · IG | 07:45, 09:00, 11:30, 13:30, 16:00, 18:00, 21:00 | 7 | 18 | 2.6 gg | mer 09:00 | 12-30 07:45 ✅ | 40 pubblicati, 9 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | mer 08:15 | 12-29 21:00 ⚠ coda_vuota | 4 pubblicati, 24 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | mer 12:45 | 12-30 08:15 ⚠ coda_vuota | 3 pubblicati, 25 saltati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:30, 13:00, 19:00, 20:30 | 4 | 20 | 5.0 gg | mer 08:30 | 12-29 20:30 ✅ | 9 pubblicati, 51 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 12:30, 15:00, 18:00, 20:30, 22:00 | 6 | 11 | 1.8 gg | mer 09:30 | 12-29 22:00 ✅ | 12 pubblicati, 30 saltati |
 
 ## ⚠ Da guardare
-- **BottiZero**: coda quasi finita (5 video ≈ 1.2 giorni)
+- **BottiZero**: coda quasi finita (4 video ≈ 1.0 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **Ricciolina**: coda quasi finita (11 video ≈ 1.8 giorni)
 - **Ricciolina** turno 2026-12-29 20:30: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '2117601108916080' does not exist, cannot be loaded due to missing permission
@@ -26,6 +26,8 @@ Aggiornato: 30/12/2026 08:08
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2026-12-30 08:15 | Soleo | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhkG498KF-j/ · FB: https://www.facebook.com/reel/2679892819192512 |
+| 2026-12-30 08:15 | BottiZero | inserito: Df4Hc2Jx6Zz.m4a | https://www.facebook.com/reel/2129778897683951 |
 | 2026-12-30 07:45 | Lanella | inserito: DgQggw2scrh.m4a | https://www.instagram.com/reel/DhkDSzTonaC/ |
 | 2026-12-29 22:15 | Soleo | inserito: tr_im_with_you.m4a | https://www.instagram.com/reel/DhjCMO2u6cI/ · FB: https://www.facebook.com/reel/1182052214541419 |
 | 2026-12-29 22:00 | Ricciolina | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/DhjADoSo3-X/ · FB: https://www.facebook.com/reel/1681784326962693 |
@@ -44,5 +46,3 @@ Aggiornato: 30/12/2026 08:08
 | 2026-12-29 17:15 | Soleo | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/Dhik-7VRMhx/ · FB: https://www.facebook.com/reel/3013259329041144 |
 | 2026-12-29 16:00 | Lanella | inserito: DgQggw2scrh_lfr03.m4a | https://www.instagram.com/reel/DhiXQp9Pnc7/ |
 | 2026-12-29 15:30 | Soleo | inserito: tr_housewife.m4a | https://www.instagram.com/reel/DhiUNK-pFNs/ · FB: https://www.facebook.com/reel/2764621523968159 |
-| 2026-12-29 15:00 | Ricciolina | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/DhiPuofBltn/ · FB: https://www.facebook.com/reel/1203510212258667 |
-| 2026-12-29 14:00 | Soleo | inserito: tr_im_with_you.m4a | https://www.instagram.com/reel/DhiPj8dhPHk/ · FB: https://www.facebook.com/reel/1921198062400177 |
