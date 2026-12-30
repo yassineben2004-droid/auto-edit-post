@@ -16,6 +16,10 @@ facebook:
 
 orari:
   ogni_giorno: ["09:30", "13:00", "20:30"]   # 3 al giorno: test degli hook
+  # più post al giorno solo in questi giorni (chiesto da Yasso il 30/12/2026), poi torna da solo a ogni_giorno
+  "2026-12-31": ["09:30", "13:15", "17:00", "19:30", "21:00"]
+  "2027-01-01": ["09:30", "13:15", "17:00", "19:30", "21:00"]
+  "2027-01-02": ["09:30", "13:15", "17:00", "19:30", "21:00"]
 
 # Niente "Link in Bio" finché non c'è il sito
 caption_cta: "Link in Bio o Commenta COMODA se la vuoi anche tu 🤍"

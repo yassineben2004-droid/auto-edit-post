@@ -1562,3 +1562,284 @@ reel:
   - m_gattino 1.700 3.6333 1
   - m_confronto 1.450 3.5950 1.1
   - m_cuore 1.400 3.8500 1
+# --- Suoni di tendenza ig_* sui concept che rendono di più (30/12/2026)
+- nome: pdi01_dino
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_beauty_beat_cola.m4a
+  battute:
+  - 4
+  - 3
+  - 4
+  - 5
+  testi_scene:
+  - Aspettate che lo accende 😳
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.43
+  - 0.41
+  - 0.41
+  - 0.37
+  - 0.41
+  pezzi:
+  - m_dino 0.1 3.9908 1.15
+  - m_farfalla 0.45 0 1.65
+  - m_gattino 1.7 0
+  - m_confronto 1.45 0 1.1
+  - m_cuore 1.4 0
+- nome: pdi02_dino
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_this_is_the_90s.m4a
+  battute:
+  - 4
+  - 4
+  - 5
+  - 6
+  testi_scene:
+  - Il dinosauro sta per uscire dal foglio 🦖
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.43
+  - 0.41
+  - 0.41
+  - 0.37
+  - 0.41
+  pezzi:
+  - m_dino 0.1 2.7258 1.15
+  - m_gattino 1.7 0
+  - m_farfalla 0.45 0 1.65
+  - m_confronto 1.45 0 1.1
+  - m_cuore 1.4 0
+- nome: pdi03_dino
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_training_lay_all.m4a
+  battute:
+  - 5
+  - 4
+  - 4
+  - 5
+  testi_scene:
+  - Aspettate che arriva il phon 😳🦖
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.43
+  - 0.37
+  - 0.41
+  - 0.41
+  - 0.41
+  pezzi:
+  - m_dino 0.1 3.9908 1.15
+  - m_confronto 1.45 0 1.1
+  - m_gattino 1.7 0
+  - m_farfalla 0.45 0 1.65
+  - m_cuore 1.4 0
+- nome: pdi04_dino
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_we_are_the_people.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  - 5
+  testi_scene:
+  - Pensavo fosse un disegno qualsiasi 😳
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.43
+  - 0.41
+  - 0.41
+  - 0.37
+  - 0.41
+  pezzi:
+  - m_dino 0.1 3.9908 1.15
+  - m_farfalla 0.45 0 1.65
+  - m_gattino 1.7 0
+  - m_confronto 1.45 0 1.1
+  - m_cuore 1.4 0
+- nome: pdi05_gattino
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_halfway_follow_rivers.m4a
+  battute:
+  - 3
+  - 4
+  - 4
+  - 5
+  testi_scene:
+  - Aspettate il gattino 🐱😳
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.37
+  - 0.41
+  pezzi:
+  - m_gattino 0 3.9867 1.3
+  - m_dino 1.4 0 1.2
+  - m_farfalla 0.45 0 1.65
+  - m_confronto 1.45 0 1.1
+  - m_cuore 1.4 0
+- nome: pdi06_farfalla
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_shibuya.m4a
+  battute:
+  - 2
+  - 2
+  - 2
+  - 3
+  testi_scene:
+  - Aspettate che si gonfiano le ali 🦋😳
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.37
+  - 0.41
+  pezzi:
+  - m_farfalla 0 3.9867 1.3
+  - m_dino 1.4 0 1.2
+  - m_gattino 1.7 0
+  - m_confronto 1.45 0 1.1
+  - m_cuore 1.4 0
+- nome: pdi07_confronto
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_sara_perche_ti_amo.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  - 5
+  testi_scene:
+  - Quello a destra l’ha toccato tre volte 😂🦖
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.37
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.41
+  pezzi:
+  - m_confronto 0 3.4000
+  - m_farfalla 0.45 0 1.65
+  - m_dino 1.4 0 1.2
+  - m_gattino 1.7 0
+  - m_cuore 1.4 0
+- nome: pdi08_confronto
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_angel_children.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  - 5
+  testi_scene:
+  - Prima e dopo il phon 🤯
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.37
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.41
+  pezzi:
+  - m_confronto 0 3.4000
+  - m_dino 1.4 0 1.2
+  - m_farfalla 0.45 0 1.65
+  - m_gattino 1.7 0
+  - m_cuore 1.4 0
+- nome: pdi09_negozio
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_music_all_over.m4a
+  battute:
+  - 5
+  - 4
+  - 4
+  - 5
+  testi_scene:
+  - Tre, due, uno… apri gli occhi 🥹
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.7
+  - 0.41
+  - 0.41
+  - 0.37
+  - 0.41
+  pezzi:
+  - m_negozio 0 3.4000
+  - m_dino 1.4 0 1.2
+  - m_farfalla 0.45 0 1.65
+  - m_confronto 1.45 0 1.1
+  - m_cuore 1.4 0
+- nome: pdi10_cuore
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_summer_place.m4a
+  battute:
+  - 3
+  - 3
+  - 3
+  - 4
+  testi_scene:
+  - Aspettate cosa mi ha scritto 🥹❤️
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  posizioni_scene:
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.37
+  pezzi:
+  - m_cuore 0.1 3.9908 1.15
+  - m_dino 1.4 0 1.2
+  - m_farfalla 0.45 0 1.65
+  - m_gattino 1.7 0
+  - m_confronto 1.45 0 1.1

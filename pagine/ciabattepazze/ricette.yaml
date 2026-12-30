@@ -2371,3 +2371,256 @@ reel:
     - r3_bar 0.1 0
     - ../ciabattepazze_nov/n2_squishy 0.1 0
     - r4_posta 0.1 0
+  # --- Suoni di tendenza ig_* sui concept che rendono di più (30/12/2026)
+  - nome: cpi01_spesa_occhi
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_beauty_beat_cola.m4a
+    battute:
+    - 6
+    - 5
+    - 6
+    testo: Nessuno guarda più le offerte 🛒👀
+    posizione: 0.58
+    cta: Guardano tutti i miei piedi 😂
+    cta_posizione: 0.58
+    pezzi:
+    - r2_supermercato 0 2.7500
+    - r3_bar 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r4_posta 0.1 0
+  - nome: cpi02_latte
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_dubai.m4a
+    battute:
+    - 4
+    - 4
+    - 5
+    testo: Sono uscito solo per il latte 🥛
+    posizione: 0.58
+    cta: Perché mi guardano tutti? 😂
+    cta_posizione: 0.58
+    pezzi:
+    - r2_supermercato 0 2.7500
+    - r3_bar 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r4_posta 0.1 0
+  - nome: cpi03_signora
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_this_is_the_90s.m4a
+    battute:
+    - 6
+    - 5
+    - 7
+    testo: La signora dietro non ha più parlato 😶🛒
+    posizione: 0.58
+    cta: Comodità prima di tutto 🦶
+    cta_posizione: 0.58
+    pezzi:
+    - r2_supermercato 0 2.2833
+    - r3_bar 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r4_posta 0.1 0
+  - nome: cpi04_posta_numero
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_say_what_funk.m4a
+    battute:
+    - 5
+    - 5
+    - 6
+    testo: Alla posta nessuno guarda più il numero 😂
+    posizione: 0.58
+    cta: Comodità prima di tutto 🦶
+    cta_posizione: 0.58
+    pezzi:
+    - r4_posta 0 2.7500
+    - r2_supermercato 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r3_bar 0.1 0
+  - nome: cpi05_elegante
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_valzer_inverno.m4a
+    battute:
+    - 2
+    - 2
+    - 4
+    testo: Per la posta mi sono messo elegante 😌
+    posizione: 0.58
+    cta: Eleganza, a modo mio 😂
+    cta_posizione: 0.58
+    pezzi:
+    - r4_posta 0 2.7500
+    - r2_supermercato 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r3_bar 0.1 0
+  - nome: cpi06_cane_chi
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_clocks_violao.m4a
+    battute:
+    - 5
+    - 5
+    - 6
+    testo: Il cane non mi riconosce più 🐶
+    posizione: 0.58
+    cta: E non è l’unico 😂
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_nov/n3_cane 0 2.7500
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r2_supermercato 0.1 0
+    - r4_posta 0.1 0
+  - nome: cpi07_cane_scappa
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_training_lay_all.m4a
+    battute:
+    - 6
+    - 5
+    - 6
+    testo: Il cane ha visto i miei piedi nuovi 🐕😳
+    posizione: 0.58
+    cta: Non è ancora tornato 😂
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_nov/n3_cane 0 2.7500
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r2_supermercato 0.1 0
+    - r4_posta 0.1 0
+  - nome: cpi08_caffe
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_sara_perche_ti_amo.m4a
+    battute:
+    - 5
+    - 5
+    - 6
+    testo: Un caffè e zero domande, grazie ☕
+    posizione: 0.58
+    cta: Come non detto 😂
+    cta_posizione: 0.58
+    pezzi:
+    - r3_bar 0 2.7500
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r4_posta 0.1 0
+    - r2_supermercato 0.1 0
+  - nome: msi01_colpevole
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_we_are_the_people.m4a
+    battute:
+    - 5
+    - 5
+    - 6
+    testo: Chi mi ha preso il massaggiatore? 🤨
+    posizione: 0.58
+    cta: Trovato il colpevole 😂
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 2.7500
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+  - nome: msi02_cinque_minuti
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_music_all_over.m4a
+    battute:
+    - 5
+    - 6
+    - 6
+    testo: 'Mio figlio: «lo provo solo cinque minuti» 🙄'
+    posizione: 0.58
+    cta: È lì da un’ora 😂
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 2.7500
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+  - nome: msi03_non_dirlo
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_know_what_you_want.m4a
+    battute:
+    - 4
+    - 4
+    - 4
+    testo: Non dite a mia madre che l’ho preso io 🤫
+    posizione: 0.58
+    cta: Prima lo provo per bene 🦶
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_massaggio/05_figlio_nasconde 0 2.4667
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+  - nome: cri01_ore_sette
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_soulmate_amelie.m4a
+    battute:
+    - 4
+    - 4
+    - 5
+    testo: Ore 7 di mattina, pavimento di casa 🧊
+    posizione: 0.58
+    cta: Ora ci cammino volentieri 🔥
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_calde/c6_pavimento_gelato 0 2.7500
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_snug/s4_bottone 0 0
+    - ../ciabattepazze_snug/s5_divano_gatto 0 0
+  - nome: cri02_eroe
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_tongue_tied.m4a
+    battute:
+    - 4
+    - 3
+    - 4
+    testo: Chi gira scalzo a gennaio è un eroe 🥶
+    posizione: 0.58
+    cta: Io accendo le ciabatte 🔥
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_calde/c6_pavimento_gelato 0 2.7500
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_snug/s4_bottone 0 0
+    - ../ciabattepazze_snug/s5_divano_gatto 0 0
+  - nome: cri03_primo_passo
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_viva_la_vida_violino.m4a
+    battute:
+    - 7
+    - 6
+    - 7
+    testo: Il primo passo giù dal letto a gennaio 😱
+    posizione: 0.58
+    cta: Risolto con un pulsante 🔥
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_calde/c6_pavimento_gelato 0 2.7500
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_snug/s4_bottone 0 0
+    - ../ciabattepazze_snug/s5_divano_gatto 0 0

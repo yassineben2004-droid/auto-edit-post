@@ -1577,3 +1577,148 @@ reel:
     - i6_inserisce_gomitolo 0 0
     - i2_mani_verde 0 0
     - i7_divano_bordeaux 0 0
+  # --- Suoni di tendenza ig_* sui concept che rendono di più (30/12/2026)
+  - nome: lni01_treno
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_training_lay_all.m4a
+    battute:
+    - 6
+    - 5
+    - 6
+    testo: Inseguimento sul treno, carrozza 5 🚄🧶
+    posizione: 0.58
+    cta: Problema risolto 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i1_treno_gomitolo 0 2.7500
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - i4_signora_berretto_lilla 0 0
+  - nome: lni02_treno
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_sara_perche_ti_amo.m4a
+    battute:
+    - 5
+    - 5
+    - 6
+    testo: Il gomitolo voleva scendere prima 😂🚄
+    posizione: 0.58
+    cta: Ora viaggia con la pecora 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i1_treno_gomitolo 0 2.7500
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lni03_treno
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_beauty_beat_cola.m4a
+    battute:
+    - 6
+    - 5
+    - 6
+    testo: Chi fa l’uncinetto in treno lo sa 😂
+    posizione: 0.58
+    cta: Da oggi il gomitolo resta qui 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i1_treno_gomitolo 0 2.7500
+    - i6_inserisce_gomitolo 0 0
+    - i3_balcone_senape 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lni04_treno
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_viva_la_vida_violino.m4a
+    battute:
+    - 7
+    - 6
+    - 7
+    testo: Prendetelo, prendetelo! 😱🧶
+    posizione: 0.58
+    cta: Adesso non scappa più 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i1_treno_gomitolo 0 2.7500
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - i4_signora_berretto_lilla 0 0
+  - nome: lni05_gatto
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_clint_eastwood.m4a
+    battute:
+    - 7
+    - 7
+    - 9
+    testo: Gatto 1, gomitolo 0 🐈😂
+    posizione: 0.58
+    cta: Poi è arrivata la pecora 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i5_gatto_gomitolo 0 2.3500
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lni06_gatto
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_summer_place.m4a
+    battute:
+    - 4
+    - 4
+    - 5
+    testo: Ha aspettato che uscissi a fare la spesa 🐈
+    posizione: 0.58
+    cta: Adesso ci pensa la pecora 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i5_gatto_gomitolo 0 2.7500
+    - i6_inserisce_gomitolo 0 0
+    - i3_balcone_senape 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lni07_gatto
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_clocks_violao.m4a
+    battute:
+    - 5
+    - 5
+    - 6
+    testo: Chi ha un gatto e i gomitoli mi capisce 😩
+    posizione: 0.58
+    cta: La pecora fa la guardia 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i5_gatto_gomitolo 0 2.7500
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - i4_signora_berretto_lilla 0 0
+  - nome: lni08_gatto
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_valzer_inverno.m4a
+    battute:
+    - 2
+    - 2
+    - 4
+    testo: Guardatelo, fa pure finta di niente 😂🐈
+    posizione: 0.58
+    cta: Il prossimo gomitolo sta qui 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i5_gatto_gomitolo 0 2.7500
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i7_divano_bordeaux 0 0

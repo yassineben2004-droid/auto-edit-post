@@ -324,3 +324,234 @@ reel:
   - cm_mamma_figlia 2.7 0
   - cm_ante 2.2 0
   - cm_spinta 1.45 0
+# --- Suoni di tendenza ig_* sui concept che rendono di più (30/12/2026)
+- nome: cmi01_mamma_figlia
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_beauty_beat_cola.m4a
+  battute:
+  - 4
+  - 3
+  - 4
+  - 4
+  - 4
+  posizione: 0.68
+  testi_scene:
+  - 'Mia mamma:
+
+    lascia, faccio io 😤
+
+    Io:'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_mamma_figlia 0.05 3.4500
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmi02_mamma_figlia
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_dubai.m4a
+  battute:
+  - 3
+  - 3
+  - 3
+  - 3
+  - 4
+  posizione: 0.68
+  testi_scene:
+  - 'Trova la differenza
+
+    tra me e mia mamma 😂'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_mamma_figlia 0.05 3.4500
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmi03_mamma_figlia
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_soulmate_amelie.m4a
+  battute:
+  - 3
+  - 3
+  - 3
+  - 3
+  - 4
+  posizione: 0.68
+  testi_scene:
+  - 'Mamma, basta
+
+    pulire in ginocchio 🥹'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_mamma_figlia 0.05 3.4500
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmi04_scettica
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_sara_perche_ti_amo.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  - 4
+  - 5
+  posizione: 0.71
+  testi_scene:
+  - '«E quella
+
+    a cosa serve?» 🙄'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_scettica 0 3.4000
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmi05_pov
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_good_morning.m4a
+  battute:
+  - 2.5
+  - 2.5
+  - 2
+  - 2
+  - 3
+  posizione: 0.71
+  testi_scene:
+  - 'POV: hai scoperto come
+
+    pulire i mobili bassi 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_scivola 0 3.4000
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_mamma_figlia 2.7 0
+  - cm_spinta 1.45 0
+- nome: cmi06_sabato
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_music_all_over.m4a
+  battute:
+  - 5
+  - 4
+  - 4
+  - 4
+  - 5
+  posizione: 0.71
+  testi_scene:
+  - 'Le pulizie del sabato,
+
+    versione vecchia 😩'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_sabato 0 3.4000
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.35 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
