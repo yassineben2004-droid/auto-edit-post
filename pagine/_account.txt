@@ -1,4 +1,4 @@
-# account per token — 2026-12-30T14:19:56
+# account per token — 2026-12-30T14:32:56
 
 [TOKEN_META]
   secret mancante su GitHub
