@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-30T09:59+00:00",
- "giro": 143,
- "video_letti": 52,
+ "aggiornato": "2026-12-30T13:07+00:00",
+ "giro": 144,
+ "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@mycozysharkblanket: 25 video",
-   "@puffdraw: 2 video",
-   "@sharkblankieshop: 25 video"
+   "@sheldonandgeorgie: 25 video",
+   "@mrcomfyshark: 25 video",
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "la prealpina",
+   "keyword": "ladro",
    "traffico": null
   },
   {
-   "keyword": "hakan çalhanoğlu",
+   "keyword": "genova24",
    "traffico": null
   },
   {
-   "keyword": "apple martin",
+   "keyword": "fusione",
    "traffico": null
   },
   {
-   "keyword": "graziano rossi",
+   "keyword": "francia",
    "traffico": null
   },
   {
-   "keyword": "concessione",
+   "keyword": "bracconaggio",
    "traffico": null
   },
   {
-   "keyword": "sport in tv oggi",
+   "keyword": "john stones",
    "traffico": null
   },
   {
-   "keyword": "risparmio",
+   "keyword": "gianluigi buffon",
    "traffico": null
   },
   {
-   "keyword": "magneti marelli",
+   "keyword": "ministero",
    "traffico": null
   },
   {
-   "keyword": "high potential",
+   "keyword": "gazzetta di reggio",
    "traffico": null
   },
   {
-   "keyword": "arvedi",
+   "keyword": "wang meta",
    "traffico": null
   }
  ],
