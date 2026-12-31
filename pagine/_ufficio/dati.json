@@ -1,11 +1,12 @@
 {
- "generato": "2026-12-31T12:19",
+ "generato": "2026-12-31T12:55",
  "eventi": [
   {
-   "t": "2026-12-31T12:16",
-   "tipo": "errore",
+   "t": "2026-12-31T12:52",
+   "tipo": "reel",
    "agente": "Pubblicazione",
-   "testo": "Turno 12:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
+   "testo": "Reel pubblicato (ricciolina-00061)",
+   "link": "https://www.instagram.com/reel/DhnKd5LnHeo/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
   },
@@ -372,8 +373,8 @@
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda per 1.5 giorni",
     "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-    "Ricciolina: Coda per 1.7 giorni"
+    "Ricciolina: Coda per 1.5 giorni",
+    "Ricciolina: 🪦 Verso il kill: Ricci"
    ],
    "kpi": [
     {
@@ -382,15 +383,15 @@
     },
     {
      "l": "Video pronti",
-     "v": 44
+     "v": 43
     },
     {
      "l": "Reel 7 gg",
-     "v": 125
+     "v": 126
     },
     {
      "l": "Allarmi",
-     "v": 9
+     "v": 8
     }
    ],
    "agenti": [
@@ -450,7 +451,7 @@
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
       "PopDisegno: Coda per 1.5 giorni",
-      "Ricciolina: Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
+      "Ricciolina: Coda per 1.5 giorni"
      ],
      "link": [],
      "gestisce": [
@@ -494,7 +495,7 @@
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 5 video, 5.0 giorni",
       "PopDisegno: 6 video, 1.5 giorni",
-      "Ricciolina: 10 video, 1.7 giorni"
+      "Ricciolina: 9 video, 1.5 giorni"
      ],
      "link": []
     },
@@ -512,20 +513,12 @@
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 1 reel in 7 giorni",
       "PopDisegno: 11 reel in 7 giorni",
-      "Ricciolina: 14 reel in 7 giorni"
+      "Ricciolina: 15 reel in 7 giorni"
      ],
      "link": []
     }
    ],
    "eventi": [
-    {
-     "t": "2026-12-31T12:16",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 12:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-     "piano": "ricciolina",
-     "nome_piano": "Ricciolina"
-    },
     {
      "t": "2026-12-31T07:09",
      "tipo": "errore",
@@ -902,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 44
+     "v": 43
     },
     {
      "l": "Crediti usati",
@@ -1181,7 +1174,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "30 reel usciti in 7 giorni, 41 turni non andati",
+      "30 reel usciti in 7 giorni, 40 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1848,18 +1841,18 @@
    "tipo": "store",
    "nome": "Ricciolina",
    "sottotitolo": "ricciolina.store",
-   "stato": "rosso",
+   "stato": "giallo",
    "allarmi": [
-    "Pubblicazione bloccata: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-    "Coda per 1.7 giorni",
+    "Coda per 1.5 giorni",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
     {
-     "t": "2026-12-31T12:16",
-     "tipo": "errore",
+     "t": "2026-12-31T12:52",
+     "tipo": "reel",
      "agente": "Pubblicazione",
-     "testo": "Turno 12:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
+     "testo": "Reel pubblicato (ricciolina-00061)",
+     "link": "https://www.instagram.com/reel/DhnKd5LnHeo/"
     },
     {
      "t": "2026-12-31T10:56",
@@ -1915,31 +1908,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00050)",
      "link": "https://www.instagram.com/reel/Dhi2ervsYDk/"
-    },
-    {
-     "t": "2026-12-29T18:19",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00062)",
-     "link": "https://www.instagram.com/reel/DhimSkeN-TA/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 10
+     "v": 9
     },
     {
      "l": "Giorni",
-     "v": 1.7
+     "v": 1.5
     },
     {
      "l": "Oggi",
-     "v": "2/6"
+     "v": "3/6"
     },
     {
      "l": "7 giorni",
-     "v": 14
+     "v": 15
     }
    ],
    "agenti": [
@@ -1948,23 +1934,22 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "10 video pronti, 1.7 giorni di copertura",
-      "Prossimo: rcf01_parrucchiere"
+      "9 video pronti, 1.5 giorni di copertura",
+      "Prossimo: rcm01_fidanzato"
      ]
     },
     {
      "nome": "Pubblicazione",
      "tipo": "operaio",
-     "stato": "rosso",
+     "stato": "verde",
      "righe": [
-      "14 reel usciti in 7 giorni, 29 turni non andati",
-      "6 turni al giorno",
-      "Ultimo errore: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
+      "15 reel usciti in 7 giorni, 28 turni non andati",
+      "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 09:30",
-       "u": "https://www.instagram.com/reel/Dhm9GQ8BrOX/"
+       "t": "Ultimo reel · 12-31 12:00",
+       "u": "https://www.instagram.com/reel/DhnKd5LnHeo/"
       }
      ]
     },
