@@ -87,6 +87,12 @@
   "risposte": {
     "18160827997529000": {
       "esito": "ignorato"
+    },
+    "18117378800336694": {
+      "esito": "inviato",
+      "parola": "COMODA",
+      "quando": "2026-12-31T07:08+00:00",
+      "piattaforma": "ig"
     }
   },
   "luoghi_n": 5

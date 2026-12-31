@@ -1,197 +1,192 @@
 {
- "giorno": "2026-12-30",
+ "giorno": "2026-12-31",
  "music": [
   {
-   "audio_id": "1300356248325587",
-   "title": "Voodoo",
-   "display_artist": "Symphonic Planet",
-   "ig_username": "symphonicplanet",
-   "duration_in_ms": 193941,
+   "audio_id": "1039258132255301",
+   "title": "When In Japan",
+   "display_artist": "erloom",
+   "duration_in_ms": 68360,
    "ha_audio": true
   },
   {
-   "audio_id": "2984201508384173",
-   "title": "Tongue Tied",
+   "audio_id": "891759733427671",
+   "title": "Clip Club",
+   "display_artist": "Mark Rudin",
+   "duration_in_ms": 62370,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "802136054230783",
+   "title": "Tus Besos",
+   "display_artist": "Juanfran",
+   "ig_username": "juanfranmusica",
+   "duration_in_ms": 199144,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1144970863854242",
+   "title": "Looking For Love (Reels Sound - Before & After)",
    "display_artist": "Julia Gartha",
    "ig_username": "juliagartha",
-   "duration_in_ms": 162720,
+   "duration_in_ms": 14170,
    "ha_audio": true
   },
   {
-   "audio_id": "754614093188956",
-   "title": "Desert",
-   "display_artist": "Chela Rivas",
-   "ig_username": "chelarivas",
-   "duration_in_ms": 146255,
+   "audio_id": "1004083439284017",
+   "title": "Dashboard Dancer",
+   "display_artist": "Bloom",
+   "duration_in_ms": 62962,
    "ha_audio": true
   },
   {
-   "audio_id": "481077480674263",
-   "title": "Waves",
-   "display_artist": "r_space",
-   "ig_username": "r_space_music",
-   "duration_in_ms": 158520,
+   "audio_id": "1688948992182109",
+   "title": "Vira Dice",
+   "display_artist": "Afterlight",
+   "duration_in_ms": 63751,
    "ha_audio": true
   },
   {
-   "audio_id": "1717139595434532",
-   "title": "Splash (Reels Sound - Photo Dump)",
-   "display_artist": "The K Club",
-   "ig_username": "the.k.club",
-   "duration_in_ms": 15272,
+   "audio_id": "842838904176327",
+   "title": "Swami’s",
+   "display_artist": "Ross Lara",
+   "ig_username": "rosslara",
+   "duration_in_ms": 234112,
    "ha_audio": true
   },
   {
-   "audio_id": "985452370125700",
-   "title": "Shibuya",
-   "display_artist": "Sugartapes",
-   "ig_username": "sugartapes_recipe",
-   "duration_in_ms": 139760,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1193705385665492",
-   "title": "Phindie (Reels Sound - Photo Dump)",
+   "audio_id": "579314788490685",
+   "title": "Royal Road (Reels Sound - Photo Dump)",
    "display_artist": "POTG",
-   "duration_in_ms": 23960,
+   "duration_in_ms": 21441,
    "ha_audio": true
   },
   {
-   "audio_id": "5481500628610429",
-   "title": "Sunset",
-   "display_artist": "Mike Block",
-   "ig_username": "blockcello",
-   "duration_in_ms": 165257,
+   "audio_id": "6118919541493665",
+   "title": "Gone (Instrumental)",
+   "display_artist": "Adam Selzer",
+   "ig_username": "adamselzerworks",
+   "duration_in_ms": 165517,
    "ha_audio": true
   },
   {
-   "audio_id": "2664580320571303",
-   "title": "Hot Commodity (feat. Autumn Paige) (Instrumental)",
-   "display_artist": "ill Think in ink",
-   "duration_in_ms": 115220,
+   "audio_id": "1622034531841827",
+   "title": "Morning Kitchen (Reels Sound - Listicle)",
+   "display_artist": "POTG",
+   "duration_in_ms": 12800,
    "ha_audio": true
   },
   {
-   "audio_id": "672853297717811",
-   "title": "Caribe",
-   "display_artist": "Symphonic Planet",
-   "ig_username": "symphonicplanet",
-   "duration_in_ms": 282418,
+   "audio_id": "4495633907425183",
+   "title": "Sunmomi (Come Closer)",
+   "display_artist": "Afro Sound Machine",
+   "duration_in_ms": 149638,
    "ha_audio": true
   },
   {
-   "audio_id": "3514742455337358",
-   "title": "Up Down, I Like It, I Want It (Portuguese) (Reels Sound - Listicle)",
-   "display_artist": "GEEZ",
-   "ig_username": "geezllc",
-   "duration_in_ms": 17480,
+   "audio_id": "2550264922100400",
+   "title": "It Won't Always Be Like This",
+   "display_artist": "Fellow Travelers",
+   "ig_username": "fellowtravelersforlife",
+   "duration_in_ms": 67559,
    "ha_audio": true
   },
   {
-   "audio_id": "422873540895385",
-   "title": "Everything Is Fine",
-   "display_artist": "Ruby Amanfu",
-   "ig_username": "rubyamanfu",
-   "duration_in_ms": 169320,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "2262678511268282",
-   "title": "Watch This",
-   "display_artist": "Shuba",
-   "duration_in_ms": 182146,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "396746645864304",
-   "title": "Dust",
-   "display_artist": "Symphonic Planet",
-   "ig_username": "symphonicplanet",
-   "duration_in_ms": 230706,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1169211144507016",
-   "title": "Everybody's Therapist",
-   "display_artist": "Alex Blue",
-   "ig_username": "imalexbluenow",
-   "duration_in_ms": 163500,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "933618491656605",
-   "title": "Daydream (feat. Geneva White)",
-   "display_artist": "half.cool",
-   "ig_username": "half.cool",
-   "duration_in_ms": 210757,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1005053937846758",
-   "title": "Masquerade",
-   "display_artist": "Company Money",
-   "ig_username": "companymoneymusic",
-   "duration_in_ms": 201060,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "546796021562090",
-   "title": "Dubai",
+   "audio_id": "691818843167023",
+   "title": "Echoes",
    "display_artist": "Giulio Cercato",
    "ig_username": "giuliocercato",
-   "duration_in_ms": 148100,
+   "duration_in_ms": 165800,
    "ha_audio": true
   },
   {
-   "audio_id": "25017592581250392",
-   "title": "Daydream",
-   "display_artist": "Chela Rivas",
-   "ig_username": "chelarivas",
-   "duration_in_ms": 148050,
+   "audio_id": "1351448289165797",
+   "title": "Miracles",
+   "display_artist": "Symphonic Planet",
+   "ig_username": "symphonicplanet",
+   "duration_in_ms": 242190,
    "ha_audio": true
   },
   {
-   "audio_id": "1021384360379322",
-   "title": "Tutorial Flow",
-   "display_artist": "Bloom",
-   "duration_in_ms": 61596,
+   "audio_id": "1338009590559928",
+   "title": "Gimme More (Instrumental)",
+   "display_artist": "Jordan Olmos, The Red Collective",
+   "duration_in_ms": 79354,
    "ha_audio": true
   },
   {
-   "audio_id": "778970595015596",
-   "title": "Mothership (Instrumental)",
-   "display_artist": "The Sheen",
-   "ig_username": "wearethesheen",
-   "duration_in_ms": 236526,
+   "audio_id": "27615940168076150",
+   "title": "She Wicked",
+   "display_artist": "Summer Islands",
+   "duration_in_ms": 73680,
    "ha_audio": true
   },
   {
-   "audio_id": "1086858110674119",
-   "title": "Flash My Name",
-   "display_artist": "Auralux",
-   "duration_in_ms": 60928,
+   "audio_id": "1115228880029100",
+   "title": "Westside",
+   "display_artist": "Tony Dark Eyes",
+   "ig_username": "tonydarkeyes",
+   "duration_in_ms": 139850,
    "ha_audio": true
   },
   {
-   "audio_id": "1063674325797323",
-   "title": "3, 2, 1 Happy New Year (Reels Sound - Before And After)",
-   "display_artist": "POTG",
-   "duration_in_ms": 16340,
+   "audio_id": "827658262593963",
+   "title": "Leaving Love For Love",
+   "display_artist": "Makana",
+   "ig_username": "makanamusic",
+   "duration_in_ms": 232650,
    "ha_audio": true
   },
   {
-   "audio_id": "298631822825202",
-   "title": "Waste My Time",
-   "display_artist": "5WEST",
-   "duration_in_ms": 192868,
+   "audio_id": "407182825630043",
+   "title": "Broken Headlight",
+   "display_artist": "Ben & Dev",
+   "duration_in_ms": 138050,
    "ha_audio": true
   },
   {
-   "audio_id": "1174983090781223",
-   "title": "Float In The Waves (Instrumental)",
-   "display_artist": "Company Money",
-   "ig_username": "companymoneymusic",
-   "duration_in_ms": 161620,
+   "audio_id": "678823606560768",
+   "title": "Leave Her (feat. Keith Murphy)",
+   "display_artist": "Yann Falquet",
+   "ig_username": "yannfalquet",
+   "duration_in_ms": 243116,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1529035528906706",
+   "title": "Tranquil",
+   "display_artist": "cloud cover",
+   "duration_in_ms": 71050,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1667971301168913",
+   "title": "Alive",
+   "display_artist": "Jordan Olmos",
+   "duration_in_ms": 65510,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "901455037857983",
+   "title": "It's A Vibe",
+   "display_artist": "Giulio Cercato",
+   "ig_username": "giuliocercato",
+   "duration_in_ms": 109514,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "469472015446305",
+   "title": "Hilltop Song",
+   "display_artist": "Sleeping Lion",
+   "ig_username": "sleepinglionmusic",
+   "duration_in_ms": 228530,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "9265702526808689",
+   "title": "Good Girl",
+   "display_artist": "Mont Lee",
+   "ig_username": "itsmontlee",
+   "duration_in_ms": 144320,
    "ha_audio": true
   }
  ],
@@ -344,17 +339,17 @@
    "ha_audio": true
   },
   {
-   "audio_id": "29390098587284565",
-   "title": "Audio originale",
-   "ig_username": "limelite.club",
-   "duration_in_ms": 27958,
-   "ha_audio": true
-  },
-  {
    "audio_id": "3927839087485325",
    "title": "We Are The People (me n ü remix)",
    "ig_username": "heyyyitsmenu",
    "duration_in_ms": 31167,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "29390098587284565",
+   "title": "Audio originale",
+   "ig_username": "limelite.club",
+   "duration_in_ms": 27958,
    "ha_audio": true
   },
   {
@@ -365,17 +360,17 @@
    "ha_audio": true
   },
   {
-   "audio_id": "1596018828022880",
-   "title": "Audio originale",
-   "ig_username": "viewbeyondpixels",
-   "duration_in_ms": 26733,
-   "ha_audio": true
-  },
-  {
    "audio_id": "1095751228583611",
    "title": "Chris Watson - This Is The 90s",
    "ig_username": "itischriswatson",
    "duration_in_ms": 89837,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1596018828022880",
+   "title": "Audio originale",
+   "ig_username": "viewbeyondpixels",
+   "duration_in_ms": 26733,
    "ha_audio": true
   }
  ]

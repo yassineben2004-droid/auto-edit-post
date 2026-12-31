@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-30T23:02+00:00",
- "giro": 147,
- "video_letti": 75,
- "nuovi": 1,
+ "aggiornato": "2026-12-31T07:10+00:00",
+ "giro": 148,
+ "video_letti": 52,
+ "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video"
+   "@mycozysharkblanket: 25 video",
+   "@puffdraw: 2 video",
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -20,94 +20,47 @@
   ]
  },
  "errori": [],
- "caldi": [
-  {
-   "id": "tt:7725080056317398290",
-   "piattaforma": "TikTok",
-   "fonte": "@sheldonandgeorgie",
-   "link": "https://www.tiktok.com/@sheldonandgeorgie/video/7725080056317398290",
-   "autore": "sheldonandgeorgie",
-   "testo": "#karadavid #goldenretriever #goldenretrievers #funnyvideos😂 #funnydogs",
-   "views": 68,
-   "like": 12,
-   "commenti": 0,
-   "condivisioni": 0,
-   "ts": 1798669800,
-   "follower": null,
-   "x_profilo": 0.1,
-   "punti": 30,
-   "views_ora": 68
-  }
- ],
- "trend": [
-  {
-   "tag": "viralc",
-   "oggi": 522,
-   "ieri": 262,
-   "crescita": 99,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "couplegoalsc",
-   "oggi": 522,
-   "ieri": 262,
-   "crescita": 99,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "trendingv",
-   "oggi": 522,
-   "ieri": 262,
-   "crescita": 99,
-   "tipo": "nicchia"
-  },
-  {
-   "tag": "cozysharkfyp",
-   "oggi": 522,
-   "ieri": 262,
-   "crescita": 99,
-   "tipo": "nicchia"
-  }
- ],
+ "caldi": [],
+ "trend": [],
  "google_trends": [
   {
-   "keyword": "aston villa vs liverpool f.c. standings",
+   "keyword": "caschetto",
    "traffico": null
   },
   {
-   "keyword": "noa lang",
+   "keyword": "camminare",
    "traffico": null
   },
   {
-   "keyword": "federal reserve system",
+   "keyword": "campi flegrei",
    "traffico": null
   },
   {
-   "keyword": "anne hathaway",
+   "keyword": "lucas torreira",
    "traffico": null
   },
   {
-   "keyword": "classifica di coventry city - brentford",
+   "keyword": "jorge lorenzo",
    "traffico": null
   },
   {
-   "keyword": "marion cotillard",
+   "keyword": "bollo auto 2027",
    "traffico": null
   },
   {
-   "keyword": "estrazione del lotto 30 dicembre",
+   "keyword": "corea del nord",
    "traffico": null
   },
   {
-   "keyword": "robert redford",
+   "keyword": "meteo",
    "traffico": null
   },
   {
-   "keyword": "televisione",
+   "keyword": "poliziotto",
    "traffico": null
   },
   {
-   "keyword": "classifica di crystal palace - afc bournemouth",
+   "keyword": "anthropic",
    "traffico": null
   }
  ],
