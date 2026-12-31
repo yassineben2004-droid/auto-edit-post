@@ -1673,6 +1673,17 @@
       "audio_id": null,
       "audio_file": "tr_mambo_n5.m4a",
       "ora": "2026-12-31T10:54+01:00"
+    },
+    "2026-12-31 12:00": {
+      "esito": "pubblicato",
+      "id": "lanella-00136",
+      "file": "lanella-00136.mp4",
+      "media_id": "17973052389237015",
+      "link": "https://www.instagram.com/reel/DhnF-J9v-0q/",
+      "audio": "inserito: DgQnkhVhiD2.m4a",
+      "audio_id": null,
+      "audio_file": "DgQnkhVhiD2.m4a",
+      "ora": "2026-12-31T12:13+01:00"
     }
   },
   "usati": [
@@ -1811,7 +1822,8 @@
     "lanella-00126",
     "lanella-00127",
     "lanella-00131",
-    "lanella-00132"
+    "lanella-00132",
+    "lanella-00136"
   ],
   "scartati": {},
   "errori": {},
