@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 31/12/2026 15:54
+Aggiornato: 31/12/2026 16:03
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -11,11 +11,11 @@ Aggiornato: 31/12/2026 15:54
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 34 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 6 | 6.0 gg | gio 18:30 | - | 0 pubblicati |
 | Insegnia | ✅ attiva · IG | 13:00 | 1 | 3 | 3.0 gg | sab 13:00 | 12-31 13:00 ✅ | 2 pubblicati, 10 saltati |
-| Lanella | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 15:45, 17:00, 18:15, 19:30, 21:00 | 10 | 0 | 0.0 gg | gio 17:00 | 12-31 15:45 ⚠ coda_vuota | 40 pubblicati, 11 saltati |
+| Lanella | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 15:45, 17:00, 18:15, 19:30, 21:00 | 10 | 0 | 0.0 gg | gio 17:00 | 12-31 15:45 ⚠ coda_vuota | 39 pubblicati, 11 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | gio 18:30 | 12-31 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 5 | 5.0 gg | gio 19:30 | 12-30 18:35 (subito) ✅ | 1 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:15, 10:45, 13:15, 14:30, 17:00, 18:15, 19:30, 21:00 | 8 | 4 | 0.5 gg | gio 17:00 | 12-31 14:30 ✅ | 13 pubblicati, 40 saltati |
+| PopDisegno | ✅ attiva · IG | 08:15, 10:45, 13:15, 14:30, 17:00, 18:15, 19:30, 21:00 | 8 | 4 | 0.5 gg | gio 17:00 | 12-31 14:30 ✅ | 13 pubblicati, 39 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 08:15, 09:30, 12:00, 14:30, 17:00, 18:15, 20:30, 22:15 | 8 | 8 | 1.0 gg | gio 17:00 | 12-31 14:30 ✅ | 16 pubblicati, 27 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |

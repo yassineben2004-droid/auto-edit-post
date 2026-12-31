@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T15:54",
+ "generato": "2026-12-31T16:03",
  "eventi": [
   {
    "t": "2026-12-31T15:51",
@@ -387,7 +387,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 132
+     "v": 131
     },
     {
      "l": "Allarmi",
@@ -509,7 +509,7 @@
       "Soleo: 33 reel in 7 giorni",
       "Comodea: 7 reel in 7 giorni",
       "GiocaBirba: 0 reel in 7 giorni",
-      "Lanella: 40 reel in 7 giorni",
+      "Lanella: 39 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 1 reel in 7 giorni",
       "PopDisegno: 13 reel in 7 giorni",
@@ -1503,7 +1503,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 40
+     "v": 39
     }
    ],
    "agenti": [
@@ -1520,7 +1520,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 11 turni non andati",
+      "39 reel usciti in 7 giorni, 11 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1814,7 +1814,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "13 reel usciti in 7 giorni, 40 turni non andati",
+      "13 reel usciti in 7 giorni, 39 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
