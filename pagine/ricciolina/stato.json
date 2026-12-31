@@ -893,6 +893,14 @@
         "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
         "temporaneo": false
       }
+    ],
+    "2026-12-31 09:30": [
+      {
+        "quando": "2026-12-31T09:43+01:00",
+        "video": "ricciolina-00023",
+        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+        "temporaneo": true
+      }
     ]
   },
   "audio_usati": [],

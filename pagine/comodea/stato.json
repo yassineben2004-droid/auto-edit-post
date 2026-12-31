@@ -72,6 +72,19 @@
       "ora": "2026-12-30T20:37+01:00",
       "fb_link": "https://www.facebook.com/reel/1024557586945446",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-31 09:30": {
+      "esito": "pubblicato",
+      "id": "comodea-00009",
+      "file": "comodea-00009.mp4",
+      "media_id": "17965104879318020",
+      "link": "https://www.instagram.com/reel/Dhm0Va7ybQD/",
+      "audio": "inserito: ig_beauty_beat_cola.m4a",
+      "audio_id": null,
+      "audio_file": "ig_beauty_beat_cola.m4a",
+      "ora": "2026-12-31T09:39+01:00",
+      "fb_link": "https://www.facebook.com/reel/4698222073783497",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -79,7 +92,8 @@
     "comodea-00002",
     "comodea-00007",
     "comodea-00003",
-    "comodea-00008"
+    "comodea-00008",
+    "comodea-00009"
   ],
   "scartati": {},
   "errori": {},
@@ -95,5 +109,5 @@
       "piattaforma": "ig"
     }
   },
-  "luoghi_n": 5
+  "luoghi_n": 6
 }
