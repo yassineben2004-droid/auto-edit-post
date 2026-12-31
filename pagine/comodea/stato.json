@@ -85,6 +85,20 @@
       "ora": "2026-12-31T09:39+01:00",
       "fb_link": "https://www.facebook.com/reel/4698222073783497",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-31 13:15": {
+      "esito": "pubblicato",
+      "id": "comodea-00004",
+      "file": "comodea-00004.mp4",
+      "media_id": "17984654600917621",
+      "link": "https://www.instagram.com/reel/DhnOTh4gQYY/",
+      "audio": "inserito: comodea_cmd04_marito.m4a",
+      "audio_id": null,
+      "audio_file": "comodea_cmd04_marito.m4a",
+      "luogo": "Torino",
+      "ora": "2026-12-31T13:26+01:00",
+      "fb_link": "https://www.facebook.com/reel/2023863138592540",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -93,7 +107,8 @@
     "comodea-00007",
     "comodea-00003",
     "comodea-00008",
-    "comodea-00009"
+    "comodea-00009",
+    "comodea-00004"
   ],
   "scartati": {},
   "errori": {},
@@ -109,5 +124,5 @@
       "piattaforma": "ig"
     }
   },
-  "luoghi_n": 6
+  "luoghi_n": 7
 }
