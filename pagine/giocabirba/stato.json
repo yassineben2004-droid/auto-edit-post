@@ -1,7 +1,23 @@
 {
   "dal": "2026-12-31T08:08+01:00",
-  "turni": {},
-  "usati": [],
+  "turni": {
+    "2026-12-31 18:30": {
+      "esito": "pubblicato",
+      "id": "giocabirba-00001",
+      "file": "giocabirba-00001.mp4",
+      "media_id": "18124858766281847",
+      "link": "https://www.instagram.com/reel/Dhnx6b-qHv7/",
+      "audio": "inserito: ig_sara_perche_ti_amo.m4a",
+      "audio_id": null,
+      "audio_file": "ig_sara_perche_ti_amo.m4a",
+      "ora": "2026-12-31T18:37+01:00",
+      "fb_link": "https://www.facebook.com/reel/1856895845517332",
+      "fb_stato": "pubblicato"
+    }
+  },
+  "usati": [
+    "giocabirba-00001"
+  ],
   "scartati": {},
   "errori": {},
   "audio_usati": [],
