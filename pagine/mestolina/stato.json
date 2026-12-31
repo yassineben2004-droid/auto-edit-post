@@ -13,10 +13,24 @@
       "ora": "2026-12-30T18:36+01:00",
       "fb_link": "https://www.facebook.com/reel/2758232827951582",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-31 19:30": {
+      "esito": "pubblicato",
+      "id": "mestolina-00002",
+      "file": "mestolina-00002.mp4",
+      "media_id": "17918935344664479",
+      "link": "https://www.instagram.com/reel/Dhn499Spp4Q/",
+      "audio": "inserito: mestolina_mst11_canovaccio.m4a",
+      "audio_id": null,
+      "audio_file": "mestolina_mst11_canovaccio.m4a",
+      "ora": "2026-12-31T19:39+01:00",
+      "fb_link": "https://www.facebook.com/reel/4745086595776546",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
-    "mestolina-00001"
+    "mestolina-00001",
+    "mestolina-00002"
   ],
   "scartati": {},
   "errori": {},

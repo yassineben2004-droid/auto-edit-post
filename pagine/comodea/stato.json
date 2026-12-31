@@ -112,6 +112,19 @@
       "ora": "2026-12-31T17:13+01:00",
       "fb_link": "https://www.facebook.com/reel/1895238671667165",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-31 19:30": {
+      "esito": "pubblicato",
+      "id": "comodea-00010",
+      "file": "comodea-00010.mp4",
+      "media_id": "18349365622275209",
+      "link": "https://www.instagram.com/reel/Dhn45bJhJFp/",
+      "audio": "inserito: ig_dubai.m4a",
+      "audio_id": null,
+      "audio_file": "ig_dubai.m4a",
+      "luogo": "Palermo",
+      "ora": "2026-12-31T19:38+01:00",
+      "fb_errore": "HTTP 400: {\"message\": \"Unsupported get request. Object with ID '2359538448164867' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException"
     }
   },
   "usati": [
@@ -122,7 +135,8 @@
     "comodea-00008",
     "comodea-00009",
     "comodea-00004",
-    "comodea-00012"
+    "comodea-00012",
+    "comodea-00010"
   ],
   "scartati": {},
   "errori": {},
@@ -138,5 +152,5 @@
       "piattaforma": "ig"
     }
   },
-  "luoghi_n": 8
+  "luoghi_n": 9
 }
