@@ -761,6 +761,19 @@
     },
     "2026-12-30 22:00": {
       "esito": "coda_vuota"
+    },
+    "2026-12-31 08:15": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00066",
+      "file": "ricciolina-00066.mp4",
+      "media_id": "18226996276351154",
+      "link": "https://www.instagram.com/reel/Dhmr5DJuOXK/",
+      "audio": "inserito: ig_music_all_over.m4a",
+      "audio_id": null,
+      "audio_file": "ig_music_all_over.m4a",
+      "ora": "2026-12-31T08:26+01:00",
+      "fb_link": "https://www.facebook.com/reel/1652548426040882",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -814,7 +827,8 @@
     "ricciolina-00065",
     "ricciolina-00051",
     "ricciolina-00064",
-    "ricciolina-00055"
+    "ricciolina-00055",
+    "ricciolina-00066"
   ],
   "scartati": {},
   "errori": {
