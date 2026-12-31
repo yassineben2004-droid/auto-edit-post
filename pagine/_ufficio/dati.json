@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-31T15:31",
+ "generato": "2026-12-31T15:54",
  "eventi": [
+  {
+   "t": "2026-12-31T15:51",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00223)",
+   "link": "https://www.instagram.com/reel/Dhne2qpt6K2/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
+  },
   {
    "t": "2026-12-31T14:46",
    "tipo": "analisi",
@@ -225,15 +234,6 @@
    "nome_piano": "Lanella"
   },
   {
-   "t": "2026-12-30T21:08",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ciabattepazze-00182)",
-   "link": "https://www.instagram.com/reel/DhleWhVNmRH/",
-   "piano": "ciabattepazze",
-   "nome_piano": "Soleo"
-  },
-  {
    "t": "2026-12-30T21:07",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -368,7 +368,7 @@
    "stato": "rosso",
    "allarmi": [
     "BottiZero: Coda quasi vuota: 0 video",
-    "Soleo: Coda quasi vuota: 8 video",
+    "Soleo: Coda quasi vuota: 7 video",
     "Lanella: Coda quasi vuota: 0 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda per 1.0 giorni",
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 37
+     "v": 36
     },
     {
      "l": "Reel 7 gg",
-     "v": 131
+     "v": 132
     },
     {
      "l": "Allarmi",
@@ -444,7 +444,7 @@
      "righe": [
       "Brand e sito: tutto ok",
       "BottiZero: Coda quasi vuota: 0 video",
-      "Soleo: Coda quasi vuota: 8 video",
+      "Soleo: Coda quasi vuota: 7 video",
       "Comodea: tutto ok",
       "GiocaBirba: tutto ok",
       "Lanella: Coda quasi vuota: 0 video",
@@ -488,7 +488,7 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 0 video, 0.0 giorni",
-      "Soleo: 8 video, 0.8 giorni",
+      "Soleo: 7 video, 0.7 giorni",
       "Comodea: 6 video, 2.0 giorni",
       "GiocaBirba: 6 video, 6.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
@@ -506,7 +506,7 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 22 reel in 7 giorni",
-      "Soleo: 32 reel in 7 giorni",
+      "Soleo: 33 reel in 7 giorni",
       "Comodea: 7 reel in 7 giorni",
       "GiocaBirba: 0 reel in 7 giorni",
       "Lanella: 40 reel in 7 giorni",
@@ -895,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 37
+     "v": 36
     },
     {
      "l": "Crediti usati",
@@ -1081,9 +1081,16 @@
    "sottotitolo": "soleostore.eu",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 8 video"
+    "Coda quasi vuota: 7 video"
    ],
    "eventi": [
+    {
+     "t": "2026-12-31T15:51",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00223)",
+     "link": "https://www.instagram.com/reel/Dhne2qpt6K2/"
+    },
     {
      "t": "2026-12-31T14:38",
      "tipo": "reel",
@@ -1132,31 +1139,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ciabattepazze-00218)",
      "link": "https://www.instagram.com/reel/DhlpmmmP6-p/"
-    },
-    {
-     "t": "2026-12-30T21:08",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ciabattepazze-00182)",
-     "link": "https://www.instagram.com/reel/DhleWhVNmRH/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 8
+     "v": 7
     },
     {
      "l": "Giorni",
-     "v": 0.8
+     "v": 0.7
     },
     {
      "l": "Oggi",
-     "v": "6/10"
+     "v": "7/10"
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 33
     }
    ],
    "agenti": [
@@ -1165,8 +1165,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "8 video pronti, 0.8 giorni di copertura",
-      "Prossimo: cpi06_cane_chi"
+      "7 video pronti, 0.7 giorni di copertura",
+      "Prossimo: cpy09_vino"
      ]
     },
     {
@@ -1174,13 +1174,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 38 turni non andati",
+      "33 reel usciti in 7 giorni, 38 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 14:30",
-       "u": "https://www.instagram.com/reel/DhnWj3ZhPcg/"
+       "t": "Ultimo reel · 12-31 15:45",
+       "u": "https://www.instagram.com/reel/Dhne2qpt6K2/"
       }
      ]
     },
@@ -1520,7 +1520,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 10 turni non andati",
+      "40 reel usciti in 7 giorni, 11 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
