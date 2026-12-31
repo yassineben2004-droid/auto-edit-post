@@ -1,23 +1,23 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 31/12/2026 14:46
+Aggiornato: 31/12/2026 15:31
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | gio 18:30 | 12-31 12:45 ⚠ coda_vuota | 22 pubblicati, 6 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 14:30, 15:45, 17:00, 18:15, 19:30, 21:00, 22:15 | 12 | 8 | 0.7 gg | gio 15:45 | 12-31 14:30 ✅ | 32 pubblicati, 39 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 14:30, 15:45, 17:00, 18:15, 19:30, 21:00, 22:15 | 12 | 8 | 0.7 gg | gio 15:45 | 12-31 14:30 ✅ | 32 pubblicati, 38 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:15, 17:00, 19:30, 21:00 | 5 | 6 | 1.2 gg | gio 17:00 | 12-31 13:15 ✅ | 7 pubblicati, 1 saltati |
-| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 35 saltati |
+| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 6 pubblicati, 34 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 6 | 6.0 gg | gio 18:30 | - | 0 pubblicati |
-| Insegnia | ✅ attiva · IG | 13:00 | 1 | 3 | 3.0 gg | sab 13:00 | 12-31 13:00 ✅ | 2 pubblicati, 11 saltati |
+| Insegnia | ✅ attiva · IG | 13:00 | 1 | 3 | 3.0 gg | sab 13:00 | 12-31 13:00 ✅ | 2 pubblicati, 10 saltati |
 | Lanella | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 15:45, 17:00, 18:15, 19:30, 21:00 | 10 | 0 | 0.0 gg | gio 15:45 | 12-31 13:15 ⚠ coda_vuota | 40 pubblicati, 10 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | gio 18:30 | 12-31 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 5 | 5.0 gg | gio 19:30 | 12-30 18:35 (subito) ✅ | 1 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:15, 10:45, 13:15, 14:30, 17:00, 18:15, 19:30, 21:00 | 8 | 4 | 0.5 gg | gio 17:00 | 12-31 14:30 ✅ | 13 pubblicati, 40 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 08:15, 09:30, 12:00, 14:30, 17:00, 18:15, 20:30, 22:15 | 8 | 8 | 1.0 gg | gio 17:00 | 12-31 14:30 ✅ | 16 pubblicati, 28 saltati |
+| Ricciolina | ✅ attiva · IG | 08:15, 09:30, 12:00, 14:30, 17:00, 18:15, 20:30, 22:15 | 8 | 8 | 1.0 gg | gio 17:00 | 12-31 14:30 ✅ | 16 pubblicati, 27 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
@@ -29,7 +29,6 @@ Aggiornato: 31/12/2026 14:46
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PopDisegno**: coda quasi finita (4 video ≈ 0.5 giorni)
 - **Ricciolina**: coda quasi finita (8 video ≈ 1.0 giorni)
-- **Ricciolina** turno 2026-12-30 15:00: Instagram ok, Facebook NO → HTTP 400: {"message": "Unsupported get request. Object with ID '1207306284970299' does not exist, cannot be loaded due to missing permission
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |

@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T14:46",
+ "generato": "2026-12-31T15:31",
  "eventi": [
   {
    "t": "2026-12-31T14:46",
@@ -1174,7 +1174,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 39 turni non andati",
+      "32 reel usciti in 7 giorni, 38 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1950,7 +1950,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 reel usciti in 7 giorni, 28 turni non andati",
+      "16 reel usciti in 7 giorni, 27 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
