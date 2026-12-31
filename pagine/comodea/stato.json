@@ -99,6 +99,19 @@
       "ora": "2026-12-31T13:26+01:00",
       "fb_link": "https://www.facebook.com/reel/2023863138592540",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-31 17:00": {
+      "esito": "pubblicato",
+      "id": "comodea-00012",
+      "file": "comodea-00012.mp4",
+      "media_id": "18107729354450318",
+      "link": "https://www.instagram.com/reel/DhnoSp3R6Yl/",
+      "audio": "inserito: ig_sara_perche_ti_amo.m4a",
+      "audio_id": null,
+      "audio_file": "ig_sara_perche_ti_amo.m4a",
+      "ora": "2026-12-31T17:13+01:00",
+      "fb_link": "https://www.facebook.com/reel/1895238671667165",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -108,7 +121,8 @@
     "comodea-00003",
     "comodea-00008",
     "comodea-00009",
-    "comodea-00004"
+    "comodea-00004",
+    "comodea-00012"
   ],
   "scartati": {},
   "errori": {},
@@ -124,5 +138,5 @@
       "piattaforma": "ig"
     }
   },
-  "luoghi_n": 7
+  "luoghi_n": 8
 }

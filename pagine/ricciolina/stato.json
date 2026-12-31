@@ -813,6 +813,19 @@
       "ora": "2026-12-31T14:43+01:00",
       "fb_link": "https://www.facebook.com/reel/1849531829584069",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-31 17:00": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00068",
+      "file": "ricciolina-00068.mp4",
+      "media_id": "18131409076927829",
+      "link": "https://www.instagram.com/reel/DhnoiJ8hlxy/",
+      "audio": "inserito: ig_soulmate_amelie.m4a",
+      "audio_id": null,
+      "audio_file": "ig_soulmate_amelie.m4a",
+      "ora": "2026-12-31T17:15+01:00",
+      "fb_link": "https://www.facebook.com/reel/4646757308928738",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -870,7 +883,8 @@
     "ricciolina-00066",
     "ricciolina-00023",
     "ricciolina-00061",
-    "ricciolina-00043"
+    "ricciolina-00043",
+    "ricciolina-00068"
   ],
   "scartati": {},
   "errori": {
