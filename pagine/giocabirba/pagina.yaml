@@ -1,0 +1,39 @@
+# Pagina: GiocaBirba — giochi per bambini senza schermi (store giocabirba-store.vercel.app). Primo prodotto: volante Speed Racing.
+# Accesa il 31/12/2026: 1 reel al giorno.
+nome: "GiocaBirba"
+attiva: true
+inizia_dal: "2026-12-31"
+ordine_fisso: true
+ig_user_id: "17841412560456442"   # @giocabirba
+token_env: TOKEN_META_STORE
+anche_nel_feed: true
+elimina_dopo: true
+
+audio_originale: false            # musica dalla ricetta (la mette metti-audio)
+contenuto_ai: true                # persone generate con l'AI: etichetta "Info AI" su Instagram e Facebook
+
+facebook:
+  attivo: true
+  fb_page_id: "1511280585404239"
+  orari: "tutti"
+
+orari:
+  ogni_giorno: ["18:30"]          # 1 al giorno: pagina nuova, warm-up
+
+caption_cta:
+  altro: "Link in Bio o Commenta PILOTA se lo vuoi anche tu 🏎️"
+
+hashtag: "#giochibambini #giocattoli #mamme #papà #famiglia #zeroschermi #ideeregalobambini"
+caption: []
+
+audio_inseriti:
+  comuni: false
+  pesi: {}
+
+audio:
+  attivo: false
+
+# solo risposta pubblica sotto il commento, niente DM
+risposte:
+  attivo: true
+  sito: "giocabirba-store.vercel.app"   # da cambiare quando c'è il dominio

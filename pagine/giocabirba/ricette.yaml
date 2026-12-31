@@ -1,0 +1,196 @@
+# GiocaBirba, volante Speed Racing: hook, drop sul primo taglio, una scritta per scena.
+reel:
+- nome: gb01_papa
+  stile: tiktok
+  posizione: 0.7
+  fps: 60
+  a_tempo: true
+  audio: ig_sara_perche_ti_amo.m4a
+  battute:
+  - 5
+  - 5
+  - 6
+  testi_scene:
+  - 'Mio marito: “L’ho comprato
+
+    per il bambino” 😂'
+  - 'Sterzi e schivi
+
+    le altre auto 🏎️'
+  - 'Poi, finalmente,
+
+    tocca a lui 😅'
+  - 'Commenta PILOTA
+
+    se lo vuoi 🏎️'
+  posizioni_scene:
+  - 0.7
+  - 0.24
+  - 0.72
+  - 0.42
+  pezzi:
+  - gb_papa 1.0 4.3
+  - gb_pista 1.8 0
+  - gb_salotto 0 0
+  - gb_nonno 2.0 0
+- nome: gb02_ristorante
+  stile: tiktok
+  posizione: 0.6
+  fps: 60
+  a_tempo: true
+  audio: ig_clocks_violao.m4a
+  battute:
+  - 6
+  - 5
+  - 5
+  testi_scene:
+  - 'Noi al ristorante
+
+    PRIMA 😩'
+  - 'Noi al ristorante
+
+    ADESSO 😌'
+  - 'Volante e pista,
+
+    zero schermi 👏'
+  - 'Commenta PILOTA
+
+    se lo vuoi 🏎️'
+  posizioni_scene:
+  - 0.6
+  - 0.74
+  - 0.24
+  - 0.74
+  pezzi:
+  - gb_ristorante_prima 0 2.8
+  - gb_ristorante_dopo .2 0
+  - gb_pista .4 0
+  - gb_ristorante_dopo 2.4 0
+- nome: gb03_nonno
+  stile: tiktok
+  posizione: 0.42
+  fps: 60
+  a_tempo: true
+  audio: ig_summer_place.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  testi_scene:
+  - 'L’ho regalato a mio figlio.
+
+    Mio padre se l’è preso 😂'
+  - 'Sterzi e schivi
+
+    le altre auto 🏎️'
+  - 'Va bene anche
+
+    in macchina 🚗'
+  - 'Commenta PILOTA
+
+    se lo vuoi 🏎️'
+  posizioni_scene:
+  - 0.42
+  - 0.24
+  - 0.22
+  - 0.42
+  pezzi:
+  - gb_nonno .4 3.4
+  - gb_pista .4 0
+  - gb_auto .3 0
+  - gb_nonno 2.4 0
+- nome: gb04_tablet
+  stile: tiktok
+  posizione: 0.7
+  fps: 60
+  a_tempo: true
+  audio: ig_soulmate_amelie.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  testi_scene:
+  - Gli ho tolto il tablet…
+  - …e gli ho dato questo 🏎️
+  - 'Volante e pista,
+
+    zero schermi 👏'
+  - 'Commenta PILOTA
+
+    se lo vuoi 🏎️'
+  posizioni_scene:
+  - 0.7
+  - 0.72
+  - 0.24
+  - 0.72
+  pezzi:
+  - gb_tablet .1 2.9
+  - gb_salotto 0 0
+  - gb_pista .4 0
+  - gb_salotto 2.5 0
+- nome: gb05_mamma
+  stile: tiktok
+  posizione: 0.72
+  fps: 60
+  a_tempo: true
+  audio: ig_training_lay_all.m4a
+  battute:
+  - 6
+  - 5
+  - 5
+  testi_scene:
+  - 'POV: mancano
+
+    ancora 3 ore 🫠'
+  - 'Poi gli ho dato
+
+    questo 😌'
+  - 'Sterzi e schivi
+
+    le altre auto 🏎️'
+  - 'Commenta PILOTA
+
+    se lo vuoi 🏎️'
+  posizioni_scene:
+  - 0.72
+  - 0.22
+  - 0.24
+  - 0.22
+  pezzi:
+  - gb_mamma 0 2.8
+  - gb_auto .2 0
+  - gb_pista 2.4 0
+  - gb_auto 2.4 0
+- nome: gb06_regalo
+  stile: tiktok
+  posizione: 0.78
+  fps: 60
+  a_tempo: true
+  audio: ig_beauty_beat_cola.m4a
+  battute:
+  - 4
+  - 6
+  - 5
+  testi_scene:
+  - 'Il regalo che ha battuto
+
+    tutti gli altri 🎁'
+  - 'La faccia di chi
+
+    ha già scelto 😍'
+  - 'Volante e pista,
+
+    zero schermi 👏'
+  - 'Commenta PILOTA
+
+    se lo vuoi 🏎️'
+  posizioni_scene:
+  - 0.78
+  - 0.44
+  - 0.24
+  - 0.72
+  pezzi:
+  - gb_pacco 0 2.9
+  - gb_compleanno 0 0
+  - gb_pista .4 0
+  - gb_salotto 2.5 0
