@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31T13:46+00:00",
- "giro": 150,
+ "aggiornato": "2026-12-31T17:12+00:00",
+ "giro": 151,
  "video_letti": 52,
  "nuovi": 0,
  "squadre": {
@@ -8,9 +8,9 @@
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@puffdraw: 2 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@mrcomfyshark: 25 video",
+   "@mycozysharkblanket: 25 video",
+   "@puffdraw: 2 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "ettore musu ferrari",
+   "keyword": "gas naturale",
    "traffico": null
   },
   {
-   "keyword": "dino beganovic",
+   "keyword": "endrick",
    "traffico": null
   },
   {
-   "keyword": "a14",
+   "keyword": "alexander zverev",
    "traffico": null
   },
   {
-   "keyword": "fiat panda",
+   "keyword": "discorso mattarella orario",
    "traffico": null
   },
   {
-   "keyword": "cortina d'ampezzo",
+   "keyword": "turkish airlines",
    "traffico": null
   },
   {
-   "keyword": "giorgio pajardi",
+   "keyword": "mastantuono",
    "traffico": null
   },
   {
-   "keyword": "feuerwerk",
+   "keyword": "mathieu van der poel",
    "traffico": null
   },
   {
-   "keyword": "sydney",
+   "keyword": "gadi eisenkot",
    "traffico": null
   },
   {
-   "keyword": "nadia battocletti",
+   "keyword": "delisting",
    "traffico": null
   },
   {
-   "keyword": "ign",
+   "keyword": "marco liorni",
    "traffico": null
   }
  ],

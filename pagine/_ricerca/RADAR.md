@@ -1,4 +1,4 @@
-# Radar prodotti — giro 150, 31/12 13:46 UTC
+# Radar prodotti — giro 151, 31/12 17:12 UTC
 52 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| ettore musu ferrari | — |
-| dino beganovic | — |
-| a14 | — |
-| fiat panda | — |
-| cortina d'ampezzo | — |
-| giorgio pajardi | — |
-| feuerwerk | — |
-| sydney | — |
-| nadia battocletti | — |
-| ign | — |
+| gas naturale | — |
+| endrick | — |
+| alexander zverev | — |
+| discorso mattarella orario | — |
+| turkish airlines | — |
+| mastantuono | — |
+| mathieu van der poel | — |
+| gadi eisenkot | — |
+| delisting | — |
+| marco liorni | — |
