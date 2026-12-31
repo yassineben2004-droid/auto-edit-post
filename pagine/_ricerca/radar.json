@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-31T07:10+00:00",
- "giro": 148,
- "video_letti": 52,
+ "aggiornato": "2026-12-31T10:13+00:00",
+ "giro": 149,
+ "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@mycozysharkblanket: 25 video",
-   "@puffdraw: 2 video",
-   "@sharkblankieshop: 25 video"
+   "@sheldonandgeorgie: 25 video",
+   "@mrcomfyshark: 25 video",
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "caschetto",
+   "keyword": "leo gullotta",
    "traffico": null
   },
   {
-   "keyword": "camminare",
+   "keyword": "fatto quotidiano",
    "traffico": null
   },
   {
-   "keyword": "campi flegrei",
+   "keyword": "oroscopo paolo fox 2027",
    "traffico": null
   },
   {
-   "keyword": "lucas torreira",
+   "keyword": "regione",
    "traffico": null
   },
   {
-   "keyword": "jorge lorenzo",
+   "keyword": "traghetto",
    "traffico": null
   },
   {
-   "keyword": "bollo auto 2027",
+   "keyword": "esenzione bollo auto 2027",
    "traffico": null
   },
   {
-   "keyword": "corea del nord",
+   "keyword": "elsa fornero",
    "traffico": null
   },
   {
-   "keyword": "meteo",
+   "keyword": "donald trump",
    "traffico": null
   },
   {
-   "keyword": "poliziotto",
+   "keyword": "silvia congia",
    "traffico": null
   },
   {
-   "keyword": "anthropic",
+   "keyword": "united cup",
    "traffico": null
   }
  ],

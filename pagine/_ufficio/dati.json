@@ -1,6 +1,15 @@
 {
- "generato": "2026-12-31T10:59",
+ "generato": "2026-12-31T11:13",
  "eventi": [
+  {
+   "t": "2026-12-31T11:13",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 149: 75 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2026-12-31T10:56",
    "tipo": "reel",
@@ -99,15 +108,6 @@
    "link": "https://www.instagram.com/reel/DhmromcuMS5/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2026-12-31T08:10",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 148: 52 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-31T08:08",
@@ -673,7 +673,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 52
+     "v": 75
     },
     {
      "l": "Caldi",
@@ -705,9 +705,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@mycozysharkblanket: 25 video",
-      "@puffdraw: 2 video",
-      "@sharkblankieshop: 25 video"
+      "@sheldonandgeorgie: 25 video",
+      "@mrcomfyshark: 25 video",
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -789,12 +789,12 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-31T08:10",
+     "t": "2026-12-31T11:13",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 148: 52 video letti, 0 caldi",
+     "testo": "Radar giro 149: 75 video letti, 0 caldi",
      "link": null
     },
     {
