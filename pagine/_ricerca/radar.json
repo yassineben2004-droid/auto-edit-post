@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-31T17:12+00:00",
- "giro": 151,
- "video_letti": 52,
+ "aggiornato": "2026-12-31T20:14+00:00",
+ "giro": 152,
+ "video_letti": 50,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@puffdraw: 2 video"
+   "@sharkblankieshop: 25 video",
+   "@sheldonandgeorgie: 25 video",
+   "@mrcomfyshark: 0 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "gas naturale",
+   "keyword": "weather tomorrow",
    "traffico": null
   },
   {
-   "keyword": "endrick",
+   "keyword": "gerry scotti",
    "traffico": null
   },
   {
-   "keyword": "alexander zverev",
+   "keyword": "vremea de mâine",
    "traffico": null
   },
   {
-   "keyword": "discorso mattarella orario",
+   "keyword": "meteo di domani",
    "traffico": null
   },
   {
-   "keyword": "turkish airlines",
+   "keyword": "الطقس غدًا",
    "traffico": null
   },
   {
-   "keyword": "mastantuono",
+   "keyword": "погода завтра",
    "traffico": null
   },
   {
-   "keyword": "mathieu van der poel",
+   "keyword": "hakan çalhanoğlu",
    "traffico": null
   },
   {
-   "keyword": "gadi eisenkot",
+   "keyword": "la spada nella roccia in tv",
    "traffico": null
   },
   {
-   "keyword": "delisting",
+   "keyword": "andrea vavassori",
    "traffico": null
   },
   {
-   "keyword": "marco liorni",
+   "keyword": "sal da vinci",
    "traffico": null
   }
  ],
