@@ -1,6 +1,42 @@
 {
- "generato": "2026-12-31T16:03",
+ "generato": "2026-12-31T17:18",
  "eventi": [
+  {
+   "t": "2026-12-31T17:15",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00068)",
+   "link": "https://www.instagram.com/reel/DhnoiJ8hlxy/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2026-12-31T17:14",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00149)",
+   "link": "https://www.instagram.com/reel/DhnobHHBo4r/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2026-12-31T17:13",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (comodea-00012)",
+   "link": "https://www.instagram.com/reel/DhnoSp3R6Yl/",
+   "piano": "comodea",
+   "nome_piano": "Comodea"
+  },
+  {
+   "t": "2026-12-31T17:12",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00184)",
+   "link": "https://www.instagram.com/reel/DhnoL51zn9H/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
+  },
   {
    "t": "2026-12-31T15:51",
    "tipo": "reel",
@@ -216,15 +252,6 @@
    "testo": "Ad Library: permesso Meta mancante"
   },
   {
-   "t": "2026-12-30T22:46",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ciabattepazze-00218)",
-   "link": "https://www.instagram.com/reel/DhlpmmmP6-p/",
-   "piano": "ciabattepazze",
-   "nome_piano": "Soleo"
-  },
-  {
    "t": "2026-12-30T21:09",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -330,33 +357,6 @@
    "link": "https://www.instagram.com/reel/DhkrndDKaOo/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-30T13:10",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00125)",
-   "link": "https://www.instagram.com/reel/DhknqAgKeJQ/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-30T13:09",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (comodea-00003)",
-   "link": "https://www.instagram.com/reel/DhkniFpK2zp/",
-   "piano": "comodea",
-   "nome_piano": "Comodea"
-  },
-  {
-   "t": "2026-12-30T12:51",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (bottizero-00098)",
-   "link": "https://www.facebook.com/reel/2243139876609219",
-   "piano": "bottizero",
-   "nome_piano": "BottiZero"
   }
  ],
  "piani": [
@@ -368,13 +368,13 @@
    "stato": "rosso",
    "allarmi": [
     "BottiZero: Coda quasi vuota: 0 video",
-    "Soleo: Coda quasi vuota: 7 video",
+    "Soleo: Coda quasi vuota: 6 video",
+    "Comodea: Coda per 1.7 giorni",
     "Lanella: Coda quasi vuota: 0 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
-    "PopDisegno: Coda per 1.0 giorni",
+    "PopDisegno: Coda quasi vuota: 3 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda per 1.3 giorni",
-    "Ricciolina: 🪦 Verso il kill: Ricci"
+    "Ricciolina: Coda per 1.2 giorni"
    ],
    "kpi": [
     {
@@ -383,15 +383,15 @@
     },
     {
      "l": "Video pronti",
-     "v": 36
+     "v": 32
     },
     {
      "l": "Reel 7 gg",
-     "v": 131
+     "v": 135
     },
     {
      "l": "Allarmi",
-     "v": 8
+     "v": 9
     }
    ],
    "agenti": [
@@ -444,14 +444,14 @@
      "righe": [
       "Brand e sito: tutto ok",
       "BottiZero: Coda quasi vuota: 0 video",
-      "Soleo: Coda quasi vuota: 7 video",
-      "Comodea: tutto ok",
+      "Soleo: Coda quasi vuota: 6 video",
+      "Comodea: Coda per 1.7 giorni",
       "GiocaBirba: tutto ok",
       "Lanella: Coda quasi vuota: 0 video",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
-      "PopDisegno: Coda per 1.0 giorni",
-      "Ricciolina: Coda per 1.3 giorni"
+      "PopDisegno: Coda quasi vuota: 3 video",
+      "Ricciolina: Coda per 1.2 giorni"
      ],
      "link": [],
      "gestisce": [
@@ -488,14 +488,14 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 0 video, 0.0 giorni",
-      "Soleo: 7 video, 0.7 giorni",
-      "Comodea: 6 video, 2.0 giorni",
+      "Soleo: 6 video, 0.6 giorni",
+      "Comodea: 5 video, 1.7 giorni",
       "GiocaBirba: 6 video, 6.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 5 video, 5.0 giorni",
-      "PopDisegno: 4 video, 1.0 giorni",
-      "Ricciolina: 8 video, 1.3 giorni"
+      "PopDisegno: 3 video, 0.8 giorni",
+      "Ricciolina: 7 video, 1.2 giorni"
      ],
      "link": []
     },
@@ -506,14 +506,14 @@
      "stato": "verde",
      "righe": [
       "BottiZero: 22 reel in 7 giorni",
-      "Soleo: 33 reel in 7 giorni",
-      "Comodea: 7 reel in 7 giorni",
+      "Soleo: 34 reel in 7 giorni",
+      "Comodea: 8 reel in 7 giorni",
       "GiocaBirba: 0 reel in 7 giorni",
       "Lanella: 39 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 1 reel in 7 giorni",
-      "PopDisegno: 13 reel in 7 giorni",
-      "Ricciolina: 16 reel in 7 giorni"
+      "PopDisegno: 14 reel in 7 giorni",
+      "Ricciolina: 17 reel in 7 giorni"
      ],
      "link": []
     }
@@ -895,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 36
+     "v": 32
     },
     {
      "l": "Crediti usati",
@@ -1081,9 +1081,16 @@
    "sottotitolo": "soleostore.eu",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 7 video"
+    "Coda quasi vuota: 6 video"
    ],
    "eventi": [
+    {
+     "t": "2026-12-31T17:12",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00184)",
+     "link": "https://www.instagram.com/reel/DhnoL51zn9H/"
+    },
     {
      "t": "2026-12-31T15:51",
      "tipo": "reel",
@@ -1132,31 +1139,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ciabattepazze-00196)",
      "link": "https://www.instagram.com/reel/DhmromcuMS5/"
-    },
-    {
-     "t": "2026-12-30T22:46",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ciabattepazze-00218)",
-     "link": "https://www.instagram.com/reel/DhlpmmmP6-p/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 7
+     "v": 6
     },
     {
      "l": "Giorni",
-     "v": 0.7
+     "v": 0.6
     },
     {
      "l": "Oggi",
-     "v": "7/10"
+     "v": "8/10"
     },
     {
      "l": "7 giorni",
-     "v": 33
+     "v": 34
     }
    ],
    "agenti": [
@@ -1165,8 +1165,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "7 video pronti, 0.7 giorni di copertura",
-      "Prossimo: cpy09_vino"
+      "6 video pronti, 0.6 giorni di copertura",
+      "Prossimo: cpy10_reputazione"
      ]
     },
     {
@@ -1174,13 +1174,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "33 reel usciti in 7 giorni, 38 turni non andati",
+      "34 reel usciti in 7 giorni, 37 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 15:45",
-       "u": "https://www.instagram.com/reel/Dhne2qpt6K2/"
+       "t": "Ultimo reel · 12-31 17:00",
+       "u": "https://www.instagram.com/reel/DhnoL51zn9H/"
       }
      ]
     },
@@ -1231,9 +1231,18 @@
    "tipo": "store",
    "nome": "Comodea",
    "sottotitolo": "comodea-store.vercel.app",
-   "stato": "verde",
-   "allarmi": [],
+   "stato": "giallo",
+   "allarmi": [
+    "Coda per 1.7 giorni"
+   ],
    "eventi": [
+    {
+     "t": "2026-12-31T17:13",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (comodea-00012)",
+     "link": "https://www.instagram.com/reel/DhnoSp3R6Yl/"
+    },
     {
      "t": "2026-12-31T13:26",
      "tipo": "reel",
@@ -1287,19 +1296,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 6
+     "v": 5
     },
     {
      "l": "Giorni",
-     "v": 2.0
+     "v": 1.7
     },
     {
      "l": "Oggi",
-     "v": "2/3"
+     "v": "3/3"
     },
     {
      "l": "7 giorni",
-     "v": 7
+     "v": 8
     }
    ],
    "agenti": [
@@ -1308,8 +1317,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "6 video pronti, 2.0 giorni di copertura",
-      "Prossimo: cmi04_scettica"
+      "5 video pronti, 1.7 giorni di copertura",
+      "Prossimo: cmi02_mamma_figlia"
      ]
     },
     {
@@ -1317,13 +1326,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "7 reel usciti in 7 giorni, 1 turni non andati",
+      "8 reel usciti in 7 giorni, 1 turni non andati",
       "3 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 13:15",
-       "u": "https://www.instagram.com/reel/DhnOTh4gQYY/"
+       "t": "Ultimo reel · 12-31 17:00",
+       "u": "https://www.instagram.com/reel/DhnoSp3R6Yl/"
       }
      ]
     },
@@ -1520,7 +1529,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "39 reel usciti in 7 giorni, 11 turni non andati",
+      "39 reel usciti in 7 giorni, 12 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1718,12 +1727,19 @@
    "tipo": "store",
    "nome": "PopDisegno",
    "sottotitolo": "popdisegno.art",
-   "stato": "giallo",
+   "stato": "rosso",
    "allarmi": [
-    "Coda per 1.0 giorni",
+    "Coda quasi vuota: 3 video",
     "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
+    {
+     "t": "2026-12-31T17:14",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00149)",
+     "link": "https://www.instagram.com/reel/DhnobHHBo4r/"
+    },
     {
      "t": "2026-12-31T14:40",
      "tipo": "reel",
@@ -1772,41 +1788,34 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00125)",
      "link": "https://www.instagram.com/reel/DhknqAgKeJQ/"
-    },
-    {
-     "t": "2026-12-30T08:37",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00140)",
-     "link": "https://www.instagram.com/reel/DhkIaJiPiBA/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Giorni",
-     "v": 1.0
+     "v": 0.8
     },
     {
      "l": "Oggi",
-     "v": "4/4"
+     "v": "5/4"
     },
     {
      "l": "7 giorni",
-     "v": 13
+     "v": 14
     }
    ],
    "agenti": [
     {
      "nome": "Contenuti",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "4 video pronti, 1.0 giorni di copertura",
-      "Prossimo: pdi05_gattino"
+      "3 video pronti, 0.8 giorni di copertura",
+      "Prossimo: pdm14_cuore2"
      ]
     },
     {
@@ -1814,13 +1823,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "13 reel usciti in 7 giorni, 39 turni non andati",
+      "14 reel usciti in 7 giorni, 39 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 14:30",
-       "u": "https://www.instagram.com/reel/DhnWwWThJa5/"
+       "t": "Ultimo reel · 12-31 17:00",
+       "u": "https://www.instagram.com/reel/DhnobHHBo4r/"
       }
      ]
     },
@@ -1850,10 +1859,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.3 giorni",
+    "Coda per 1.2 giorni",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2026-12-31T17:15",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00068)",
+     "link": "https://www.instagram.com/reel/DhnoiJ8hlxy/"
+    },
     {
      "t": "2026-12-31T14:43",
      "tipo": "reel",
@@ -1908,31 +1924,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00051)",
      "link": "https://www.instagram.com/reel/DhkPhtFIOE5/"
-    },
-    {
-     "t": "2026-12-29T22:05",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00065)",
-     "link": "https://www.instagram.com/reel/DhjADoSo3-X/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 8
+     "v": 7
     },
     {
      "l": "Giorni",
-     "v": 1.3
+     "v": 1.2
     },
     {
      "l": "Oggi",
-     "v": "4/6"
+     "v": "5/6"
     },
     {
      "l": "7 giorni",
-     "v": 16
+     "v": 17
     }
    ],
    "agenti": [
@@ -1941,8 +1950,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "8 video pronti, 1.3 giorni di copertura",
-      "Prossimo: rci03_addormentato"
+      "7 video pronti, 1.2 giorni di copertura",
+      "Prossimo: rcm04_braccio"
      ]
     },
     {
@@ -1950,13 +1959,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "16 reel usciti in 7 giorni, 27 turni non andati",
+      "17 reel usciti in 7 giorni, 27 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 14:30",
-       "u": "https://www.instagram.com/reel/DhnXF2vBs3O/"
+       "t": "Ultimo reel · 12-31 17:00",
+       "u": "https://www.instagram.com/reel/DhnoiJ8hlxy/"
       }
      ]
     },
