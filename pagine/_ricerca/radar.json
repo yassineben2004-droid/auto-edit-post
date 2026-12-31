@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-31T10:13+00:00",
- "giro": 149,
- "video_letti": 75,
+ "aggiornato": "2026-12-31T13:46+00:00",
+ "giro": 150,
+ "video_letti": 52,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video"
+   "@puffdraw: 2 video",
+   "@sharkblankieshop: 25 video",
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "leo gullotta",
+   "keyword": "ettore musu ferrari",
    "traffico": null
   },
   {
-   "keyword": "fatto quotidiano",
+   "keyword": "dino beganovic",
    "traffico": null
   },
   {
-   "keyword": "oroscopo paolo fox 2027",
+   "keyword": "a14",
    "traffico": null
   },
   {
-   "keyword": "regione",
+   "keyword": "fiat panda",
    "traffico": null
   },
   {
-   "keyword": "traghetto",
+   "keyword": "cortina d'ampezzo",
    "traffico": null
   },
   {
-   "keyword": "esenzione bollo auto 2027",
+   "keyword": "giorgio pajardi",
    "traffico": null
   },
   {
-   "keyword": "elsa fornero",
+   "keyword": "feuerwerk",
    "traffico": null
   },
   {
-   "keyword": "donald trump",
+   "keyword": "sydney",
    "traffico": null
   },
   {
-   "keyword": "silvia congia",
+   "keyword": "nadia battocletti",
    "traffico": null
   },
   {
-   "keyword": "united cup",
+   "keyword": "ign",
    "traffico": null
   }
  ],
