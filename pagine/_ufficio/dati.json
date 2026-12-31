@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T18:42",
+ "generato": "2026-12-31T19:12",
  "eventi": [
   {
    "t": "2026-12-31T18:39",
@@ -315,14 +315,6 @@
    "nome_piano": "Comodea"
   },
   {
-   "t": "2026-12-30T19:10",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
    "t": "2026-12-30T19:09",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -357,6 +349,15 @@
    "link": "https://www.instagram.com/reel/DhlJ2VwBIXV/",
    "piano": "lanella",
    "nome_piano": "Lanella"
+  },
+  {
+   "t": "2026-12-30T16:26",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00055)",
+   "link": "https://www.instagram.com/reel/Dhk-CrshmYf/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
   }
  ],
  "piani": [
@@ -526,14 +527,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2026-12-30T19:10",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-     "piano": "ricciolina",
-     "nome_piano": "Ricciolina"
     }
    ]
   },
@@ -1836,7 +1829,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "15 reel usciti in 7 giorni, 38 turni non andati",
+      "15 reel usciti in 7 giorni, 37 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1917,12 +1910,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00066)",
      "link": "https://www.instagram.com/reel/Dhmr5DJuOXK/"
-    },
-    {
-     "t": "2026-12-30T19:10",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 18:00 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
     },
     {
      "t": "2026-12-30T16:26",
