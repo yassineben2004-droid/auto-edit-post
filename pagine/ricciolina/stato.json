@@ -774,6 +774,19 @@
       "ora": "2026-12-31T08:26+01:00",
       "fb_link": "https://www.facebook.com/reel/1652548426040882",
       "fb_stato": "pubblicato"
+    },
+    "2026-12-31 09:30": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00023",
+      "file": "ricciolina-00023.mp4",
+      "media_id": "18029494787954556",
+      "link": "https://www.instagram.com/reel/Dhm9GQ8BrOX/",
+      "audio": "inserito: DelhYk8vORs.m4a",
+      "audio_id": null,
+      "audio_file": "DelhYk8vORs.m4a",
+      "ora": "2026-12-31T10:56+01:00",
+      "fb_link": "https://www.facebook.com/reel/1153957477246715",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -828,7 +841,8 @@
     "ricciolina-00051",
     "ricciolina-00064",
     "ricciolina-00055",
-    "ricciolina-00066"
+    "ricciolina-00066",
+    "ricciolina-00023"
   ],
   "scartati": {},
   "errori": {
@@ -892,14 +906,6 @@
         "video": "ricciolina-00060",
         "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
         "temporaneo": false
-      }
-    ],
-    "2026-12-31 09:30": [
-      {
-        "quando": "2026-12-31T09:43+01:00",
-        "video": "ricciolina-00023",
-        "errore": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
-        "temporaneo": true
       }
     ]
   },
