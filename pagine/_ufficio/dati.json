@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T21:14",
+ "generato": "2026-12-31T22:09",
  "eventi": [
   {
    "t": "2026-12-31T21:14",
@@ -388,7 +388,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 144
+     "v": 143
     },
     {
      "l": "Allarmi",
@@ -514,7 +514,7 @@
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 2 reel in 7 giorni",
       "PopDisegno: 17 reel in 7 giorni",
-      "Ricciolina: 18 reel in 7 giorni"
+      "Ricciolina: 17 reel in 7 giorni"
      ],
      "link": []
     }
@@ -1835,7 +1835,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 36 turni non andati",
+      "17 reel usciti in 7 giorni, 35 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1947,7 +1947,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 18
+     "v": 17
     }
    ],
    "agenti": [
@@ -1965,7 +1965,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "18 reel usciti in 7 giorni, 26 turni non andati",
+      "17 reel usciti in 7 giorni, 26 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
