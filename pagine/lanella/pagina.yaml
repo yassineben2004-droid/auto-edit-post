@@ -43,3 +43,6 @@ audio:
 risposte:
   attivo: true
   sito: "lanella.art"
+
+# reel fermi: hook già uscito 3 volte (freschezza.py)
+sospesi: ["lni01_treno", "lny11_unboxing_mamma", "lni02_treno", "lny13_tagga_gatto", "lni03_treno", "lni05_gatto", "lny12_treno_metri", "lny18_unboxing_utile", "lni06_gatto", "lny16_treno_nonna", "lni07_gatto", "lni04_treno", "lni08_gatto", "lny20_treno_viaggio", "lny17_gatto_silenzio", "lny21_gatto_innocente"]

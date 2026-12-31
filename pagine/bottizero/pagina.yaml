@@ -32,3 +32,6 @@ audio:
 risposte:
   attivo: true
   sito: ""
+
+# reel fermi: hook già uscito 3 volte (freschezza.py)
+sospesi: ["bzv05_tagga_odia_fuochi"]

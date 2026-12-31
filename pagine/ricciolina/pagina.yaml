@@ -52,3 +52,6 @@ risposte:
     - "🛍️ Come acquistare? Vai sul nostro profilo 👆, clicca sul link nella bio e scegli il prodotto che preferisci."
     - "🛍️ Per ordinarla vai sul nostro profilo 👆 e apri il link nella bio."
     - "🛍️ La trovi dal link in bio del nostro profilo 👆 scegli e ordina!"
+
+# reel fermi: hook già uscito 3 volte (freschezza.py)
+sospesi: ["rcm14_cuffia", "rci02_fidanzato", "rcm07_fidanzato", "rci04_addormentato", "rcm16_braccio", "rcm12_occhi", "rci06_braccio", "rcm11_addormentato"]

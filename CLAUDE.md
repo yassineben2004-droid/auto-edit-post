@@ -66,3 +66,10 @@ Le storie non sono gestite.
 - "Vogliono comprare" = persone diverse che scrivono la parola chiave o chiedono prezzo/link/dove si compra.
 - Validazione: RILANCIA = numeri da kill ma almeno 10 persone l'hanno chiesto (anche settimane fa) → nuovo angolo, non kill.
 - Competitor dello scout in `scout.yaml`: ogni pagina attiva deve averne almeno uno leggibile.
+
+## Basta clip riciclate (chiesto da Yasso il 31/12/2026)
+- Lo stesso hook (prima clip del montaggio) esce al massimo 3 volte in tutto, su qualsiasi pagina. Cambiare solo testo o musica
+  non fa un reel nuovo. Il corpo del video si può riusare.
+- Dopo ogni `aggiungi` e prima del push: `python freschezza.py`. Se escono riciclati: `python freschezza.py applica <pagina>`
+  (finiscono in `sospesi`, restano in coda ma non escono). Coda vuota è meglio di coda riciclata.
+- Ogni hook nuovo parte da un reel già virale (analisi/), con un angolo diverso dagli ultimi usciti.

@@ -36,3 +36,6 @@ audio:
 risposte:
   attivo: true
   sito: "popdisegno.art"
+
+# reel fermi: hook già uscito 3 volte (freschezza.py)
+sospesi: ["pdi01_dino", "pdi02_dino", "pdm12_mamme4", "pdi03_dino", "pdm23_gonfia", "pdm24_finalmente", "pdi07_confronto", "pdm15_negozio4", "pdm25_tagga", "pdi08_confronto", "pdm16_mamme5", "pdm11_dino2", "pdi09_negozio", "pdm18_confronto4", "pdi04_dino", "pdm19_negozio5", "pdm20_mamme6", "pdm17_dino3"]

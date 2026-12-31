@@ -69,3 +69,6 @@ risposte:
 # 28/12/2026: ciabatte riscaldate (cr*) e massaggiatore caviglia (it*) riattivati da Yasso, KILL annullato
 
 # 28/12/2026: ciabatte riscaldate (cr*) e massaggiatore caviglia (it*) riattivati da Yasso, KILL annullato
+
+# reel fermi: hook già uscito 3 volte (freschezza.py)
+sospesi: ["cry05_si_accende", "ity05_tagga", "cpi02_latte", "cry06_coperta", "cpi03_signora", "msy10_nascosto", "cpi08_caffe", "cpi07_cane_scappa", "cry07_piedi_addosso", "msi01_colpevole", "cri01_ore_sette", "cpy11_amico", "msi02_cinque_minuti", "ity08_infermiera", "cri02_eroe", "msy12_litigio", "msi03_non_dirlo", "cri03_primo_passo"]

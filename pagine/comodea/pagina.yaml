@@ -58,3 +58,6 @@ luoghi:
   - {nome: "Catania", id: "111665038853258"}
   - {nome: "Verona", id: "115367971811113"}
   - {nome: "Padova", id: "110539155637396"}
+
+# reel fermi: hook già uscito 3 volte (freschezza.py)
+sospesi: ["cmi03_mamma_figlia"]
