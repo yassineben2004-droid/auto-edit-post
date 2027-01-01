@@ -529,5 +529,97 @@
    4.671,
    6.752
   ]
+ },
+ "comodea-00017": {
+  "audio": "ig_valzer_inverno.m4a",
+  "inizio": 13.469,
+  "velocita": 0.995,
+  "tagli": [
+   3.4,
+   5.57,
+   7.741,
+   9.495,
+   11.667
+  ]
+ },
+ "comodea-00018": {
+  "audio": "ig_know_what_you_want.m4a",
+  "inizio": 4.451,
+  "velocita": 1.025,
+  "tagli": [
+   3.189,
+   5.226,
+   7.3,
+   9.284,
+   11.368
+  ]
+ },
+ "comodea-00019": {
+  "audio": "ig_say_what_funk.m4a",
+  "inizio": 1.224,
+  "velocita": 0.97,
+  "tagli": [
+   2.777,
+   4.713,
+   6.637,
+   8.582,
+   10.515
+  ]
+ },
+ "comodea-00020": {
+  "audio": "tr_let_me_think_about_it.m4a",
+  "inizio": 0.995,
+  "velocita": 1.005,
+  "tagli": [
+   3.099,
+   5.398,
+   7.215,
+   9.578,
+   11.889
+  ]
+ },
+ "comodea-00022": {
+  "audio": "tr_im_a_believer.m4a",
+  "inizio": 1.605,
+  "velocita": 1.035,
+  "tagli": [
+   3.2,
+   5.176,
+   7.148,
+   9.11,
+   11.095
+  ]
+ },
+ "ricciolina-00074": {
+  "audio": "ig_valzer_inverno.m4a",
+  "inizio": 11.915,
+  "velocita": 0.995,
+  "tagli": [
+   3.2,
+   5.261,
+   7.478,
+   9.696
+  ]
+ },
+ "ricciolina-00075": {
+  "audio": "ig_say_what_funk.m4a",
+  "inizio": 8.513,
+  "velocita": 1.0,
+  "tagli": [
+   2.9,
+   4.816,
+   7.111
+  ]
+ },
+ "ricciolina-00078": {
+  "audio": "tr_blue_danube.m4a",
+  "inizio": 2.056,
+  "velocita": 1.035,
+  "tagli": [
+   2.961,
+   5.253,
+   7.647,
+   10.047
+  ]
  }
 }
