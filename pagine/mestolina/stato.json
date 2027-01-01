@@ -26,11 +26,25 @@
       "ora": "2026-12-31T19:39+01:00",
       "fb_link": "https://www.facebook.com/reel/4745086595776546",
       "fb_stato": "pubblicato"
+    },
+    "2027-01-01 19:30": {
+      "esito": "pubblicato",
+      "id": "mestolina-00003",
+      "file": "mestolina-00003.mp4",
+      "media_id": "18113843033630190",
+      "link": "https://www.instagram.com/reel/Dhqdj3vSNUO/",
+      "audio": "inserito: mestolina_mst12_nonno.m4a",
+      "audio_id": null,
+      "audio_file": "mestolina_mst12_nonno.m4a",
+      "ora": "2027-01-01T19:37+01:00",
+      "fb_link": "https://www.facebook.com/reel/1655711212424033",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
     "mestolina-00001",
-    "mestolina-00002"
+    "mestolina-00002",
+    "mestolina-00003"
   ],
   "scartati": {},
   "errori": {},
