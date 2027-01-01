@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-01T19:13",
+ "generato": "2027-01-01T19:40",
  "eventi": [
+  {
+   "t": "2027-01-01T19:37",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (mestolina-00003)",
+   "link": "https://www.instagram.com/reel/Dhqdj3vSNUO/",
+   "piano": "mestolina",
+   "nome_piano": "Mestolina"
+  },
   {
    "t": "2027-01-01T18:38",
    "tipo": "reel",
@@ -348,15 +357,6 @@
    "link": "https://www.instagram.com/reel/Dhm87qRBW3V/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-31T09:40",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00131)",
-   "link": "https://www.instagram.com/reel/Dhm0cI1SWwl/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
   }
  ],
  "piani": [
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 8
+     "v": 7
     },
     {
      "l": "Reel 7 gg",
-     "v": 147
+     "v": 148
     },
     {
      "l": "Allarmi",
@@ -493,7 +493,7 @@
       "GiocaBirba: 4 video, 4.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
-      "Mestolina: 4 video, 4.0 giorni",
+      "Mestolina: 3 video, 3.0 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
       "Ricciolina: 0 video, 0.0 giorni"
      ],
@@ -511,7 +511,7 @@
       "GiocaBirba: 2 reel in 7 giorni",
       "Lanella: 31 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
-      "Mestolina: 2 reel in 7 giorni",
+      "Mestolina: 3 reel in 7 giorni",
       "PopDisegno: 17 reel in 7 giorni",
       "Ricciolina: 22 reel in 7 giorni"
      ],
@@ -895,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 8
+     "v": 7
     },
     {
      "l": "Crediti usati",
@@ -1173,7 +1173,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 33 turni non andati",
+      "40 reel usciti in 7 giorni, 34 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1324,7 +1324,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "13 reel usciti in 7 giorni, 1 turni non andati",
+      "13 reel usciti in 7 giorni, 2 turni non andati",
       "3 turni al giorno"
      ],
      "link": [
@@ -1547,7 +1547,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "31 reel usciti in 7 giorni, 23 turni non andati",
+      "31 reel usciti in 7 giorni, 24 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1651,6 +1651,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2027-01-01T19:37",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (mestolina-00003)",
+     "link": "https://www.instagram.com/reel/Dhqdj3vSNUO/"
+    },
+    {
      "t": "2026-12-31T19:39",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1668,19 +1675,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Giorni",
-     "v": 4.0
+     "v": 3.0
     },
     {
      "l": "Oggi",
-     "v": "0/1"
+     "v": "1/1"
     },
     {
      "l": "7 giorni",
-     "v": 2
+     "v": 3
     }
    ],
    "agenti": [
@@ -1689,8 +1696,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "4 video pronti, 4.0 giorni di copertura",
-      "Prossimo: mst12_nonno"
+      "3 video pronti, 3.0 giorni di copertura",
+      "Prossimo: mst13_mamma"
      ]
     },
     {
@@ -1698,13 +1705,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "2 reel usciti in 7 giorni, 0 turni non andati",
+      "3 reel usciti in 7 giorni, 0 turni non andati",
       "1 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 19:30",
-       "u": "https://www.instagram.com/reel/Dhn499Spp4Q/"
+       "t": "Ultimo reel · 01-01 19:30",
+       "u": "https://www.instagram.com/reel/Dhqdj3vSNUO/"
       }
      ]
     },
@@ -1847,7 +1854,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 33 turni non andati",
+      "17 reel usciti in 7 giorni, 34 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
