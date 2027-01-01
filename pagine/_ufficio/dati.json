@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-01T17:24",
+ "generato": "2027-01-01T18:11",
  "eventi": [
+  {
+   "t": "2027-01-01T18:11",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 156: 52 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2027-01-01T17:11",
    "tipo": "reel",
@@ -18,15 +27,6 @@
    "link": "https://www.instagram.com/reel/DhqMmOQy1tf/",
    "piano": "comodea",
    "nome_piano": "Comodea"
-  },
-  {
-   "t": "2027-01-01T14:42",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 155: 52 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2027-01-01T14:38",
@@ -387,7 +387,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 148
+     "v": 147
     },
     {
      "l": "Allarmi",
@@ -509,7 +509,7 @@
       "Soleo: 40 reel in 7 giorni",
       "Comodea: 13 reel in 7 giorni",
       "GiocaBirba: 1 reel in 7 giorni",
-      "Lanella: 32 reel in 7 giorni",
+      "Lanella: 31 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 2 reel in 7 giorni",
       "PopDisegno: 17 reel in 7 giorni",
@@ -705,9 +705,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@puffdraw: 2 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video"
+      "@mrcomfyshark: 25 video",
+      "@mycozysharkblanket: 25 video",
+      "@puffdraw: 2 video"
      ],
      "link": []
     },
@@ -789,12 +789,12 @@
    ],
    "eventi": [
     {
-     "t": "2027-01-01T14:42",
+     "t": "2027-01-01T18:11",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 155: 52 video letti, 0 caldi",
+     "testo": "Radar giro 156: 52 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1523,7 +1523,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 32
+     "v": 31
     }
    ],
    "agenti": [
@@ -1540,7 +1540,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 22 turni non andati",
+      "31 reel usciti in 7 giorni, 22 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1840,7 +1840,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 34 turni non andati",
+      "17 reel usciti in 7 giorni, 33 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1975,7 +1975,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "22 reel usciti in 7 giorni, 24 turni non andati",
+      "22 reel usciti in 7 giorni, 23 turni non andati",
       "6 turni al giorno"
      ],
      "link": [

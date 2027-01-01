@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/01/2027 17:24
+Aggiornato: 01/01/2027 18:11
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -11,13 +11,13 @@ Aggiornato: 01/01/2027 17:24
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 29 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 5 | 5.0 gg | ven 18:30 | 12-31 18:30 ✅ | 1 pubblicati |
 | Insegnia | ✅ attiva · IG | - | 0 | 3 | 3.0 gg | sab 13:00 | 12-31 13:00 ✅ | 2 pubblicati, 8 saltati |
-| Lanella | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 15:45, 17:00, 18:15, 19:30, 21:00 | 10 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ⚠ coda_vuota | 32 pubblicati, 22 saltati |
+| Lanella | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 15:45, 17:00, 18:15, 19:30, 21:00 | 10 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ⚠ coda_vuota | 31 pubblicati, 22 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 18:30 | 01-01 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 4 | 4.0 gg | ven 19:30 | 12-31 19:30 ✅ | 2 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:15, 10:45, 13:15, 14:30, 17:00, 18:15, 19:30, 21:00 | 8 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ⚠ coda_vuota | 17 pubblicati, 34 saltati |
+| PopDisegno | ✅ attiva · IG | 08:15, 10:45, 13:15, 14:30, 17:00, 18:15, 19:30, 21:00 | 8 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ⚠ coda_vuota | 17 pubblicati, 33 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 08:15, 09:30, 12:00, 14:30, 17:00, 18:15, 20:30, 22:15 | 8 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ✅ | 22 pubblicati, 24 saltati |
+| Ricciolina | ✅ attiva · IG | 08:15, 09:30, 12:00, 14:30, 17:00, 18:15, 20:30, 22:15 | 8 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ✅ | 22 pubblicati, 23 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
