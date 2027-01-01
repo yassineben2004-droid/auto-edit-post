@@ -882,6 +882,19 @@
       "ora": "2027-01-01T09:43+01:00",
       "fb_link": "https://www.facebook.com/reel/30757160677217217",
       "fb_stato": "pubblicato"
+    },
+    "2027-01-01 12:00": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00059",
+      "file": "ricciolina-00059.mp4",
+      "media_id": "18187988566437573",
+      "link": "https://www.instagram.com/reel/DhpqRlvBQwm/",
+      "audio": "inserito: voce_addormentato_DeQ30juIto-.m4a",
+      "audio_id": null,
+      "audio_file": "voce_addormentato_DeQ30juIto-.m4a",
+      "ora": "2027-01-01T12:09+01:00",
+      "fb_link": "https://www.facebook.com/reel/2355261088598156",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -944,7 +957,8 @@
     "ricciolina-00046",
     "ricciolina-00047",
     "ricciolina-00057",
-    "ricciolina-00070"
+    "ricciolina-00070",
+    "ricciolina-00059"
   ],
   "scartati": {},
   "errori": {
