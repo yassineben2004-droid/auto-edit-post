@@ -555,3 +555,307 @@ reel:
   - cm_forno 2.35 0
   - cm_scivola 0 0
   - cm_spinta 1.45 0
+- nome: cmw01_marito
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_training_lay_all.m4a
+  battute:
+  - 5
+  - 5
+  - 4
+  - 5
+  - 5
+  posizione: 0.71
+  testi_scene:
+  - 'Secondo voi quando
+
+    me la restituisce? 😂'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_marito 0 3.2995
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.1 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmw02_sabato
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_viva_la_vida_violino.m4a
+  battute:
+  - 5
+  - 5
+  - 4
+  - 5
+  - 5
+  posizione: 0.71
+  testi_scene:
+  - 'La mia schiena
+
+    ogni volta che pulisco 😩'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_sabato 0 3.3995
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.1 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmw03_forno
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: DfblOSux_I5.m4a
+  battute:
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  posizione: 0.71
+  testi_scene:
+  - 'Il forno l’ho sempre pulito
+
+    in ginocchio. Poi… 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_forno 0 2.6405
+  - cm_spinta 0.25 0
+  - cm_ante 0 0
+  - cm_scivola 0 0
+  - cm_marito 0.3 0
+  - cm_spinta 1.45 0
+- nome: cmw04_nonna
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: tr_coming_up_roses.m4a
+  battute:
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  posizione: 0.71
+  testi_scene:
+  - 'Nonna adesso
+
+    vuole pulire lei 😂'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_nonna 0.1 3.2895
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_forno 2.1 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmw05_spinta
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: tr_human_nature.m4a
+  battute:
+  - 3
+  - 3
+  - 3
+  - 3
+  - 2
+  posizione: 0.71
+  testi_scene:
+  - 'Cos’è e perché
+
+    ce l’ho in cucina 👀'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_spinta 0 2.7775
+  - cm_ante 0 0
+  - cm_forno 2.1 0
+  - cm_scivola 0 0
+  - cm_marito 0.3 0
+  - cm_spinta 1.45 0
+- nome: cmw06_marito
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: tr_im_a_believer.m4a
+  battute:
+  - 4
+  - 3
+  - 4
+  - 4
+  - 3
+  posizione: 0.71
+  testi_scene:
+  - 'Io pulisco.
+
+    Lui collauda ☕🙄'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_marito 0 3.0995
+  - cm_forno 0.1 0
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0
+- nome: cmw07_ante
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: tr_im_with_you.m4a
+  battute:
+  - 5
+  - 5
+  - 5
+  - 5
+  - 5
+  posizione: 0.71
+  testi_scene:
+  - 'Chi ha i mobili bassi
+
+    sa di cosa parlo 😮‍💨'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_ante 0 3.1995
+  - cm_spinta 0.25 0
+  - cm_forno 2.1 0
+  - cm_scivola 0 0
+  - cm_marito 0.3 0
+  - cm_spinta 1.45 0
+- nome: cmw08_scettica
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: tr_pk_dance_theme.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  posizione: 0.71
+  testi_scene:
+  - '«Ai miei tempi
+
+    si puliva in ginocchio» 🙄'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Senza piegarti,
+
+    senza inginocchiarti 😌'
+  - 'Commenta COMODA
+
+    se la vuoi 🤍'
+  pezzi:
+  - cm_scettica 0 3.2995
+  - cm_forno 0.1 0
+  - cm_ante 0 0
+  - cm_spinta 0.25 0
+  - cm_scivola 0 0
+  - cm_spinta 1.45 0

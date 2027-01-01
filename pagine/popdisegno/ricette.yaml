@@ -1843,3 +1843,115 @@ reel:
   - m_farfalla 0.45 0 1.65
   - m_gattino 1.7 0
   - m_confronto 1.45 0 1.1
+- nome: pdw01_gattino
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_angel_children.m4a
+  battute:
+  - 5
+  - 5
+  - 5
+  - 5
+  posizioni_scene:
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.37
+  testi_scene:
+  - Aspettate che gli cresce il pelo 🐱😳
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  pezzi:
+  - m_gattino 0 3.8995
+  - m_dino 1.3 0
+  - m_farfalla 0.45 0
+  - m_confronto 1.2 0
+  - m_cuore 1.2 0
+- nome: pdw02_farfalla
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_beauty_beat_cola.m4a
+  battute:
+  - 4
+  - 4
+  - 4
+  - 5
+  posizioni_scene:
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.37
+  testi_scene:
+  - Guardate le ali, non il phon 🦋
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  pezzi:
+  - m_farfalla 0 3.8995
+  - m_gattino 1.5 0
+  - m_dino 1.3 0
+  - m_confronto 1.2 0
+  - m_cuore 1.2 0
+- nome: pdw03_gattino
+  stile: tiktok
+  fps: 60
+  a_tempo: true
+  audio: ig_clint_eastwood.m4a
+  battute:
+  - 6
+  - 6
+  - 6
+  - 6
+  posizioni_scene:
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.37
+  testi_scene:
+  - Ha smesso di chiedere il tablet 🐱
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  pezzi:
+  - m_gattino 0 2.3505
+  - m_farfalla 0.45 0
+  - m_dino 1.3 0
+  - m_cuore 1.2 0
+  - m_confronto 1.2 0
+- nome: pdw04_farfalla
+  stile: tiktok_regular
+  fps: 60
+  a_tempo: true
+  audio: ig_clocks_violao.m4a
+  battute:
+  - 5
+  - 4
+  - 5
+  - 5
+  posizioni_scene:
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.41
+  - 0.37
+  testi_scene:
+  - Prima piatta, poi… 🦋😳
+  - ''
+  - ''
+  - ''
+  - Commenta DISEGNA 🎨
+  pezzi:
+  - m_farfalla 0 3.3995
+  - m_dino 1.3 0
+  - m_gattino 1.5 0
+  - m_cuore 1.2 0
+  - m_confronto 1.2 0

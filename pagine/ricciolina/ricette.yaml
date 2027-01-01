@@ -730,3 +730,139 @@ reel:
     - m2_09_trucco 0.8 0
     - m2_10_divano 1.2 0 1.35
     - m2_11_reveal 0.35 0 1.12
+  - nome: rcw01_trucco
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_we_are_the_people.m4a
+    battute:
+    - 4
+    - 4
+    - 4
+    - 4
+    posizione: 0.62
+    testo: Mi trucco e intanto si asciugano 💄🌀
+    cta: Due mani libere, finalmente 💜
+    cta_posizione: 0.62
+    pezzi:
+    - m2_09_trucco 0 3.1995
+    - m2_07_infila 0.4 0
+    - m2_08_collega 1.3 0
+    - m2_10_divano 1.0 0
+    - m2_11_reveal 0.35 0
+  - nome: rcw02_mercato
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: De4UoomsP0B.m4a
+    battute:
+    - 2
+    - 3
+    - 3
+    posizione: 0.62
+    testo: Siamo passate davanti. Poi siamo tornate indietro 👀
+    cta: Ora ce la prestiamo 😂💜
+    cta_posizione: 0.62
+    pezzi:
+    - ai_mercato_caffe 0 3.1995
+    - ai_mercato_caffe 4.5 0
+    - ai_mercato_caffe 6.75 0
+    - ai_mercato_caffe 9.8 0
+  - nome: rcw03_divano
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: DfXJfGTRPnC.m4a
+    battute:
+    - 4
+    - 4
+    - 4
+    - 4
+    posizione: 0.62
+    testo: Io che «sto facendo i capelli» ☕😂
+    cta: Fa tutto lei 🌀
+    cta_posizione: 0.62
+    pezzi:
+    - m2_10_divano 0 3.1995
+    - m2_07_infila 0.4 0
+    - m2_08_collega 1.3 0
+    - m2_09_trucco 0.8 0
+    - m2_11_reveal 0.35 0
+  - nome: rcw04_reveal
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: DfcePltxWpz.m4a
+    battute:
+    - 6
+    - 7
+    - 7
+    - 5
+    posizione: 0.62
+    testo: Aspettate quando la toglie 😳🌀
+    cta: Ricci, senza phon in mano 💜
+    cta_posizione: 0.62
+    pezzi:
+    - m2_11_reveal 0 3.1995
+    - m2_08_collega 1.3 0
+    - m2_07_infila 0.4 0
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.0 0
+  - nome: rcw05_sera
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: DelynysP4YQ.m4a
+    battute:
+    - 5
+    - 6
+    - 3
+    posizione: 0.62
+    testo: 'POV: hai lavato i capelli alle dieci di sera 😩'
+    cta: Ora si asciugano mentre sto al telefono 💜
+    cta_posizione: 0.62
+    pezzi:
+    - ai_pov_sera 0 2.8995
+    - ai_pov_sera 4.3 0
+    - ai_pov_sera 6.5 0
+    - ai_pov_sera 9.55 0
+  - nome: rcw06_tubo
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: DfjoCIMhKuO.m4a
+    battute:
+    - 6
+    - 6
+    - 6
+    - 3
+    posizione: 0.62
+    testo: Ha attaccato il phon a una cuffia 🤯
+    cta: E le mani fanno altro ☕
+    cta_posizione: 0.62
+    pezzi:
+    - m2_08_collega 0 2.2695
+    - m2_07_infila 0.4 0
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.0 0
+    - m2_11_reveal 0.35 0
+  - nome: rcw07_assurda
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: DfqCaM8zuHv.m4a
+    battute:
+    - 3
+    - 3
+    - 3
+    - 2
+    posizione: 0.62
+    testo: Sembra assurda. Poi la provi 😂🌀
+    cta: Le ricce mi capiscono 💜
+    cta_posizione: 0.62
+    pezzi:
+    - m2_07_infila 0 2.9605
+    - m2_08_collega 1.3 0
+    - m2_09_trucco 0.8 0
+    - m2_10_divano 1.0 0
+    - m2_11_reveal 0.35 0

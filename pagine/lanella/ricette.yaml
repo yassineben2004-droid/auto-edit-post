@@ -1722,3 +1722,129 @@ reel:
     - i6_inserisce_gomitolo 0 0
     - i2_mani_verde 0 0
     - i7_divano_bordeaux 0 0
+  - nome: lnw01_balcone
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: De9-6_5vUNU.m4a
+    battute:
+    - 5
+    - 4
+    - 5
+    posizione: 0.58
+    testo: Caffè, balcone e nessuno che mi parla 🧶
+    cta: Lei tiene il filo 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i3_balcone_senape 0 2.5655
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - m_letto 0.3 0
+  - nome: lnw02_letto
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: DeuSp1UAWbb.m4a
+    battute:
+    - 4
+    - 4
+    - 4
+    posizione: 0.58
+    testo: «Finisco la riga e spengo» 🌙😂
+    cta: Erano le undici. È l’una 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - m_letto 0 3.3995
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lnw03_divano
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: Dezk9XiP4Nf.m4a
+    battute:
+    - 3
+    - 3
+    - 3
+    posizione: 0.58
+    testo: Lui guarda la partita. Io ho lei 🐑
+    cta: Il gomitolo resta lì 🧶
+    cta_posizione: 0.58
+    pezzi:
+    - i7_divano_bordeaux 0 2.7995
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i3_balcone_senape 0 0
+  - nome: lnw04_mani
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: tr_blue_danube.m4a
+    battute:
+    - 6
+    - 6
+    - 6
+    posizione: 0.58
+    testo: Guardate da dove esce il filo 😳🧶
+    cta: Dalla bocca della pecora 🐑😂
+    cta_posizione: 0.58
+    pezzi:
+    - i2_mani_verde 0 2.7995
+    - i6_inserisce_gomitolo 0 0
+    - i3_balcone_senape 0 0
+    - m_letto 0.3 0
+  - nome: lnw05_righe
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: tr_housewife.m4a
+    battute:
+    - 5
+    - 5
+    - 5
+    posizione: 0.58
+    testo: Chi fa l’uncinetto a letto alzi la mano 🙋‍♀️
+    cta: Filo in ordine anche qui 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - m_letto 0 3.0935
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - i3_balcone_senape 0 0
+  - nome: lnw06_freddo
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: tr_luminary.m4a
+    battute:
+    - 4
+    - 5
+    - 5
+    posizione: 0.58
+    testo: Tre gradi fuori, ma la riga va finita 🥶🧶
+    cta: Lei non si lamenta 🐑
+    cta_posizione: 0.58
+    pezzi:
+    - i3_balcone_senape 0 2.7995
+    - i6_inserisce_gomitolo 0 0
+    - i2_mani_verde 0 0
+    - i7_divano_bordeaux 0 0
+  - nome: lnw07_sera
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: tr_three_britney.m4a
+    battute:
+    - 5
+    - 5
+    - 5
+    posizione: 0.58
+    testo: La mia serata perfetta ha quattro zampe 🐑
+    cta: E tiene il gomitolo 🧶
+    cta_posizione: 0.58
+    pezzi:
+    - i7_divano_bordeaux 0 2.6325
+    - i2_mani_verde 0 0
+    - i6_inserisce_gomitolo 0 0
+    - m_letto 0.3 0
