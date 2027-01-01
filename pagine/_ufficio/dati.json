@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T09:46",
+ "generato": "2027-01-01T10:53",
  "eventi": [
   {
    "t": "2027-01-01T09:43",
@@ -1541,7 +1541,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "35 reel usciti in 7 giorni, 17 turni non andati",
+      "35 reel usciti in 7 giorni, 18 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
