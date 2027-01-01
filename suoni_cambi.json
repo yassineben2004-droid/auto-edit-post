@@ -621,5 +621,25 @@
    7.647,
    10.047
   ]
+ },
+ "lanella-00154": {
+  "audio": "ig_good_morning.m4a",
+  "inizio": 1.484,
+  "velocita": 1.035,
+  "tagli": [
+   2.566,
+   4.746,
+   6.731
+  ]
+ },
+ "lanella-00158": {
+  "audio": "ig_tongue_tied.m4a",
+  "inizio": 6.629,
+  "velocita": 1.01,
+  "tagli": [
+   2.8,
+   4.774,
+   6.982
+  ]
  }
 }
