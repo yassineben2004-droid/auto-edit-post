@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T22:21",
+ "generato": "2027-01-01T23:21",
  "eventi": [
   {
    "t": "2027-01-01T22:20",
@@ -368,7 +368,7 @@
    "stato": "rosso",
    "allarmi": [
     "Soleo: Coda per 1.6 giorni",
-    "Lanella: Coda quasi vuota: 0 video",
+    "Lanella: Coda per 1.0 giorni",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
@@ -382,7 +382,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 38
+     "v": 45
     },
     {
      "l": "Reel 7 gg",
@@ -445,7 +445,7 @@
       "Soleo: Coda per 1.6 giorni",
       "Comodea: tutto ok",
       "GiocaBirba: tutto ok",
-      "Lanella: Coda quasi vuota: 0 video",
+      "Lanella: Coda per 1.0 giorni",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
       "PopDisegno: Coda quasi vuota: 0 video",
@@ -488,7 +488,7 @@
       "Soleo: 16 video, 1.6 giorni",
       "Comodea: 8 video, 2.7 giorni",
       "GiocaBirba: 4 video, 4.0 giorni",
-      "Lanella: 0 video, 0.0 giorni",
+      "Lanella: 7 video, 1.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 3 video, 3.0 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
@@ -891,7 +891,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 38
+     "v": 45
     },
     {
      "l": "Crediti usati",
@@ -1321,9 +1321,9 @@
    "tipo": "store",
    "nome": "Lanella",
    "sottotitolo": "lanella.art",
-   "stato": "rosso",
+   "stato": "giallo",
    "allarmi": [
-    "Coda quasi vuota: 0 video"
+    "Coda per 1.0 giorni"
    ],
    "eventi": [
     {
@@ -1386,11 +1386,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 0
+     "v": 7
     },
     {
      "l": "Giorni",
-     "v": 0.0
+     "v": 1.0
     },
     {
      "l": "Oggi",
@@ -1405,9 +1405,10 @@
     {
      "nome": "Contenuti",
      "tipo": "operaio",
-     "stato": "rosso",
+     "stato": "verde",
      "righe": [
-      "0 video pronti, 0.0 giorni di copertura"
+      "7 video pronti, 1.0 giorni di copertura",
+      "Prossimo: lnw01_balcone"
      ]
     },
     {
