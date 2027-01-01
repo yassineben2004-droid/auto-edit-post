@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T19:40",
+ "generato": "2027-01-01T20:41",
  "eventi": [
   {
    "t": "2027-01-01T19:37",
@@ -367,19 +367,19 @@
    "sottotitolo": "Il Boss e i 4 manager",
    "stato": "rosso",
    "allarmi": [
-    "BottiZero: Coda quasi vuota: 0 video",
     "Soleo: Coda quasi vuota: 0 video",
     "Comodea: Coda quasi vuota: 0 video",
     "Lanella: Coda quasi vuota: 0 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda quasi vuota: 0 video"
+    "Ricciolina: Coda quasi vuota: 0 video",
+    "Ricciolina: 🪦 Verso il kill: Ricci"
    ],
    "kpi": [
     {
      "l": "Store attivi",
-     "v": 9
+     "v": 8
     },
     {
      "l": "Video pronti",
@@ -387,11 +387,11 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 148
+     "v": 128
     },
     {
      "l": "Allarmi",
-     "v": 9
+     "v": 8
     }
    ],
    "agenti": [
@@ -401,8 +401,8 @@
      "compito": "Briefing alle 08:20 e alle 21:30, assegna i lavori gratis ai piani, richiama chi è fermo",
      "stato": "rosso",
      "righe": [
-      "9 store attivi, 5 in pausa",
-      "In pausa: AfterShift, Doni di Natale, PijamaMania, Raven & Resin by Cole, Trucchina"
+      "8 store attivi, 6 in pausa",
+      "In pausa: AfterShift, BottiZero, Doni di Natale, PijamaMania, Raven & Resin by Cole, Trucchina"
      ],
      "link": []
     },
@@ -443,7 +443,6 @@
      "stato": "rosso",
      "righe": [
       "Brand e sito: tutto ok",
-      "BottiZero: Coda quasi vuota: 0 video",
       "Soleo: Coda quasi vuota: 0 video",
       "Comodea: Coda quasi vuota: 0 video",
       "GiocaBirba: tutto ok",
@@ -451,12 +450,12 @@
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
       "PopDisegno: Coda quasi vuota: 0 video",
-      "Ricciolina: Coda quasi vuota: 0 video"
+      "Ricciolina: Coda quasi vuota: 0 video",
+      "Customer care: tutto ok"
      ],
      "link": [],
      "gestisce": [
       "brand",
-      "bottizero",
       "ciabattepazze",
       "comodea",
       "giocabirba",
@@ -487,7 +486,6 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Comodea: 0 video, 0.0 giorni",
       "GiocaBirba: 4 video, 4.0 giorni",
@@ -505,7 +503,6 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 20 reel in 7 giorni",
       "Soleo: 40 reel in 7 giorni",
       "Comodea: 13 reel in 7 giorni",
       "GiocaBirba: 2 reel in 7 giorni",
@@ -945,134 +942,6 @@
     }
    ],
    "eventi": []
-  },
-  {
-   "id": "bottizero",
-   "tipo": "store",
-   "nome": "BottiZero",
-   "sottotitolo": "senza sito",
-   "stato": "rosso",
-   "allarmi": [
-    "Coda quasi vuota: 0 video"
-   ],
-   "eventi": [
-    {
-     "t": "2026-12-30T21:07",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00100)",
-     "link": "https://www.facebook.com/reel/1700224752117390"
-    },
-    {
-     "t": "2026-12-30T18:45",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00099)",
-     "link": "https://www.facebook.com/reel/1500372628138018"
-    },
-    {
-     "t": "2026-12-30T12:51",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00098)",
-     "link": "https://www.facebook.com/reel/2243139876609219"
-    },
-    {
-     "t": "2026-12-30T08:23",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00097)",
-     "link": "https://www.facebook.com/reel/2129778897683951"
-    },
-    {
-     "t": "2026-12-29T21:02",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00096)",
-     "link": "https://www.facebook.com/reel/1146989425009997"
-    },
-    {
-     "t": "2026-12-29T19:10",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00095)",
-     "link": "https://www.facebook.com/reel/1665207862023671"
-    },
-    {
-     "t": "2026-12-29T13:00",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00094)",
-     "link": "https://www.facebook.com/reel/1214372164360413"
-    },
-    {
-     "t": "2026-12-28T21:16",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (bottizero-00093)",
-     "link": "https://www.facebook.com/reel/1928536848626335"
-    }
-   ],
-   "kpi": [
-    {
-     "l": "In coda",
-     "v": 0
-    },
-    {
-     "l": "Giorni",
-     "v": 0.0
-    },
-    {
-     "l": "Oggi",
-     "v": "0/4"
-    },
-    {
-     "l": "7 giorni",
-     "v": 20
-    }
-   ],
-   "agenti": [
-    {
-     "nome": "Contenuti",
-     "tipo": "operaio",
-     "stato": "rosso",
-     "righe": [
-      "0 video pronti, 0.0 giorni di copertura"
-     ]
-    },
-    {
-     "nome": "Pubblicazione",
-     "tipo": "operaio",
-     "stato": "verde",
-     "righe": [
-      "20 reel usciti in 7 giorni, 8 turni non andati",
-      "4 turni al giorno"
-     ],
-     "link": [
-      {
-       "t": "Ultimo reel · 12-30 21:00",
-       "u": "https://www.facebook.com/reel/1700224752117390"
-      }
-     ]
-    },
-    {
-     "nome": "Validazione",
-     "tipo": "operaio",
-     "stato": "verde",
-     "righe": [
-      "Ancora nessuna valutazione"
-     ]
-    },
-    {
-     "nome": "Competitor",
-     "tipo": "operaio",
-     "stato": "verde",
-     "righe": [
-      "Nessun competitor in scout.yaml"
-     ],
-     "link": []
-    }
-   ]
   },
   {
    "id": "ciabattepazze",
@@ -1854,7 +1723,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 34 turni non andati",
+      "17 reel usciti in 7 giorni, 33 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
