@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T23:21",
+ "generato": "2027-01-02T00:05",
  "eventi": [
   {
    "t": "2027-01-01T22:20",
@@ -370,7 +370,7 @@
     "Soleo: Coda per 1.6 giorni",
     "Lanella: Coda per 1.0 giorni",
     "Luce di Fede: Coda quasi vuota: 0 video",
-    "PopDisegno: Coda quasi vuota: 0 video",
+    "PopDisegno: Coda per 1.0 giorni",
     "PopDisegno: 🪦 Verso il kill: Disegna",
     "Ricciolina: Coda per 1.2 giorni",
     "Ricciolina: 🪦 Verso il kill: Ricci"
@@ -382,7 +382,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 49
     },
     {
      "l": "Reel 7 gg",
@@ -448,7 +448,7 @@
       "Lanella: Coda per 1.0 giorni",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
-      "PopDisegno: Coda quasi vuota: 0 video",
+      "PopDisegno: Coda per 1.0 giorni",
       "Ricciolina: Coda per 1.2 giorni",
       "Customer care: tutto ok"
      ],
@@ -491,7 +491,7 @@
       "Lanella: 7 video, 1.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 3 video, 3.0 giorni",
-      "PopDisegno: 0 video, 0.0 giorni",
+      "PopDisegno: 4 video, 1.0 giorni",
       "Ricciolina: 7 video, 1.2 giorni"
      ],
      "link": []
@@ -891,7 +891,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 49
     },
     {
      "l": "Crediti usati",
@@ -1020,7 +1020,7 @@
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "0/10"
     },
     {
      "l": "7 giorni",
@@ -1170,7 +1170,7 @@
     },
     {
      "l": "Oggi",
-     "v": "3/3"
+     "v": "0/3"
     },
     {
      "l": "7 giorni",
@@ -1265,7 +1265,7 @@
     },
     {
      "l": "Oggi",
-     "v": "1/1"
+     "v": "0/1"
     },
     {
      "l": "7 giorni",
@@ -1552,7 +1552,7 @@
     },
     {
      "l": "Oggi",
-     "v": "1/1"
+     "v": "0/1"
     },
     {
      "l": "7 giorni",
@@ -1628,9 +1628,9 @@
    "tipo": "store",
    "nome": "PopDisegno",
    "sottotitolo": "popdisegno.art",
-   "stato": "rosso",
+   "stato": "giallo",
    "allarmi": [
-    "Coda quasi vuota: 0 video",
+    "Coda per 1.0 giorni",
     "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
@@ -1694,11 +1694,11 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 0
+     "v": 4
     },
     {
      "l": "Giorni",
-     "v": 0.0
+     "v": 1.0
     },
     {
      "l": "Oggi",
@@ -1713,9 +1713,10 @@
     {
      "nome": "Contenuti",
      "tipo": "operaio",
-     "stato": "rosso",
+     "stato": "verde",
      "righe": [
-      "0 video pronti, 0.0 giorni di copertura"
+      "4 video pronti, 1.0 giorni di copertura",
+      "Prossimo: pdw01_gattino"
      ]
     },
     {
@@ -1837,7 +1838,7 @@
     },
     {
      "l": "Oggi",
-     "v": "4/6"
+     "v": "0/6"
     },
     {
      "l": "7 giorni",
