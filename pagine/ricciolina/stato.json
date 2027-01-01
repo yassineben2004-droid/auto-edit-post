@@ -921,6 +921,9 @@
       "ora": "2027-01-01T17:11+01:00",
       "fb_link": "https://www.facebook.com/reel/1879905240007493",
       "fb_stato": "pubblicato"
+    },
+    "2027-01-01 18:15": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
