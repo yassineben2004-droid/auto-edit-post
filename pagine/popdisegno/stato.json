@@ -2182,6 +2182,9 @@
       "ora": "2026-12-31T21:11+01:00",
       "fb_link": "https://www.facebook.com/reel/1808579503545239",
       "fb_stato": "pubblicato"
+    },
+    "2027-01-01 08:15": {
+      "esito": "coda_vuota"
     }
   },
   "usati": [
