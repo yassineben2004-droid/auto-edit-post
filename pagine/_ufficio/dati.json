@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T12:12",
+ "generato": "2027-01-01T12:54",
  "eventi": [
   {
    "t": "2027-01-01T12:09",
@@ -387,7 +387,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 147
+     "v": 146
     },
     {
      "l": "Allarmi",
@@ -505,7 +505,7 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 22 reel in 7 giorni",
+      "BottiZero: 21 reel in 7 giorni",
       "Soleo: 40 reel in 7 giorni",
       "Comodea: 11 reel in 7 giorni",
       "GiocaBirba: 1 reel in 7 giorni",
@@ -1028,7 +1028,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 22
+     "v": 21
     }
    ],
    "agenti": [
@@ -1045,7 +1045,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "22 reel usciti in 7 giorni, 6 turni non andati",
+      "21 reel usciti in 7 giorni, 7 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1173,7 +1173,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 33 turni non andati",
+      "40 reel usciti in 7 giorni, 32 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1977,7 +1977,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 reel usciti in 7 giorni, 26 turni non andati",
+      "20 reel usciti in 7 giorni, 25 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
