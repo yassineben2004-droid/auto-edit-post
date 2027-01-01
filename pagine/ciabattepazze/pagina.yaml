@@ -20,7 +20,7 @@ orari:
 # ANCHE SU FACEBOOK: lo stesso reel esce anche come Reel sulla Pagina Facebook collegata (tutti e 4 i turni).
 # Serve il permesso pages_manage_posts sul token. Se Facebook fallisce, Instagram esce lo stesso.
 facebook:
-  attivo: true
+  attivo: false   # 01/01/2027: cross-posting spento, test solo Instagram (richiesta di Yasso)
   fb_page_id: "1385448827991605"
   orari: "tutti"
 

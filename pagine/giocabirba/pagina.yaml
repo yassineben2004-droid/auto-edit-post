@@ -13,7 +13,7 @@ audio_originale: false            # musica dalla ricetta (la mette metti-audio)
 contenuto_ai: true                # persone generate con l'AI: etichetta "Info AI" su Instagram e Facebook
 
 facebook:
-  attivo: true
+  attivo: false   # 01/01/2027: cross-posting spento, test solo Instagram (richiesta di Yasso)
   fb_page_id: "1511280585404239"
   orari: "tutti"
 

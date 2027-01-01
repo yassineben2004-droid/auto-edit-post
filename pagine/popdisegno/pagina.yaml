@@ -8,7 +8,7 @@ anche_nel_feed: true
 elimina_dopo: true
 
 facebook:
-  attivo: true
+  attivo: false   # 01/01/2027: cross-posting spento, test solo Instagram (richiesta di Yasso)
   fb_page_id: "1465124596678386"   # Pagina FB collegata (nome ancora AfterShift)
   orari: "tutti"
 

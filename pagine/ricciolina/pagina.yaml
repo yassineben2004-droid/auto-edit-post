@@ -7,7 +7,7 @@ anche_nel_feed: true
 elimina_dopo: true
 
 facebook:
-  attivo: true
+  attivo: false   # 01/01/2027: cross-posting spento, test solo Instagram (richiesta di Yasso)
   fb_page_id: "1568967469624663"   # Pagina FB "Ricciolina.storee"
   orari: "tutti"
 

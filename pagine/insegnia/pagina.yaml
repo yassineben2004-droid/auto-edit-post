@@ -22,7 +22,7 @@ orari:
   "2027-01-04": ["13:00"]   # reel 5 A: Il tuo sito fa questo?
 
 facebook:
-  attivo: true
+  attivo: false   # 01/01/2027: cross-posting spento, test solo Instagram (richiesta di Yasso)
   fb_page_id: "1455907850933451"  # Pagina Facebook di Insegnia
   orari: "tutti"
 
