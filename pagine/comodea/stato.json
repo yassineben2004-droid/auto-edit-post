@@ -152,6 +152,19 @@
       "ora": "2027-01-01T09:41+01:00",
       "fb_link": "https://www.facebook.com/reel/2157058914915391",
       "fb_stato": "pubblicato"
+    },
+    "2027-01-01 13:15": {
+      "esito": "pubblicato",
+      "id": "comodea-00014",
+      "file": "comodea-00014.mp4",
+      "media_id": "17973524505234766",
+      "link": "https://www.instagram.com/reel/DhpysWxK8l9/",
+      "audio": "inserito: ig_music_all_over.m4a",
+      "audio_id": null,
+      "audio_file": "ig_music_all_over.m4a",
+      "ora": "2027-01-01T13:23+01:00",
+      "fb_link": "https://www.facebook.com/reel/1921146589310429",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -165,7 +178,8 @@
     "comodea-00012",
     "comodea-00010",
     "comodea-00005",
-    "comodea-00013"
+    "comodea-00013",
+    "comodea-00014"
   ],
   "scartati": {},
   "errori": {},
@@ -187,5 +201,5 @@
       "esito": "ignorato"
     }
   },
-  "luoghi_n": 11
+  "luoghi_n": 12
 }
