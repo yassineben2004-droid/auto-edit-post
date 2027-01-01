@@ -1,6 +1,24 @@
 {
- "generato": "2027-01-01T13:25",
+ "generato": "2027-01-01T14:43",
  "eventi": [
+  {
+   "t": "2027-01-01T14:42",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 155: 52 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2027-01-01T14:38",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00052)",
+   "link": "https://www.instagram.com/reel/Dhp7TR6gIml/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
   {
    "t": "2027-01-01T13:23",
    "tipo": "reel",
@@ -18,15 +36,6 @@
    "link": "https://www.instagram.com/reel/DhpqRlvBQwm/",
    "piano": "ricciolina",
    "nome_piano": "Ricciolina"
-  },
-  {
-   "t": "2027-01-01T11:13",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 154: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2027-01-01T09:43",
@@ -296,15 +305,6 @@
    "nome_piano": "Comodea"
   },
   {
-   "t": "2026-12-31T12:52",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00061)",
-   "link": "https://www.instagram.com/reel/DhnKd5LnHeo/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
    "t": "2026-12-31T12:13",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -374,7 +374,7 @@
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda quasi vuota: 2 video"
+    "Ricciolina: Coda quasi vuota: 1 video"
    ],
    "kpi": [
     {
@@ -383,7 +383,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 12
+     "v": 11
     },
     {
      "l": "Reel 7 gg",
@@ -451,7 +451,7 @@
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
       "PopDisegno: Coda quasi vuota: 0 video",
-      "Ricciolina: Coda quasi vuota: 2 video"
+      "Ricciolina: Coda quasi vuota: 1 video"
      ],
      "link": [],
      "gestisce": [
@@ -495,7 +495,7 @@
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 4 video, 4.0 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
-      "Ricciolina: 2 video, 0.3 giorni"
+      "Ricciolina: 1 video, 0.2 giorni"
      ],
      "link": []
     },
@@ -509,11 +509,11 @@
       "Soleo: 40 reel in 7 giorni",
       "Comodea: 12 reel in 7 giorni",
       "GiocaBirba: 1 reel in 7 giorni",
-      "Lanella: 34 reel in 7 giorni",
+      "Lanella: 33 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 2 reel in 7 giorni",
       "PopDisegno: 17 reel in 7 giorni",
-      "Ricciolina: 20 reel in 7 giorni"
+      "Ricciolina: 21 reel in 7 giorni"
      ],
      "link": []
     }
@@ -673,7 +673,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 75
+     "v": 52
     },
     {
      "l": "Caldi",
@@ -705,9 +705,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@puffdraw: 2 video",
+      "@sharkblankieshop: 25 video",
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -789,12 +789,12 @@
    ],
    "eventi": [
     {
-     "t": "2027-01-01T11:13",
+     "t": "2027-01-01T14:42",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 154: 75 video letti, 0 caldi",
+     "testo": "Radar giro 155: 52 video letti, 0 caldi",
      "link": null
     },
     {
@@ -895,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 12
+     "v": 11
     },
     {
      "l": "Crediti usati",
@@ -1524,7 +1524,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 34
+     "v": 33
     }
    ],
    "agenti": [
@@ -1541,7 +1541,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "34 reel usciti in 7 giorni, 20 turni non andati",
+      "33 reel usciti in 7 giorni, 20 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1877,10 +1877,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 2 video",
+    "Coda quasi vuota: 1 video",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2027-01-01T14:38",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00052)",
+     "link": "https://www.instagram.com/reel/Dhp7TR6gIml/"
+    },
     {
      "t": "2027-01-01T12:09",
      "tipo": "reel",
@@ -1935,31 +1942,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00043)",
      "link": "https://www.instagram.com/reel/DhnXF2vBs3O/"
-    },
-    {
-     "t": "2026-12-31T12:52",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00061)",
-     "link": "https://www.instagram.com/reel/DhnKd5LnHeo/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 2
+     "v": 1
     },
     {
      "l": "Giorni",
-     "v": 0.3
+     "v": 0.2
     },
     {
      "l": "Oggi",
-     "v": "2/6"
+     "v": "3/6"
     },
     {
      "l": "7 giorni",
-     "v": 20
+     "v": 21
     }
    ],
    "agenti": [
@@ -1968,8 +1968,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "2 video pronti, 0.3 giorni di copertura",
-      "Prossimo: rcm10_braccio"
+      "1 video pronti, 0.2 giorni di copertura",
+      "Prossimo: rcm18_occhi"
      ]
     },
     {
@@ -1977,13 +1977,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "20 reel usciti in 7 giorni, 25 turni non andati",
+      "21 reel usciti in 7 giorni, 25 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-01 12:00",
-       "u": "https://www.instagram.com/reel/DhpqRlvBQwm/"
+       "t": "Ultimo reel · 01-01 14:30",
+       "u": "https://www.instagram.com/reel/Dhp7TR6gIml/"
       }
      ]
     },
