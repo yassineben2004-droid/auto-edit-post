@@ -641,5 +641,16 @@
    4.774,
    6.982
   ]
+ },
+ "popdisegno-00156": {
+  "audio": "ig_good_morning.m4a",
+  "inizio": 11.731,
+  "velocita": 1.005,
+  "tagli": [
+   3.9,
+   5.771,
+   7.852,
+   9.733
+  ]
  }
 }

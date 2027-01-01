@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/01/2027 22:43
+Aggiornato: 01/01/2027 23:19
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Aggiornato: 01/01/2027 22:43
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | sab 08:15 | 01-01 21:00 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 3 | 3.0 gg | sab 19:30 | 01-01 19:30 ✅ | 3 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 08:15, 10:45, 13:15, 14:30, 17:00, 18:15, 19:30, 21:00 | 8 | 0 | 0.0 gg | sab 13:00 | 01-01 21:00 ⚠ coda_vuota | 17 pubblicati, 33 saltati |
+| PopDisegno | ✅ attiva · IG | 08:15, 10:45, 13:15, 14:30, 17:00, 18:15, 19:30, 21:00 | 8 | 4 | 0.5 gg | sab 13:00 | 01-01 21:00 ⚠ coda_vuota | 17 pubblicati, 33 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 08:15, 09:30, 12:00, 14:30, 17:00, 18:15, 20:30, 22:15 | 8 | 7 | 0.9 gg | sab 09:30 | 01-01 22:15 ⚠ coda_vuota | 22 pubblicati, 24 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
@@ -25,7 +25,7 @@ Aggiornato: 01/01/2027 22:43
 - **Comodea**: coda quasi finita (8 video ≈ 1.6 giorni)
 - **Lanella**: coda quasi finita (7 video ≈ 0.7 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
-- **PopDisegno**: coda quasi finita (0 video ≈ 0.0 giorni)
+- **PopDisegno**: coda quasi finita (4 video ≈ 0.5 giorni)
 - **Ricciolina**: coda quasi finita (7 video ≈ 0.9 giorni)
 
 ## Ultimi post
