@@ -1,14 +1,14 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/01/2027 17:14
+Aggiornato: 01/01/2027 17:24
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 18:30 | 01-01 12:45 ⚠ coda_vuota | 21 pubblicati, 7 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 14:30, 15:45, 17:00, 18:15, 19:30, 21:00, 22:15 | 12 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ⚠ coda_vuota | 40 pubblicati, 34 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 14:30, 15:45, 17:00, 18:15, 19:30, 21:00, 22:15 | 12 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ⚠ coda_vuota | 40 pubblicati, 33 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:15, 17:00, 19:30, 21:00 | 5 | 0 | 0.0 gg | ven 19:30 | 01-01 17:00 ✅ | 13 pubblicati, 1 saltati |
-| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 1 pubblicati, 29 saltati |
+| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 29 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 5 | 5.0 gg | ven 18:30 | 12-31 18:30 ✅ | 1 pubblicati |
 | Insegnia | ✅ attiva · IG | - | 0 | 3 | 3.0 gg | sab 13:00 | 12-31 13:00 ✅ | 2 pubblicati, 8 saltati |
 | Lanella | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 15:45, 17:00, 18:15, 19:30, 21:00 | 10 | 0 | 0.0 gg | ven 18:15 | 01-01 17:00 ⚠ coda_vuota | 32 pubblicati, 22 saltati |
