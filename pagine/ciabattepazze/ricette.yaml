@@ -2624,3 +2624,309 @@ reel:
     - ../ciabattepazze_calde/c7_pulsante_infila 0 0
     - ../ciabattepazze_snug/s4_bottone 0 0
     - ../ciabattepazze_snug/s5_divano_gatto 0 0
+  - nome: cpw01_zia
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_angel_children.m4a
+    battute:
+    - 5
+    - 5
+    - 5
+    posizione: 0.58
+    testo: La zia ha appena visto le scarpe del testimone 😳
+    cta: E non erano scarpe 😂
+    cta_posizione: 0.58
+    pezzi:
+    - m2_zia_cappello 0 2.7995
+    - m1_pov_camera 0.1 0
+    - m3_navata_nonno 0.1 0
+    - m4_firma_sposi 0.1 0
+  - nome: cpw02_sposa
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_beauty_beat_cola.m4a
+    battute:
+    - 4
+    - 4
+    - 4
+    posizione: 0.58
+    testo: La sposa piange. Non per l’emozione 😭😂
+    cta: 'L’invito diceva: scarpe comode 🦶'
+    cta_posizione: 0.58
+    pezzi:
+    - m4_firma_sposi 0 2.7995
+    - m3_navata_nonno 0.1 0
+    - m1_pov_camera 0.1 0
+    - m2_zia_cappello 0.1 0
+  - nome: cpw03_cuginetto
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_clint_eastwood.m4a
+    battute:
+    - 6
+    - 6
+    - 6
+    posizione: 0.58
+    testo: «Ma sono veri?» 👀🦶
+    cta: Ha controllato di persona 😂
+    cta_posizione: 0.58
+    pezzi:
+    - p4_cuginetto 0 2.3505
+    - p2_nonna_paste 0.1 0
+    - p3_zio_vino 0.1 0
+    - p5_mamma_famiglia 0.1 0
+  - nome: cpw04_navata
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_clocks_violao.m4a
+    battute:
+    - 5
+    - 4
+    - 5
+    posizione: 0.58
+    testo: Il nonno ha guardato giù. E basta 😶
+    cta: Elegante fino alle caviglie 😂
+    cta_posizione: 0.58
+    pezzi:
+    - m3_navata_nonno 0 2.7995
+    - m2_zia_cappello 0.1 0
+    - m1_pov_camera 0.1 0
+    - m4_firma_sposi 0.1 0
+  - nome: cpw05_sugo
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_dubai.m4a
+    battute:
+    - 4
+    - 4
+    - 4
+    posizione: 0.58
+    testo: Ho rovinato il pranzo della domenica in tre secondi 🍝
+    cta: Mi chiamano ancora in famiglia 😂
+    cta_posizione: 0.58
+    pezzi:
+    - p5_mamma_famiglia 0 2.7995
+    - p1_pov_ingresso 0.1 0
+    - p4_cuginetto 0.1 0
+    - p3_zio_vino 0.1 0
+  - nome: cpw06_testimone
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_good_morning.m4a
+    battute:
+    - 3
+    - 3
+    - 3
+    posizione: 0.58
+    testo: Testimone di nozze, dress code rispettato 😌
+    cta: Quasi 🦶😂
+    cta_posizione: 0.58
+    pezzi:
+    - m2_zia_cappello 0 2.5995
+    - m4_firma_sposi 0.1 0
+    - m1_pov_camera 0.1 0
+    - m3_navata_nonno 0.1 0
+  - nome: cpw07_pasticcini
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_greedy_toxic.m4a
+    battute:
+    - 2
+    - 2
+    - 2
+    posizione: 0.58
+    testo: Nonna ha guardato prima i piedi, poi i pasticcini 😳
+    cta: Pasticcini promossi, io no 😂
+    cta_posizione: 0.58
+    pezzi:
+    - p2_nonna_paste 0 2.7995
+    - p4_cuginetto 0.1 0
+    - p5_mamma_famiglia 0.1 0
+    - p3_zio_vino 0.1 0
+  - nome: cpw08_amico
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_halfway_follow_rivers.m4a
+    battute:
+    - 4
+    - 5
+    - 5
+    posizione: 0.58
+    testo: Le tue pantofole. Le mie pantofole 😌🦶
+    cta: Trova la differenza 😂
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_39anni/v3_casa 0 2.5995
+    - r3_bar 0.1 0
+    - ../ciabattepazze_nov/n2_squishy 0.1 0
+    - r2_supermercato 0.1 0
+  - nome: cpw09_pov_nozze
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_know_what_you_want.m4a
+    battute:
+    - 3
+    - 3
+    - 3
+    posizione: 0.58
+    testo: 'POV: ti vesti per un matrimonio e scegli loro 🤵'
+    cta: La faccia degli invitati 😂
+    cta_posizione: 0.58
+    pezzi:
+    - m1_pov_camera 0 2.4785
+    - m3_navata_nonno 0.1 0
+    - m2_zia_cappello 0.1 0
+    - m4_firma_sposi 0.1 0
+  - nome: cpw10_zio
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_music_all_over.m4a
+    battute:
+    - 5
+    - 5
+    - 5
+    posizione: 0.58
+    testo: Lo zio ha guardato sotto il tavolo 🍷😳
+    cta: Gli ho solo passato il pane 😂
+    cta_posizione: 0.58
+    pezzi:
+    - p3_zio_vino 0 2.7995
+    - p2_nonna_paste 0.1 0
+    - p4_cuginetto 0.1 0
+    - p5_mamma_famiglia 0.1 0
+  - nome: cpw11_firma
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_sara_perche_ti_amo.m4a
+    battute:
+    - 5
+    - 5
+    - 5
+    posizione: 0.58
+    testo: Firmo solo se sto comodo ✍️🦶
+    cta: La sposa è ancora lì che mi guarda 😂
+    cta_posizione: 0.58
+    pezzi:
+    - m4_firma_sposi 0 2.5995
+    - m2_zia_cappello 0.1 0
+    - m3_navata_nonno 0.1 0
+    - m1_pov_camera 0.1 0
+  - nome: cpw12_piano_piano
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_say_what_funk.m4a
+    battute:
+    - 4
+    - 5
+    - 4
+    posizione: 0.58
+    testo: I bambini dicono sempre la verità 😂
+    cta: «Zio, hai i piedi strani» 🦶
+    cta_posizione: 0.58
+    pezzi:
+    - p4_cuginetto 0 2.5995
+    - p1_pov_ingresso 0.1 0
+    - p5_mamma_famiglia 0.1 0
+    - p2_nonna_paste 0.1 0
+  - nome: msw01_zia
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_shibuya.m4a
+    battute:
+    - 2
+    - 2
+    - 2
+    posizione: 0.58
+    testo: 'Era un regalo per me. Lui: 🙄'
+    cta: Ditemi come me lo riprendo 😂
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_massaggio/10_zia_arrabbiata 0 2.7995
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+  - nome: msw02_nonna
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_soulmate_amelie.m4a
+    battute:
+    - 4
+    - 3
+    - 3
+    posizione: 0.58
+    testo: «Lo provo un attimo e te lo ridò» 👵
+    cta: Non l’ho più rivisto 😂
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_massaggio/08_nonna_primo_piano 0 2.7995
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f4_laterale 0.1 0
+    - ../ciabattepazze_massaggio/01_piedi_entrano 0.1 0
+  - nome: msw03_zio
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_summer_place.m4a
+    battute:
+    - 3
+    - 3
+    - 3
+    posizione: 0.58
+    testo: 'Ha detto: «aspetta che finisce il giro» 😤'
+    cta: Il giro non finisce mai 😂
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_massaggio/10_zia_arrabbiata 0 2.5995
+    - ../ciabattepazze_massaggio/02_pulsanti 0.1 0
+    - ../ciabattepazze_massaggio/f3_frontale 0.1 0
+    - ../ciabattepazze_massaggio/f4_laterale 0.1 0
+  - nome: crw01_tisana
+    stile: tiktok
+    fps: 60
+    a_tempo: true
+    audio: ig_this_is_the_90s.m4a
+    battute:
+    - 5
+    - 5
+    - 5
+    posizione: 0.58
+    testo: Io che non mi alzo più fino a marzo ☕
+    cta: Un pulsante e si scaldano 🔥
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_calde/cr_n2_lei_ciabatte 0 2.2925
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_calde/c9_divano_tisana 0.1 0
+    - ../ciabattepazze_snug/s4_bottone 0 0
+  - nome: crw02_coperta
+    stile: tiktok_regular
+    fps: 60
+    a_tempo: true
+    audio: ig_tongue_tied.m4a
+    battute:
+    - 3
+    - 3
+    - 3
+    posizione: 0.58
+    testo: Coperta ✅ tisana ✅ piedi gelati ❌
+    cta: Si accendono qui 🔥
+    cta_posizione: 0.58
+    pezzi:
+    - ../ciabattepazze_calde/c9_divano_tisana 0 2.7995
+    - ../ciabattepazze_calde/c7_pulsante_infila 0 0
+    - ../ciabattepazze_calde/cr_n2_lei_ciabatte 0.1 0
+    - ../ciabattepazze_snug/s4_bottone 0 0
