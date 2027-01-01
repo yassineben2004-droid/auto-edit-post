@@ -138,6 +138,20 @@
       "ora": "2026-12-31T21:10+01:00",
       "fb_link": "https://www.facebook.com/reel/2372266660219496",
       "fb_stato": "pubblicato"
+    },
+    "2027-01-01 09:30": {
+      "esito": "pubblicato",
+      "id": "comodea-00013",
+      "file": "comodea-00013.mp4",
+      "media_id": "17936998788425024",
+      "link": "https://www.instagram.com/reel/DhpZS0YgEQl/",
+      "audio": "inserito: ig_good_morning.m4a",
+      "audio_id": null,
+      "audio_file": "ig_good_morning.m4a",
+      "luogo": "Bologna",
+      "ora": "2027-01-01T09:41+01:00",
+      "fb_link": "https://www.facebook.com/reel/2157058914915391",
+      "fb_stato": "pubblicato"
     }
   },
   "usati": [
@@ -150,7 +164,8 @@
     "comodea-00004",
     "comodea-00012",
     "comodea-00010",
-    "comodea-00005"
+    "comodea-00005",
+    "comodea-00013"
   ],
   "scartati": {},
   "errori": {},
@@ -169,5 +184,5 @@
       "esito": "ignorato"
     }
   },
-  "luoghi_n": 10
+  "luoghi_n": 11
 }
