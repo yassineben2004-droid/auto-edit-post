@@ -1,6 +1,24 @@
 {
- "generato": "2027-01-01T16:08",
+ "generato": "2027-01-01T17:14",
  "eventi": [
+  {
+   "t": "2027-01-01T17:11",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ricciolina-00060)",
+   "link": "https://www.instagram.com/reel/DhqMzg6SnZC/",
+   "piano": "ricciolina",
+   "nome_piano": "Ricciolina"
+  },
+  {
+   "t": "2027-01-01T17:09",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (comodea-00006)",
+   "link": "https://www.instagram.com/reel/DhqMmOQy1tf/",
+   "piano": "comodea",
+   "nome_piano": "Comodea"
+  },
   {
    "t": "2027-01-01T14:42",
    "tipo": "analisi",
@@ -269,15 +287,6 @@
    "nome_piano": "Soleo"
   },
   {
-   "t": "2026-12-31T14:43",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ricciolina-00043)",
-   "link": "https://www.instagram.com/reel/DhnXF2vBs3O/",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
-  },
-  {
    "t": "2026-12-31T14:40",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -348,15 +357,6 @@
    "link": "https://www.instagram.com/reel/Dhm0Va7ybQD/",
    "piano": "comodea",
    "nome_piano": "Comodea"
-  },
-  {
-   "t": "2026-12-31T08:24",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00127)",
-   "link": "https://www.instagram.com/reel/DhmruysO6bc/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
   }
  ],
  "piani": [
@@ -369,12 +369,12 @@
    "allarmi": [
     "BottiZero: Coda quasi vuota: 0 video",
     "Soleo: Coda quasi vuota: 0 video",
-    "Comodea: Coda quasi vuota: 1 video",
+    "Comodea: Coda quasi vuota: 0 video",
     "Lanella: Coda quasi vuota: 0 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda quasi vuota: 0 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
-    "Ricciolina: Coda quasi vuota: 1 video"
+    "Ricciolina: Coda quasi vuota: 0 video"
    ],
    "kpi": [
     {
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 11
+     "v": 9
     },
     {
      "l": "Reel 7 gg",
-     "v": 146
+     "v": 148
     },
     {
      "l": "Allarmi",
@@ -445,13 +445,13 @@
       "Brand e sito: tutto ok",
       "BottiZero: Coda quasi vuota: 0 video",
       "Soleo: Coda quasi vuota: 0 video",
-      "Comodea: Coda quasi vuota: 1 video",
+      "Comodea: Coda quasi vuota: 0 video",
       "GiocaBirba: tutto ok",
       "Lanella: Coda quasi vuota: 0 video",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
       "PopDisegno: Coda quasi vuota: 0 video",
-      "Ricciolina: Coda quasi vuota: 1 video"
+      "Ricciolina: Coda quasi vuota: 0 video"
      ],
      "link": [],
      "gestisce": [
@@ -489,13 +489,13 @@
      "righe": [
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
-      "Comodea: 1 video, 0.3 giorni",
+      "Comodea: 0 video, 0.0 giorni",
       "GiocaBirba: 5 video, 5.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 4 video, 4.0 giorni",
       "PopDisegno: 0 video, 0.0 giorni",
-      "Ricciolina: 1 video, 0.2 giorni"
+      "Ricciolina: 0 video, 0.0 giorni"
      ],
      "link": []
     },
@@ -507,13 +507,13 @@
      "righe": [
       "BottiZero: 21 reel in 7 giorni",
       "Soleo: 40 reel in 7 giorni",
-      "Comodea: 12 reel in 7 giorni",
+      "Comodea: 13 reel in 7 giorni",
       "GiocaBirba: 1 reel in 7 giorni",
       "Lanella: 32 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 2 reel in 7 giorni",
       "PopDisegno: 17 reel in 7 giorni",
-      "Ricciolina: 21 reel in 7 giorni"
+      "Ricciolina: 22 reel in 7 giorni"
      ],
      "link": []
     }
@@ -895,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 11
+     "v": 9
     },
     {
      "l": "Crediti usati",
@@ -1173,7 +1173,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 33 turni non andati",
+      "40 reel usciti in 7 giorni, 34 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1232,9 +1232,16 @@
    "sottotitolo": "comodea-store.vercel.app",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 1 video"
+    "Coda quasi vuota: 0 video"
    ],
    "eventi": [
+    {
+     "t": "2027-01-01T17:09",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (comodea-00006)",
+     "link": "https://www.instagram.com/reel/DhqMmOQy1tf/"
+    },
     {
      "t": "2027-01-01T13:23",
      "tipo": "reel",
@@ -1283,31 +1290,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (comodea-00009)",
      "link": "https://www.instagram.com/reel/Dhm0Va7ybQD/"
-    },
-    {
-     "t": "2026-12-30T20:37",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (comodea-00008)",
-     "link": "https://www.instagram.com/reel/Dhla1M3xyv6/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 1
+     "v": 0
     },
     {
      "l": "Giorni",
-     "v": 0.3
+     "v": 0.0
     },
     {
      "l": "Oggi",
-     "v": "2/3"
+     "v": "3/3"
     },
     {
      "l": "7 giorni",
-     "v": 12
+     "v": 13
     }
    ],
    "agenti": [
@@ -1316,8 +1316,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "1 video pronti, 0.3 giorni di copertura",
-      "Prossimo: cmd06_pov"
+      "0 video pronti, 0.0 giorni di copertura"
      ]
     },
     {
@@ -1325,13 +1324,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "12 reel usciti in 7 giorni, 1 turni non andati",
+      "13 reel usciti in 7 giorni, 1 turni non andati",
       "3 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-01 13:15",
-       "u": "https://www.instagram.com/reel/DhpysWxK8l9/"
+       "t": "Ultimo reel · 01-01 17:00",
+       "u": "https://www.instagram.com/reel/DhqMmOQy1tf/"
       }
      ]
     },
@@ -1541,7 +1540,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "32 reel usciti in 7 giorni, 21 turni non andati",
+      "32 reel usciti in 7 giorni, 22 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1841,7 +1840,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 33 turni non andati",
+      "17 reel usciti in 7 giorni, 34 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1877,10 +1876,17 @@
    "sottotitolo": "ricciolina.store",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 1 video",
+    "Coda quasi vuota: 0 video",
     "🪦 Verso il kill: Ricci"
    ],
    "eventi": [
+    {
+     "t": "2027-01-01T17:11",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ricciolina-00060)",
+     "link": "https://www.instagram.com/reel/DhqMzg6SnZC/"
+    },
     {
      "t": "2027-01-01T14:38",
      "tipo": "reel",
@@ -1935,31 +1941,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00068)",
      "link": "https://www.instagram.com/reel/DhnoiJ8hlxy/"
-    },
-    {
-     "t": "2026-12-31T14:43",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ricciolina-00043)",
-     "link": "https://www.instagram.com/reel/DhnXF2vBs3O/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 1
+     "v": 0
     },
     {
      "l": "Giorni",
-     "v": 0.2
+     "v": 0.0
     },
     {
      "l": "Oggi",
-     "v": "3/6"
+     "v": "4/6"
     },
     {
      "l": "7 giorni",
-     "v": 21
+     "v": 22
     }
    ],
    "agenti": [
@@ -1968,8 +1967,7 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "1 video pronti, 0.2 giorni di copertura",
-      "Prossimo: rcm18_occhi"
+      "0 video pronti, 0.0 giorni di copertura"
      ]
     },
     {
@@ -1977,13 +1975,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "21 reel usciti in 7 giorni, 24 turni non andati",
+      "22 reel usciti in 7 giorni, 24 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-01 14:30",
-       "u": "https://www.instagram.com/reel/Dhp7TR6gIml/"
+       "t": "Ultimo reel · 01-01 17:00",
+       "u": "https://www.instagram.com/reel/DhqMzg6SnZC/"
       }
      ]
     },
