@@ -1,16 +1,16 @@
 {
- "aggiornato": "2027-01-01T07:10+00:00",
- "giro": 153,
- "video_letti": 52,
+ "aggiornato": "2027-01-01T10:13+00:00",
+ "giro": 154,
+ "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@mycozysharkblanket: 25 video",
-   "@puffdraw: 2 video",
-   "@sharkblankieshop: 25 video"
+   "@sheldonandgeorgie: 25 video",
+   "@mrcomfyshark: 25 video",
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "abuso edilizio",
+   "keyword": "ivg.it",
    "traffico": null
   },
   {
-   "keyword": "lucia bronzetti",
+   "keyword": "coma_cose",
    "traffico": null
   },
   {
-   "keyword": "il giornale",
+   "keyword": "terremoto tivoli",
    "traffico": null
   },
   {
-   "keyword": "wetter",
+   "keyword": "united cup",
    "traffico": null
   },
   {
-   "keyword": "giuseppe valditara",
+   "keyword": "henry cavill",
    "traffico": null
   },
   {
-   "keyword": "la promessa",
+   "keyword": "associazione voce camuna",
    "traffico": null
   },
   {
-   "keyword": "il corriere della sera",
+   "keyword": "messa 1 gennaio 2027",
    "traffico": null
   },
   {
-   "keyword": "il messaggero",
+   "keyword": "united cup 2027",
    "traffico": null
   },
   {
-   "keyword": "weather",
+   "keyword": "matteo salvini",
    "traffico": null
   },
   {
-   "keyword": "un posto al sole",
+   "keyword": "marcello pedrazzoli",
    "traffico": null
   }
  ],
