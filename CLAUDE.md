@@ -1,5 +1,32 @@
 # Istruzioni per Claude — Auto Edit & Post
 
+## Cosa non toccare
+- `pagine/*/stato.json`: lo scrive il bot. Togliere un id da `usati` fa ripubblicare quel reel.
+- Le pagine con `attiva: false` (PijamaMania, Doni di Natale…): si riaccendono solo se lo chiede Yasso.
+- `esegui` e `subito` pubblicano davvero: da una sessione solo se Yasso lo chiede.
+- Chiavi, token e cookie: solo nei Secrets di GitHub, mai in un file, in un commit o in un log (il repo è pubblico).
+  Nei workflow si elencano uno per uno, mai `toJSON(secrets)`. Una chiave finita nel repo va rigenerata: cancellarla non basta.
+
+## Quando un lavoro è finito
+1. Provato davvero: il comando gira, oppure il reel è stato guardato (testo leggibile, non in cima, audio a tempo).
+2. `git fetch origin main`, poi `python revisore.py`: nessun BLOCCO.
+3. Se cambia il codice del bot, gli orari o i token: anche l'agente `revisore` (.claude/agents/), che non ha scritto le modifiche.
+   Per soli testi, caption o reel nuovi basta lo script, così si risparmia utilizzo.
+4. Dopo il push, il turno successivo è partito e ha salvato "pubblicazioni …". Se non si può aspettare, dirlo a Yasso.
+
+Se la stessa correzione fallisce due volte: fermarsi e dire qual è secondo te il vero problema.
+
+## Errori già successi
+| Quando | Cosa | Come si evita |
+|---|---|---|
+| 19/11 | Workflow cambiato da una sessione: pagine ferme | I workflow li cambia solo Yasso |
+| 04/12 | Token rigenerato senza tutti i permessi: PijamaMania ferma | Dopo ogni token nuovo, comando `verifica` |
+| 06/12 | Sveglia ferma per un errore 502, scoperta il 29/12 | A inizio lavoro guardare se l'ultima Sveglia gira |
+| 28/12 | Push durante un turno: stesso reel uscito 2-3 volte | `revisore.py` blocca se il repo è indietro o lo stato perde reel |
+| 29/12 | `toJSON(secrets)` in pubblica.yml: GitHub ferma tutto | Secret elencati uno per uno |
+
+Una correzione di Yasso che vale anche in futuro diventa una regola qui. Tenere il file sotto le 200 righe: se cresce, accorciare.
+
 ## Commit: firma SEMPRE come il bot
 Il repo è pubblico: se l'ultimo commit su `main` ha un autore esterno (es. `Claude <noreply@anthropic.com>`),
 GitHub mette in "attesa di approvazione" tutte le esecuzioni di Pubblica Reel e Sveglia e i turni saltano.
