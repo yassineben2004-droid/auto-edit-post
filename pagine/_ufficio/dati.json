@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-01T18:26",
+ "generato": "2027-01-01T18:41",
  "eventi": [
+  {
+   "t": "2027-01-01T18:38",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (giocabirba-00002)",
+   "link": "https://www.instagram.com/reel/DhqWy1IheNH/",
+   "piano": "giocabirba",
+   "nome_piano": "GiocaBirba"
+  },
   {
    "t": "2027-01-01T18:11",
    "tipo": "analisi",
@@ -348,15 +357,6 @@
    "link": "https://www.instagram.com/reel/Dhm0cI1SWwl/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-31T09:39",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (comodea-00009)",
-   "link": "https://www.instagram.com/reel/Dhm0Va7ybQD/",
-   "piano": "comodea",
-   "nome_piano": "Comodea"
   }
  ],
  "piani": [
@@ -383,7 +383,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 9
+     "v": 8
     },
     {
      "l": "Reel 7 gg",
@@ -490,7 +490,7 @@
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
       "Comodea: 0 video, 0.0 giorni",
-      "GiocaBirba: 5 video, 5.0 giorni",
+      "GiocaBirba: 4 video, 4.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 4 video, 4.0 giorni",
@@ -505,10 +505,10 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "BottiZero: 21 reel in 7 giorni",
+      "BottiZero: 20 reel in 7 giorni",
       "Soleo: 40 reel in 7 giorni",
       "Comodea: 13 reel in 7 giorni",
-      "GiocaBirba: 1 reel in 7 giorni",
+      "GiocaBirba: 2 reel in 7 giorni",
       "Lanella: 31 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 2 reel in 7 giorni",
@@ -895,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 9
+     "v": 8
     },
     {
      "l": "Crediti usati",
@@ -1028,7 +1028,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 21
+     "v": 20
     }
    ],
    "agenti": [
@@ -1045,7 +1045,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "21 reel usciti in 7 giorni, 7 turni non andati",
+      "20 reel usciti in 7 giorni, 8 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1173,7 +1173,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 34 turni non andati",
+      "40 reel usciti in 7 giorni, 33 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1372,6 +1372,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2027-01-01T18:38",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (giocabirba-00002)",
+     "link": "https://www.instagram.com/reel/DhqWy1IheNH/"
+    },
+    {
      "t": "2026-12-31T18:37",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1382,19 +1389,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 5
+     "v": 4
     },
     {
      "l": "Giorni",
-     "v": 5.0
+     "v": 4.0
     },
     {
      "l": "Oggi",
-     "v": "0/1"
+     "v": "1/1"
     },
     {
      "l": "7 giorni",
-     "v": 1
+     "v": 2
     }
    ],
    "agenti": [
@@ -1403,8 +1410,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "5 video pronti, 5.0 giorni di copertura",
-      "Prossimo: gb02_ristorante"
+      "4 video pronti, 4.0 giorni di copertura",
+      "Prossimo: gb03_nonno"
      ]
     },
     {
@@ -1412,13 +1419,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "1 reel usciti in 7 giorni, 0 turni non andati",
+      "2 reel usciti in 7 giorni, 0 turni non andati",
       "1 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 18:30",
-       "u": "https://www.instagram.com/reel/Dhnx6b-qHv7/"
+       "t": "Ultimo reel · 01-01 18:30",
+       "u": "https://www.instagram.com/reel/DhqWy1IheNH/"
       }
      ]
     },

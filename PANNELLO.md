@@ -1,18 +1,18 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 01/01/2027 18:26
+Aggiornato: 01/01/2027 18:41
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
-| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 18:30 | 01-01 12:45 ⚠ coda_vuota | 21 pubblicati, 7 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 14:30, 15:45, 17:00, 18:15, 19:30, 21:00, 22:15 | 12 | 0 | 0.0 gg | ven 19:30 | 01-01 18:15 ⚠ coda_vuota | 40 pubblicati, 34 saltati |
+| BottiZero | ✅ attiva · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 21:00 | 01-01 18:30 ⚠ coda_vuota | 20 pubblicati, 8 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 14:30, 15:45, 17:00, 18:15, 19:30, 21:00, 22:15 | 12 | 0 | 0.0 gg | ven 19:30 | 01-01 18:15 ⚠ coda_vuota | 40 pubblicati, 33 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:15, 17:00, 19:30, 21:00 | 5 | 0 | 0.0 gg | ven 19:30 | 01-01 17:00 ✅ | 13 pubblicati, 1 saltati |
-| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 29 saltati |
-| GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 5 | 5.0 gg | ven 18:30 | 12-31 18:30 ✅ | 1 pubblicati |
+| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
+| GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 4 | 4.0 gg | sab 18:30 | 01-01 18:30 ✅ | 2 pubblicati |
 | Insegnia | ✅ attiva · IG | - | 0 | 3 | 3.0 gg | sab 13:00 | 12-31 13:00 ✅ | 2 pubblicati, 8 saltati |
 | Lanella | ✅ attiva · IG | 08:15, 09:30, 10:45, 12:00, 13:15, 15:45, 17:00, 18:15, 19:30, 21:00 | 10 | 0 | 0.0 gg | ven 19:30 | 01-01 18:15 ⚠ coda_vuota | 31 pubblicati, 23 saltati |
-| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 18:30 | 01-01 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
+| Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | ven 21:00 | 01-01 18:30 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 4 | 4.0 gg | ven 19:30 | 12-31 19:30 ✅ | 2 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 08:15, 10:45, 13:15, 14:30, 17:00, 18:15, 19:30, 21:00 | 8 | 0 | 0.0 gg | ven 19:30 | 01-01 18:15 ⚠ coda_vuota | 17 pubblicati, 34 saltati |
@@ -33,6 +33,7 @@ Aggiornato: 01/01/2027 18:26
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2027-01-01 18:30 | GiocaBirba | inserito: ig_clocks_violao.m4a | https://www.instagram.com/reel/DhqWy1IheNH/ · FB: https://www.facebook.com/reel/1861279018474529 |
 | 2027-01-01 17:00 | Ricciolina | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DhqMzg6SnZC/ · FB: https://www.facebook.com/reel/1879905240007493 |
 | 2027-01-01 17:00 | Comodea | inserito: comodea_cmd06_pov.m4a | https://www.instagram.com/reel/DhqMmOQy1tf/ · FB: https://www.facebook.com/reel/3089215991415351 |
 | 2027-01-01 14:30 | Ricciolina | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/Dhp7TR6gIml/ · FB: https://www.facebook.com/reel/2234313367167797 |
@@ -52,4 +53,3 @@ Aggiornato: 01/01/2027 18:26
 | 2026-12-31 19:30 | PopDisegno | inserito: ig_shibuya.m4a | https://www.instagram.com/reel/Dhn5EyOO-YZ/ · FB: https://www.facebook.com/reel/1712392876937455 |
 | 2026-12-31 19:30 | Mestolina | inserito: mestolina_mst11_canovaccio.m4a | https://www.instagram.com/reel/Dhn499Spp4Q/ · FB: https://www.facebook.com/reel/4745086595776546 |
 | 2026-12-31 19:30 | Comodea | inserito: ig_dubai.m4a | https://www.instagram.com/reel/Dhn45bJhJFp/ |
-| 2026-12-31 18:30 | GiocaBirba | inserito: ig_sara_perche_ti_amo.m4a | https://www.instagram.com/reel/Dhnx6b-qHv7/ · FB: https://www.facebook.com/reel/1856895845517332 |
