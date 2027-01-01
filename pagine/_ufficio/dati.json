@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-01T13:05",
+ "generato": "2027-01-01T13:25",
  "eventi": [
+  {
+   "t": "2027-01-01T13:23",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (comodea-00014)",
+   "link": "https://www.instagram.com/reel/DhpysWxK8l9/",
+   "piano": "comodea",
+   "nome_piano": "Comodea"
+  },
   {
    "t": "2027-01-01T12:09",
    "tipo": "reel",
@@ -348,15 +357,6 @@
    "link": "https://www.instagram.com/reel/DhmruysO6bc/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-31T08:24",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00127)",
-   "link": "https://www.instagram.com/reel/DhmryUNOQbq/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -369,7 +369,7 @@
    "allarmi": [
     "BottiZero: Coda quasi vuota: 0 video",
     "Soleo: Coda quasi vuota: 0 video",
-    "Comodea: Coda quasi vuota: 2 video",
+    "Comodea: Coda quasi vuota: 1 video",
     "Lanella: Coda quasi vuota: 0 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda quasi vuota: 0 video",
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 13
+     "v": 12
     },
     {
      "l": "Reel 7 gg",
-     "v": 146
+     "v": 147
     },
     {
      "l": "Allarmi",
@@ -445,7 +445,7 @@
       "Brand e sito: tutto ok",
       "BottiZero: Coda quasi vuota: 0 video",
       "Soleo: Coda quasi vuota: 0 video",
-      "Comodea: Coda quasi vuota: 2 video",
+      "Comodea: Coda quasi vuota: 1 video",
       "GiocaBirba: tutto ok",
       "Lanella: Coda quasi vuota: 0 video",
       "Luce di Fede: Coda quasi vuota: 0 video",
@@ -489,7 +489,7 @@
      "righe": [
       "BottiZero: 0 video, 0.0 giorni",
       "Soleo: 0 video, 0.0 giorni",
-      "Comodea: 2 video, 0.7 giorni",
+      "Comodea: 1 video, 0.3 giorni",
       "GiocaBirba: 5 video, 5.0 giorni",
       "Lanella: 0 video, 0.0 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
@@ -507,7 +507,7 @@
      "righe": [
       "BottiZero: 21 reel in 7 giorni",
       "Soleo: 40 reel in 7 giorni",
-      "Comodea: 11 reel in 7 giorni",
+      "Comodea: 12 reel in 7 giorni",
       "GiocaBirba: 1 reel in 7 giorni",
       "Lanella: 34 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
@@ -895,7 +895,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 13
+     "v": 12
     },
     {
      "l": "Crediti usati",
@@ -1173,7 +1173,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "40 reel usciti in 7 giorni, 32 turni non andati",
+      "40 reel usciti in 7 giorni, 33 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1232,9 +1232,16 @@
    "sottotitolo": "comodea-store.vercel.app",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 2 video"
+    "Coda quasi vuota: 1 video"
    ],
    "eventi": [
+    {
+     "t": "2027-01-01T13:23",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (comodea-00014)",
+     "link": "https://www.instagram.com/reel/DhpysWxK8l9/"
+    },
     {
      "t": "2027-01-01T09:41",
      "tipo": "reel",
@@ -1283,31 +1290,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (comodea-00008)",
      "link": "https://www.instagram.com/reel/Dhla1M3xyv6/"
-    },
-    {
-     "t": "2026-12-30T13:09",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (comodea-00003)",
-     "link": "https://www.instagram.com/reel/DhkniFpK2zp/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 2
+     "v": 1
     },
     {
      "l": "Giorni",
-     "v": 0.7
+     "v": 0.3
     },
     {
      "l": "Oggi",
-     "v": "1/3"
+     "v": "2/3"
     },
     {
      "l": "7 giorni",
-     "v": 11
+     "v": 12
     }
    ],
    "agenti": [
@@ -1316,8 +1316,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "2 video pronti, 0.7 giorni di copertura",
-      "Prossimo: cmi06_sabato"
+      "1 video pronti, 0.3 giorni di copertura",
+      "Prossimo: cmd06_pov"
      ]
     },
     {
@@ -1325,13 +1325,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "11 reel usciti in 7 giorni, 1 turni non andati",
+      "12 reel usciti in 7 giorni, 1 turni non andati",
       "3 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-01 09:30",
-       "u": "https://www.instagram.com/reel/DhpZS0YgEQl/"
+       "t": "Ultimo reel · 01-01 13:15",
+       "u": "https://www.instagram.com/reel/DhpysWxK8l9/"
       }
      ]
     },
@@ -1541,7 +1541,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "34 reel usciti in 7 giorni, 19 turni non andati",
+      "34 reel usciti in 7 giorni, 20 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1841,7 +1841,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 33 turni non andati",
+      "17 reel usciti in 7 giorni, 34 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
