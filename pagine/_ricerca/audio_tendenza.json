@@ -1,210 +1,206 @@
 {
- "giorno": "2026-12-31",
+ "giorno": "2027-01-01",
  "music": [
   {
-   "audio_id": "1039258132255301",
-   "title": "When In Japan",
-   "display_artist": "erloom",
-   "duration_in_ms": 68360,
+   "audio_id": "1552173488815171",
+   "title": "Be Mindful (Instrumental)",
+   "display_artist": "Global Genius",
+   "duration_in_ms": 204943,
    "ha_audio": true
   },
   {
-   "audio_id": "891759733427671",
-   "title": "Clip Club",
-   "display_artist": "Mark Rudin",
-   "duration_in_ms": 62370,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "802136054230783",
-   "title": "Tus Besos",
-   "display_artist": "Juanfran",
-   "ig_username": "juanfranmusica",
-   "duration_in_ms": 199144,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1144970863854242",
-   "title": "Looking For Love (Reels Sound - Before & After)",
-   "display_artist": "Julia Gartha",
-   "ig_username": "juliagartha",
-   "duration_in_ms": 14170,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1004083439284017",
-   "title": "Dashboard Dancer",
-   "display_artist": "Bloom",
-   "duration_in_ms": 62962,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1688948992182109",
-   "title": "Vira Dice",
-   "display_artist": "Afterlight",
-   "duration_in_ms": 63751,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "842838904176327",
-   "title": "Swami’s",
-   "display_artist": "Ross Lara",
-   "ig_username": "rosslara",
-   "duration_in_ms": 234112,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "579314788490685",
-   "title": "Royal Road (Reels Sound - Photo Dump)",
-   "display_artist": "POTG",
-   "duration_in_ms": 21441,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "6118919541493665",
-   "title": "Gone (Instrumental)",
-   "display_artist": "Adam Selzer",
-   "ig_username": "adamselzerworks",
-   "duration_in_ms": 165517,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1622034531841827",
-   "title": "Morning Kitchen (Reels Sound - Listicle)",
-   "display_artist": "POTG",
-   "duration_in_ms": 12800,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "4495633907425183",
-   "title": "Sunmomi (Come Closer)",
-   "display_artist": "Afro Sound Machine",
-   "duration_in_ms": 149638,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "2550264922100400",
-   "title": "It Won't Always Be Like This",
-   "display_artist": "Fellow Travelers",
-   "ig_username": "fellowtravelersforlife",
-   "duration_in_ms": 67559,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "691818843167023",
-   "title": "Echoes",
-   "display_artist": "Giulio Cercato",
-   "ig_username": "giuliocercato",
-   "duration_in_ms": 165800,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1351448289165797",
-   "title": "Miracles",
+   "audio_id": "6277270192325749",
+   "title": "El Dorado",
    "display_artist": "Symphonic Planet",
    "ig_username": "symphonicplanet",
-   "duration_in_ms": 242190,
+   "duration_in_ms": 228199,
    "ha_audio": true
   },
   {
-   "audio_id": "1338009590559928",
-   "title": "Gimme More (Instrumental)",
-   "display_artist": "Jordan Olmos, The Red Collective",
-   "duration_in_ms": 79354,
+   "audio_id": "1701824400271984",
+   "title": "Thanks For That",
+   "display_artist": "Trout Recording",
+   "duration_in_ms": 135533,
    "ha_audio": true
   },
   {
-   "audio_id": "27615940168076150",
-   "title": "She Wicked",
-   "display_artist": "Summer Islands",
-   "duration_in_ms": 73680,
+   "audio_id": "715871727639153",
+   "title": "Home With You (Instrumental)",
+   "display_artist": "Danie",
+   "ig_username": "danieesaur",
+   "duration_in_ms": 196186,
    "ha_audio": true
   },
   {
-   "audio_id": "1115228880029100",
-   "title": "Westside",
-   "display_artist": "Tony Dark Eyes",
-   "ig_username": "tonydarkeyes",
-   "duration_in_ms": 139850,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "827658262593963",
-   "title": "Leaving Love For Love",
-   "display_artist": "Makana",
-   "ig_username": "makanamusic",
-   "duration_in_ms": 232650,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "407182825630043",
-   "title": "Broken Headlight",
-   "display_artist": "Ben & Dev",
-   "duration_in_ms": 138050,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "678823606560768",
-   "title": "Leave Her (feat. Keith Murphy)",
-   "display_artist": "Yann Falquet",
-   "ig_username": "yannfalquet",
-   "duration_in_ms": 243116,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1529035528906706",
-   "title": "Tranquil",
-   "display_artist": "cloud cover",
-   "duration_in_ms": 71050,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1667971301168913",
-   "title": "Alive",
-   "display_artist": "Jordan Olmos",
-   "duration_in_ms": 65510,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "901455037857983",
-   "title": "It's A Vibe",
+   "audio_id": "1744712439298788",
+   "title": "Be Creative",
    "display_artist": "Giulio Cercato",
    "ig_username": "giuliocercato",
-   "duration_in_ms": 109514,
+   "duration_in_ms": 114050,
    "ha_audio": true
   },
   {
-   "audio_id": "469472015446305",
-   "title": "Hilltop Song",
-   "display_artist": "Sleeping Lion",
-   "ig_username": "sleepinglionmusic",
-   "duration_in_ms": 228530,
+   "audio_id": "27326685083624768",
+   "title": "Saved",
+   "display_artist": "anonymous audio",
+   "duration_in_ms": 53020,
    "ha_audio": true
   },
   {
-   "audio_id": "9265702526808689",
-   "title": "Good Girl",
-   "display_artist": "Mont Lee",
-   "ig_username": "itsmontlee",
-   "duration_in_ms": 144320,
+   "audio_id": "840121230560886",
+   "title": "Scirocco",
+   "display_artist": "Global Genius",
+   "duration_in_ms": 168222,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1589000142664625",
+   "title": "Chrome Cherubs",
+   "display_artist": "Sbvce",
+   "duration_in_ms": 60050,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1502016113604776",
+   "title": "Untangle It All",
+   "display_artist": "Global Genius",
+   "duration_in_ms": 198798,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1168463434019720",
+   "title": "Crunch Time",
+   "display_artist": "Global Genius",
+   "duration_in_ms": 167975,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "506380580917946",
+   "title": "Wheels",
+   "display_artist": "Mike Block",
+   "ig_username": "blockcello",
+   "duration_in_ms": 160165,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "573026564415922",
+   "title": "Scorched Planet",
+   "display_artist": "Golden Braid Productions",
+   "duration_in_ms": 184411,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "832983041880365",
+   "title": "Empowering Electro",
+   "display_artist": "bbox",
+   "duration_in_ms": 179610,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "691465059887028",
+   "title": "Makeover (Reels Sound - Before And After)",
+   "display_artist": "POTG",
+   "duration_in_ms": 13440,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1382625457059309",
+   "title": "Locksmith",
+   "display_artist": "cloud cover",
+   "duration_in_ms": 63290,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "2174897763908564",
+   "title": "Digital Ride",
+   "display_artist": "Sam Marshall",
+   "duration_in_ms": 194786,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1414129954153103",
+   "title": "Lazy River",
+   "display_artist": "Corduroy Egg",
+   "ig_username": "corduroyeggbeats",
+   "duration_in_ms": 60010,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1607958627327954",
+   "title": "Microwave Me",
+   "display_artist": "cloud cover",
+   "duration_in_ms": 64060,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1085130725447829",
+   "title": "Pani Pai (feat. Rajib Karmakar)",
+   "display_artist": "Loga Ramin Torkian",
+   "ig_username": "ramintorkian",
+   "duration_in_ms": 235670,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1418264209383183",
+   "title": "Hasta Donde Nos De",
+   "display_artist": "Villa",
+   "ig_username": "magikvilla",
+   "duration_in_ms": 136463,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "3160184674147440",
+   "title": "Night Market (Instrumental)",
+   "display_artist": "bbox",
+   "duration_in_ms": 193650,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "956552585619910",
+   "title": "Forest Of Healing",
+   "display_artist": "Symphonic Planet",
+   "ig_username": "symphonicplanet",
+   "duration_in_ms": 245210,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1033460922731783",
+   "title": "Fuego",
+   "display_artist": "Lightbox Music",
+   "duration_in_ms": 52840,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "274752498884754",
+   "title": "Forsaken (feat. Sinan Cem Eroğlu)",
+   "display_artist": "Loga Ramin Torkian",
+   "ig_username": "ramintorkian",
+   "duration_in_ms": 185504,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "2520862111749350",
+   "title": "Glam Sam",
+   "display_artist": "cloud cover",
+   "duration_in_ms": 57250,
    "ha_audio": true
   }
  ],
  "original_sound": [
+  {
+   "audio_id": "30149762561375966",
+   "title": "Audio originale",
+   "ig_username": "canti.ok",
+   "duration_in_ms": 9233,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/30149762561375966/",
+   "ha_audio": false
+  },
   {
    "audio_id": "448128737988259",
    "title": "Capo Pattuglia Chiama Corvo",
    "ig_username": "stefanoterranera",
    "duration_in_ms": 68891,
    "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/448128737988259/",
-   "ha_audio": false
-  },
-  {
-   "audio_id": "28134169596195018",
-   "title": "Audio originale",
-   "ig_username": "malak.academy33",
-   "duration_in_ms": 59140,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28134169596195018/",
    "ha_audio": false
   },
   {
@@ -216,27 +212,67 @@
    "ha_audio": false
   },
   {
-   "audio_id": "29270357695882111",
+   "audio_id": "29608407332186154",
    "title": "Audio originale",
-   "ig_username": "sglowvfx",
-   "duration_in_ms": 12680,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/29270357695882111/",
+   "ig_username": "bunnyy.beee",
+   "duration_in_ms": 7233,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/29608407332186154/",
    "ha_audio": false
   },
   {
-   "audio_id": "30032382996447080",
+   "audio_id": "28134169596195018",
    "title": "Audio originale",
-   "ig_username": "neblinnaofficial_",
-   "duration_in_ms": 10066,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/30032382996447080/",
+   "ig_username": "malak.academy33",
+   "duration_in_ms": 59140,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28134169596195018/",
    "ha_audio": false
   },
   {
-   "audio_id": "40857641297214676",
+   "audio_id": "30017964074466412",
    "title": "Audio originale",
-   "ig_username": "jashankamra_",
-   "duration_in_ms": 10458,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/40857641297214676/",
+   "ig_username": "cine4phile",
+   "duration_in_ms": 45378,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/30017964074466412/",
+   "ha_audio": false
+  },
+  {
+   "audio_id": "30780980768155970",
+   "title": "Audio originale",
+   "ig_username": "turismosanmigueldeallende",
+   "duration_in_ms": 59000,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/30780980768155970/",
+   "ha_audio": false
+  },
+  {
+   "audio_id": "29760457100204912",
+   "title": "Audio originale",
+   "ig_username": "nu_spampinato",
+   "duration_in_ms": 27000,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/29760457100204912/",
+   "ha_audio": false
+  },
+  {
+   "audio_id": "29077289568608527",
+   "title": "Audio originale",
+   "ig_username": "sarabregliano",
+   "duration_in_ms": 9472,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/29077289568608527/",
+   "ha_audio": false
+  },
+  {
+   "audio_id": "28511292641882546",
+   "title": "Audio originale",
+   "ig_username": "io_e_benito",
+   "duration_in_ms": 68084,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28511292641882546/",
+   "ha_audio": false
+  },
+  {
+   "audio_id": "28333138879650168",
+   "title": "sigo soltero",
+   "ig_username": "danisanchezsaez",
+   "duration_in_ms": 10000,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28333138879650168/",
    "ha_audio": false
   },
   {
@@ -255,6 +291,13 @@
    "ha_audio": true
   },
   {
+   "audio_id": "647067486860363",
+   "title": "Clocks - Coldplay",
+   "ig_username": "leveviolao",
+   "duration_in_ms": 14929,
+   "ha_audio": true
+  },
+  {
    "audio_id": "3132622323696161",
    "title": "I Know What You Want x Madison Calley",
    "ig_username": "madisoncalley",
@@ -266,13 +309,6 @@
    "title": "Audio originale",
    "ig_username": "justtrip.it",
    "duration_in_ms": 36074,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "647067486860363",
-   "title": "Clocks - Coldplay",
-   "ig_username": "leveviolao",
-   "duration_in_ms": 14929,
    "ha_audio": true
   },
   {
@@ -290,13 +326,6 @@
    "ha_audio": true
   },
   {
-   "audio_id": "1016142193420494",
-   "title": "Audio originale",
-   "ig_username": "f1rstmotors",
-   "duration_in_ms": 28815,
-   "ha_audio": true
-  },
-  {
    "audio_id": "32977727735209154",
    "title": "Audio originale",
    "ig_username": "equipedumaroc",
@@ -304,10 +333,10 @@
    "ha_audio": true
   },
   {
-   "audio_id": "3629624960687524",
-   "title": "Soulmate x Amélie x Interstellar x Passacaglia",
-   "ig_username": "andreavanzo_composer",
-   "duration_in_ms": 58699,
+   "audio_id": "1016142193420494",
+   "title": "Audio originale",
+   "ig_username": "f1rstmotors",
+   "duration_in_ms": 28815,
    "ha_audio": true
   },
   {
@@ -318,17 +347,17 @@
    "ha_audio": true
   },
   {
+   "audio_id": "3629624960687524",
+   "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+   "ig_username": "andreavanzo_composer",
+   "duration_in_ms": 58699,
+   "ha_audio": true
+  },
+  {
    "audio_id": "452094067250278",
    "title": "Audio originale",
    "ig_username": "joshuanakab",
    "duration_in_ms": 27583,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "8026510554048989",
-   "title": "billie eilish - chihiro (gravagerz remix)",
-   "ig_username": "gravagerz",
-   "duration_in_ms": 20431,
    "ha_audio": true
   },
   {
@@ -339,38 +368,10 @@
    "ha_audio": true
   },
   {
-   "audio_id": "3927839087485325",
-   "title": "We Are The People (me n ü remix)",
-   "ig_username": "heyyyitsmenu",
-   "duration_in_ms": 31167,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "29390098587284565",
-   "title": "Audio originale",
-   "ig_username": "limelite.club",
-   "duration_in_ms": 27958,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1695904877896386",
-   "title": "MEET ME HALFWAY X I FOLLOW RIVERS (ALTÉGO MIX)",
-   "ig_username": "altego_music",
-   "duration_in_ms": 40239,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1095751228583611",
-   "title": "Chris Watson - This Is The 90s",
-   "ig_username": "itischriswatson",
-   "duration_in_ms": 89837,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1596018828022880",
-   "title": "Audio originale",
-   "ig_username": "viewbeyondpixels",
-   "duration_in_ms": 26733,
+   "audio_id": "8026510554048989",
+   "title": "billie eilish - chihiro (gravagerz remix)",
+   "ig_username": "gravagerz",
+   "duration_in_ms": 20431,
    "ha_audio": true
   }
  ]

@@ -1,6 +1,31 @@
 {
- "generato": "2027-01-01T00:08",
+ "generato": "2027-01-01T08:10",
  "eventi": [
+  {
+   "t": "2027-01-01T08:10",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 153: 52 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2027-01-01T08:08",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
+  },
+  {
+   "t": "2027-01-01T07:08",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
+  },
   {
    "t": "2026-12-31T22:23",
    "tipo": "reel",
@@ -18,15 +43,6 @@
    "link": "https://www.instagram.com/reel/DhoLriwguZu/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2026-12-31T21:14",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 152: 50 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2026-12-31T21:11",
@@ -326,22 +342,6 @@
    "nome_piano": "PopDisegno"
   },
   {
-   "t": "2026-12-31T08:08",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
-  },
-  {
-   "t": "2026-12-31T07:09",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
-  },
-  {
    "t": "2026-12-30T21:09",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -388,7 +388,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 145
+     "v": 144
     },
     {
      "l": "Allarmi",
@@ -510,7 +510,7 @@
       "Soleo: 38 reel in 7 giorni",
       "Comodea: 10 reel in 7 giorni",
       "GiocaBirba: 1 reel in 7 giorni",
-      "Lanella: 37 reel in 7 giorni",
+      "Lanella: 36 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 2 reel in 7 giorni",
       "PopDisegno: 17 reel in 7 giorni",
@@ -521,7 +521,7 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-31T07:09",
+     "t": "2027-01-01T07:08",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -666,7 +666,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 50
+     "v": 52
     },
     {
      "l": "Caldi",
@@ -698,9 +698,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 0 video"
+      "@mycozysharkblanket: 25 video",
+      "@puffdraw: 2 video",
+      "@sharkblankieshop: 25 video"
      ],
      "link": []
     },
@@ -740,19 +740,19 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "comodea: @my.rolli ×111.8",
-      "mestolina: @devocio.cocina ×61.7",
+      "comodea: @my.rolli ×108.7",
+      "mestolina: @devocio.cocina ×43.4",
       "ciabattepazze: @alldaylegs.co ×29.5",
-      "comodea: @my.rolli ×17.7",
+      "comodea: @my.rolli ×18.6",
       "ciabattepazze: @alldaylegs.co ×14.3"
      ],
      "link": [
       {
-       "t": "@my.rolli ×111.8",
+       "t": "@my.rolli ×108.7",
        "u": "https://www.instagram.com/reel/Dhdps9bR5LW/"
       },
       {
-       "t": "@devocio.cocina ×61.7",
+       "t": "@devocio.cocina ×43.4",
        "u": "https://www.instagram.com/reel/Dhdoxg9t_sO/"
       },
       {
@@ -760,7 +760,7 @@
        "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
       },
       {
-       "t": "@my.rolli ×17.7",
+       "t": "@my.rolli ×18.6",
        "u": "https://www.instagram.com/reel/DhgBPzBRqKB/"
       },
       {
@@ -782,16 +782,16 @@
    ],
    "eventi": [
     {
-     "t": "2026-12-31T21:14",
+     "t": "2027-01-01T08:10",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 152: 50 video letti, 0 caldi",
+     "testo": "Radar giro 153: 52 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2026-12-31T08:08",
+     "t": "2027-01-01T08:08",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
@@ -799,7 +799,7 @@
      "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
     },
     {
-     "t": "2026-12-31T07:09",
+     "t": "2027-01-01T07:08",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -1342,16 +1342,16 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "@my.rolli ×111.8",
-      "@my.rolli ×17.7"
+      "@my.rolli ×108.7",
+      "@my.rolli ×18.6"
      ],
      "link": [
       {
-       "t": "@my.rolli ×111.8",
+       "t": "@my.rolli ×108.7",
        "u": "https://www.instagram.com/reel/Dhdps9bR5LW/"
       },
       {
-       "t": "@my.rolli ×17.7",
+       "t": "@my.rolli ×18.6",
        "u": "https://www.instagram.com/reel/DhgBPzBRqKB/"
       }
      ]
@@ -1518,7 +1518,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 37
+     "v": 36
     }
    ],
    "agenti": [
@@ -1535,7 +1535,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "37 reel usciti in 7 giorni, 15 turni non andati",
+      "36 reel usciti in 7 giorni, 15 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1709,27 +1709,27 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "@devocio.cocina ×61.7",
-      "@devocio.cocina ×7.5",
-      "@salvaforno_italia ×7.4",
-      "@salvaforno_italia ×4.2"
+      "@devocio.cocina ×43.4",
+      "@salvaforno_italia ×7.9",
+      "@devocio.cocina ×6.4",
+      "@devocio.cocina ×6.1"
      ],
      "link": [
       {
-       "t": "@devocio.cocina ×61.7",
+       "t": "@devocio.cocina ×43.4",
        "u": "https://www.instagram.com/reel/Dhdoxg9t_sO/"
       },
       {
-       "t": "@devocio.cocina ×7.5",
-       "u": "https://www.instagram.com/reel/Dhfx2VdIRGY/"
-      },
-      {
-       "t": "@salvaforno_italia ×7.4",
+       "t": "@salvaforno_italia ×7.9",
        "u": "https://www.instagram.com/reel/DhiqUWuAGEq/"
       },
       {
-       "t": "@salvaforno_italia ×4.2",
-       "u": "https://www.instagram.com/reel/DheBElqgPTd/"
+       "t": "@devocio.cocina ×6.4",
+       "u": "https://www.instagram.com/reel/Dhfx2VdIRGY/"
+      },
+      {
+       "t": "@devocio.cocina ×6.1",
+       "u": "https://www.instagram.com/reel/Dhnu999NhTI/"
       }
      ]
     }

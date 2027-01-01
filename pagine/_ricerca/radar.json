@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-31T20:14+00:00",
- "giro": 152,
- "video_letti": 50,
+ "aggiornato": "2027-01-01T07:10+00:00",
+ "giro": 153,
+ "video_letti": 52,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 0 video"
+   "@mycozysharkblanket: 25 video",
+   "@puffdraw: 2 video",
+   "@sharkblankieshop: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "weather tomorrow",
+   "keyword": "abuso edilizio",
    "traffico": null
   },
   {
-   "keyword": "gerry scotti",
+   "keyword": "lucia bronzetti",
    "traffico": null
   },
   {
-   "keyword": "vremea de mâine",
+   "keyword": "il giornale",
    "traffico": null
   },
   {
-   "keyword": "meteo di domani",
+   "keyword": "wetter",
    "traffico": null
   },
   {
-   "keyword": "الطقس غدًا",
+   "keyword": "giuseppe valditara",
    "traffico": null
   },
   {
-   "keyword": "погода завтра",
+   "keyword": "la promessa",
    "traffico": null
   },
   {
-   "keyword": "hakan çalhanoğlu",
+   "keyword": "il corriere della sera",
    "traffico": null
   },
   {
-   "keyword": "la spada nella roccia in tv",
+   "keyword": "il messaggero",
    "traffico": null
   },
   {
-   "keyword": "andrea vavassori",
+   "keyword": "weather",
    "traffico": null
   },
   {
-   "keyword": "sal da vinci",
+   "keyword": "un posto al sole",
    "traffico": null
   }
  ],
