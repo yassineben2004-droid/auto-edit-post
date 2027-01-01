@@ -499,5 +499,35 @@
    7.006,
    8.208
   ]
+ },
+ "ciabattepazze-00233": {
+  "audio": "tr_upside_down.m4a",
+  "inizio": 0.294,
+  "velocita": 0.99,
+  "tagli": [
+   2.8,
+   4.463,
+   6.224
+  ]
+ },
+ "ciabattepazze-00235": {
+  "audio": "DfjoCIMhKuO.m4a",
+  "inizio": 0.866,
+  "velocita": 0.98,
+  "tagli": [
+   2.599,
+   4.564,
+   6.869
+  ]
+ },
+ "ciabattepazze-00236": {
+  "audio": "ig_good_morning.m4a",
+  "inizio": 12.823,
+  "velocita": 1.01,
+  "tagli": [
+   2.8,
+   4.671,
+   6.752
+  ]
  }
 }

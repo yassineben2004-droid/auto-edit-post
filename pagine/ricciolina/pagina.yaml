@@ -17,7 +17,9 @@ orari:
   # più post al giorno solo in questi giorni (chiesto da Yasso il 30/12/2026), poi torna da solo a ogni_giorno
   "2026-12-31": ["08:15", "09:30", "12:00", "14:30", "17:00", "18:15", "20:30", "22:15"]
   "2027-01-01": ["08:15", "09:30", "12:00", "14:30", "17:00", "18:15", "20:30", "22:15"]
-  "2027-01-02": ["08:15", "09:30", "12:00", "14:30", "17:00", "18:15", "20:30", "22:15"]
+  "2027-01-02": ["09:30", "15:00", "20:30"]   # coda nuova distribuita fino al confronto del 4/1
+  "2027-01-03": ["09:30", "15:00", "20:30"]   # coda nuova distribuita fino al confronto del 4/1
+  "2027-01-04": ["09:30", "15:00", "20:30"]   # coda nuova distribuita fino al confronto del 4/1
 
 caption_cta: "Link in Bio o Commenta RICCI e ti mando il link 🌀"
 
