@@ -1,6 +1,6 @@
 {
- "aggiornato": "2027-01-02T11:52+00:00",
- "giro": 160,
+ "aggiornato": "2027-01-02T14:58+00:00",
+ "giro": 161,
  "video_letti": 52,
  "nuovi": 0,
  "squadre": {
@@ -8,9 +8,9 @@
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@puffdraw: 2 video",
-   "@sharkblankieshop: 25 video",
-   "@sheldonandgeorgie: 25 video"
+   "@mrcomfyshark: 25 video",
+   "@mycozysharkblanket: 25 video",
+   "@puffdraw: 2 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "brighton & hove albion - manchester united",
+   "keyword": "neve",
    "traffico": null
   },
   {
-   "keyword": "dusan vlahovic",
+   "keyword": "marco rubio",
    "traffico": null
   },
   {
-   "keyword": "jon bernthal",
+   "keyword": "levante - valencia",
    "traffico": null
   },
   {
-   "keyword": "vr46 racing",
+   "keyword": "carlo maria lomartire",
    "traffico": null
   },
   {
-   "keyword": "yahoo! finanza",
+   "keyword": "davide frattesi",
    "traffico": null
   },
   {
-   "keyword": "cagliari vs genoa",
+   "keyword": "rubio",
    "traffico": null
   },
   {
-   "keyword": "frangia",
+   "keyword": "brentford - crystal palace",
    "traffico": null
   },
   {
-   "keyword": "sport oggi in tv rai",
+   "keyword": "industria automobilistica",
    "traffico": null
   },
   {
-   "keyword": "ascolti tv",
+   "keyword": "corpo delle guardie della rivoluzione islamica",
    "traffico": null
   },
   {
-   "keyword": "cagliari - genoa",
+   "keyword": "sunderland - hull city",
    "traffico": null
   }
  ],

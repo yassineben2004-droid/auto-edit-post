@@ -1,4 +1,4 @@
-# Radar prodotti — giro 160, 02/01 11:52 UTC
+# Radar prodotti — giro 161, 02/01 14:58 UTC
 52 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| brighton & hove albion - manchester united | — |
-| dusan vlahovic | — |
-| jon bernthal | — |
-| vr46 racing | — |
-| yahoo! finanza | — |
-| cagliari vs genoa | — |
-| frangia | — |
-| sport oggi in tv rai | — |
-| ascolti tv | — |
-| cagliari - genoa | — |
+| neve | — |
+| marco rubio | — |
+| levante - valencia | — |
+| carlo maria lomartire | — |
+| davide frattesi | — |
+| rubio | — |
+| brentford - crystal palace | — |
+| industria automobilistica | — |
+| corpo delle guardie della rivoluzione islamica | — |
+| sunderland - hull city | — |

@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-02T15:37",
+ "generato": "2027-01-02T15:58",
  "eventi": [
+  {
+   "t": "2027-01-02T15:58",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 161: 52 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2027-01-02T15:05",
    "tipo": "reel",
@@ -45,15 +54,6 @@
    "link": "https://www.instagram.com/reel/DhsVipmBC46/",
    "piano": "comodea",
    "nome_piano": "Comodea"
-  },
-  {
-   "t": "2027-01-02T12:52",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 160: 52 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2027-01-02T10:49",
@@ -694,9 +694,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@puffdraw: 2 video",
-      "@sharkblankieshop: 25 video",
-      "@sheldonandgeorgie: 25 video"
+      "@mrcomfyshark: 25 video",
+      "@mycozysharkblanket: 25 video",
+      "@puffdraw: 2 video"
      ],
      "link": []
     },
@@ -778,12 +778,12 @@
    ],
    "eventi": [
     {
-     "t": "2027-01-02T12:52",
+     "t": "2027-01-02T15:58",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 160: 52 video letti, 0 caldi",
+     "testo": "Radar giro 161: 52 video letti, 0 caldi",
      "link": null
     },
     {
