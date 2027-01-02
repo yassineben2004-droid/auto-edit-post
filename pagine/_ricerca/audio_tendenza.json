@@ -1,206 +1,211 @@
 {
- "giorno": "2027-01-01",
+ "giorno": "2027-01-02",
  "music": [
   {
-   "audio_id": "1552173488815171",
-   "title": "Be Mindful (Instrumental)",
-   "display_artist": "Global Genius",
-   "duration_in_ms": 204943,
+   "audio_id": "1016987940058361",
+   "title": "Open Waters (feat. Jacquire King, Stephan Sharp)",
+   "display_artist": "The K Club",
+   "ig_username": "the.k.club",
+   "duration_in_ms": 152550,
    "ha_audio": true
   },
   {
-   "audio_id": "6277270192325749",
-   "title": "El Dorado",
-   "display_artist": "Symphonic Planet",
-   "ig_username": "symphonicplanet",
-   "duration_in_ms": 228199,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1701824400271984",
-   "title": "Thanks For That",
-   "display_artist": "Trout Recording",
-   "duration_in_ms": 135533,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "715871727639153",
-   "title": "Home With You (Instrumental)",
-   "display_artist": "Danie",
-   "ig_username": "danieesaur",
-   "duration_in_ms": 196186,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1744712439298788",
-   "title": "Be Creative",
+   "audio_id": "1370522530459758",
+   "title": "Views 30s",
    "display_artist": "Giulio Cercato",
    "ig_username": "giuliocercato",
-   "duration_in_ms": 114050,
+   "duration_in_ms": 30000,
    "ha_audio": true
   },
   {
-   "audio_id": "27326685083624768",
-   "title": "Saved",
-   "display_artist": "anonymous audio",
-   "duration_in_ms": 53020,
+   "audio_id": "876883984296526",
+   "title": "There For You (Reels Sound - Before and After)",
+   "display_artist": "Ross Lara",
+   "ig_username": "rosslara",
+   "duration_in_ms": 18600,
    "ha_audio": true
   },
   {
-   "audio_id": "840121230560886",
-   "title": "Scirocco",
-   "display_artist": "Global Genius",
-   "duration_in_ms": 168222,
+   "audio_id": "778032423548763",
+   "title": "Tree Pose",
+   "display_artist": "Dr. Pheel",
+   "ig_username": "thebrentbourgeois",
+   "duration_in_ms": 233210,
    "ha_audio": true
   },
   {
-   "audio_id": "1589000142664625",
-   "title": "Chrome Cherubs",
-   "display_artist": "Sbvce",
-   "duration_in_ms": 60050,
+   "audio_id": "1399577644856354",
+   "title": "Ares",
+   "display_artist": "Ross Lara",
+   "ig_username": "rosslara",
+   "duration_in_ms": 167773,
    "ha_audio": true
   },
   {
-   "audio_id": "1502016113604776",
-   "title": "Untangle It All",
-   "display_artist": "Global Genius",
-   "duration_in_ms": 198798,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1168463434019720",
-   "title": "Crunch Time",
-   "display_artist": "Global Genius",
-   "duration_in_ms": 167975,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "506380580917946",
-   "title": "Wheels",
-   "display_artist": "Mike Block",
-   "ig_username": "blockcello",
-   "duration_in_ms": 160165,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "573026564415922",
-   "title": "Scorched Planet",
-   "display_artist": "Golden Braid Productions",
-   "duration_in_ms": 184411,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "832983041880365",
-   "title": "Empowering Electro",
-   "display_artist": "bbox",
-   "duration_in_ms": 179610,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "691465059887028",
-   "title": "Makeover (Reels Sound - Before And After)",
-   "display_artist": "POTG",
-   "duration_in_ms": 13440,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1382625457059309",
-   "title": "Locksmith",
-   "display_artist": "cloud cover",
-   "duration_in_ms": 63290,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "2174897763908564",
-   "title": "Digital Ride",
-   "display_artist": "Sam Marshall",
-   "duration_in_ms": 194786,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1414129954153103",
-   "title": "Lazy River",
-   "display_artist": "Corduroy Egg",
-   "ig_username": "corduroyeggbeats",
-   "duration_in_ms": 60010,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1607958627327954",
-   "title": "Microwave Me",
-   "display_artist": "cloud cover",
-   "duration_in_ms": 64060,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1085130725447829",
-   "title": "Pani Pai (feat. Rajib Karmakar)",
-   "display_artist": "Loga Ramin Torkian",
-   "ig_username": "ramintorkian",
-   "duration_in_ms": 235670,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1418264209383183",
-   "title": "Hasta Donde Nos De",
-   "display_artist": "Villa",
-   "ig_username": "magikvilla",
-   "duration_in_ms": 136463,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "3160184674147440",
-   "title": "Night Market (Instrumental)",
-   "display_artist": "bbox",
-   "duration_in_ms": 193650,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "956552585619910",
-   "title": "Forest Of Healing",
-   "display_artist": "Symphonic Planet",
-   "ig_username": "symphonicplanet",
-   "duration_in_ms": 245210,
-   "ha_audio": true
-  },
-  {
-   "audio_id": "1033460922731783",
-   "title": "Fuego",
+   "audio_id": "2248163222625351",
+   "title": "3am Diner Song",
    "display_artist": "Lightbox Music",
-   "duration_in_ms": 52840,
+   "duration_in_ms": 60800,
    "ha_audio": true
   },
   {
-   "audio_id": "274752498884754",
-   "title": "Forsaken (feat. Sinan Cem Eroğlu)",
-   "display_artist": "Loga Ramin Torkian",
-   "ig_username": "ramintorkian",
-   "duration_in_ms": 185504,
+   "audio_id": "651195550991841",
+   "title": "Hypnotized",
+   "display_artist": "Company Money",
+   "ig_username": "companymoneymusic",
+   "duration_in_ms": 172973,
    "ha_audio": true
   },
   {
-   "audio_id": "2520862111749350",
-   "title": "Glam Sam",
-   "display_artist": "cloud cover",
-   "duration_in_ms": 57250,
+   "audio_id": "651719897115061",
+   "title": "Evergreen",
+   "display_artist": "SIRMA",
+   "ig_username": "sirma",
+   "duration_in_ms": 169679,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "566097625375685",
+   "title": "Sorrateiro (feat. Quincas Moreira)",
+   "display_artist": "Dani Maga",
+   "duration_in_ms": 129425,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1485908556683178",
+   "title": "Revolu (New Generation)",
+   "display_artist": "Kolektivo",
+   "duration_in_ms": 135050,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "428153256437924",
+   "title": "Vote",
+   "display_artist": "Jumbo",
+   "ig_username": "jumboisdr.ama",
+   "duration_in_ms": 156880,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1064117489964499",
+   "title": "Can't Hate You (feat. Wardel) (Instrumental)",
+   "display_artist": "ill Think in ink",
+   "duration_in_ms": 204983,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1830191324809681",
+   "title": "Photographs",
+   "display_artist": "stereogully",
+   "duration_in_ms": 135001,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "712071251151824",
+   "title": "Vroom, Vroom (Reels Sound - Listicle)",
+   "display_artist": "POTG",
+   "duration_in_ms": 15000,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "626222699458367",
+   "title": "I Love You Toxic",
+   "display_artist": "Kerina Kinch",
+   "duration_in_ms": 228224,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "2649258448565208",
+   "title": "Dance",
+   "display_artist": "Tony Dark Eyes",
+   "ig_username": "tonydarkeyes",
+   "duration_in_ms": 142018,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "626710382678813",
+   "title": "Nothin' To It (Take U Back to '94) (feat. Dangerboy, Eddie Henderson)",
+   "display_artist": "Charlie Peacock",
+   "ig_username": "charliepeacockofficial",
+   "duration_in_ms": 312583,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1060622289674189",
+   "title": "I'm Ready",
+   "display_artist": "Giulio Cercato",
+   "ig_username": "giuliocercato",
+   "duration_in_ms": 52230,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "2616401048817190",
+   "title": "Zero Sum Game",
+   "display_artist": "Summer Islands",
+   "duration_in_ms": 73762,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "579314788490685",
+   "title": "Royal Road (Reels Sound - Photo Dump)",
+   "display_artist": "POTG",
+   "duration_in_ms": 21441,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "2532370660537861",
+   "title": "Twist Pop",
+   "display_artist": "Inod",
+   "duration_in_ms": 63440,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "301691586128250",
+   "title": "Ipanema",
+   "display_artist": "Lateral",
+   "ig_username": "lateraloficial",
+   "duration_in_ms": 172427,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "852372109692736",
+   "title": "When It’s Over",
+   "display_artist": "BAGGY GRL",
+   "ig_username": "baggygrl",
+   "duration_in_ms": 159260,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1745852166864683",
+   "title": "Terrace In Paris",
+   "display_artist": "Sbvce",
+   "duration_in_ms": 64747,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1148179997232200",
+   "title": "Only Dreaming (Instrumental)",
+   "display_artist": "Alex Blue",
+   "ig_username": "imalexbluenow",
+   "duration_in_ms": 183334,
    "ha_audio": true
   }
  ],
  "original_sound": [
   {
-   "audio_id": "30149762561375966",
+   "audio_id": "28938153925821877",
    "title": "Audio originale",
-   "ig_username": "canti.ok",
-   "duration_in_ms": 9233,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/30149762561375966/",
+   "ig_username": "quase_esqueci",
+   "duration_in_ms": 9245,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28938153925821877/",
    "ha_audio": false
   },
   {
-   "audio_id": "448128737988259",
-   "title": "Capo Pattuglia Chiama Corvo",
-   "ig_username": "stefanoterranera",
-   "duration_in_ms": 68891,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/448128737988259/",
+   "audio_id": "29295634050135355",
+   "title": "Audio originale",
+   "ig_username": "mannnzuraa",
+   "duration_in_ms": 8666,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/29295634050135355/",
    "ha_audio": false
   },
   {
@@ -212,43 +217,11 @@
    "ha_audio": false
   },
   {
-   "audio_id": "29608407332186154",
-   "title": "Audio originale",
-   "ig_username": "bunnyy.beee",
-   "duration_in_ms": 7233,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/29608407332186154/",
-   "ha_audio": false
-  },
-  {
-   "audio_id": "28134169596195018",
-   "title": "Audio originale",
-   "ig_username": "malak.academy33",
-   "duration_in_ms": 59140,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28134169596195018/",
-   "ha_audio": false
-  },
-  {
-   "audio_id": "30017964074466412",
-   "title": "Audio originale",
-   "ig_username": "cine4phile",
-   "duration_in_ms": 45378,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/30017964074466412/",
-   "ha_audio": false
-  },
-  {
-   "audio_id": "30780980768155970",
-   "title": "Audio originale",
-   "ig_username": "turismosanmigueldeallende",
-   "duration_in_ms": 59000,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/30780980768155970/",
-   "ha_audio": false
-  },
-  {
-   "audio_id": "29760457100204912",
-   "title": "Audio originale",
-   "ig_username": "nu_spampinato",
-   "duration_in_ms": 27000,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/29760457100204912/",
+   "audio_id": "28397533689919369",
+   "title": "2026 Recap Long Version by @northernelg",
+   "ig_username": "northernelg",
+   "duration_in_ms": 55933,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28397533689919369/",
    "ha_audio": false
   },
   {
@@ -268,19 +241,35 @@
    "ha_audio": false
   },
   {
-   "audio_id": "28333138879650168",
-   "title": "sigo soltero",
-   "ig_username": "danisanchezsaez",
-   "duration_in_ms": 10000,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28333138879650168/",
+   "audio_id": "29760457100204912",
+   "title": "Audio originale",
+   "ig_username": "nu_spampinato",
+   "duration_in_ms": 27000,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/29760457100204912/",
    "ha_audio": false
   },
   {
-   "audio_id": "28015839254672509",
+   "audio_id": "448128737988259",
+   "title": "Capo Pattuglia Chiama Corvo",
+   "ig_username": "stefanoterranera",
+   "duration_in_ms": 68891,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/448128737988259/",
+   "ha_audio": false
+  },
+  {
+   "audio_id": "28907010418978009",
    "title": "Audio originale",
-   "ig_username": "culturainquieta",
-   "duration_in_ms": 44000,
-   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28015839254672509/",
+   "ig_username": "casal_trail19",
+   "duration_in_ms": 14000,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/28907010418978009/",
+   "ha_audio": false
+  },
+  {
+   "audio_id": "30207882525470736",
+   "title": "Cherina🌟",
+   "ig_username": "iam.cherina",
+   "duration_in_ms": 16000,
+   "on_platform_audio_preview_link": "https://www.instagram.com/reels/audio/30207882525470736/",
    "ha_audio": false
   },
   {
@@ -319,17 +308,17 @@
    "ha_audio": true
   },
   {
-   "audio_id": "1107660630498769",
-   "title": "Audio originale",
-   "ig_username": "erewhon",
-   "duration_in_ms": 29465,
-   "ha_audio": true
-  },
-  {
    "audio_id": "32977727735209154",
    "title": "Audio originale",
    "ig_username": "equipedumaroc",
    "duration_in_ms": 22766,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1107660630498769",
+   "title": "Audio originale",
+   "ig_username": "erewhon",
+   "duration_in_ms": 29465,
    "ha_audio": true
   },
   {
@@ -354,13 +343,6 @@
    "ha_audio": true
   },
   {
-   "audio_id": "452094067250278",
-   "title": "Audio originale",
-   "ig_username": "joshuanakab",
-   "duration_in_ms": 27583,
-   "ha_audio": true
-  },
-  {
    "audio_id": "938379164688807",
    "title": "BEAUTY AND A BEAT X COLA (ALTÉGO MIX)",
    "ig_username": "altego_music",
@@ -368,10 +350,31 @@
    "ha_audio": true
   },
   {
+   "audio_id": "452094067250278",
+   "title": "Audio originale",
+   "ig_username": "joshuanakab",
+   "duration_in_ms": 27583,
+   "ha_audio": true
+  },
+  {
    "audio_id": "8026510554048989",
    "title": "billie eilish - chihiro (gravagerz remix)",
    "ig_username": "gravagerz",
    "duration_in_ms": 20431,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "29390098587284565",
+   "title": "Audio originale",
+   "ig_username": "limelite.club",
+   "duration_in_ms": 27958,
+   "ha_audio": true
+  },
+  {
+   "audio_id": "1095751228583611",
+   "title": "Chris Watson - This Is The 90s",
+   "ig_username": "itischriswatson",
+   "duration_in_ms": 89837,
    "ha_audio": true
   }
  ]
