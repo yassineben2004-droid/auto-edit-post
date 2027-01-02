@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-02T09:38",
+ "generato": "2027-01-02T10:52",
  "eventi": [
+  {
+   "t": "2027-01-02T10:49",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00234)",
+   "link": "https://www.instagram.com/reel/DhsF8vKRsdx/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
+  },
   {
    "t": "2027-01-02T09:36",
    "tipo": "reel",
@@ -288,15 +297,6 @@
    "nome_piano": "PopDisegno"
   },
   {
-   "t": "2026-12-31T18:23",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ciabattepazze-00185)",
-   "link": "https://www.instagram.com/reel/DhnwSMPJNTc/",
-   "piano": "ciabattepazze",
-   "nome_piano": "Soleo"
-  },
-  {
    "t": "2026-12-31T17:14",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -368,7 +368,7 @@
    "sottotitolo": "Il Boss e i 4 manager",
    "stato": "rosso",
    "allarmi": [
-    "Soleo: Coda per 1.5 giorni",
+    "Soleo: Coda per 1.4 giorni",
     "Lanella: Coda quasi vuota: 6 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda per 1.0 giorni",
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 44
     },
     {
      "l": "Reel 7 gg",
-     "v": 130
+     "v": 131
     },
     {
      "l": "Allarmi",
@@ -443,7 +443,7 @@
      "stato": "rosso",
      "righe": [
       "Brand e sito: tutto ok",
-      "Soleo: Coda per 1.5 giorni",
+      "Soleo: Coda per 1.4 giorni",
       "Comodea: tutto ok",
       "GiocaBirba: tutto ok",
       "Lanella: Coda quasi vuota: 6 video",
@@ -486,7 +486,7 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "Soleo: 15 video, 1.5 giorni",
+      "Soleo: 14 video, 1.4 giorni",
       "Comodea: 7 video, 2.3 giorni",
       "GiocaBirba: 4 video, 4.0 giorni",
       "Lanella: 6 video, 0.9 giorni",
@@ -503,7 +503,7 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "Soleo: 42 reel in 7 giorni",
+      "Soleo: 43 reel in 7 giorni",
       "Comodea: 14 reel in 7 giorni",
       "GiocaBirba: 2 reel in 7 giorni",
       "Lanella: 29 reel in 7 giorni",
@@ -884,7 +884,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 45
+     "v": 44
     },
     {
      "l": "Crediti usati",
@@ -942,9 +942,16 @@
    "sottotitolo": "soleostore.eu",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.5 giorni"
+    "Coda per 1.4 giorni"
    ],
    "eventi": [
+    {
+     "t": "2027-01-02T10:49",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00234)",
+     "link": "https://www.instagram.com/reel/DhsF8vKRsdx/"
+    },
     {
      "t": "2027-01-02T08:20",
      "tipo": "reel",
@@ -993,31 +1000,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ciabattepazze-00214)",
      "link": "https://www.instagram.com/reel/Dhn4yzPMEXG/"
-    },
-    {
-     "t": "2026-12-31T18:23",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ciabattepazze-00185)",
-     "link": "https://www.instagram.com/reel/DhnwSMPJNTc/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 15
+     "v": 14
     },
     {
      "l": "Giorni",
-     "v": 1.5
+     "v": 1.4
     },
     {
      "l": "Oggi",
-     "v": "1/10"
+     "v": "2/10"
     },
     {
      "l": "7 giorni",
-     "v": 42
+     "v": 43
     }
    ],
    "agenti": [
@@ -1026,8 +1026,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "15 video pronti, 1.5 giorni di copertura",
-      "Prossimo: msw01_zia"
+      "14 video pronti, 1.4 giorni di copertura",
+      "Prossimo: cpw08_amico"
      ]
     },
     {
@@ -1035,13 +1035,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "42 reel usciti in 7 giorni, 32 turni non andati",
+      "43 reel usciti in 7 giorni, 30 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-02 08:15",
-       "u": "https://www.instagram.com/reel/Dhr03FfzQ1K/"
+       "t": "Ultimo reel · 01-02 10:45",
+       "u": "https://www.instagram.com/reel/DhsF8vKRsdx/"
       }
      ]
     },
@@ -1717,7 +1717,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 32 turni non andati",
+      "17 reel usciti in 7 giorni, 31 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
