@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-02T08:22",
+ "generato": "2027-01-02T09:07",
  "eventi": [
+  {
+   "t": "2027-01-02T09:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00154)",
+   "link": "https://www.instagram.com/reel/Dhr6AGTPmEv/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2027-01-02T08:20",
    "tipo": "reel",
@@ -133,14 +142,6 @@
    "link": "https://www.instagram.com/reel/DhpZMPuB3Pk/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2027-01-01T08:27",
-   "tipo": "errore",
-   "agente": "Pubblicazione",
-   "testo": "Turno 08:15 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-   "piano": "ricciolina",
-   "nome_piano": "Ricciolina"
   },
   {
    "t": "2027-01-01T08:23",
@@ -368,7 +369,7 @@
    "stato": "rosso",
    "allarmi": [
     "Soleo: Coda per 1.5 giorni",
-    "Lanella: Coda per 1.0 giorni",
+    "Lanella: Coda quasi vuota: 6 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda per 1.0 giorni",
     "PopDisegno: 🪦 Verso il kill: Disegna",
@@ -382,7 +383,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 48
+     "v": 47
     },
     {
      "l": "Reel 7 gg",
@@ -445,7 +446,7 @@
       "Soleo: Coda per 1.5 giorni",
       "Comodea: tutto ok",
       "GiocaBirba: tutto ok",
-      "Lanella: Coda per 1.0 giorni",
+      "Lanella: Coda quasi vuota: 6 video",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
       "PopDisegno: Coda per 1.0 giorni",
@@ -488,7 +489,7 @@
       "Soleo: 15 video, 1.5 giorni",
       "Comodea: 8 video, 2.7 giorni",
       "GiocaBirba: 4 video, 4.0 giorni",
-      "Lanella: 7 video, 1.0 giorni",
+      "Lanella: 6 video, 0.9 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 3 video, 3.0 giorni",
       "PopDisegno: 4 video, 1.0 giorni",
@@ -522,14 +523,6 @@
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
      "testo": "Ad Library: permesso Meta mancante"
-    },
-    {
-     "t": "2027-01-01T08:27",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:15 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
-     "piano": "ricciolina",
-     "nome_piano": "Ricciolina"
     }
    ]
   },
@@ -891,7 +884,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 48
+     "v": 47
     },
     {
      "l": "Crediti usati",
@@ -1321,11 +1314,18 @@
    "tipo": "store",
    "nome": "Lanella",
    "sottotitolo": "lanella.art",
-   "stato": "giallo",
+   "stato": "rosso",
    "allarmi": [
-    "Coda per 1.0 giorni"
+    "Coda quasi vuota: 6 video"
    ],
    "eventi": [
+    {
+     "t": "2027-01-02T09:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00154)",
+     "link": "https://www.instagram.com/reel/Dhr6AGTPmEv/"
+    },
     {
      "t": "2026-12-31T12:13",
      "tipo": "reel",
@@ -1374,27 +1374,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00124)",
      "link": "https://www.instagram.com/reel/Dhk9-3XMycv/"
-    },
-    {
-     "t": "2026-12-30T13:45",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00143)",
-     "link": "https://www.instagram.com/reel/DhkrndDKaOo/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 7
+     "v": 6
     },
     {
      "l": "Giorni",
-     "v": 1.0
+     "v": 0.9
     },
     {
      "l": "Oggi",
-     "v": "0/7"
+     "v": "1/7"
     },
     {
      "l": "7 giorni",
@@ -1405,10 +1398,10 @@
     {
      "nome": "Contenuti",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "7 video pronti, 1.0 giorni di copertura",
-      "Prossimo: lnw01_balcone"
+      "6 video pronti, 0.9 giorni di copertura",
+      "Prossimo: lnw04_mani"
      ]
     },
     {
@@ -1421,8 +1414,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 12:00",
-       "u": "https://www.instagram.com/reel/DhnF-J9v-0q/"
+       "t": "Ultimo reel · 01-02 09:00",
+       "u": "https://www.instagram.com/reel/Dhr6AGTPmEv/"
       }
      ]
     },
@@ -1724,7 +1717,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 33 turni non andati",
+      "17 reel usciti in 7 giorni, 32 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1791,12 +1784,6 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ricciolina-00070)",
      "link": "https://www.instagram.com/reel/DhpZiIaHD2G/"
-    },
-    {
-     "t": "2027-01-01T08:27",
-     "tipo": "errore",
-     "agente": "Pubblicazione",
-     "testo": "Turno 08:15 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …"
     },
     {
      "t": "2026-12-31T22:23",

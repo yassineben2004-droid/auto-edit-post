@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/01/2027 08:22
+Aggiornato: 02/01/2027 09:07
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -11,11 +11,11 @@ Aggiornato: 02/01/2027 08:22
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 25 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 4 | 4.0 gg | sab 18:30 | 01-01 18:30 ✅ | 2 pubblicati |
 | Insegnia | ✅ attiva · IG | 13:00 | 1 | 3 | 3.0 gg | sab 13:00 | 12-31 13:00 ✅ | 2 pubblicati, 7 saltati |
-| Lanella | ✅ attiva · IG | 09:00, 13:30, 21:00 | 3 | 7 | 2.3 gg | sab 09:00 | 01-01 21:00 ⚠ coda_vuota | 29 pubblicati, 25 saltati |
+| Lanella | ✅ attiva · IG | 09:00, 13:30, 21:00 | 3 | 6 | 2.0 gg | sab 13:30 | 01-02 09:00 ✅ | 29 pubblicati, 25 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | sab 12:45 | 01-02 08:15 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 3 | 3.0 gg | sab 19:30 | 01-01 19:30 ✅ | 3 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 13:00, 19:00 | 2 | 4 | 2.0 gg | sab 13:00 | 01-01 21:00 ⚠ coda_vuota | 17 pubblicati, 33 saltati |
+| PopDisegno | ✅ attiva · IG | 13:00, 19:00 | 2 | 4 | 2.0 gg | sab 13:00 | 01-01 21:00 ⚠ coda_vuota | 17 pubblicati, 32 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 15:00, 20:30 | 3 | 7 | 2.3 gg | sab 09:30 | 01-01 22:15 ⚠ coda_vuota | 22 pubblicati, 24 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
@@ -26,6 +26,7 @@ Aggiornato: 02/01/2027 08:22
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2027-01-02 09:00 | Lanella | inserito: ig_good_morning.m4a | https://www.instagram.com/reel/Dhr6AGTPmEv/ |
 | 2027-01-02 08:15 | Soleo | inserito: tr_upside_down.m4a | https://www.instagram.com/reel/Dhr03FfzQ1K/ |
 | 2027-01-01 22:15 | Soleo | inserito: ig_angel_children.m4a | https://www.instagram.com/reel/DhqwJZSBXAI/ |
 | 2027-01-01 19:30 | Mestolina | inserito: mestolina_mst12_nonno.m4a | https://www.instagram.com/reel/Dhqdj3vSNUO/ · FB: https://www.facebook.com/reel/1655711212424033 |
@@ -45,4 +46,3 @@ Aggiornato: 02/01/2027 08:22
 | 2026-12-31 21:00 | PopDisegno | inserito: ig_summer_place.m4a | https://www.instagram.com/reel/DhoDeTjKuPC/ · FB: https://www.facebook.com/reel/1808579503545239 |
 | 2026-12-31 21:00 | Comodea | inserito: comodea_cmd05_nonna.m4a | https://www.instagram.com/reel/DhoDW2pqwCo/ · FB: https://www.facebook.com/reel/2372266660219496 |
 | 2026-12-31 20:30 | Ricciolina | inserito: voce_addormentato_Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/Dhn_tnMyvLd/ · FB: https://www.facebook.com/reel/1588850346673546 |
-| 2026-12-31 19:30 | Soleo | inserito: DfblOSux_I5.m4a | https://www.instagram.com/reel/Dhn4yzPMEXG/ · FB: https://www.facebook.com/reel/1193087023213166 |
