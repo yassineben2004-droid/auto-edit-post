@@ -3617,6 +3617,17 @@
       "audio_id": null,
       "audio_file": "DfjoCIMhKuO.m4a",
       "ora": "2027-01-02T13:20+01:00"
+    },
+    "2027-01-02 17:00": {
+      "esito": "pubblicato",
+      "id": "ciabattepazze-00236",
+      "file": "ciabattepazze-00236.mp4",
+      "media_id": "18349247470278639",
+      "link": "https://www.instagram.com/reel/Dhsw7okhvGZ/",
+      "audio": "inserito: ig_good_morning.m4a",
+      "audio_id": null,
+      "audio_file": "ig_good_morning.m4a",
+      "ora": "2027-01-02T17:05+01:00"
     }
   },
   "usati": [
@@ -3835,7 +3846,8 @@
     "ciabattepazze-00232",
     "ciabattepazze-00233",
     "ciabattepazze-00234",
-    "ciabattepazze-00235"
+    "ciabattepazze-00235",
+    "ciabattepazze-00236"
   ],
   "scartati": {
     "ciabattepazze-00011": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"
