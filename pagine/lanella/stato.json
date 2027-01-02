@@ -1732,6 +1732,17 @@
     },
     "2027-01-01 21:00": {
       "esito": "coda_vuota"
+    },
+    "2027-01-02 09:00": {
+      "esito": "pubblicato",
+      "id": "lanella-00154",
+      "file": "lanella-00154.mp4",
+      "media_id": "17927364087520943",
+      "link": "https://www.instagram.com/reel/Dhr6AGTPmEv/",
+      "audio": "inserito: ig_good_morning.m4a",
+      "audio_id": null,
+      "audio_file": "ig_good_morning.m4a",
+      "ora": "2027-01-02T09:05+01:00"
     }
   },
   "usati": [
@@ -1871,7 +1882,8 @@
     "lanella-00127",
     "lanella-00131",
     "lanella-00132",
-    "lanella-00136"
+    "lanella-00136",
+    "lanella-00154"
   ],
   "scartati": {},
   "errori": {},
