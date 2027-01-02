@@ -1,6 +1,6 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/01/2027 17:39
+Aggiornato: 02/01/2027 18:08
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
@@ -11,13 +11,13 @@ Aggiornato: 02/01/2027 17:39
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 19 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 4 | 4.0 gg | sab 18:30 | 01-01 18:30 ✅ | 2 pubblicati |
 | Insegnia | ✅ attiva · IG | 13:00 | 1 | 2 | 2.0 gg | dom 21:00 | 01-02 13:00 ✅ | 3 pubblicati, 6 saltati |
-| Lanella | ✅ attiva · IG | 09:00, 13:30, 21:00 | 3 | 5 | 1.7 gg | sab 21:00 | 01-02 13:30 ✅ | 27 pubblicati, 25 saltati |
+| Lanella | ✅ attiva · IG | 09:00, 13:30, 21:00 | 3 | 5 | 1.7 gg | sab 21:00 | 01-02 13:30 ✅ | 26 pubblicati, 25 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | sab 18:30 | 01-02 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 3 | 3.0 gg | sab 19:30 | 01-01 19:30 ✅ | 3 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 13:00, 19:00 | 2 | 3 | 1.5 gg | sab 19:00 | 01-02 13:00 ✅ | 18 pubblicati, 26 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
-| Ricciolina | ✅ attiva · IG | 09:30, 15:00, 20:30 | 3 | 5 | 1.7 gg | sab 20:30 | 01-02 15:00 ✅ | 24 pubblicati, 21 saltati |
+| Ricciolina | ✅ attiva · IG | 09:30, 15:00, 20:30 | 3 | 5 | 1.7 gg | sab 20:30 | 01-02 15:00 ✅ | 24 pubblicati, 20 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
