@@ -3628,6 +3628,17 @@
       "audio_id": null,
       "audio_file": "ig_good_morning.m4a",
       "ora": "2027-01-02T17:05+01:00"
+    },
+    "2027-01-02 19:30": {
+      "esito": "pubblicato",
+      "id": "ciabattepazze-00237",
+      "file": "ciabattepazze-00237.mp4",
+      "media_id": "18147348523616222",
+      "link": "https://www.instagram.com/reel/DhtCVwWRGtI/",
+      "audio": "inserito: ig_clint_eastwood.m4a",
+      "audio_id": null,
+      "audio_file": "ig_clint_eastwood.m4a",
+      "ora": "2027-01-02T19:37+01:00"
     }
   },
   "usati": [
@@ -3847,7 +3858,8 @@
     "ciabattepazze-00233",
     "ciabattepazze-00234",
     "ciabattepazze-00235",
-    "ciabattepazze-00236"
+    "ciabattepazze-00236",
+    "ciabattepazze-00237"
   ],
   "scartati": {
     "ciabattepazze-00011": "HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}"

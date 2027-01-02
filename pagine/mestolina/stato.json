@@ -39,12 +39,24 @@
       "ora": "2027-01-01T19:37+01:00",
       "fb_link": "https://www.facebook.com/reel/1655711212424033",
       "fb_stato": "pubblicato"
+    },
+    "2027-01-02 19:30": {
+      "esito": "pubblicato",
+      "id": "mestolina-00004",
+      "file": "mestolina-00004.mp4",
+      "media_id": "18080620775488931",
+      "link": "https://www.instagram.com/reel/DhtCZxRtC9c/",
+      "audio": "inserito: mestolina_mst13_mamma.m4a",
+      "audio_id": null,
+      "audio_file": "mestolina_mst13_mamma.m4a",
+      "ora": "2027-01-02T19:38+01:00"
     }
   },
   "usati": [
     "mestolina-00001",
     "mestolina-00002",
-    "mestolina-00003"
+    "mestolina-00003",
+    "mestolina-00004"
   ],
   "scartati": {},
   "errori": {},
