@@ -1,16 +1,16 @@
 {
- "aggiornato": "2027-01-02T14:58+00:00",
- "giro": 161,
- "video_letti": 52,
+ "aggiornato": "2027-01-02T18:07+00:00",
+ "giro": 162,
+ "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video",
-   "@puffdraw: 2 video"
+   "@sharkblankieshop: 25 video",
+   "@sheldonandgeorgie: 25 video",
+   "@mrcomfyshark: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "neve",
+   "keyword": "epstein",
    "traffico": null
   },
   {
-   "keyword": "marco rubio",
+   "keyword": "fotovoltaico",
    "traffico": null
   },
   {
-   "keyword": "levante - valencia",
+   "keyword": "roma oggi partita",
    "traffico": null
   },
   {
-   "keyword": "carlo maria lomartire",
+   "keyword": "classifica di albinoleffe u-20 - inter primavera",
    "traffico": null
   },
   {
-   "keyword": "davide frattesi",
+   "keyword": "como",
    "traffico": null
   },
   {
-   "keyword": "rubio",
+   "keyword": "luca pairetto",
    "traffico": null
   },
   {
-   "keyword": "brentford - crystal palace",
+   "keyword": "classifica di nottingham forest - fulham",
    "traffico": null
   },
   {
-   "keyword": "industria automobilistica",
+   "keyword": "real sociedad - osasuna",
    "traffico": null
   },
   {
-   "keyword": "corpo delle guardie della rivoluzione islamica",
+   "keyword": "elisabetta dessy marito",
    "traffico": null
   },
   {
-   "keyword": "sunderland - hull city",
+   "keyword": "bivacco salvasera",
    "traffico": null
   }
  ],

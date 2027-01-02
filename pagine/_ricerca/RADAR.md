@@ -1,5 +1,5 @@
-# Radar prodotti — giro 161, 02/01 14:58 UTC
-52 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 162, 02/01 18:07 UTC
+75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| neve | — |
-| marco rubio | — |
-| levante - valencia | — |
-| carlo maria lomartire | — |
-| davide frattesi | — |
-| rubio | — |
-| brentford - crystal palace | — |
-| industria automobilistica | — |
-| corpo delle guardie della rivoluzione islamica | — |
-| sunderland - hull city | — |
+| epstein | — |
+| fotovoltaico | — |
+| roma oggi partita | — |
+| classifica di albinoleffe u-20 - inter primavera | — |
+| como | — |
+| luca pairetto | — |
+| classifica di nottingham forest - fulham | — |
+| real sociedad - osasuna | — |
+| elisabetta dessy marito | — |
+| bivacco salvasera | — |

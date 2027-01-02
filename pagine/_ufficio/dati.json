@@ -1,6 +1,24 @@
 {
- "generato": "2027-01-02T18:37",
+ "generato": "2027-01-02T19:07",
  "eventi": [
+  {
+   "t": "2027-01-02T19:07",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 162: 75 video letti, 0 caldi",
+   "link": null
+  },
+  {
+   "t": "2027-01-02T19:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00156)",
+   "link": "https://www.instagram.com/reel/Dhs-uQovLO1/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
   {
    "t": "2027-01-02T18:35",
    "tipo": "reel",
@@ -18,15 +36,6 @@
    "link": "https://www.instagram.com/reel/Dhsw7okhvGZ/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2027-01-02T15:58",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 161: 52 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2027-01-02T15:05",
@@ -349,15 +358,6 @@
    "link": "https://www.instagram.com/reel/DhnoSp3R6Yl/",
    "piano": "comodea",
    "nome_piano": "Comodea"
-  },
-  {
-   "t": "2026-12-31T14:40",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00132)",
-   "link": "https://www.instagram.com/reel/DhnWwWThJa5/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -371,7 +371,7 @@
     "Soleo: Coda per 1.2 giorni",
     "Lanella: Coda quasi vuota: 5 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
-    "PopDisegno: Coda quasi vuota: 3 video",
+    "PopDisegno: Coda quasi vuota: 2 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
     "Ricciolina: Coda quasi vuota: 5 video",
     "Ricciolina: 🪦 Verso il kill: Ricci"
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 37
+     "v": 36
     },
     {
      "l": "Reel 7 gg",
-     "v": 134
+     "v": 135
     },
     {
      "l": "Allarmi",
@@ -449,7 +449,7 @@
       "Lanella: Coda quasi vuota: 5 video",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
-      "PopDisegno: Coda quasi vuota: 3 video",
+      "PopDisegno: Coda quasi vuota: 2 video",
       "Ricciolina: Coda quasi vuota: 5 video",
       "Customer care: tutto ok"
      ],
@@ -492,7 +492,7 @@
       "Lanella: 5 video, 0.7 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 3 video, 3.0 giorni",
-      "PopDisegno: 3 video, 0.8 giorni",
+      "PopDisegno: 2 video, 0.5 giorni",
       "Ricciolina: 5 video, 0.8 giorni"
      ],
      "link": []
@@ -509,7 +509,7 @@
       "Lanella: 26 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 3 reel in 7 giorni",
-      "PopDisegno: 18 reel in 7 giorni",
+      "PopDisegno: 19 reel in 7 giorni",
       "Ricciolina: 24 reel in 7 giorni"
      ],
      "link": []
@@ -662,7 +662,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 52
+     "v": 75
     },
     {
      "l": "Caldi",
@@ -694,9 +694,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video",
-      "@puffdraw: 2 video"
+      "@sharkblankieshop: 25 video",
+      "@sheldonandgeorgie: 25 video",
+      "@mrcomfyshark: 25 video"
      ],
      "link": []
     },
@@ -778,12 +778,12 @@
    ],
    "eventi": [
     {
-     "t": "2027-01-02T15:58",
+     "t": "2027-01-02T19:07",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 161: 52 video letti, 0 caldi",
+     "testo": "Radar giro 162: 75 video letti, 0 caldi",
      "link": null
     },
     {
@@ -884,7 +884,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 37
+     "v": 36
     },
     {
      "l": "Crediti usati",
@@ -1630,10 +1630,17 @@
    "sottotitolo": "popdisegno.art",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 3 video",
+    "Coda quasi vuota: 2 video",
     "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
+    {
+     "t": "2027-01-02T19:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00156)",
+     "link": "https://www.instagram.com/reel/Dhs-uQovLO1/"
+    },
     {
      "t": "2027-01-02T13:06",
      "tipo": "reel",
@@ -1682,31 +1689,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00129)",
      "link": "https://www.instagram.com/reel/DhnOaWuA1tG/"
-    },
-    {
-     "t": "2026-12-31T10:55",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00128)",
-     "link": "https://www.instagram.com/reel/Dhm8_Uyh-yx/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 3
+     "v": 2
     },
     {
      "l": "Giorni",
-     "v": 0.8
+     "v": 0.5
     },
     {
      "l": "Oggi",
-     "v": "1/4"
+     "v": "2/4"
     },
     {
      "l": "7 giorni",
-     "v": 18
+     "v": 19
     }
    ],
    "agenti": [
@@ -1715,8 +1715,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "3 video pronti, 0.8 giorni di copertura",
-      "Prossimo: pdw02_farfalla"
+      "2 video pronti, 0.5 giorni di copertura",
+      "Prossimo: pdw03_gattino"
      ]
     },
     {
@@ -1724,13 +1724,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "18 reel usciti in 7 giorni, 26 turni non andati",
+      "19 reel usciti in 7 giorni, 25 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-02 13:00",
-       "u": "https://www.instagram.com/reel/DhsVpdZBEWn/"
+       "t": "Ultimo reel · 01-02 19:00",
+       "u": "https://www.instagram.com/reel/Dhs-uQovLO1/"
       }
      ]
     },
