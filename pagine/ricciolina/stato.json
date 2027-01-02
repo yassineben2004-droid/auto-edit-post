@@ -930,6 +930,17 @@
     },
     "2027-01-01 22:15": {
       "esito": "coda_vuota"
+    },
+    "2027-01-02 09:30": {
+      "esito": "pubblicato",
+      "id": "ricciolina-00072",
+      "file": "ricciolina-00072.mp4",
+      "media_id": "17963975997017051",
+      "link": "https://www.instagram.com/reel/Dhr9jQUlmks/",
+      "audio": "inserito: ig_we_are_the_people.m4a",
+      "audio_id": null,
+      "audio_file": "ig_we_are_the_people.m4a",
+      "ora": "2027-01-02T09:36+01:00"
     }
   },
   "usati": [
@@ -995,7 +1006,8 @@
     "ricciolina-00070",
     "ricciolina-00059",
     "ricciolina-00052",
-    "ricciolina-00060"
+    "ricciolina-00060",
+    "ricciolina-00072"
   ],
   "scartati": {},
   "errori": {

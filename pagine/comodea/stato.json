@@ -185,6 +185,17 @@
     },
     "2027-01-01 21:00": {
       "esito": "coda_vuota"
+    },
+    "2027-01-02 09:30": {
+      "esito": "pubblicato",
+      "id": "comodea-00015",
+      "file": "comodea-00015.mp4",
+      "media_id": "18524228803098582",
+      "link": "https://www.instagram.com/reel/Dhr9faZRn4x/",
+      "audio": "inserito: ig_training_lay_all.m4a",
+      "audio_id": null,
+      "audio_file": "ig_training_lay_all.m4a",
+      "ora": "2027-01-02T09:35+01:00"
     }
   },
   "usati": [
@@ -200,7 +211,8 @@
     "comodea-00005",
     "comodea-00013",
     "comodea-00014",
-    "comodea-00006"
+    "comodea-00006",
+    "comodea-00015"
   ],
   "scartati": {},
   "errori": {},
@@ -222,5 +234,5 @@
       "esito": "ignorato"
     }
   },
-  "luoghi_n": 13
+  "luoghi_n": 14
 }
