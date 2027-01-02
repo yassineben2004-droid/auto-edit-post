@@ -1,12 +1,12 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/01/2027 16:09
+Aggiornato: 02/01/2027 17:07
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ⏸ in pausa · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | - | 01-01 18:30 ⚠ coda_vuota | 17 pubblicati, 8 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 10:45, 13:15, 17:00, 19:30, 21:00 | 6 | 13 | 2.2 gg | sab 17:00 | 01-02 13:15 ✅ | 44 pubblicati, 27 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 10:45, 13:15, 17:00, 19:30, 21:00 | 6 | 12 | 2.0 gg | sab 19:30 | 01-02 17:00 ✅ | 45 pubblicati, 27 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 6 | 2.0 gg | sab 20:30 | 01-02 13:00 ✅ | 15 pubblicati, 3 saltati |
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 20 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 4 | 4.0 gg | sab 18:30 | 01-01 18:30 ✅ | 2 pubblicati |
@@ -29,6 +29,7 @@ Aggiornato: 02/01/2027 16:09
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2027-01-02 17:00 | Soleo | inserito: ig_good_morning.m4a | https://www.instagram.com/reel/Dhsw7okhvGZ/ |
 | 2027-01-02 15:00 | Ricciolina | inserito: De4UoomsP0B.m4a | https://www.instagram.com/reel/DhsjLj7yu8K/ |
 | 2027-01-02 13:30 | Lanella | inserito: tr_blue_danube.m4a | https://www.instagram.com/reel/DhsZM28BWZb/ |
 | 2027-01-02 13:15 | Soleo | inserito: DfjoCIMhKuO.m4a | https://www.instagram.com/reel/DhsXMWHsrj4/ |
@@ -48,4 +49,3 @@ Aggiornato: 02/01/2027 16:09
 | 2027-01-01 14:30 | Ricciolina | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/Dhp7TR6gIml/ · FB: https://www.facebook.com/reel/2234313367167797 |
 | 2027-01-01 13:15 | Comodea | inserito: ig_music_all_over.m4a | https://www.instagram.com/reel/DhpysWxK8l9/ · FB: https://www.facebook.com/reel/1921146589310429 |
 | 2027-01-01 12:00 | Ricciolina | inserito: voce_addormentato_DeQ30juIto-.m4a | https://www.instagram.com/reel/DhpqRlvBQwm/ · FB: https://www.facebook.com/reel/2355261088598156 |
-| 2027-01-01 09:30 | Soleo | inserito: Dfv1Hs6umL4.m4a | https://www.instagram.com/reel/DhpZMPuB3Pk/ · FB: https://www.facebook.com/reel/1167562389475762 |

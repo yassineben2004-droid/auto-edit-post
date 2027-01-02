@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-02T16:09",
+ "generato": "2027-01-02T17:07",
  "eventi": [
+  {
+   "t": "2027-01-02T17:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (ciabattepazze-00236)",
+   "link": "https://www.instagram.com/reel/Dhsw7okhvGZ/",
+   "piano": "ciabattepazze",
+   "nome_piano": "Soleo"
+  },
   {
    "t": "2027-01-02T15:58",
    "tipo": "analisi",
@@ -261,15 +270,6 @@
    "nome_piano": "Comodea"
   },
   {
-   "t": "2026-12-31T21:09",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (ciabattepazze-00198)",
-   "link": "https://www.instagram.com/reel/DhoDPp_K_-8/",
-   "piano": "ciabattepazze",
-   "nome_piano": "Soleo"
-  },
-  {
    "t": "2026-12-31T20:38",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -368,7 +368,7 @@
    "sottotitolo": "Il Boss e i 4 manager",
    "stato": "rosso",
    "allarmi": [
-    "Soleo: Coda per 1.3 giorni",
+    "Soleo: Coda per 1.2 giorni",
     "Lanella: Coda quasi vuota: 5 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda quasi vuota: 3 video",
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 39
+     "v": 38
     },
     {
      "l": "Reel 7 gg",
-     "v": 133
+     "v": 134
     },
     {
      "l": "Allarmi",
@@ -443,7 +443,7 @@
      "stato": "rosso",
      "righe": [
       "Brand e sito: tutto ok",
-      "Soleo: Coda per 1.3 giorni",
+      "Soleo: Coda per 1.2 giorni",
       "Comodea: tutto ok",
       "GiocaBirba: tutto ok",
       "Lanella: Coda quasi vuota: 5 video",
@@ -486,7 +486,7 @@
      "compito": "Video pronti e giorni di copertura per ogni store",
      "stato": "verde",
      "righe": [
-      "Soleo: 13 video, 1.3 giorni",
+      "Soleo: 12 video, 1.2 giorni",
       "Comodea: 6 video, 2.0 giorni",
       "GiocaBirba: 4 video, 4.0 giorni",
       "Lanella: 5 video, 0.7 giorni",
@@ -503,7 +503,7 @@
      "compito": "Turni pubblicati e saltati, errori di Meta",
      "stato": "verde",
      "righe": [
-      "Soleo: 44 reel in 7 giorni",
+      "Soleo: 45 reel in 7 giorni",
       "Comodea: 15 reel in 7 giorni",
       "GiocaBirba: 2 reel in 7 giorni",
       "Lanella: 27 reel in 7 giorni",
@@ -884,7 +884,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 39
+     "v": 38
     },
     {
      "l": "Crediti usati",
@@ -942,9 +942,16 @@
    "sottotitolo": "soleostore.eu",
    "stato": "giallo",
    "allarmi": [
-    "Coda per 1.3 giorni"
+    "Coda per 1.2 giorni"
    ],
    "eventi": [
+    {
+     "t": "2027-01-02T17:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (ciabattepazze-00236)",
+     "link": "https://www.instagram.com/reel/Dhsw7okhvGZ/"
+    },
     {
      "t": "2027-01-02T13:20",
      "tipo": "reel",
@@ -993,31 +1000,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (ciabattepazze-00207)",
      "link": "https://www.instagram.com/reel/DhoLriwguZu/"
-    },
-    {
-     "t": "2026-12-31T21:09",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (ciabattepazze-00198)",
-     "link": "https://www.instagram.com/reel/DhoDPp_K_-8/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 13
+     "v": 12
     },
     {
      "l": "Giorni",
-     "v": 1.3
+     "v": 1.2
     },
     {
      "l": "Oggi",
-     "v": "3/10"
+     "v": "4/10"
     },
     {
      "l": "7 giorni",
-     "v": 44
+     "v": 45
     }
    ],
    "agenti": [
@@ -1026,8 +1026,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "13 video pronti, 1.3 giorni di copertura",
-      "Prossimo: cpw02_sposa"
+      "12 video pronti, 1.2 giorni di copertura",
+      "Prossimo: cpw03_cuginetto"
      ]
     },
     {
@@ -1035,13 +1035,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "44 reel usciti in 7 giorni, 27 turni non andati",
+      "45 reel usciti in 7 giorni, 27 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-02 13:15",
-       "u": "https://www.instagram.com/reel/DhsXMWHsrj4/"
+       "t": "Ultimo reel · 01-02 17:00",
+       "u": "https://www.instagram.com/reel/Dhsw7okhvGZ/"
       }
      ]
     },
