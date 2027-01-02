@@ -2206,6 +2206,17 @@
     },
     "2027-01-01 21:00": {
       "esito": "coda_vuota"
+    },
+    "2027-01-02 13:00": {
+      "esito": "pubblicato",
+      "id": "popdisegno-00155",
+      "file": "popdisegno-00155.mp4",
+      "media_id": "18355690786286355",
+      "link": "https://www.instagram.com/reel/DhsVpdZBEWn/",
+      "audio": "inserito: ig_angel_children.m4a",
+      "audio_id": null,
+      "audio_file": "ig_angel_children.m4a",
+      "ora": "2027-01-02T13:06+01:00"
     }
   },
   "usati": [
@@ -2344,7 +2355,8 @@
     "popdisegno-00149",
     "popdisegno-00133",
     "popdisegno-00150",
-    "popdisegno-00154"
+    "popdisegno-00154",
+    "popdisegno-00155"
   ],
   "scartati": {},
   "errori": {},

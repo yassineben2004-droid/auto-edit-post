@@ -196,6 +196,18 @@
       "audio_id": null,
       "audio_file": "ig_training_lay_all.m4a",
       "ora": "2027-01-02T09:35+01:00"
+    },
+    "2027-01-02 13:00": {
+      "esito": "pubblicato",
+      "id": "comodea-00016",
+      "file": "comodea-00016.mp4",
+      "media_id": "18670372195020114",
+      "link": "https://www.instagram.com/reel/DhsVipmBC46/",
+      "audio": "inserito: DfblOSux_I5.m4a",
+      "audio_id": null,
+      "audio_file": "DfblOSux_I5.m4a",
+      "luogo": "Bari",
+      "ora": "2027-01-02T13:05+01:00"
     }
   },
   "usati": [
@@ -212,7 +224,8 @@
     "comodea-00013",
     "comodea-00014",
     "comodea-00006",
-    "comodea-00015"
+    "comodea-00015",
+    "comodea-00016"
   ],
   "scartati": {},
   "errori": {},
@@ -234,5 +247,5 @@
       "esito": "ignorato"
     }
   },
-  "luoghi_n": 14
+  "luoghi_n": 15
 }
