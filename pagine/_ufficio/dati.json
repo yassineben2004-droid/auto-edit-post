@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-02T13:22",
+ "generato": "2027-01-02T13:40",
  "eventi": [
+  {
+   "t": "2027-01-02T13:37",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (lanella-00155)",
+   "link": "https://www.instagram.com/reel/DhsZM28BWZb/",
+   "piano": "lanella",
+   "nome_piano": "Lanella"
+  },
   {
    "t": "2027-01-02T13:20",
    "tipo": "reel",
@@ -349,15 +358,6 @@
    "link": "https://www.instagram.com/reel/DhnOaWuA1tG/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-31T12:13",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (lanella-00136)",
-   "link": "https://www.instagram.com/reel/DhnF-J9v-0q/",
-   "piano": "lanella",
-   "nome_piano": "Lanella"
   }
  ],
  "piani": [
@@ -369,7 +369,7 @@
    "stato": "rosso",
    "allarmi": [
     "Soleo: Coda per 1.3 giorni",
-    "Lanella: Coda quasi vuota: 6 video",
+    "Lanella: Coda quasi vuota: 5 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
     "PopDisegno: Coda quasi vuota: 3 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
@@ -383,7 +383,7 @@
     },
     {
      "l": "Video pronti",
-     "v": 41
+     "v": 40
     },
     {
      "l": "Reel 7 gg",
@@ -446,7 +446,7 @@
       "Soleo: Coda per 1.3 giorni",
       "Comodea: tutto ok",
       "GiocaBirba: tutto ok",
-      "Lanella: Coda quasi vuota: 6 video",
+      "Lanella: Coda quasi vuota: 5 video",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
       "PopDisegno: Coda quasi vuota: 3 video",
@@ -489,7 +489,7 @@
       "Soleo: 13 video, 1.3 giorni",
       "Comodea: 6 video, 2.0 giorni",
       "GiocaBirba: 4 video, 4.0 giorni",
-      "Lanella: 6 video, 0.9 giorni",
+      "Lanella: 5 video, 0.7 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 3 video, 3.0 giorni",
       "PopDisegno: 3 video, 0.8 giorni",
@@ -884,7 +884,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 41
+     "v": 40
     },
     {
      "l": "Crediti usati",
@@ -1316,9 +1316,16 @@
    "sottotitolo": "lanella.art",
    "stato": "rosso",
    "allarmi": [
-    "Coda quasi vuota: 6 video"
+    "Coda quasi vuota: 5 video"
    ],
    "eventi": [
+    {
+     "t": "2027-01-02T13:37",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (lanella-00155)",
+     "link": "https://www.instagram.com/reel/DhsZM28BWZb/"
+    },
     {
      "t": "2027-01-02T09:05",
      "tipo": "reel",
@@ -1367,27 +1374,20 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (lanella-00125)",
      "link": "https://www.instagram.com/reel/DhlJ2VwBIXV/"
-    },
-    {
-     "t": "2026-12-30T16:25",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (lanella-00124)",
-     "link": "https://www.instagram.com/reel/Dhk9-3XMycv/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 6
+     "v": 5
     },
     {
      "l": "Giorni",
-     "v": 0.9
+     "v": 0.7
     },
     {
      "l": "Oggi",
-     "v": "1/7"
+     "v": "2/7"
     },
     {
      "l": "7 giorni",
@@ -1400,8 +1400,8 @@
      "tipo": "operaio",
      "stato": "rosso",
      "righe": [
-      "6 video pronti, 0.9 giorni di copertura",
-      "Prossimo: lnw04_mani"
+      "5 video pronti, 0.7 giorni di copertura",
+      "Prossimo: lnw02_letto"
      ]
     },
     {
@@ -1414,8 +1414,8 @@
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-02 09:00",
-       "u": "https://www.instagram.com/reel/Dhr6AGTPmEv/"
+       "t": "Ultimo reel · 01-02 13:30",
+       "u": "https://www.instagram.com/reel/DhsZM28BWZb/"
       }
      ]
     },
