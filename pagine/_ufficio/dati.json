@@ -1,14 +1,30 @@
 {
- "generato": "2027-01-02T01:07",
+ "generato": "2027-01-02T08:11",
  "eventi": [
   {
-   "t": "2027-01-02T01:07",
+   "t": "2027-01-02T08:10",
    "tipo": "analisi",
    "agente": "Radar",
    "piano": "ricerca",
    "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 158: 52 video letti, 0 caldi",
+   "testo": "Radar giro 159: 75 video letti, 0 caldi",
    "link": null
+  },
+  {
+   "t": "2027-01-02T08:08",
+   "tipo": "analisi",
+   "agente": "Scout virale",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
+  },
+  {
+   "t": "2027-01-02T07:09",
+   "tipo": "errore",
+   "agente": "Agente Ad Library",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2027-01-01T22:20",
@@ -125,22 +141,6 @@
    "link": "https://www.instagram.com/reel/DhpQdM2ik1c/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2027-01-01T08:08",
-   "tipo": "analisi",
-   "agente": "Scout virale",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
-  },
-  {
-   "t": "2027-01-01T07:08",
-   "tipo": "errore",
-   "agente": "Agente Ad Library",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Ad Library: permesso Meta mancante"
   },
   {
    "t": "2026-12-31T22:23",
@@ -386,7 +386,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 128
+     "v": 127
     },
     {
      "l": "Allarmi",
@@ -505,7 +505,7 @@
       "Soleo: 41 reel in 7 giorni",
       "Comodea: 13 reel in 7 giorni",
       "GiocaBirba: 2 reel in 7 giorni",
-      "Lanella: 30 reel in 7 giorni",
+      "Lanella: 29 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 3 reel in 7 giorni",
       "PopDisegno: 17 reel in 7 giorni",
@@ -516,20 +516,20 @@
    ],
    "eventi": [
     {
+     "t": "2027-01-02T07:09",
+     "tipo": "errore",
+     "agente": "Agente Ad Library",
+     "piano": "ricerca",
+     "nome_piano": "Ricerca prodotto",
+     "testo": "Ad Library: permesso Meta mancante"
+    },
+    {
      "t": "2027-01-01T08:27",
      "tipo": "errore",
      "agente": "Pubblicazione",
      "testo": "Turno 08:15 non uscito: HTTP 400: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", …",
      "piano": "ricciolina",
      "nome_piano": "Ricciolina"
-    },
-    {
-     "t": "2027-01-01T07:08",
-     "tipo": "errore",
-     "agente": "Agente Ad Library",
-     "piano": "ricerca",
-     "nome_piano": "Ricerca prodotto",
-     "testo": "Ad Library: permesso Meta mancante"
     }
    ]
   },
@@ -669,7 +669,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 52
+     "v": 75
     },
     {
      "l": "Caldi",
@@ -701,9 +701,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@mycozysharkblanket: 25 video",
-      "@puffdraw: 2 video",
-      "@sharkblankieshop: 25 video"
+      "@sheldonandgeorgie: 25 video",
+      "@mrcomfyshark: 25 video",
+      "@mycozysharkblanket: 25 video"
      ],
      "link": []
     },
@@ -743,19 +743,19 @@
      "compito": "Video dei competitor sopra la loro media (IG + TikTok)",
      "stato": "verde",
      "righe": [
-      "comodea: @my.rolli ×108.7",
-      "mestolina: @devocio.cocina ×43.4",
+      "comodea: @my.rolli ×106.8",
+      "mestolina: @devocio.cocina ×38.1",
       "ciabattepazze: @alldaylegs.co ×29.5",
-      "comodea: @my.rolli ×18.6",
-      "ciabattepazze: @alldaylegs.co ×14.3"
+      "mestolina: @devocio.cocina ×20.9",
+      "comodea: @my.rolli ×18.8"
      ],
      "link": [
       {
-       "t": "@my.rolli ×108.7",
+       "t": "@my.rolli ×106.8",
        "u": "https://www.instagram.com/reel/Dhdps9bR5LW/"
       },
       {
-       "t": "@devocio.cocina ×43.4",
+       "t": "@devocio.cocina ×38.1",
        "u": "https://www.instagram.com/reel/Dhdoxg9t_sO/"
       },
       {
@@ -763,12 +763,12 @@
        "u": "https://www.instagram.com/reel/Dg78ui7t4Gw/"
       },
       {
-       "t": "@my.rolli ×18.6",
-       "u": "https://www.instagram.com/reel/DhgBPzBRqKB/"
+       "t": "@devocio.cocina ×20.9",
+       "u": "https://www.instagram.com/reel/Dhnu999NhTI/"
       },
       {
-       "t": "@alldaylegs.co ×14.3",
-       "u": "https://www.instagram.com/reel/Dg79njntfYt/"
+       "t": "@my.rolli ×18.8",
+       "u": "https://www.instagram.com/reel/DhgBPzBRqKB/"
       }
      ]
     },
@@ -785,16 +785,16 @@
    ],
    "eventi": [
     {
-     "t": "2027-01-02T01:07",
+     "t": "2027-01-02T08:10",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 158: 52 video letti, 0 caldi",
+     "testo": "Radar giro 159: 75 video letti, 0 caldi",
      "link": null
     },
     {
-     "t": "2027-01-01T08:08",
+     "t": "2027-01-02T08:08",
      "tipo": "analisi",
      "agente": "Scout virale",
      "piano": "ricerca",
@@ -802,7 +802,7 @@
      "testo": "Giro dello scout: 14 video sopra la media, 7 profili non letti"
     },
     {
-     "t": "2027-01-01T07:08",
+     "t": "2027-01-02T07:09",
      "tipo": "errore",
      "agente": "Agente Ad Library",
      "piano": "ricerca",
@@ -1215,16 +1215,16 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "@my.rolli ×108.7",
-      "@my.rolli ×18.6"
+      "@my.rolli ×106.8",
+      "@my.rolli ×18.8"
      ],
      "link": [
       {
-       "t": "@my.rolli ×108.7",
+       "t": "@my.rolli ×106.8",
        "u": "https://www.instagram.com/reel/Dhdps9bR5LW/"
       },
       {
-       "t": "@my.rolli ×18.6",
+       "t": "@my.rolli ×18.8",
        "u": "https://www.instagram.com/reel/DhgBPzBRqKB/"
       }
      ]
@@ -1398,7 +1398,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 30
+     "v": 29
     }
    ],
    "agenti": [
@@ -1416,7 +1416,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "30 reel usciti in 7 giorni, 25 turni non andati",
+      "29 reel usciti in 7 giorni, 25 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1597,27 +1597,27 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "@devocio.cocina ×43.4",
-      "@salvaforno_italia ×7.9",
-      "@devocio.cocina ×6.4",
-      "@devocio.cocina ×6.1"
+      "@devocio.cocina ×38.1",
+      "@devocio.cocina ×20.9",
+      "@salvaforno_italia ×15.7",
+      "@salvaforno_italia ×8.1"
      ],
      "link": [
       {
-       "t": "@devocio.cocina ×43.4",
+       "t": "@devocio.cocina ×38.1",
        "u": "https://www.instagram.com/reel/Dhdoxg9t_sO/"
       },
       {
-       "t": "@salvaforno_italia ×7.9",
+       "t": "@devocio.cocina ×20.9",
+       "u": "https://www.instagram.com/reel/Dhnu999NhTI/"
+      },
+      {
+       "t": "@salvaforno_italia ×15.7",
        "u": "https://www.instagram.com/reel/DhiqUWuAGEq/"
       },
       {
-       "t": "@devocio.cocina ×6.4",
-       "u": "https://www.instagram.com/reel/Dhfx2VdIRGY/"
-      },
-      {
-       "t": "@devocio.cocina ×6.1",
-       "u": "https://www.instagram.com/reel/Dhnu999NhTI/"
+       "t": "@salvaforno_italia ×8.1",
+       "u": "https://www.instagram.com/reel/Dhi9PeqAahc/"
       }
      ]
     }

@@ -1,4 +1,4 @@
-# Scout virale — 01/01/2027 08:08
+# Scout virale — 02/01/2027 08:08
 Post video recenti (7 giorni, o 30/90 se la settimana è fiacca) che rendono molto più del solito per quel profilo (x = quante volte la mediana: like + 3 × commenti su Instagram, views su TikTok). Per farne varianti: dì a Claude «approva N».
 
 ## lanella — 0 profili letti su 2
@@ -17,8 +17,8 @@ Profili non letti:
 ## comodea — 1 profili letti su 1
 | N | profilo | x | like | commenti | data | caption | link |
 |---|---|---|---|---|---|---|---|
-| 1 | @my.rolli | 108.7 | 28835 | 6300 | 27/12 | Comment “ROLLI” if you want one! 🤍🧼 #cleantok #cleaninghacks #backpain #cleaningmotivaton  | https://www.instagram.com/reel/Dhdps9bR5LW/ |
-| 2 | @my.rolli | 18.6 | 4099 | 1353 | 28/12 | Comment “ROLLI” if you want one! 🤍🧼 #cleaninghacks #cleaning #momlife #backpain | https://www.instagram.com/reel/DhgBPzBRqKB/ |
+| 1 | @my.rolli | 106.8 | 29057 | 6365 | 27/12 | Comment “ROLLI” if you want one! 🤍🧼 #cleantok #cleaninghacks #backpain #cleaningmotivaton  | https://www.instagram.com/reel/Dhdps9bR5LW/ |
+| 2 | @my.rolli | 18.8 | 4337 | 1385 | 28/12 | Comment “ROLLI” if you want one! 🤍🧼 #cleaninghacks #cleaning #momlife #backpain | https://www.instagram.com/reel/DhgBPzBRqKB/ |
 
 ## ciabattepazze — 4 profili letti su 4 (ultimi 30 giorni: questa settimana niente di forte)
 | N | profilo | x | like | commenti | data | caption | link |
@@ -47,12 +47,12 @@ Profili non letti:
 ## mestolina — 2 profili letti su 2
 | N | profilo | x | like | commenti | data | caption | link |
 |---|---|---|---|---|---|---|---|
-| 9 | @devocio.cocina | 43.4 | 11205 | 826 | 27/12 | Comenta “TIJERAS” y te mando el enlace 👇 ¡Deja de perder el tiempo picando verdura a mano! | https://www.instagram.com/reel/Dhdoxg9t_sO/ |
-| 10 | @salvaforno_italia | 7.9 | 1236 | 193 | 29/12 | Ogni mamma che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e | https://www.instagram.com/reel/DhiqUWuAGEq/ |
-| 11 | @devocio.cocina | 6.4 | 833 | 398 | 28/12 | Comenta “TIJERAS” y te mando el enlace 👇 ¡Deja de perder el tiempo picando verdura a mano! | https://www.instagram.com/reel/Dhfx2VdIRGY/ |
-| 12 | @devocio.cocina | 6.1 | 1668 | 89 | 31/12 | Comenta “TIJERAS” y te mando el enlace 👇 ¡Deja de perder el tiempo picando verdura a mano! | https://www.instagram.com/reel/Dhnu999NhTI/ |
-| 13 | @salvaforno_italia | 4.2 | 452 | 169 | 27/12 | Ogni mamma che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e | https://www.instagram.com/reel/DheBElqgPTd/ |
-| 14 | @salvaforno_italia | 4.1 | 485 | 155 | 29/12 | Ogni nonna che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e | https://www.instagram.com/reel/Dhi9PeqAahc/ |
+| 9 | @devocio.cocina | 38.1 | 11351 | 835 | 27/12 | Comenta “TIJERAS” y te mando el enlace 👇 ¡Deja de perder el tiempo picando verdura a mano! | https://www.instagram.com/reel/Dhdoxg9t_sO/ |
+| 10 | @devocio.cocina | 20.9 | 5140 | 820 | 31/12 | Comenta “TIJERAS” y te mando el enlace 👇 ¡Deja de perder el tiempo picando verdura a mano! | https://www.instagram.com/reel/Dhnu999NhTI/ |
+| 11 | @salvaforno_italia | 15.7 | 1354 | 224 | 29/12 | Ogni mamma che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e | https://www.instagram.com/reel/DhiqUWuAGEq/ |
+| 12 | @salvaforno_italia | 8.1 | 525 | 174 | 29/12 | Ogni nonna che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e | https://www.instagram.com/reel/Dhi9PeqAahc/ |
+| 13 | @salvaforno_italia | 7.5 | 462 | 170 | 27/12 | Ogni mamma che cucina ne ha bisogno 😍 Chiudi i 4 angoli, ci metti dentro quello che vuoi e | https://www.instagram.com/reel/DheBElqgPTd/ |
+| 14 | @devocio.cocina | 7.3 | 1962 | 229 | 01/01 | Comenta “TIJERAS” y te mando el enlace 👇 ¡Deja de perder el tiempo picando verdura a mano! | https://www.instagram.com/reel/Dhq1WqJNo6R/ |
 
 ## pijamamania — 6 profili letti su 6
 Niente sopra la media negli ultimi 90 giorni.

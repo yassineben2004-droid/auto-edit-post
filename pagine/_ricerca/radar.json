@@ -1,16 +1,16 @@
 {
- "aggiornato": "2027-01-02T00:07+00:00",
- "giro": 158,
- "video_letti": 52,
+ "aggiornato": "2027-01-02T07:10+00:00",
+ "giro": 159,
+ "video_letti": 75,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@mycozysharkblanket: 25 video",
-   "@puffdraw: 2 video",
-   "@sharkblankieshop: 25 video"
+   "@sheldonandgeorgie: 25 video",
+   "@mrcomfyshark: 25 video",
+   "@mycozysharkblanket: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "meg ryan",
+   "keyword": "fabrizio pregliasco",
    "traffico": null
   },
   {
-   "keyword": "dexter resurrection 3",
+   "keyword": "oroscopo",
    "traffico": null
   },
   {
-   "keyword": "trump",
+   "keyword": "giuliana benetton",
    "traffico": null
   },
   {
-   "keyword": "bbc news",
+   "keyword": "minaccia",
    "traffico": null
   },
   {
-   "keyword": "successione debiti defunto",
+   "keyword": "l'eredità",
    "traffico": null
   },
   {
-   "keyword": "cnn",
+   "keyword": "firenze",
    "traffico": null
   },
   {
-   "keyword": "bbc",
+   "keyword": "the twin serie tv",
    "traffico": null
   },
   {
-   "keyword": "aaron taylor-johnson",
+   "keyword": "china suarez",
    "traffico": null
   },
   {
-   "keyword": "garnacho",
+   "keyword": "calciomercato milan diallo",
    "traffico": null
   },
   {
-   "keyword": "robert eggers",
+   "keyword": "teheran",
    "traffico": null
   }
  ],
