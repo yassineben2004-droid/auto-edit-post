@@ -1,16 +1,16 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/01/2027 15:07
+Aggiornato: 02/01/2027 15:37
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ⏸ in pausa · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | - | 01-01 18:30 ⚠ coda_vuota | 17 pubblicati, 8 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 10:45, 13:15, 17:00, 19:30, 21:00 | 6 | 13 | 2.2 gg | sab 17:00 | 01-02 13:15 ✅ | 44 pubblicati, 28 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 10:45, 13:15, 17:00, 19:30, 21:00 | 6 | 13 | 2.2 gg | sab 17:00 | 01-02 13:15 ✅ | 44 pubblicati, 27 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 6 | 2.0 gg | sab 20:30 | 01-02 13:00 ✅ | 15 pubblicati, 3 saltati |
-| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 21 saltati |
+| Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 20 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 4 | 4.0 gg | sab 18:30 | 01-01 18:30 ✅ | 2 pubblicati |
-| Insegnia | ✅ attiva · IG | 13:00 | 1 | 2 | 2.0 gg | dom 21:00 | 01-02 13:00 ✅ | 3 pubblicati, 7 saltati |
+| Insegnia | ✅ attiva · IG | 13:00 | 1 | 2 | 2.0 gg | dom 21:00 | 01-02 13:00 ✅ | 3 pubblicati, 6 saltati |
 | Lanella | ✅ attiva · IG | 09:00, 13:30, 21:00 | 3 | 5 | 1.7 gg | sab 21:00 | 01-02 13:30 ✅ | 28 pubblicati, 25 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | sab 18:30 | 01-02 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 3 | 3.0 gg | sab 19:30 | 01-01 19:30 ✅ | 3 pubblicati |
