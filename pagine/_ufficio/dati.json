@@ -1,6 +1,24 @@
 {
- "generato": "2027-01-02T13:01",
+ "generato": "2027-01-02T13:09",
  "eventi": [
+  {
+   "t": "2027-01-02T13:06",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (popdisegno-00155)",
+   "link": "https://www.instagram.com/reel/DhsVpdZBEWn/",
+   "piano": "popdisegno",
+   "nome_piano": "PopDisegno"
+  },
+  {
+   "t": "2027-01-02T13:05",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (comodea-00016)",
+   "link": "https://www.instagram.com/reel/DhsVipmBC46/",
+   "piano": "comodea",
+   "nome_piano": "Comodea"
+  },
   {
    "t": "2027-01-02T12:52",
    "tipo": "analisi",
@@ -333,15 +351,6 @@
    "nome_piano": "PopDisegno"
   },
   {
-   "t": "2026-12-31T13:26",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (comodea-00004)",
-   "link": "https://www.instagram.com/reel/DhnOTh4gQYY/",
-   "piano": "comodea",
-   "nome_piano": "Comodea"
-  },
-  {
    "t": "2026-12-31T12:13",
    "tipo": "reel",
    "agente": "Pubblicazione",
@@ -349,15 +358,6 @@
    "link": "https://www.instagram.com/reel/DhnF-J9v-0q/",
    "piano": "lanella",
    "nome_piano": "Lanella"
-  },
-  {
-   "t": "2026-12-31T10:55",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00128)",
-   "link": "https://www.instagram.com/reel/Dhm8_Uyh-yx/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -371,7 +371,7 @@
     "Soleo: Coda per 1.4 giorni",
     "Lanella: Coda quasi vuota: 6 video",
     "Luce di Fede: Coda quasi vuota: 0 video",
-    "PopDisegno: Coda per 1.0 giorni",
+    "PopDisegno: Coda quasi vuota: 3 video",
     "PopDisegno: 🪦 Verso il kill: Disegna",
     "Ricciolina: Coda per 1.0 giorni",
     "Ricciolina: 🪦 Verso il kill: Ricci"
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 44
+     "v": 42
     },
     {
      "l": "Reel 7 gg",
-     "v": 130
+     "v": 132
     },
     {
      "l": "Allarmi",
@@ -449,7 +449,7 @@
       "Lanella: Coda quasi vuota: 6 video",
       "Luce di Fede: Coda quasi vuota: 0 video",
       "Mestolina: tutto ok",
-      "PopDisegno: Coda per 1.0 giorni",
+      "PopDisegno: Coda quasi vuota: 3 video",
       "Ricciolina: Coda per 1.0 giorni",
       "Customer care: tutto ok"
      ],
@@ -487,12 +487,12 @@
      "stato": "verde",
      "righe": [
       "Soleo: 14 video, 1.4 giorni",
-      "Comodea: 7 video, 2.3 giorni",
+      "Comodea: 6 video, 2.0 giorni",
       "GiocaBirba: 4 video, 4.0 giorni",
       "Lanella: 6 video, 0.9 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 3 video, 3.0 giorni",
-      "PopDisegno: 4 video, 1.0 giorni",
+      "PopDisegno: 3 video, 0.8 giorni",
       "Ricciolina: 6 video, 1.0 giorni"
      ],
      "link": []
@@ -504,12 +504,12 @@
      "stato": "verde",
      "righe": [
       "Soleo: 43 reel in 7 giorni",
-      "Comodea: 14 reel in 7 giorni",
+      "Comodea: 15 reel in 7 giorni",
       "GiocaBirba: 2 reel in 7 giorni",
       "Lanella: 28 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 3 reel in 7 giorni",
-      "PopDisegno: 17 reel in 7 giorni",
+      "PopDisegno: 18 reel in 7 giorni",
       "Ricciolina: 23 reel in 7 giorni"
      ],
      "link": []
@@ -884,7 +884,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 44
+     "v": 42
     },
     {
      "l": "Crediti usati",
@@ -1096,6 +1096,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2027-01-02T13:05",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (comodea-00016)",
+     "link": "https://www.instagram.com/reel/DhsVipmBC46/"
+    },
+    {
      "t": "2027-01-02T09:35",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1143,31 +1150,24 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (comodea-00012)",
      "link": "https://www.instagram.com/reel/DhnoSp3R6Yl/"
-    },
-    {
-     "t": "2026-12-31T13:26",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (comodea-00004)",
-     "link": "https://www.instagram.com/reel/DhnOTh4gQYY/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 7
+     "v": 6
     },
     {
      "l": "Giorni",
-     "v": 2.3
+     "v": 2.0
     },
     {
      "l": "Oggi",
-     "v": "1/3"
+     "v": "2/3"
     },
     {
      "l": "7 giorni",
-     "v": 14
+     "v": 15
     }
    ],
    "agenti": [
@@ -1176,8 +1176,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "7 video pronti, 2.3 giorni di copertura",
-      "Prossimo: cmw03_forno"
+      "6 video pronti, 2.0 giorni di copertura",
+      "Prossimo: cmw02_sabato"
      ]
     },
     {
@@ -1185,13 +1185,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "14 reel usciti in 7 giorni, 3 turni non andati",
+      "15 reel usciti in 7 giorni, 3 turni non andati",
       "3 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-02 09:30",
-       "u": "https://www.instagram.com/reel/Dhr9faZRn4x/"
+       "t": "Ultimo reel · 01-02 13:00",
+       "u": "https://www.instagram.com/reel/DhsVipmBC46/"
       }
      ]
     },
@@ -1621,12 +1621,19 @@
    "tipo": "store",
    "nome": "PopDisegno",
    "sottotitolo": "popdisegno.art",
-   "stato": "giallo",
+   "stato": "rosso",
    "allarmi": [
-    "Coda per 1.0 giorni",
+    "Coda quasi vuota: 3 video",
     "🪦 Verso il kill: Disegna"
    ],
    "eventi": [
+    {
+     "t": "2027-01-02T13:06",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (popdisegno-00155)",
+     "link": "https://www.instagram.com/reel/DhsVpdZBEWn/"
+    },
     {
      "t": "2026-12-31T21:11",
      "tipo": "reel",
@@ -1675,41 +1682,34 @@
      "agente": "Pubblicazione",
      "testo": "Reel pubblicato (popdisegno-00128)",
      "link": "https://www.instagram.com/reel/Dhm8_Uyh-yx/"
-    },
-    {
-     "t": "2026-12-31T08:24",
-     "tipo": "reel",
-     "agente": "Pubblicazione",
-     "testo": "Reel pubblicato (popdisegno-00127)",
-     "link": "https://www.instagram.com/reel/DhmryUNOQbq/"
     }
    ],
    "kpi": [
     {
      "l": "In coda",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Giorni",
-     "v": 1.0
+     "v": 0.8
     },
     {
      "l": "Oggi",
-     "v": "0/4"
+     "v": "1/4"
     },
     {
      "l": "7 giorni",
-     "v": 17
+     "v": 18
     }
    ],
    "agenti": [
     {
      "nome": "Contenuti",
      "tipo": "operaio",
-     "stato": "verde",
+     "stato": "rosso",
      "righe": [
-      "4 video pronti, 1.0 giorni di copertura",
-      "Prossimo: pdw01_gattino"
+      "3 video pronti, 0.8 giorni di copertura",
+      "Prossimo: pdw02_farfalla"
      ]
     },
     {
@@ -1717,13 +1717,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 29 turni non andati",
+      "18 reel usciti in 7 giorni, 29 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 12-31 21:00",
-       "u": "https://www.instagram.com/reel/DhoDeTjKuPC/"
+       "t": "Ultimo reel · 01-02 13:00",
+       "u": "https://www.instagram.com/reel/DhsVpdZBEWn/"
       }
      ]
     },

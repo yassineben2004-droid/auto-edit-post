@@ -1,31 +1,35 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/01/2027 13:01
+Aggiornato: 02/01/2027 13:09
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ⏸ in pausa · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | - | 01-01 18:30 ⚠ coda_vuota | 17 pubblicati, 8 saltati |
 | Soleo | ✅ attiva · IG | 08:15, 10:45, 13:15, 17:00, 19:30, 21:00 | 6 | 14 | 2.3 gg | sab 13:15 | 01-02 10:45 ✅ | 43 pubblicati, 29 saltati |
-| Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 7 | 2.3 gg | sab 20:30 | 01-02 09:30 ✅ | 14 pubblicati, 3 saltati |
+| Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 6 | 2.0 gg | sab 20:30 | 01-02 13:00 ✅ | 15 pubblicati, 3 saltati |
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 22 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 4 | 4.0 gg | sab 18:30 | 01-01 18:30 ✅ | 2 pubblicati |
-| Insegnia | ✅ attiva · IG | 13:00 | 1 | 3 | 3.0 gg | dom 21:00 | 12-31 13:00 ✅ | 2 pubblicati, 7 saltati |
+| Insegnia | ✅ attiva · IG | 13:00 | 1 | 2 | 2.0 gg | dom 21:00 | 01-02 13:00 ✅ | 3 pubblicati, 7 saltati |
 | Lanella | ✅ attiva · IG | 09:00, 13:30, 21:00 | 3 | 6 | 2.0 gg | sab 13:30 | 01-02 09:00 ✅ | 28 pubblicati, 25 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | sab 18:30 | 01-02 12:45 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
 | Mestolina | ✅ attiva · IG | 19:30 | 1 | 3 | 3.0 gg | sab 19:30 | 01-01 19:30 ✅ | 3 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
-| PopDisegno | ✅ attiva · IG | 13:00, 19:00 | 2 | 4 | 2.0 gg | sab 19:00 | 01-01 21:00 ⚠ coda_vuota | 17 pubblicati, 29 saltati |
+| PopDisegno | ✅ attiva · IG | 13:00, 19:00 | 2 | 3 | 1.5 gg | sab 19:00 | 01-02 13:00 ✅ | 18 pubblicati, 29 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
 | Ricciolina | ✅ attiva · IG | 09:30, 15:00, 20:30 | 3 | 6 | 2.0 gg | sab 15:00 | 01-02 09:30 ✅ | 23 pubblicati, 22 saltati |
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
+- **PopDisegno**: coda quasi finita (3 video ≈ 1.5 giorni)
 
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2027-01-02 13:00 | PopDisegno | inserito: ig_angel_children.m4a | https://www.instagram.com/reel/DhsVpdZBEWn/ |
+| 2027-01-02 13:00 | Insegnia | - | https://www.instagram.com/reel/DhsVl-cB-yW/ |
+| 2027-01-02 13:00 | Comodea | inserito: DfblOSux_I5.m4a | https://www.instagram.com/reel/DhsVipmBC46/ |
 | 2027-01-02 10:45 | Soleo | inserito: ig_shibuya.m4a | https://www.instagram.com/reel/DhsF8vKRsdx/ |
 | 2027-01-02 09:30 | Ricciolina | inserito: ig_we_are_the_people.m4a | https://www.instagram.com/reel/Dhr9jQUlmks/ |
 | 2027-01-02 09:30 | Comodea | inserito: ig_training_lay_all.m4a | https://www.instagram.com/reel/Dhr9faZRn4x/ |
@@ -43,6 +47,3 @@ Aggiornato: 02/01/2027 13:01
 | 2027-01-01 09:30 | Ricciolina | inserito: ig_training_lay_all.m4a | https://www.instagram.com/reel/DhpZiIaHD2G/ · FB: https://www.facebook.com/reel/30757160677217217 |
 | 2027-01-01 09:30 | Comodea | inserito: ig_good_morning.m4a | https://www.instagram.com/reel/DhpZS0YgEQl/ · FB: https://www.facebook.com/reel/2157058914915391 |
 | 2027-01-01 08:15 | Soleo | inserito: DgQnkhVhiD2.m4a | https://www.instagram.com/reel/DhpQdM2ik1c/ · FB: https://www.facebook.com/reel/1823725742076243 |
-| 2026-12-31 22:15 | Soleo | inserito: DelynysP4YQ.m4a | https://www.instagram.com/reel/DhoLriwguZu/ · FB: https://www.facebook.com/reel/1216009801362285 |
-| 2026-12-31 22:15 | Ricciolina | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DhoLyajA2yR/ · FB: https://www.facebook.com/reel/1506245867512874 |
-| 2026-12-31 21:00 | Soleo | inserito: tr_blue_danube.m4a | https://www.instagram.com/reel/DhoDPp_K_-8/ · FB: https://www.facebook.com/reel/2755510048218253 |
