@@ -1,19 +1,19 @@
 # Pannello Auto Edit & Post
 
-Aggiornato: 02/01/2027 19:14
+Aggiornato: 02/01/2027 19:41
 
 | Pagina | Stato | Orari oggi | Post/giorno | In coda | Copertura | Prossimo | Ultimo | Ultimi 7gg |
 |---|---|---|---|---|---|---|---|---|
 | AfterShift | ⏸ in pausa · IG | 07:45, 12:45, 14:30, 18:15, 20:30, 21:45, 23:15 | 7 | 0 | 0.0 gg | - | 12-01 20:30 ✅ | 0 pubblicati |
 | BottiZero | ⏸ in pausa · FB | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | - | 01-01 18:30 ⚠ coda_vuota | 16 pubblicati, 8 saltati |
-| Soleo | ✅ attiva · IG | 08:15, 10:45, 13:15, 17:00, 19:30, 21:00 | 6 | 12 | 2.0 gg | sab 19:30 | 01-02 17:00 ✅ | 45 pubblicati, 25 saltati |
+| Soleo | ✅ attiva · IG | 08:15, 10:45, 13:15, 17:00, 19:30, 21:00 | 6 | 11 | 1.8 gg | sab 21:00 | 01-02 19:30 ✅ | 46 pubblicati, 25 saltati |
 | Comodea | ✅ attiva · IG | 09:30, 13:00, 20:30 | 3 | 6 | 2.0 gg | sab 20:30 | 01-02 13:00 ✅ | 15 pubblicati, 3 saltati |
 | Doni di Natale | ⏸ in pausa · IG | 08:15, 09:45, 10:45, 12:45, 14:00, 15:30, 17:15, 18:30, 21:00, 22:15 | 10 | 0 | 0.0 gg | - | 12-28 15:30 ⚠ coda_vuota | 0 pubblicati, 18 saltati |
 | GiocaBirba | ✅ attiva · IG | 18:30 | 1 | 3 | 3.0 gg | dom 18:30 | 01-02 18:30 ✅ | 3 pubblicati |
 | Insegnia | ✅ attiva · IG | 13:00 | 1 | 2 | 2.0 gg | dom 21:00 | 01-02 13:00 ✅ | 3 pubblicati, 6 saltati |
 | Lanella | ✅ attiva · IG | 09:00, 13:30, 21:00 | 3 | 5 | 1.7 gg | sab 21:00 | 01-02 13:30 ✅ | 26 pubblicati, 25 saltati |
 | Luce di Fede | ✅ attiva · IG | 08:15, 12:45, 18:30, 21:00 | 4 | 0 | 0.0 gg | sab 21:00 | 01-02 18:30 ⚠ coda_vuota | 0 pubblicati, 28 saltati |
-| Mestolina | ✅ attiva · IG | 19:30 | 1 | 3 | 3.0 gg | sab 19:30 | 01-01 19:30 ✅ | 3 pubblicati |
+| Mestolina | ✅ attiva · IG | 19:30 | 1 | 2 | 2.0 gg | dom 19:30 | 01-02 19:30 ✅ | 4 pubblicati |
 | PijamaMania | ⏸ in pausa · IG | 08:00, 09:45, 11:30, 13:00, 14:45, 16:30, 18:00, 19:30, 21:00, 22:30 | 10 | 63 | 6.3 gg | - | 12-17 08:00 ⚠ mancato | 0 pubblicati |
 | PopDisegno | ✅ attiva · IG | 13:00, 19:00 | 2 | 2 | 1.0 gg | dom 13:00 | 01-02 19:00 ✅ | 19 pubblicati, 25 saltati |
 | Raven & Resin by Cole | ⏸ in pausa · IG | 00:30, 02:30, 14:30, 18:30 | 4 | 22 | 5.5 gg | - | - | 0 pubblicati |
@@ -21,6 +21,7 @@ Aggiornato: 02/01/2027 19:14
 | Trucchina | ⏸ in pausa · IG | - | 0 | 1 | 1.0 gg | - | - | 0 pubblicati |
 
 ## ⚠ Da guardare
+- **Soleo**: coda quasi finita (11 video ≈ 1.8 giorni)
 - **Lanella**: coda quasi finita (5 video ≈ 1.7 giorni)
 - **Luce di Fede**: coda quasi finita (0 video ≈ 0.0 giorni)
 - **PopDisegno**: coda quasi finita (2 video ≈ 1.0 giorni)
@@ -29,6 +30,8 @@ Aggiornato: 02/01/2027 19:14
 ## Ultimi post
 | Quando | Pagina | Audio | Link |
 |---|---|---|---|
+| 2027-01-02 19:30 | Soleo | inserito: ig_clint_eastwood.m4a | https://www.instagram.com/reel/DhtCVwWRGtI/ |
+| 2027-01-02 19:30 | Mestolina | inserito: mestolina_mst13_mamma.m4a | https://www.instagram.com/reel/DhtCZxRtC9c/ |
 | 2027-01-02 19:00 | PopDisegno | inserito: ig_good_morning.m4a | https://www.instagram.com/reel/Dhs-uQovLO1/ |
 | 2027-01-02 18:30 | GiocaBirba | inserito: ig_summer_place.m4a | https://www.instagram.com/reel/Dhs7PgiKge7/ |
 | 2027-01-02 17:00 | Soleo | inserito: ig_good_morning.m4a | https://www.instagram.com/reel/Dhsw7okhvGZ/ |
@@ -47,5 +50,3 @@ Aggiornato: 02/01/2027 19:14
 | 2027-01-01 19:30 | Mestolina | inserito: mestolina_mst12_nonno.m4a | https://www.instagram.com/reel/Dhqdj3vSNUO/ · FB: https://www.facebook.com/reel/1655711212424033 |
 | 2027-01-01 18:30 | GiocaBirba | inserito: ig_clocks_violao.m4a | https://www.instagram.com/reel/DhqWy1IheNH/ · FB: https://www.facebook.com/reel/1861279018474529 |
 | 2027-01-01 17:00 | Ricciolina | inserito: DeQ30juIto-.m4a | https://www.instagram.com/reel/DhqMzg6SnZC/ · FB: https://www.facebook.com/reel/1879905240007493 |
-| 2027-01-01 17:00 | Comodea | inserito: comodea_cmd06_pov.m4a | https://www.instagram.com/reel/DhqMmOQy1tf/ · FB: https://www.facebook.com/reel/3089215991415351 |
-| 2027-01-01 14:30 | Ricciolina | inserito: Dfn9wfYR-6A.m4a | https://www.instagram.com/reel/Dhp7TR6gIml/ · FB: https://www.facebook.com/reel/2234313367167797 |
