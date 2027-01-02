@@ -1,5 +1,5 @@
-# Radar prodotti — giro 159, 02/01 07:10 UTC
-75 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
+# Radar prodotti — giro 160, 02/01 11:52 UTC
+52 video letti, 0 mai visti. Punti = velocità views + engagement + batte il profilo + segnali da negozio + freschezza.
 
 ## Più caldi
 | punti | views | views/ora | dove | testo | link |
@@ -12,13 +12,13 @@
 ## Trend Google (ricerche in salita in Italia)
 | ricerca | traffico |
 |---|---|
-| fabrizio pregliasco | — |
-| oroscopo | — |
-| giuliana benetton | — |
-| minaccia | — |
-| l'eredità | — |
-| firenze | — |
-| the twin serie tv | — |
-| china suarez | — |
-| calciomercato milan diallo | — |
-| teheran | — |
+| brighton & hove albion - manchester united | — |
+| dusan vlahovic | — |
+| jon bernthal | — |
+| vr46 racing | — |
+| yahoo! finanza | — |
+| cagliari vs genoa | — |
+| frangia | — |
+| sport oggi in tv rai | — |
+| ascolti tv | — |
+| cagliari - genoa | — |

@@ -1,16 +1,16 @@
 {
- "aggiornato": "2027-01-02T07:10+00:00",
- "giro": 159,
- "video_letti": 75,
+ "aggiornato": "2027-01-02T11:52+00:00",
+ "giro": 160,
+ "video_letti": 52,
  "nuovi": 0,
  "squadre": {
   "Radar TikTok hashtag": [
    "TikTok non lascia leggere gli hashtag gratis: si accendono con Apify (secret APIFY_TOKEN)"
   ],
   "Radar TikTok profili": [
-   "@sheldonandgeorgie: 25 video",
-   "@mrcomfyshark: 25 video",
-   "@mycozysharkblanket: 25 video"
+   "@puffdraw: 2 video",
+   "@sharkblankieshop: 25 video",
+   "@sheldonandgeorgie: 25 video"
   ],
   "Radar Apify": [
    "Spento: manca il secret APIFY_TOKEN (piano gratis Apify, 5 $ al mese)"
@@ -24,43 +24,43 @@
  "trend": [],
  "google_trends": [
   {
-   "keyword": "fabrizio pregliasco",
+   "keyword": "brighton & hove albion - manchester united",
    "traffico": null
   },
   {
-   "keyword": "oroscopo",
+   "keyword": "dusan vlahovic",
    "traffico": null
   },
   {
-   "keyword": "giuliana benetton",
+   "keyword": "jon bernthal",
    "traffico": null
   },
   {
-   "keyword": "minaccia",
+   "keyword": "vr46 racing",
    "traffico": null
   },
   {
-   "keyword": "l'eredità",
+   "keyword": "yahoo! finanza",
    "traffico": null
   },
   {
-   "keyword": "firenze",
+   "keyword": "cagliari vs genoa",
    "traffico": null
   },
   {
-   "keyword": "the twin serie tv",
+   "keyword": "frangia",
    "traffico": null
   },
   {
-   "keyword": "china suarez",
+   "keyword": "sport oggi in tv rai",
    "traffico": null
   },
   {
-   "keyword": "calciomercato milan diallo",
+   "keyword": "ascolti tv",
    "traffico": null
   },
   {
-   "keyword": "teheran",
+   "keyword": "cagliari - genoa",
    "traffico": null
   }
  ],

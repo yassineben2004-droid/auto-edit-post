@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-02T10:52",
+ "generato": "2027-01-02T12:53",
  "eventi": [
+  {
+   "t": "2027-01-02T12:52",
+   "tipo": "analisi",
+   "agente": "Radar",
+   "piano": "ricerca",
+   "nome_piano": "Ricerca prodotto",
+   "testo": "Radar giro 160: 52 video letti, 0 caldi",
+   "link": null
+  },
   {
    "t": "2027-01-02T10:49",
    "tipo": "reel",
@@ -45,15 +54,6 @@
    "link": "https://www.instagram.com/reel/Dhr03FfzQ1K/",
    "piano": "ciabattepazze",
    "nome_piano": "Soleo"
-  },
-  {
-   "t": "2027-01-02T08:10",
-   "tipo": "analisi",
-   "agente": "Radar",
-   "piano": "ricerca",
-   "nome_piano": "Ricerca prodotto",
-   "testo": "Radar giro 159: 75 video letti, 0 caldi",
-   "link": null
   },
   {
    "t": "2027-01-02T08:08",
@@ -387,7 +387,7 @@
     },
     {
      "l": "Reel 7 gg",
-     "v": 131
+     "v": 130
     },
     {
      "l": "Allarmi",
@@ -506,7 +506,7 @@
       "Soleo: 43 reel in 7 giorni",
       "Comodea: 14 reel in 7 giorni",
       "GiocaBirba: 2 reel in 7 giorni",
-      "Lanella: 29 reel in 7 giorni",
+      "Lanella: 28 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 3 reel in 7 giorni",
       "PopDisegno: 17 reel in 7 giorni",
@@ -662,7 +662,7 @@
    "kpi": [
     {
      "l": "Video letti",
-     "v": 75
+     "v": 52
     },
     {
      "l": "Caldi",
@@ -694,9 +694,9 @@
      "compito": "Video dei competitor e degli account 'finds' che battono la loro media",
      "stato": "verde",
      "righe": [
-      "@sheldonandgeorgie: 25 video",
-      "@mrcomfyshark: 25 video",
-      "@mycozysharkblanket: 25 video"
+      "@puffdraw: 2 video",
+      "@sharkblankieshop: 25 video",
+      "@sheldonandgeorgie: 25 video"
      ],
      "link": []
     },
@@ -778,12 +778,12 @@
    ],
    "eventi": [
     {
-     "t": "2027-01-02T08:10",
+     "t": "2027-01-02T12:52",
      "tipo": "analisi",
      "agente": "Radar",
      "piano": "ricerca",
      "nome_piano": "Ricerca prodotto",
-     "testo": "Radar giro 159: 75 video letti, 0 caldi",
+     "testo": "Radar giro 160: 52 video letti, 0 caldi",
      "link": null
     },
     {
@@ -1035,7 +1035,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "43 reel usciti in 7 giorni, 30 turni non andati",
+      "43 reel usciti in 7 giorni, 29 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1391,7 +1391,7 @@
     },
     {
      "l": "7 giorni",
-     "v": 29
+     "v": 28
     }
    ],
    "agenti": [
@@ -1409,7 +1409,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "29 reel usciti in 7 giorni, 25 turni non andati",
+      "28 reel usciti in 7 giorni, 25 turni non andati",
       "7 turni al giorno"
      ],
      "link": [
@@ -1717,7 +1717,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "17 reel usciti in 7 giorni, 31 turni non andati",
+      "17 reel usciti in 7 giorni, 30 turni non andati",
       "4 turni al giorno"
      ],
      "link": [
@@ -1847,7 +1847,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "23 reel usciti in 7 giorni, 23 turni non andati",
+      "23 reel usciti in 7 giorni, 22 turni non andati",
       "6 turni al giorno"
      ],
      "link": [
