@@ -1743,6 +1743,17 @@
       "audio_id": null,
       "audio_file": "ig_good_morning.m4a",
       "ora": "2027-01-02T09:05+01:00"
+    },
+    "2027-01-02 13:30": {
+      "esito": "pubblicato",
+      "id": "lanella-00155",
+      "file": "lanella-00155.mp4",
+      "media_id": "18159802156465823",
+      "link": "https://www.instagram.com/reel/DhsZM28BWZb/",
+      "audio": "inserito: tr_blue_danube.m4a",
+      "audio_id": null,
+      "audio_file": "tr_blue_danube.m4a",
+      "ora": "2027-01-02T13:37+01:00"
     }
   },
   "usati": [
@@ -1883,7 +1894,8 @@
     "lanella-00131",
     "lanella-00132",
     "lanella-00136",
-    "lanella-00154"
+    "lanella-00154",
+    "lanella-00155"
   ],
   "scartati": {},
   "errori": {},
