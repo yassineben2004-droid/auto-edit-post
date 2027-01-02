@@ -26,11 +26,23 @@
       "ora": "2027-01-01T18:38+01:00",
       "fb_link": "https://www.facebook.com/reel/1861279018474529",
       "fb_stato": "pubblicato"
+    },
+    "2027-01-02 18:30": {
+      "esito": "pubblicato",
+      "id": "giocabirba-00003",
+      "file": "giocabirba-00003.mp4",
+      "media_id": "18120434594592883",
+      "link": "https://www.instagram.com/reel/Dhs7PgiKge7/",
+      "audio": "inserito: ig_summer_place.m4a",
+      "audio_id": null,
+      "audio_file": "ig_summer_place.m4a",
+      "ora": "2027-01-02T18:35+01:00"
     }
   },
   "usati": [
     "giocabirba-00001",
-    "giocabirba-00002"
+    "giocabirba-00002",
+    "giocabirba-00003"
   ],
   "scartati": {},
   "errori": {},
