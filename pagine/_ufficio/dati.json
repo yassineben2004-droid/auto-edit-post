@@ -1,6 +1,15 @@
 {
- "generato": "2027-01-02T18:08",
+ "generato": "2027-01-02T18:37",
  "eventi": [
+  {
+   "t": "2027-01-02T18:35",
+   "tipo": "reel",
+   "agente": "Pubblicazione",
+   "testo": "Reel pubblicato (giocabirba-00003)",
+   "link": "https://www.instagram.com/reel/Dhs7PgiKge7/",
+   "piano": "giocabirba",
+   "nome_piano": "GiocaBirba"
+  },
   {
    "t": "2027-01-02T17:05",
    "tipo": "reel",
@@ -349,15 +358,6 @@
    "link": "https://www.instagram.com/reel/DhnWwWThJa5/",
    "piano": "popdisegno",
    "nome_piano": "PopDisegno"
-  },
-  {
-   "t": "2026-12-31T13:27",
-   "tipo": "reel",
-   "agente": "Pubblicazione",
-   "testo": "Reel pubblicato (popdisegno-00129)",
-   "link": "https://www.instagram.com/reel/DhnOaWuA1tG/",
-   "piano": "popdisegno",
-   "nome_piano": "PopDisegno"
   }
  ],
  "piani": [
@@ -383,11 +383,11 @@
     },
     {
      "l": "Video pronti",
-     "v": 38
+     "v": 37
     },
     {
      "l": "Reel 7 gg",
-     "v": 133
+     "v": 134
     },
     {
      "l": "Allarmi",
@@ -488,7 +488,7 @@
      "righe": [
       "Soleo: 12 video, 1.2 giorni",
       "Comodea: 6 video, 2.0 giorni",
-      "GiocaBirba: 4 video, 4.0 giorni",
+      "GiocaBirba: 3 video, 3.0 giorni",
       "Lanella: 5 video, 0.7 giorni",
       "Luce di Fede: 0 video, 0.0 giorni",
       "Mestolina: 3 video, 3.0 giorni",
@@ -505,7 +505,7 @@
      "righe": [
       "Soleo: 45 reel in 7 giorni",
       "Comodea: 15 reel in 7 giorni",
-      "GiocaBirba: 2 reel in 7 giorni",
+      "GiocaBirba: 3 reel in 7 giorni",
       "Lanella: 26 reel in 7 giorni",
       "Luce di Fede: 0 reel in 7 giorni",
       "Mestolina: 3 reel in 7 giorni",
@@ -884,7 +884,7 @@
    "kpi": [
     {
      "l": "Video pronti",
-     "v": 38
+     "v": 37
     },
     {
      "l": "Crediti usati",
@@ -1035,7 +1035,7 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "45 reel usciti in 7 giorni, 26 turni non andati",
+      "45 reel usciti in 7 giorni, 25 turni non andati",
       "10 turni al giorno"
      ],
      "link": [
@@ -1233,6 +1233,13 @@
    "allarmi": [],
    "eventi": [
     {
+     "t": "2027-01-02T18:35",
+     "tipo": "reel",
+     "agente": "Pubblicazione",
+     "testo": "Reel pubblicato (giocabirba-00003)",
+     "link": "https://www.instagram.com/reel/Dhs7PgiKge7/"
+    },
+    {
      "t": "2027-01-01T18:38",
      "tipo": "reel",
      "agente": "Pubblicazione",
@@ -1250,19 +1257,19 @@
    "kpi": [
     {
      "l": "In coda",
-     "v": 4
+     "v": 3
     },
     {
      "l": "Giorni",
-     "v": 4.0
+     "v": 3.0
     },
     {
      "l": "Oggi",
-     "v": "0/1"
+     "v": "1/1"
     },
     {
      "l": "7 giorni",
-     "v": 2
+     "v": 3
     }
    ],
    "agenti": [
@@ -1271,8 +1278,8 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "4 video pronti, 4.0 giorni di copertura",
-      "Prossimo: gb03_nonno"
+      "3 video pronti, 3.0 giorni di copertura",
+      "Prossimo: gb04_tablet"
      ]
     },
     {
@@ -1280,13 +1287,13 @@
      "tipo": "operaio",
      "stato": "verde",
      "righe": [
-      "2 reel usciti in 7 giorni, 0 turni non andati",
+      "3 reel usciti in 7 giorni, 0 turni non andati",
       "1 turni al giorno"
      ],
      "link": [
       {
-       "t": "Ultimo reel · 01-01 18:30",
-       "u": "https://www.instagram.com/reel/DhqWy1IheNH/"
+       "t": "Ultimo reel · 01-02 18:30",
+       "u": "https://www.instagram.com/reel/Dhs7PgiKge7/"
       }
      ]
     },
