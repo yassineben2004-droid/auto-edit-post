@@ -2217,6 +2217,17 @@
       "audio_id": null,
       "audio_file": "ig_angel_children.m4a",
       "ora": "2027-01-02T13:06+01:00"
+    },
+    "2027-01-02 19:00": {
+      "esito": "pubblicato",
+      "id": "popdisegno-00156",
+      "file": "popdisegno-00156.mp4",
+      "media_id": "18140957573307884",
+      "link": "https://www.instagram.com/reel/Dhs-uQovLO1/",
+      "audio": "inserito: ig_good_morning.m4a",
+      "audio_id": null,
+      "audio_file": "ig_good_morning.m4a",
+      "ora": "2027-01-02T19:05+01:00"
     }
   },
   "usati": [
@@ -2356,7 +2367,8 @@
     "popdisegno-00133",
     "popdisegno-00150",
     "popdisegno-00154",
-    "popdisegno-00155"
+    "popdisegno-00155",
+    "popdisegno-00156"
   ],
   "scartati": {},
   "errori": {},
